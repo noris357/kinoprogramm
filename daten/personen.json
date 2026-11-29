@@ -204,6 +204,12 @@
         "name": "Victor Fleming"
       }
     ],
+    "639": [
+      {
+        "id": 3026,
+        "name": "Rob Reiner"
+      }
+    ],
     "640": [
       {
         "id": 488,
@@ -752,6 +758,12 @@
         "name": "Guido Schmelich"
       }
     ],
+    "29993": [
+      {
+        "id": 8636,
+        "name": "Cecil B. DeMille"
+      }
+    ],
     "31592": [
       {
         "id": 2917,
@@ -986,6 +998,12 @@
       {
         "id": 45192,
         "name": "Werner Schroeter"
+      }
+    ],
+    "67167": [
+      {
+        "id": 11434,
+        "name": "Wilfred Jackson"
       }
     ],
     "69152": [
@@ -1602,6 +1620,16 @@
       }
     ],
     "901245": [],
+    "913301": [
+      {
+        "id": 1567397,
+        "name": "Eva Gerberding"
+      },
+      {
+        "id": 57927,
+        "name": "André Schäfer"
+      }
+    ],
     "928358": [
       {
         "id": 32399,
@@ -2794,6 +2822,12 @@
       {
         "id": 4216868,
         "name": "Lukas Reiter"
+      }
+    ],
+    "1421903": [
+      {
+        "id": 138781,
+        "name": "Robert Eggers"
       }
     ],
     "1422041": [
@@ -4425,6 +4459,16 @@
       "regiearbeiten": 20,
       "letterboxd": "james-whale"
     },
+    "3026": {
+      "name": "Rob Reiner",
+      "geprueft": "2026-11-29",
+      "geboren": 1947,
+      "gestorben": 2025,
+      "ort": "The Bronx, New York City, New York, USA",
+      "foto": "fotos/3026.jpg",
+      "regiearbeiten": 23,
+      "letterboxd": ""
+    },
     "3146": {
       "name": "Billy Wilder",
       "geprueft": "2026-11-18",
@@ -4733,6 +4777,16 @@
       "regiearbeiten": 10,
       "letterboxd": ""
     },
+    "8636": {
+      "name": "Cecil B. DeMille",
+      "geprueft": "2026-11-29",
+      "geboren": 1881,
+      "gestorben": 1959,
+      "ort": "Ashfield, Massachusetts, USA",
+      "foto": "fotos/8636.jpg",
+      "regiearbeiten": 76,
+      "letterboxd": ""
+    },
     "8858": {
       "name": "Ivan Reitman",
       "geprueft": "2026-11-24",
@@ -4835,6 +4889,16 @@
       "foto": "fotos/11401.jpg",
       "regiearbeiten": 40,
       "letterboxd": "john-woo"
+    },
+    "11434": {
+      "name": "Wilfred Jackson",
+      "geprueft": "2026-11-29",
+      "geboren": 1906,
+      "gestorben": 1988,
+      "ort": "Chicago, Illinois, USA",
+      "foto": "fotos/11434.jpg",
+      "regiearbeiten": 18,
+      "letterboxd": ""
     },
     "11505": {
       "name": "John Hughes",
@@ -5963,6 +6027,14 @@
       "regiearbeiten": 24,
       "letterboxd": "lars-jessen"
     },
+    "57927": {
+      "name": "André Schäfer",
+      "geprueft": "2026-11-29",
+      "geboren": 1966,
+      "ort": "Troisdorf, Germany",
+      "regiearbeiten": 42,
+      "letterboxd": ""
+    },
     "58189": {
       "name": "Justin Lin",
       "geprueft": "2026-11-18",
@@ -6660,6 +6732,15 @@
       "foto": "fotos/137427.jpg",
       "regiearbeiten": 13,
       "letterboxd": "denis-villeneuve"
+    },
+    "138781": {
+      "name": "Robert Eggers",
+      "geprueft": "2026-11-29",
+      "geboren": 1983,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/138781.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": ""
     },
     "143385": {
       "name": "Fred C. Newmeyer",
@@ -8154,6 +8235,12 @@
       "geprueft": "2026-11-14",
       "geboren": 1977,
       "ort": "Hamburg, Germany",
+      "regiearbeiten": 5,
+      "letterboxd": ""
+    },
+    "1567397": {
+      "name": "Eva Gerberding",
+      "geprueft": "2026-11-29",
       "regiearbeiten": 5,
       "letterboxd": ""
     },
