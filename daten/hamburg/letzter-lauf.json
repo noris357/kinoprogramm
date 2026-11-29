@@ -16,9 +16,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-11-29",
-      "bis": "2026-12-06",
+      "bis": "2026-12-09",
       "bestaetigt": 44,
-      "neu": 15,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -28,7 +28,7 @@
       "von": "2026-11-29",
       "bis": "2027-06-22",
       "bestaetigt": 36,
-      "neu": 6,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -56,20 +56,20 @@
       "ok": true,
       "fehler": null,
       "von": "2026-11-29",
-      "bis": "2026-12-04",
-      "bestaetigt": 41,
-      "neu": 9,
-      "entfernt": 0
+      "bis": "2026-12-06",
+      "bestaetigt": 23,
+      "neu": 22,
+      "entfernt": 19
     },
     {
       "kino": "CinemaxX Hamburg-Harburg",
       "ok": true,
       "fehler": null,
       "von": "2026-11-29",
-      "bis": "2026-12-04",
-      "bestaetigt": 30,
-      "neu": 16,
-      "entfernt": 3
+      "bis": "2026-12-06",
+      "bestaetigt": 31,
+      "neu": 3,
+      "entfernt": 2
     },
     {
       "kino": "CinemaxX Hamburg-Wandsbek",
@@ -77,9 +77,9 @@
       "fehler": null,
       "von": "2026-11-29",
       "bis": "2026-12-05",
-      "bestaetigt": 21,
-      "neu": 11,
-      "entfernt": 1
+      "bestaetigt": 23,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "Elbe-Kino Hamburg",
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-11-29",
       "bis": "2026-12-05",
-      "bestaetigt": 56,
-      "neu": 29,
+      "bestaetigt": 63,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -126,10 +126,10 @@
       "ok": true,
       "fehler": null,
       "von": "2026-11-29",
-      "bis": "2026-12-30",
-      "bestaetigt": 78,
+      "bis": "2027-01-01",
+      "bestaetigt": 79,
       "neu": 5,
-      "entfernt": 1
+      "entfernt": 0
     },
     {
       "kino": "Savoy Filmtheater Hamburg",
@@ -138,7 +138,7 @@
       "von": "2026-11-29",
       "bis": "2027-01-25",
       "bestaetigt": 62,
-      "neu": 3,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -147,9 +147,9 @@
       "fehler": null,
       "von": "2026-11-29",
       "bis": "2026-12-19",
-      "bestaetigt": 59,
-      "neu": 5,
-      "entfernt": 0
+      "bestaetigt": 57,
+      "neu": 9,
+      "entfernt": 2
     },
     {
       "kino": "Zeise Kinos",
@@ -157,21 +157,18 @@
       "fehler": null,
       "von": "2026-11-29",
       "bis": "2027-02-02",
-      "bestaetigt": 121,
-      "neu": 16,
-      "entfernt": 2
+      "bestaetigt": 125,
+      "neu": 12,
+      "entfernt": 0
     }
   ],
   "neueFilme": [
-    "Auch Leben ist eine Kunst – Der Fall Max Emden",
-    "DF: Dune: Teil 1 + 2 - Vision",
-    "Harry und Sally",
-    "Saint-Saens: Samson et Dalila (MET live im Kino)"
+    "The Big Lebowski",
+    "The Story of the Baltic University"
   ],
   "ausgeschlossen": [
     "Abaton-Filmquiz",
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27)",
-    "Andrew Lloyd Webber's Starlight Express",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Cosi fan tutte - Mozart (Royal Ballet & Opera 2026/27 live)",
     "Der Nussknacker - Tschaikowsky (Royal Ballet & Opera 2026/27)",

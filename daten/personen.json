@@ -30,6 +30,16 @@
         "name": "John McTiernan"
       }
     ],
+    "115": [
+      {
+        "id": 1223,
+        "name": "Joel Coen"
+      },
+      {
+        "id": 1224,
+        "name": "Ethan Coen"
+      }
+    ],
     "120": [
       {
         "id": 108,
@@ -3652,6 +3662,12 @@
         "name": "Cynthia Beatt"
       }
     ],
+    "1601776": [
+      {
+        "id": 1567552,
+        "name": "Magdalena Nieć"
+      }
+    ],
     "1604480": [
       {
         "id": 5791929,
@@ -3776,6 +3792,12 @@
       {
         "id": 1718514,
         "name": "Dirk Szuszies"
+      }
+    ],
+    "1633037": [
+      {
+        "id": 5534270,
+        "name": "Helga Merits"
       }
     ],
     "1634864": [
@@ -4312,6 +4334,15 @@
       "ort": "Minneapolis, Minnesota, USA",
       "foto": "fotos/1223.jpg",
       "regiearbeiten": 21,
+      "letterboxd": ""
+    },
+    "1224": {
+      "name": "Ethan Coen",
+      "geprueft": "2026-11-29",
+      "geboren": 1957,
+      "ort": "Minneapolis, Minnesota, USA",
+      "foto": "fotos/1224.jpg",
+      "regiearbeiten": 18,
       "letterboxd": ""
     },
     "1269": {
@@ -8244,6 +8275,15 @@
       "regiearbeiten": 5,
       "letterboxd": ""
     },
+    "1567552": {
+      "name": "Magdalena Nieć",
+      "geprueft": "2026-11-29",
+      "geboren": 1982,
+      "ort": "Nysa, Województwo opolskie, Poland",
+      "foto": "fotos/1567552.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": ""
+    },
     "1574488": {
       "name": "Margherita Spampinato",
       "geprueft": "2026-11-24",
@@ -9425,6 +9465,12 @@
       "name": "김옥영",
       "geprueft": "2026-11-24",
       "regiearbeiten": 1,
+      "letterboxd": ""
+    },
+    "5534270": {
+      "name": "Helga Merits",
+      "geprueft": "2026-11-29",
+      "regiearbeiten": 2,
       "letterboxd": ""
     },
     "5642726": {
