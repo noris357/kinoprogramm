@@ -2836,6 +2836,10 @@
     ],
     "jahr": "1990"
   },
+  "Der Nussknacker (RB+O 2026/27)|2025": {
+    "nichtGefunden": true,
+    "geprueft": "2026-11-30"
+  },
   "Der perfekte Schein - Der Fall Bojarski|": {
     "tmdb": 1376415,
     "titel": "Der perfekte Schein - Der Fall Bojarski",
@@ -8909,6 +8913,22 @@
   "Programm 1: Uncredited – Filmende Bauhäuslerinnen|": {
     "nichtGefunden": true,
     "geprueft": "2026-11-24"
+  },
+  "Przepis Na Swieta (The Perfect Holiday Recipe) (poln.)|2026": {
+    "tmdb": 1601776,
+    "titel": "Przepis na swieta - The Perfect Holiday Recipe",
+    "geprueft": "2026-11-30",
+    "stimmen": 1,
+    "poster": "plakate/1601776.jpg",
+    "land": "Polen",
+    "regie": "Magdalena Nieć",
+    "kinostart": "2026-12-03",
+    "laufzeit": 110,
+    "genres": [
+      "Komödie",
+      "Liebesfilm"
+    ],
+    "jahr": "2026"
   },
   "Przepis na swieta (The Perfect Holiday Recipe)|": {
     "nichtGefunden": true,
