@@ -37,6 +37,18 @@
       "jahr": 2002
     }
   ],
+  "275": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes Originaldrehbuch",
+      "jahr": 1997
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Hauptdarstellerin",
+      "jahr": 1997
+    }
+  ],
   "289": [
     {
       "preis": "oscar",
@@ -158,6 +170,13 @@
       "preis": "oscar",
       "kategorie": "Bestes Originaldrehbuch",
       "jahr": 1992
+    }
+  ],
+  "1700": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Hauptdarstellerin",
+      "jahr": 1991
     }
   ],
   "2034": [

@@ -12,6 +12,12 @@
         "name": "Alejandro G. Iñárritu"
       }
     ],
+    "68": [
+      {
+        "id": 280,
+        "name": "Terry Gilliam"
+      }
+    ],
     "88": [
       {
         "id": 716,
@@ -64,6 +70,12 @@
         "name": "Hayao Miyazaki"
       }
     ],
+    "137": [
+      {
+        "id": 1524,
+        "name": "Harold Ramis"
+      }
+    ],
     "162": [
       {
         "id": 510,
@@ -106,6 +118,12 @@
         "name": "Tage Danielsson"
       }
     ],
+    "275": [
+      {
+        "id": 1223,
+        "name": "Joel Coen"
+      }
+    ],
     "280": [
       {
         "id": 2710,
@@ -116,6 +134,12 @@
       {
         "id": 4109,
         "name": "Michael Curtiz"
+      }
+    ],
+    "344": [
+      {
+        "id": 4918,
+        "name": "Peter Thorwarth"
       }
     ],
     "345": [
@@ -194,6 +218,12 @@
       {
         "id": 1269,
         "name": "Kevin Costner"
+      }
+    ],
+    "598": [
+      {
+        "id": 8557,
+        "name": "Fernando Meirelles"
       }
     ],
     "606": [
@@ -290,6 +320,12 @@
         "name": "Josef von Sternberg"
       }
     ],
+    "905": [
+      {
+        "id": 13899,
+        "name": "G.W. Pabst"
+      }
+    ],
     "920": [
       {
         "id": 7879,
@@ -342,6 +378,12 @@
       {
         "id": 2662,
         "name": "Frank Capra"
+      }
+    ],
+    "1700": [
+      {
+        "id": 3026,
+        "name": "Rob Reiner"
       }
     ],
     "2011": [
@@ -444,6 +486,12 @@
         "name": "Marino Girolami"
       }
     ],
+    "7340": [
+      {
+        "id": 1150,
+        "name": "Brian De Palma"
+      }
+    ],
     "8079": [
       {
         "id": 8311,
@@ -510,6 +558,12 @@
         "name": "Adam Rifkin"
       }
     ],
+    "9783": [
+      {
+        "id": 41621,
+        "name": "Tony Krantz"
+      }
+    ],
     "9804": [
       {
         "id": 8300,
@@ -562,6 +616,12 @@
         "name": "Joel Coen"
       }
     ],
+    "11454": [
+      {
+        "id": 638,
+        "name": "Michael Mann"
+      }
+    ],
     "11681": [
       {
         "id": 25317,
@@ -602,6 +662,12 @@
       {
         "id": 58689,
         "name": "Neil LaBute"
+      }
+    ],
+    "13305": [
+      {
+        "id": 37535,
+        "name": "Siegfried Hartmann"
       }
     ],
     "13310": [
@@ -704,6 +770,12 @@
         "name": "Lasse Hallström"
       }
     ],
+    "22007": [
+      {
+        "id": 60099,
+        "name": "Gideon Raff"
+      }
+    ],
     "23439": [
       {
         "id": 102429,
@@ -720,6 +792,12 @@
       {
         "id": 8452,
         "name": "Andrei Tarkowski"
+      }
+    ],
+    "25338": [
+      {
+        "id": 93587,
+        "name": "Daryl Duke"
       }
     ],
     "26405": [
@@ -772,6 +850,12 @@
       {
         "id": 8636,
         "name": "Cecil B. DeMille"
+      }
+    ],
+    "31388": [
+      {
+        "id": 110834,
+        "name": "John Murlowski"
       }
     ],
     "31592": [
@@ -1266,6 +1350,12 @@
         "name": "Eugen York"
       }
     ],
+    "276907": [
+      {
+        "id": 4723,
+        "name": "Brian Helgeland"
+      }
+    ],
     "283043": [
       {
         "id": 1290149,
@@ -1325,6 +1415,12 @@
       {
         "id": 17361,
         "name": "Lars Kraume"
+      }
+    ],
+    "366505": [
+      {
+        "id": 16973,
+        "name": "Icíar Bollaín"
       }
     ],
     "368769": [
@@ -1391,6 +1487,12 @@
         "name": "Lucky McKee"
       }
     ],
+    "423516": [
+      {
+        "id": 114589,
+        "name": "Ali Samadi Ahadi"
+      }
+    ],
     "425194": [
       {
         "id": 1030346,
@@ -1413,6 +1515,16 @@
       {
         "id": 137427,
         "name": "Denis Villeneuve"
+      }
+    ],
+    "463257": [
+      {
+        "id": 1546658,
+        "name": "Tyler Nilson"
+      },
+      {
+        "id": 2396600,
+        "name": "Michael Schwartz"
       }
     ],
     "472451": [
@@ -1441,6 +1553,12 @@
       {
         "id": 50211,
         "name": "Wolf Gaudlitz"
+      }
+    ],
+    "517062": [
+      {
+        "id": 1141411,
+        "name": "Aron Lehmann"
       }
     ],
     "530036": [
@@ -1483,6 +1601,12 @@
       {
         "id": 4453,
         "name": "Thomas Vinterberg"
+      }
+    ],
+    "586351": [
+      {
+        "id": 1202017,
+        "name": "Samuel Kishi"
       }
     ],
     "586586": [
@@ -1652,6 +1776,18 @@
         "name": "Antoine Fuqua"
       }
     ],
+    "940009": [
+      {
+        "id": 7087,
+        "name": "Brad Bird"
+      }
+    ],
+    "947493": [
+      {
+        "id": 1397397,
+        "name": "Louis Clichy"
+      }
+    ],
     "947595": [
       {
         "id": 2212104,
@@ -1796,6 +1932,12 @@
         "name": "Andrea Eckerbom"
       }
     ],
+    "1024541": [
+      {
+        "id": 1428801,
+        "name": "Patricia Font"
+      }
+    ],
     "1029880": [
       {
         "id": 22676,
@@ -1834,6 +1976,12 @@
       {
         "id": 75915,
         "name": "나홍진"
+      }
+    ],
+    "1058694": [
+      {
+        "id": 931327,
+        "name": "Christopher Zalla"
       }
     ],
     "1061798": [
@@ -2096,6 +2244,12 @@
         "name": "Abhijith Joseph"
       }
     ],
+    "1182861": [
+      {
+        "id": 1748697,
+        "name": "Carla Simón"
+      }
+    ],
     "1185537": [
       {
         "id": 3296649,
@@ -2118,6 +2272,16 @@
       {
         "id": 1098477,
         "name": "Cal Brunker"
+      }
+    ],
+    "1198746": [
+      {
+        "id": 1322031,
+        "name": "Martin Owen"
+      },
+      {
+        "id": 17605,
+        "name": "Idris Elba"
       }
     ],
     "1202205": [
@@ -2420,6 +2584,12 @@
         "name": "Tyree Dillihay"
       }
     ],
+    "1299568": [
+      {
+        "id": 1289757,
+        "name": "Sarah Winkenstette"
+      }
+    ],
     "1299655": [
       {
         "id": 564,
@@ -2436,6 +2606,12 @@
       {
         "id": 10943,
         "name": "Francis Lawrence"
+      }
+    ],
+    "1301248": [
+      {
+        "id": 145509,
+        "name": "Ozan Açıktan"
       }
     ],
     "1301421": [
@@ -3044,10 +3220,22 @@
         "name": "Kani Lapuerta"
       }
     ],
+    "1447887": [
+      {
+        "id": 3007449,
+        "name": "Volkan Üce"
+      }
+    ],
     "1452018": [
       {
         "id": 1820858,
         "name": "Caroline Kox"
+      }
+    ],
+    "1452168": [
+      {
+        "id": 19242,
+        "name": "Tony Gilroy"
       }
     ],
     "1452237": [
@@ -3160,6 +3348,12 @@
       {
         "id": 65062,
         "name": "Marie Kreutzer"
+      }
+    ],
+    "1475768": [
+      {
+        "id": 150478,
+        "name": "Apoorva Lakhia"
       }
     ],
     "1476466": [
@@ -3392,6 +3586,12 @@
         "name": "Bora Dağtekin"
       }
     ],
+    "1529360": [
+      {
+        "id": 2408463,
+        "name": "Pranav Bhasin"
+      }
+    ],
     "1534205": [
       {
         "id": 5642726,
@@ -3510,6 +3710,12 @@
         "name": "Matthias Ditscherlein"
       }
     ],
+    "1559090": [
+      {
+        "id": 1823608,
+        "name": "Nicole Scherg"
+      }
+    ],
     "1559691": [
       {
         "id": 2016169,
@@ -3624,6 +3830,12 @@
       {
         "id": 5865863,
         "name": "张玄鹏"
+      }
+    ],
+    "1596275": [
+      {
+        "id": 45689,
+        "name": "Sergej Moya"
       }
     ],
     "1596324": [
@@ -3782,6 +3994,12 @@
       {
         "id": 998555,
         "name": "Victor Kossakovsky"
+      }
+    ],
+    "1629109": [
+      {
+        "id": 2711569,
+        "name": "Michael Gabriele"
       }
     ],
     "1631355": [
@@ -4141,6 +4359,12 @@
         "id": 2501284,
         "name": "Tom Häussler"
       }
+    ],
+    "1849703": [
+      {
+        "id": 2743251,
+        "name": "Barbara Lubich"
+      }
     ]
   },
   "personen": {
@@ -4209,6 +4433,15 @@
       "regiearbeiten": 13,
       "letterboxd": "stanley-kubrick"
     },
+    "280": {
+      "name": "Terry Gilliam",
+      "geprueft": "2026-12-01",
+      "geboren": 1940,
+      "ort": "Minneapolis, Minnesota, USA",
+      "foto": "fotos/280.jpg",
+      "regiearbeiten": 13,
+      "letterboxd": ""
+    },
     "309": {
       "name": "Pedro Almodóvar",
       "geprueft": "2026-11-14",
@@ -4272,6 +4505,15 @@
       "regiearbeiten": 12,
       "letterboxd": "hayao-miyazaki"
     },
+    "638": {
+      "name": "Michael Mann",
+      "geprueft": "2026-12-01",
+      "geboren": 1943,
+      "ort": "Chicago, Illinois, USA",
+      "foto": "fotos/638.jpg",
+      "regiearbeiten": 14,
+      "letterboxd": ""
+    },
     "672": {
       "name": "Oskar Roehler",
       "geprueft": "2026-11-14",
@@ -4327,6 +4569,15 @@
       "regiearbeiten": 12,
       "letterboxd": "john-mctiernan"
     },
+    "1150": {
+      "name": "Brian De Palma",
+      "geprueft": "2026-12-01",
+      "geboren": 1940,
+      "ort": "Newark, New Jersey, USA",
+      "foto": "fotos/1150.jpg",
+      "regiearbeiten": 30,
+      "letterboxd": ""
+    },
     "1223": {
       "name": "Joel Coen",
       "geprueft": "2026-11-28",
@@ -4363,6 +4614,16 @@
       "foto": "fotos/1477.jpg",
       "regiearbeiten": 10,
       "letterboxd": "charlotte-zwerin"
+    },
+    "1524": {
+      "name": "Harold Ramis",
+      "geprueft": "2026-12-01",
+      "geboren": 1944,
+      "gestorben": 2014,
+      "ort": "Chicago, Illinois, USA",
+      "foto": "fotos/1524.jpg",
+      "regiearbeiten": 11,
+      "letterboxd": ""
     },
     "2226": {
       "name": "Sydney Pollack",
@@ -4586,6 +4847,15 @@
       "regiearbeiten": 23,
       "letterboxd": "andreas-dresen"
     },
+    "4723": {
+      "name": "Brian Helgeland",
+      "geprueft": "2026-12-01",
+      "geboren": 1961,
+      "ort": "Providence, Rhode Island, USA",
+      "foto": "fotos/4723.jpg",
+      "regiearbeiten": 6,
+      "letterboxd": ""
+    },
     "4762": {
       "name": "Paul Thomas Anderson",
       "geprueft": "2026-11-14",
@@ -4594,6 +4864,15 @@
       "foto": "fotos/4762.jpg",
       "regiearbeiten": 11,
       "letterboxd": "paul-thomas-anderson"
+    },
+    "4918": {
+      "name": "Peter Thorwarth",
+      "geprueft": "2026-12-01",
+      "geboren": 1971,
+      "ort": "Dortmund, West Germany [now Germany]",
+      "foto": "fotos/4918.jpg",
+      "regiearbeiten": 7,
+      "letterboxd": ""
     },
     "5091": {
       "name": "Valeska Grisebach",
@@ -4735,6 +5014,15 @@
       "regiearbeiten": 3,
       "letterboxd": "richard-curtis"
     },
+    "7087": {
+      "name": "Brad Bird",
+      "geprueft": "2026-12-01",
+      "geboren": 1957,
+      "ort": "Kalispell, Montana, USA",
+      "foto": "fotos/7087.jpg",
+      "regiearbeiten": 6,
+      "letterboxd": ""
+    },
     "7396": {
       "name": "Peter Farrelly",
       "geprueft": "2026-11-14",
@@ -4806,6 +5094,15 @@
       "ort": "Zavrazhye, USSR",
       "foto": "fotos/8452.jpg",
       "regiearbeiten": 10,
+      "letterboxd": ""
+    },
+    "8557": {
+      "name": "Fernando Meirelles",
+      "geprueft": "2026-12-01",
+      "geboren": 1955,
+      "ort": "São Paulo, São Paulo, Brazil",
+      "foto": "fotos/8557.jpg",
+      "regiearbeiten": 12,
       "letterboxd": ""
     },
     "8636": {
@@ -5134,6 +5431,15 @@
       "regiearbeiten": 12,
       "letterboxd": "eli-roth"
     },
+    "16973": {
+      "name": "Icíar Bollaín",
+      "geprueft": "2026-12-01",
+      "geboren": 1967,
+      "ort": "Madrid, Madrid, Spain",
+      "foto": "fotos/16973.jpg",
+      "regiearbeiten": 13,
+      "letterboxd": ""
+    },
     "17361": {
       "name": "Lars Kraume",
       "geprueft": "2026-11-14",
@@ -5142,6 +5448,15 @@
       "foto": "fotos/17361.jpg",
       "regiearbeiten": 16,
       "letterboxd": "lars-kraume"
+    },
+    "17605": {
+      "name": "Idris Elba",
+      "geprueft": "2026-12-01",
+      "geboren": 1972,
+      "ort": "Hackney, London, England, UK",
+      "foto": "fotos/17605.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": ""
     },
     "17698": {
       "name": "Nancy Meyers",
@@ -5232,6 +5547,15 @@
       "foto": "fotos/19119.jpg",
       "regiearbeiten": 9,
       "letterboxd": "melanie-laurent"
+    },
+    "19242": {
+      "name": "Tony Gilroy",
+      "geprueft": "2026-12-01",
+      "geboren": 1956,
+      "ort": "Manhattan, New York City, New York, USA",
+      "foto": "fotos/19242.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "19271": {
       "name": "Anthony Russo",
@@ -5604,6 +5928,15 @@
       "regiearbeiten": 23,
       "letterboxd": "fernando-trueba"
     },
+    "37535": {
+      "name": "Siegfried Hartmann",
+      "geprueft": "2026-12-01",
+      "geboren": 1927,
+      "ort": "Liegnitz, Silesia, Germany [now Legnica, Dolnoslaskie, Poland]",
+      "foto": "fotos/37535.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": ""
+    },
     "37538": {
       "name": "Matti Geschonneck",
       "geprueft": "2026-11-14",
@@ -5669,6 +6002,15 @@
       "regiearbeiten": 7,
       "letterboxd": "david-leitch"
     },
+    "41621": {
+      "name": "Tony Krantz",
+      "geprueft": "2026-12-01",
+      "geboren": 1959,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/41621.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
+    },
     "42457": {
       "name": "Gregor Schnitzler",
       "geprueft": "2026-11-14",
@@ -5733,6 +6075,15 @@
       "foto": "fotos/45572.jpg",
       "regiearbeiten": 26,
       "letterboxd": "ruggero-deodato"
+    },
+    "45689": {
+      "name": "Sergej Moya",
+      "geprueft": "2026-12-01",
+      "geboren": 1988,
+      "ort": "Berlin, Germany",
+      "foto": "fotos/45689.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": ""
     },
     "46184": {
       "name": "Eugen York",
@@ -6101,6 +6452,15 @@
       "foto": "fotos/59315.jpg",
       "regiearbeiten": 3,
       "letterboxd": "olivia-wilde"
+    },
+    "60099": {
+      "name": "Gideon Raff",
+      "geprueft": "2026-12-01",
+      "geboren": 1972,
+      "ort": "Jerusalem, Israel",
+      "foto": "fotos/60099.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "60473": {
       "name": "Stan Lathan",
@@ -6489,6 +6849,16 @@
       "regiearbeiten": 8,
       "letterboxd": "bjorn-runge"
     },
+    "93587": {
+      "name": "Daryl Duke",
+      "geprueft": "2026-12-01",
+      "geboren": 1929,
+      "gestorben": 2006,
+      "ort": "Vancouver, British Columbia, Canada",
+      "foto": "fotos/93587.jpg",
+      "regiearbeiten": 14,
+      "letterboxd": ""
+    },
     "95606": {
       "name": "Javier Ambrossi",
       "geprueft": "2026-11-14",
@@ -6643,6 +7013,13 @@
       "regiearbeiten": 6,
       "letterboxd": "pernille-fischer-christensen"
     },
+    "110834": {
+      "name": "John Murlowski",
+      "geprueft": "2026-12-01",
+      "foto": "fotos/110834.jpg",
+      "regiearbeiten": 43,
+      "letterboxd": ""
+    },
     "112132": {
       "name": "Fernando Eimbcke",
       "geprueft": "2026-11-14",
@@ -6677,6 +7054,15 @@
       "foto": "fotos/114334.jpg",
       "regiearbeiten": 6,
       "letterboxd": "david-michod"
+    },
+    "114589": {
+      "name": "Ali Samadi Ahadi",
+      "geprueft": "2026-12-01",
+      "geboren": 1972,
+      "ort": "Täbris, Iran",
+      "foto": "fotos/114589.jpg",
+      "regiearbeiten": 11,
+      "letterboxd": ""
     },
     "116799": {
       "name": "Greta Schiller",
@@ -6802,6 +7188,14 @@
       "regiearbeiten": 5,
       "letterboxd": "chris-mckay"
     },
+    "145509": {
+      "name": "Ozan Açıktan",
+      "geprueft": "2026-12-01",
+      "ort": "Eskişehir, Turkey",
+      "foto": "fotos/145509.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": ""
+    },
     "149082": {
       "name": "Monika Treut",
       "geprueft": "2026-11-14",
@@ -6819,6 +7213,13 @@
       "foto": "fotos/150390.jpg",
       "regiearbeiten": 12,
       "letterboxd": "emily-atef"
+    },
+    "150478": {
+      "name": "Apoorva Lakhia",
+      "geprueft": "2026-12-01",
+      "foto": "fotos/150478.jpg",
+      "regiearbeiten": 7,
+      "letterboxd": ""
     },
     "155267": {
       "name": "Christopher Miller",
@@ -7197,6 +7598,15 @@
       "foto": "fotos/930709.jpg",
       "regiearbeiten": 40,
       "letterboxd": "ken-jacobs"
+    },
+    "931327": {
+      "name": "Christopher Zalla",
+      "geprueft": "2026-12-01",
+      "geboren": 1974,
+      "ort": "Kenya",
+      "foto": "fotos/931327.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "932161": {
       "name": "Albert Serra",
@@ -7672,6 +8082,15 @@
       "regiearbeiten": 1,
       "letterboxd": "stephen-brown"
     },
+    "1202017": {
+      "name": "Samuel Kishi",
+      "geprueft": "2026-12-01",
+      "geboren": 1984,
+      "ort": "Guadalajara, Jalisco, México",
+      "foto": "fotos/1202017.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": ""
+    },
     "1206119": {
       "name": "Nina Wels",
       "geprueft": "2026-11-24",
@@ -7865,6 +8284,14 @@
       "regiearbeiten": 1,
       "letterboxd": "guido-schmelich"
     },
+    "1289757": {
+      "name": "Sarah Winkenstette",
+      "geprueft": "2026-12-01",
+      "geboren": 1980,
+      "ort": "Rheda-Wiedenbrück, Germany",
+      "regiearbeiten": 4,
+      "letterboxd": ""
+    },
     "1290149": {
       "name": "Ulrich Weiß",
       "geprueft": "2026-11-18",
@@ -7923,6 +8350,13 @@
       "name": "Andrea Eckerbom",
       "geprueft": "2026-11-26",
       "regiearbeiten": 2,
+      "letterboxd": ""
+    },
+    "1322031": {
+      "name": "Martin Owen",
+      "geprueft": "2026-12-01",
+      "ort": "United Kingdom",
+      "regiearbeiten": 6,
       "letterboxd": ""
     },
     "1323051": {
@@ -8016,6 +8450,15 @@
       "regiearbeiten": 10,
       "letterboxd": "gustavo-vinagre"
     },
+    "1397397": {
+      "name": "Louis Clichy",
+      "geprueft": "2026-12-01",
+      "geboren": 1977,
+      "ort": "Chartres, Eure-et-Loir, France",
+      "foto": "fotos/1397397.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
+    },
     "1400757": {
       "name": "Neil Ely",
       "geprueft": "2026-11-14",
@@ -8062,6 +8505,15 @@
       "foto": "fotos/1427205.jpg",
       "regiearbeiten": 5,
       "letterboxd": "alexandre-koberidze"
+    },
+    "1428801": {
+      "name": "Patricia Font",
+      "geprueft": "2026-12-01",
+      "geboren": 1978,
+      "ort": "Spain",
+      "foto": "fotos/1428801.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "1433591": {
       "name": "Sebastian Brameshuber",
@@ -8225,6 +8677,14 @@
       "ort": "New York City, New York, USA",
       "foto": "fotos/1545927.jpg",
       "regiearbeiten": 3,
+      "letterboxd": ""
+    },
+    "1546658": {
+      "name": "Tyler Nilson",
+      "geprueft": "2026-12-01",
+      "ort": "North Carolina, USA",
+      "foto": "fotos/1546658.jpg",
+      "regiearbeiten": 2,
       "letterboxd": ""
     },
     "1548355": {
@@ -8483,6 +8943,15 @@
       "regiearbeiten": 2,
       "letterboxd": "julia-lemke"
     },
+    "1748697": {
+      "name": "Carla Simón",
+      "geprueft": "2026-12-01",
+      "geboren": 1986,
+      "ort": "Barcelona, Catalonia, Spain",
+      "foto": "fotos/1748697.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
+    },
     "1760947": {
       "name": "Jordan Firstman",
       "geprueft": "2026-11-24",
@@ -8543,6 +9012,12 @@
       "foto": "fotos/1823607.jpg",
       "regiearbeiten": 1,
       "letterboxd": "shine-louise-houston"
+    },
+    "1823608": {
+      "name": "Nicole Scherg",
+      "geprueft": "2026-12-01",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "1824947": {
       "name": "Josef Brandl",
@@ -8902,6 +9377,13 @@
       "regiearbeiten": 1,
       "letterboxd": "curry-barker"
     },
+    "2396600": {
+      "name": "Michael Schwartz",
+      "geprueft": "2026-12-01",
+      "foto": "fotos/2396600.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
+    },
     "2399109": {
       "name": "Pawo Choyning Dorji",
       "geprueft": "2026-11-14",
@@ -8910,6 +9392,15 @@
       "foto": "fotos/2399109.jpg",
       "regiearbeiten": 3,
       "letterboxd": "pawo-choyning-dorji"
+    },
+    "2408463": {
+      "name": "Pranav Bhasin",
+      "geprueft": "2026-12-01",
+      "geboren": 1997,
+      "ort": "New Delhi, India",
+      "foto": "fotos/2408463.jpg",
+      "regiearbeiten": 0,
+      "letterboxd": ""
     },
     "2410224": {
       "name": "Teo Parker",
@@ -8997,10 +9488,22 @@
       "regiearbeiten": 1,
       "letterboxd": "francois-narboux"
     },
+    "2711569": {
+      "name": "Michael Gabriele",
+      "geprueft": "2026-12-01",
+      "regiearbeiten": 0,
+      "letterboxd": ""
+    },
     "2722910": {
       "name": "Yulia Lokshina",
       "geprueft": "2026-11-25",
       "regiearbeiten": 2,
+      "letterboxd": ""
+    },
+    "2743251": {
+      "name": "Barbara Lubich",
+      "geprueft": "2026-12-01",
+      "regiearbeiten": 1,
       "letterboxd": ""
     },
     "2748921": {
@@ -9104,6 +9607,12 @@
       "foto": "fotos/3003906.jpg",
       "regiearbeiten": 3,
       "letterboxd": "benji-bergmann"
+    },
+    "3007449": {
+      "name": "Volkan Üce",
+      "geprueft": "2026-12-01",
+      "regiearbeiten": 2,
+      "letterboxd": ""
     },
     "3012833": {
       "name": "Januel Mercado",
