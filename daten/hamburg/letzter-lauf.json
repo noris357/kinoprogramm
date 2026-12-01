@@ -7,8 +7,8 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2026-12-27",
-      "bestaetigt": 12,
-      "neu": 31,
+      "bestaetigt": 40,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -17,8 +17,8 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2026-12-09",
-      "bestaetigt": 20,
-      "neu": 103,
+      "bestaetigt": 110,
+      "neu": 13,
       "entfernt": 0
     },
     {
@@ -27,9 +27,9 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2027-06-22",
-      "bestaetigt": 25,
-      "neu": 39,
-      "entfernt": 1
+      "bestaetigt": 59,
+      "neu": 3,
+      "entfernt": 0
     },
     {
       "kino": "B-Movie",
@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2026-12-24",
-      "bestaetigt": 0,
-      "neu": 17,
+      "bestaetigt": 17,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -47,39 +47,39 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2026-12-23",
-      "bestaetigt": 32,
+      "bestaetigt": 31,
       "neu": 4,
-      "entfernt": 0
+      "entfernt": 1
     },
     {
       "kino": "CinemaxX Hamburg-Dammtor",
       "ok": true,
       "fehler": null,
       "von": "2026-12-01",
-      "bis": "2026-12-07",
-      "bestaetigt": 8,
-      "neu": 100,
-      "entfernt": 8
+      "bis": "2026-12-08",
+      "bestaetigt": 89,
+      "neu": 21,
+      "entfernt": 4
     },
     {
       "kino": "CinemaxX Hamburg-Harburg",
       "ok": true,
       "fehler": null,
       "von": "2026-12-01",
-      "bis": "2026-12-07",
-      "bestaetigt": 3,
-      "neu": 83,
-      "entfernt": 6
+      "bis": "2026-12-08",
+      "bestaetigt": 73,
+      "neu": 18,
+      "entfernt": 2
     },
     {
       "kino": "CinemaxX Hamburg-Wandsbek",
       "ok": true,
       "fehler": null,
       "von": "2026-12-01",
-      "bis": "2026-12-07",
-      "bestaetigt": 1,
-      "neu": 57,
-      "entfernt": 6
+      "bis": "2026-12-08",
+      "bestaetigt": 51,
+      "neu": 8,
+      "entfernt": 0
     },
     {
       "kino": "Elbe-Kino Hamburg",
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2026-12-07",
-      "bestaetigt": 42,
-      "neu": 95,
+      "bestaetigt": 122,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -117,8 +117,8 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2026-12-14",
-      "bestaetigt": 0,
-      "neu": 3,
+      "bestaetigt": 3,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -127,8 +127,8 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2027-01-01",
-      "bestaetigt": 77,
-      "neu": 2,
+      "bestaetigt": 78,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -137,9 +137,9 @@
       "fehler": null,
       "von": "2026-12-01",
       "bis": "2027-01-25",
-      "bestaetigt": 55,
-      "neu": 9,
-      "entfernt": 1
+      "bestaetigt": 61,
+      "neu": 5,
+      "entfernt": 0
     },
     {
       "kino": "Studio-Kino Hamburg",
@@ -156,42 +156,16 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-01",
-      "bis": "2027-01-01",
-      "bestaetigt": 60,
-      "neu": 43,
-      "entfernt": 24
+      "bis": "2027-01-31",
+      "bestaetigt": 122,
+      "neu": 40,
+      "entfernt": 2
     }
   ],
   "neueFilme": [
-    "2 Aile Arasında",
-    "2m² - Wo ist dein Platz für die Ewigkeit",
-    "Brazil",
-    "Das schönste Mädchen der Welt",
-    "Der Lehrer, der uns das Meer versprach",
-    "Die Büchse der Pandora",
-    "Die Hard - Stirb Langsam",
-    "Drei experimentelle Filmpremieren",
-    "El Olivo - Der Olivenbaum",
-    "Fargo",
-    "Grüsse vom Mars",
-    "Los Lobos - die Wölfe",
-    "Maatrubhumi:  May War Rest in Peace",
-    "Misery",
-    "Music is a Frame",
-    "Pettersson und Findus: Das schönste Weihnachten",
-    "Radical - Eine Klasse für sich",
-    "Romería - Das Tagebuch meiner Mutter",
-    "Schneeweißchen und Rosenrot",
-    "Shaun das Schaf 3 - Spuk im Kürbisfeld",
-    "Special: Heiligabend zusammen - Ein offener Kinoabend auf St. Pauli",
-    "Sublime",
-    "Täglich grüßt das Murmeltier (Groundhog Day)",
-    "The Peanut Butter Falcon",
-    "The Silent Partner",
-    "Train - Nächster Halt: Hölle",
-    "We Were Here",
-    "Wise Women",
-    "Wolfen + Merkurio"
+    "Das Debüt",
+    "Into The Wild",
+    "Mayan - Chapter 1"
   ],
   "ausgeschlossen": [
     "Abaton-Filmquiz",

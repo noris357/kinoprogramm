@@ -285,6 +285,23 @@
       "jahr": 2025
     }
   ],
+  "1233413": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Hauptdarsteller",
+      "jahr": 2026
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes Originaldrehbuch",
+      "jahr": 2026
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Kamera",
+      "jahr": 2026
+    }
+  ],
   "1361934": [
     {
       "preis": "tokio",

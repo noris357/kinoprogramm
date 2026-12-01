@@ -1,4 +1,41 @@
 {
+  "18": {
+    "geprueft": "2026-12-01",
+    "quellen": {
+      "imdb": {
+        "wert": 76.0,
+        "stimmen": 555341
+      },
+      "metacritic": {
+        "wert": 52.0,
+        "stimmen": 22
+      },
+      "metacriticuser": {
+        "wert": 81.0,
+        "stimmen": 462
+      },
+      "trakt": {
+        "wert": 80.0,
+        "stimmen": 24951
+      },
+      "tomatoes": {
+        "wert": 71.0,
+        "stimmen": 69
+      },
+      "popcorn": {
+        "wert": 87.0,
+        "stimmen": 250000
+      },
+      "tmdb": {
+        "wert": 75.0,
+        "stimmen": 12397
+      },
+      "letterboxd": {
+        "wert": 76.0,
+        "stimmen": 641739
+      }
+    }
+  },
   "19": {
     "geprueft": "2026-11-30",
     "quellen": {
@@ -66,6 +103,43 @@
       "letterboxd": {
         "wert": 84.0,
         "stimmen": 333654
+      }
+    }
+  },
+  "62": {
+    "geprueft": "2026-12-01",
+    "quellen": {
+      "imdb": {
+        "wert": 83.0,
+        "stimmen": 798524
+      },
+      "metacritic": {
+        "wert": 84.0,
+        "stimmen": 25
+      },
+      "metacriticuser": {
+        "wert": 87.0,
+        "stimmen": 1424
+      },
+      "trakt": {
+        "wert": 78.0,
+        "stimmen": 20144
+      },
+      "tomatoes": {
+        "wert": 91.0,
+        "stimmen": 169
+      },
+      "popcorn": {
+        "wert": 88.0,
+        "stimmen": 250000
+      },
+      "tmdb": {
+        "wert": 80.0,
+        "stimmen": 13207
+      },
+      "letterboxd": {
+        "wert": 84.0,
+        "stimmen": 1669687
       }
     }
   },
@@ -2583,6 +2657,43 @@
       "letterboxd": {
         "wert": 70.0,
         "stimmen": 416908
+      }
+    }
+  },
+  "5915": {
+    "geprueft": "2026-12-01",
+    "quellen": {
+      "imdb": {
+        "wert": 80.0,
+        "stimmen": 702262
+      },
+      "metacritic": {
+        "wert": 73.0,
+        "stimmen": 38
+      },
+      "metacriticuser": {
+        "wert": 80.0,
+        "stimmen": 392
+      },
+      "trakt": {
+        "wert": 79.0,
+        "stimmen": 14941
+      },
+      "tomatoes": {
+        "wert": 83.0,
+        "stimmen": 198
+      },
+      "popcorn": {
+        "wert": 89.0,
+        "stimmen": 100000
+      },
+      "tmdb": {
+        "wert": 77.0,
+        "stimmen": 10515
+      },
+      "letterboxd": {
+        "wert": 78.0,
+        "stimmen": 693632
       }
     }
   },
@@ -6354,6 +6465,35 @@
       "tmdb": {
         "wert": 41.0,
         "stimmen": 4
+      }
+    }
+  },
+  "157336": {
+    "geprueft": "2026-12-01",
+    "quellen": {
+      "imdb": {
+        "wert": 87.0,
+        "stimmen": 2640748
+      },
+      "metacritic": {
+        "wert": 74.0,
+        "stimmen": 46
+      },
+      "metacriticuser": {
+        "wert": 87.0,
+        "stimmen": 5930
+      },
+      "trakt": {
+        "wert": 88.0,
+        "stimmen": 88802
+      },
+      "tmdb": {
+        "wert": 84.0,
+        "stimmen": 42093
+      },
+      "letterboxd": {
+        "wert": 90.0,
+        "stimmen": 6742375
       }
     }
   },
@@ -10803,6 +10943,43 @@
       "letterboxd": {
         "wert": 62.0,
         "stimmen": 607120
+      }
+    }
+  },
+  "1233413": {
+    "geprueft": "2026-12-01",
+    "quellen": {
+      "imdb": {
+        "wert": 75.0,
+        "stimmen": 546815
+      },
+      "metacritic": {
+        "wert": 84.0,
+        "stimmen": 55
+      },
+      "metacriticuser": {
+        "wert": 74.0,
+        "stimmen": 1315
+      },
+      "trakt": {
+        "wert": 79.0,
+        "stimmen": 40374
+      },
+      "tomatoes": {
+        "wert": 97.0,
+        "stimmen": 440
+      },
+      "popcorn": {
+        "wert": 96.0,
+        "stimmen": 25000
+      },
+      "tmdb": {
+        "wert": 75.0,
+        "stimmen": 5644
+      },
+      "letterboxd": {
+        "wert": 82.0,
+        "stimmen": 5143207
       }
     }
   },
@@ -16618,6 +16795,10 @@
   },
   "1654025": {
     "geprueft": "2026-11-12",
+    "quellen": {}
+  },
+  "1654912": {
+    "geprueft": "2026-12-01",
     "quellen": {}
   },
   "1655419": {

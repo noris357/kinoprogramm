@@ -1,5 +1,11 @@
 {
   "filmRegie": {
+    "18": [
+      {
+        "id": 59,
+        "name": "Luc Besson"
+      }
+    ],
     "19": [
       {
         "id": 68,
@@ -10,6 +16,12 @@
       {
         "id": 223,
         "name": "Alejandro G. Iñárritu"
+      }
+    ],
+    "62": [
+      {
+        "id": 240,
+        "name": "Stanley Kubrick"
       }
     ],
     "68": [
@@ -460,6 +472,12 @@
       {
         "id": 34682,
         "name": "Jeremiah S. Chechik"
+      }
+    ],
+    "5915": [
+      {
+        "id": 2228,
+        "name": "Sean Penn"
       }
     ],
     "6011": [
@@ -1254,6 +1272,12 @@
       {
         "id": 581136,
         "name": "Cheng Kei-Ying"
+      }
+    ],
+    "157336": [
+      {
+        "id": 525,
+        "name": "Christopher Nolan"
       }
     ],
     "164128": [
@@ -2370,6 +2394,12 @@
       {
         "id": 15277,
         "name": "Jon Favreau"
+      }
+    ],
+    "1233413": [
+      {
+        "id": 1056121,
+        "name": "Ryan Coogler"
       }
     ],
     "1234139": [
@@ -4064,6 +4094,12 @@
         "name": "Felix Länge"
       }
     ],
+    "1654912": [
+      {
+        "id": 2981128,
+        "name": "Jithin K Jose"
+      }
+    ],
     "1655419": [
       {
         "id": 1589053,
@@ -4377,6 +4413,15 @@
       "regiearbeiten": 6,
       "letterboxd": "andrew-stanton"
     },
+    "59": {
+      "name": "Luc Besson",
+      "geprueft": "2026-12-01",
+      "geboren": 1959,
+      "ort": "Paris, France",
+      "foto": "fotos/59.jpg",
+      "regiearbeiten": 21,
+      "letterboxd": ""
+    },
     "68": {
       "name": "Fritz Lang",
       "geprueft": "2026-11-14",
@@ -4634,6 +4679,15 @@
       "foto": "fotos/2226.jpg",
       "regiearbeiten": 21,
       "letterboxd": "sydney-pollack"
+    },
+    "2228": {
+      "name": "Sean Penn",
+      "geprueft": "2026-12-01",
+      "geboren": 1960,
+      "ort": "Santa Monica, California, USA",
+      "foto": "fotos/2228.jpg",
+      "regiearbeiten": 8,
+      "letterboxd": ""
     },
     "2291": {
       "name": "Paul McGuigan",
@@ -7754,6 +7808,15 @@
       "regiearbeiten": 5,
       "letterboxd": "charlie-ahearn"
     },
+    "1056121": {
+      "name": "Ryan Coogler",
+      "geprueft": "2026-12-01",
+      "geboren": 1986,
+      "ort": "Oakland, California, USA",
+      "foto": "fotos/1056121.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": ""
+    },
     "1078358": {
       "name": "Michal Kosakowski",
       "geprueft": "2026-11-14",
@@ -9586,6 +9649,13 @@
       "foto": "fotos/2977178.jpg",
       "regiearbeiten": 1,
       "letterboxd": "tina-romero"
+    },
+    "2981128": {
+      "name": "Jithin K Jose",
+      "geprueft": "2026-12-01",
+      "foto": "fotos/2981128.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": ""
     },
     "3000793": {
       "name": "Ceylan Beyoğlu",
