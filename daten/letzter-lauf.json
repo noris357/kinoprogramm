@@ -1,23 +1,23 @@
 {
-  "abfragetag": "2026-12-01",
+  "abfragetag": "2026-12-02",
   "kinos": [
     {
       "kino": "Admiral Kino Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
-      "bis": "2026-12-08",
-      "bestaetigt": 55,
-      "neu": 3,
+      "von": "2026-12-02",
+      "bis": "2026-12-09",
+      "bestaetigt": 49,
+      "neu": 12,
       "entfernt": 0
     },
     {
       "kino": "Babylon Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
-      "bis": "2026-12-11",
-      "bestaetigt": 53,
+      "von": "2026-12-02",
+      "bis": "2026-12-12",
+      "bestaetigt": 47,
       "neu": 6,
       "entfernt": 0
     },
@@ -27,78 +27,78 @@
       "fehler": "",
       "von": "2026-11-26",
       "bis": "2026-12-09",
-      "bestaetigt": 71,
-      "neu": 61,
+      "bestaetigt": 67,
+      "neu": 60,
       "entfernt": 0
     },
     {
       "kino": "Cinecitta Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
+      "von": "2026-12-02",
       "bis": "2027-06-24",
-      "bestaetigt": 417,
-      "neu": 35,
-      "entfernt": 4
+      "bestaetigt": 399,
+      "neu": 41,
+      "entfernt": 0
     },
     {
       "kino": "Cineplex Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
-      "bis": "2026-12-07",
-      "bestaetigt": 18,
-      "neu": 5,
-      "entfernt": 0
+      "von": "2026-12-02",
+      "bis": "2026-12-08",
+      "bestaetigt": 6,
+      "neu": 85,
+      "entfernt": 2
     },
     {
       "kino": "CineStar Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
+      "von": "2026-12-02",
       "bis": "2027-06-05",
-      "bestaetigt": 177,
-      "neu": 8,
+      "bestaetigt": 167,
+      "neu": 10,
       "entfernt": 0
     },
     {
       "kino": "Filmhaus Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
+      "von": "2026-12-02",
       "bis": "2027-01-10",
-      "bestaetigt": 184,
-      "neu": 10,
+      "bestaetigt": 176,
+      "neu": 12,
       "entfernt": 0
     },
     {
       "kino": "KommKino Nürnberg",
       "ok": true,
       "fehler": "",
-      "von": "2026-12-01",
+      "von": "2026-12-02",
       "bis": "2026-12-31",
-      "bestaetigt": 14,
-      "neu": 14,
+      "bestaetigt": 13,
+      "neu": 13,
       "entfernt": 0
     },
     {
       "kino": "Lamm-Lichtspiele Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
+      "von": "2026-12-02",
       "bis": "2026-12-21",
-      "bestaetigt": 49,
-      "neu": 5,
+      "bestaetigt": 45,
+      "neu": 4,
       "entfernt": 0
     },
     {
       "kino": "Manhatten Deluxe Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
+      "von": "2026-12-02",
       "bis": "2027-01-04",
-      "bestaetigt": 21,
-      "neu": 32,
+      "bestaetigt": 48,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -107,40 +107,32 @@
       "fehler": null,
       "von": "2026-12-02",
       "bis": "2026-12-22",
-      "bestaetigt": 4,
-      "neu": 34,
+      "bestaetigt": 34,
+      "neu": 4,
       "entfernt": 0
     },
     {
       "kino": "Metropolis Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
+      "von": "2026-12-02",
       "bis": "2026-12-22",
-      "bestaetigt": 4,
-      "neu": 29,
+      "bestaetigt": 28,
+      "neu": 4,
       "entfernt": 0
     },
     {
       "kino": "Uferpalast Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-01",
-      "bis": "2026-12-01",
+      "von": "2026-12-02",
+      "bis": "2026-12-02",
       "bestaetigt": 0,
-      "neu": 22,
+      "neu": 21,
       "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "2001: Odyssee im Weltraum",
-    "Blood & Sinners",
-    "Das fünfte Element",
-    "Herr der Ringe: Die Gefährten Ext. Version",
-    "Herr der Ringe: Die Rückkehr des Königs Ext. Version",
-    "Herr der Ringe: Die zwei Türme Ext. Version",
-    "Interstellar"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "André Rieu's Weihnachtskonzert 2026: Let it Snow - CineSpecial",
     "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
@@ -164,6 +156,7 @@
     "RB&O Live: Götterdämmerung (Oper)",
     "RB&O Live: Romeo und Julia (Ballett)",
     "RB&O Live: Schwanensee (Ballett)",
-    "RB&O Live: Tosca (Oper)"
+    "RB&O Live: Tosca (Oper)",
+    "RBO 2026/27: Der Nussknacker (The Royal Ballet)"
   ]
 }

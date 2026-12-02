@@ -2610,6 +2610,24 @@
     "nichtGefunden": true,
     "geprueft": "2026-11-18"
   },
+  "Das Verschwinden des Josef Mengele|": {
+    "tmdb": 1037264,
+    "titel": "Das Verschwinden des Josef Mengele",
+    "geprueft": "2026-12-02",
+    "stimmen": 55,
+    "poster": "plakate/1037264.jpg",
+    "bewertung": "6,7",
+    "imdb": "tt22852560",
+    "land": "Deutschland, Frankreich, Lettland, Mexiko, Vereinigtes Königreich, Uruguay, Vereinigte Staaten, Argentinien",
+    "regie": "Kirill Serebrennikov",
+    "kinostart": "2025-10-23",
+    "laufzeit": 135,
+    "genres": [
+      "Historie",
+      "Drama"
+    ],
+    "jahr": "2025"
+  },
   "Das Verschwinden|2024": {
     "tmdb": 1002005,
     "titel": "Das Verschwinden",
@@ -3657,6 +3675,22 @@
     ],
     "jahr": "2017"
   },
+  "Die Heilung - Eine Geschichte vom Weitermachen|": {
+    "tmdb": 1630790,
+    "titel": "Die Heilung – Eine Geschichte vom Weitermachen",
+    "geprueft": "2026-12-02",
+    "stimmen": 0,
+    "poster": "plakate/1630790.jpg",
+    "imdb": "tt45368687",
+    "land": "Deutschland",
+    "regie": "Marcus Richardt, Lillian Rosa",
+    "kinostart": "2026-12-10",
+    "laufzeit": 83,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2026"
+  },
   "Die Ideen|": {
     "tmdb": 1767269,
     "titel": "Die Ideen",
@@ -3733,6 +3767,24 @@
     "nichtGefunden": true,
     "geprueft": "2026-11-24"
   },
+  "Die letzte Vorstellung|": {
+    "tmdb": 25188,
+    "titel": "Die letzte Vorstellung",
+    "geprueft": "2026-12-02",
+    "stimmen": 823,
+    "poster": "plakate/25188.jpg",
+    "bewertung": "7,6",
+    "imdb": "tt0067328",
+    "land": "Vereinigte Staaten",
+    "regie": "Peter Bogdanovich",
+    "kinostart": "1973-05-25",
+    "laufzeit": 121,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1971"
+  },
   "Die Liebe der Jeanne Ney|1927": {
     "tmdb": 125693,
     "titel": "Die Liebe der Jeanne Ney",
@@ -3749,6 +3801,19 @@
       "Drama"
     ],
     "jahr": "1927"
+  },
+  "Die Liebe zum Leben|": {
+    "tmdb": 1242429,
+    "titel": "Die Liebe zum Leben",
+    "geprueft": "2026-12-02",
+    "stimmen": 0,
+    "poster": "plakate/1242429.jpg",
+    "land": "Deutschland",
+    "regie": "Annette Ortlieb",
+    "kinostart": "2023-01-01",
+    "laufzeit": 63,
+    "genres": [],
+    "jahr": "2023"
   },
   "Die Muppets Weihnachtsgeschichte|1992": {
     "tmdb": 10437,
@@ -6677,6 +6742,22 @@
     ],
     "jahr": "2024"
   },
+  "In the Two Family|": {
+    "tmdb": 1301248,
+    "titel": "2 Aile Arasında",
+    "geprueft": "2026-12-02",
+    "stimmen": 0,
+    "poster": "plakate/1301248.jpg",
+    "imdb": "tt43350807",
+    "land": "Türkei",
+    "regie": "Ozan Açıktan",
+    "kinostart": "2026-12-03",
+    "laufzeit": 143,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "2026"
+  },
   "Ingeborg Bachmann - Jemand, der einmal ich war|": {
     "tmdb": 1477087,
     "titel": "Ingeborg Bachmann – Jemand, der einmal ich war",
@@ -7501,6 +7582,10 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "Lesung: Ich gebe niemanden auf|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-02"
   },
   "Liebe braucht keine Ferien|2006": {
     "tmdb": 1581,
@@ -9706,6 +9791,25 @@
       "Mystery"
     ],
     "jahr": "2026"
+  },
+  "Refuge|": {
+    "tmdb": 801970,
+    "titel": "Refuge - Der Exorzismus des Sergeant Rick",
+    "geprueft": "2026-12-02",
+    "stimmen": 20,
+    "poster": "plakate/801970.jpg",
+    "bewertung": "4,7",
+    "imdb": "tt14351530",
+    "land": "Bulgarien, Vereinigte Staaten",
+    "regie": "Renny Harlin",
+    "kinostart": "",
+    "laufzeit": 91,
+    "genres": [
+      "Horror",
+      "Action",
+      "Kriegsfilm"
+    ],
+    "jahr": "2023"
   },
   "Rehersals For a Revoltion|2026": {
     "nichtGefunden": true,

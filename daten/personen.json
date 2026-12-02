@@ -812,6 +812,12 @@
         "name": "Andrei Tarkowski"
       }
     ],
+    "25188": [
+      {
+        "id": 39012,
+        "name": "Peter Bogdanovich"
+      }
+    ],
     "25338": [
       {
         "id": 93587,
@@ -1719,6 +1725,12 @@
         "name": "Travis Knight"
       }
     ],
+    "801970": [
+      {
+        "id": 16938,
+        "name": "Renny Harlin"
+      }
+    ],
     "822653": [
       {
         "id": 1252958,
@@ -1966,6 +1978,12 @@
       {
         "id": 22676,
         "name": "Ole Bornedal"
+      }
+    ],
+    "1037264": [
+      {
+        "id": 557984,
+        "name": "Кирилл Серебренников"
       }
     ],
     "1040206": [
@@ -2418,6 +2436,12 @@
       {
         "id": 1285231,
         "name": "Shahrbanoo Sadat"
+      }
+    ],
+    "1242429": [
+      {
+        "id": 4525592,
+        "name": "Annette Ortlieb"
       }
     ],
     "1243006": [
@@ -4032,6 +4056,16 @@
         "name": "Michael Gabriele"
       }
     ],
+    "1630790": [
+      {
+        "id": 1106040,
+        "name": "Marcus Richardt"
+      },
+      {
+        "id": 2550628,
+        "name": "Lillian Rosa"
+      }
+    ],
     "1631355": [
       {
         "id": 1718513,
@@ -5485,6 +5519,15 @@
       "regiearbeiten": 12,
       "letterboxd": "eli-roth"
     },
+    "16938": {
+      "name": "Renny Harlin",
+      "geprueft": "2026-12-02",
+      "geboren": 1959,
+      "ort": "Riihimäki, Finland",
+      "foto": "fotos/16938.jpg",
+      "regiearbeiten": 31,
+      "letterboxd": ""
+    },
     "16973": {
       "name": "Icíar Bollaín",
       "geprueft": "2026-12-01",
@@ -6018,6 +6061,16 @@
       "ort": "Rome, Italy",
       "foto": "fotos/38585.jpg",
       "regiearbeiten": 74,
+      "letterboxd": ""
+    },
+    "39012": {
+      "name": "Peter Bogdanovich",
+      "geprueft": "2026-12-02",
+      "geboren": 1939,
+      "gestorben": 2022,
+      "ort": "Kingston, New York, USA",
+      "foto": "fotos/39012.jpg",
+      "regiearbeiten": 28,
       "letterboxd": ""
     },
     "39104": {
@@ -7500,6 +7553,15 @@
       "regiearbeiten": 14,
       "letterboxd": "hannes-holm"
     },
+    "557984": {
+      "name": "Кирилл Серебренников",
+      "geprueft": "2026-12-02",
+      "geboren": 1969,
+      "ort": "Rostov-on-Don, Russian SFSR, USSR [now Russia]",
+      "foto": "fotos/557984.jpg",
+      "regiearbeiten": 30,
+      "letterboxd": ""
+    },
     "558929": {
       "name": "David Robert Mitchell",
       "geprueft": "2026-11-14",
@@ -7900,6 +7962,14 @@
       "foto": "fotos/1102882.jpg",
       "regiearbeiten": 3,
       "letterboxd": "damian-mccarthy"
+    },
+    "1106040": {
+      "name": "Marcus Richardt",
+      "geprueft": "2026-12-02",
+      "geboren": 1974,
+      "ort": "Merseburg, Germany",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "1110102": {
       "name": "Michael Tiddes",
@@ -9519,6 +9589,12 @@
       "regiearbeiten": 1,
       "letterboxd": "denise-fernandes"
     },
+    "2550628": {
+      "name": "Lillian Rosa",
+      "geprueft": "2026-12-02",
+      "regiearbeiten": 0,
+      "letterboxd": ""
+    },
     "2558462": {
       "name": "Brydie O'Connor",
       "geprueft": "2026-11-14",
@@ -9940,6 +10016,12 @@
       "foto": "fotos/4487240.jpg",
       "regiearbeiten": 2,
       "letterboxd": "rachel-szor"
+    },
+    "4525592": {
+      "name": "Annette Ortlieb",
+      "geprueft": "2026-12-02",
+      "regiearbeiten": 1,
+      "letterboxd": ""
     },
     "4528016": {
       "name": "Misha Vallejo",
