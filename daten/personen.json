@@ -2684,6 +2684,12 @@
         "name": "Michał Kwieciński"
       }
     ],
+    "1300926": [
+      {
+        "id": 93883,
+        "name": "John Rice"
+      }
+    ],
     "1300968": [
       {
         "id": 10943,
@@ -7074,6 +7080,15 @@
       "ort": "Vancouver, British Columbia, Canada",
       "foto": "fotos/93587.jpg",
       "regiearbeiten": 14,
+      "letterboxd": ""
+    },
+    "93883": {
+      "name": "John Rice",
+      "geprueft": "2026-12-03",
+      "geboren": 1970,
+      "ort": "Peoria, Illinois, USA",
+      "foto": "fotos/93883.jpg",
+      "regiearbeiten": 2,
       "letterboxd": ""
     },
     "95606": {

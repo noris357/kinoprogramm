@@ -8,7 +8,7 @@
       "von": "2026-12-03",
       "bis": "2026-12-09",
       "bestaetigt": 48,
-      "neu": 7,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -17,8 +17,8 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2026-12-13",
-      "bestaetigt": 41,
-      "neu": 7,
+      "bestaetigt": 42,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -38,18 +38,18 @@
       "von": "2026-12-03",
       "bis": "2027-06-24",
       "bestaetigt": 351,
-      "neu": 46,
-      "entfernt": 3
+      "neu": 28,
+      "entfernt": 0
     },
     {
       "kino": "Cineplex Fürth",
       "ok": true,
       "fehler": "",
       "von": "2026-12-03",
-      "bis": "2026-12-09",
-      "bestaetigt": 70,
-      "neu": 135,
-      "entfernt": 1
+      "bis": "2026-12-10",
+      "bestaetigt": 131,
+      "neu": 71,
+      "entfernt": 2
     },
     {
       "kino": "CineStar Erlangen",
@@ -58,7 +58,7 @@
       "von": "2026-12-03",
       "bis": "2027-06-05",
       "bestaetigt": 154,
-      "neu": 12,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -98,7 +98,7 @@
       "von": "2026-12-03",
       "bis": "2027-01-04",
       "bestaetigt": 44,
-      "neu": 4,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -108,7 +108,7 @@
       "von": "2026-12-03",
       "bis": "2026-12-23",
       "bestaetigt": 30,
-      "neu": 4,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -116,9 +116,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-03",
-      "bis": "2026-12-23",
+      "bis": "2026-12-24",
       "bestaetigt": 24,
-      "neu": 4,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -133,9 +133,8 @@
     }
   ],
   "neueFilme": [
-    "Die Unwahrscheinliche Pilgerreise Des Harold Fry",
-    "Ink",
-    "Pippi Langstrumpf – Double Feature"
+    "Angry Birds 3 - Der Film",
+    "Violent Night 2"
   ],
   "ausgeschlossen": [
     "2026 Silvesterkonzert der Berliner Philharmoniker",

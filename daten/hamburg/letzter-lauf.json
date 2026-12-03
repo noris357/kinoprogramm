@@ -57,9 +57,9 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2026-12-09",
-      "bestaetigt": 41,
-      "neu": 63,
-      "entfernt": 39
+      "bestaetigt": 40,
+      "neu": 57,
+      "entfernt": 50
     },
     {
       "kino": "CinemaxX Hamburg-Harburg",
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2026-12-09",
-      "bestaetigt": 62,
-      "neu": 30,
+      "bestaetigt": 74,
+      "neu": 12,
       "entfernt": 6
     },
     {
@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2026-12-09",
-      "bestaetigt": 43,
-      "neu": 14,
+      "bestaetigt": 50,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -97,9 +97,9 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2026-12-09",
-      "bestaetigt": 107,
-      "neu": 35,
-      "entfernt": 0
+      "bestaetigt": 122,
+      "neu": 17,
+      "entfernt": 3
     },
     {
       "kino": "Koralle-Kino Hamburg",
@@ -107,8 +107,8 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2026-12-31",
-      "bestaetigt": 40,
-      "neu": 12,
+      "bestaetigt": 47,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -137,9 +137,9 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2027-02-28",
-      "bestaetigt": 59,
-      "neu": 4,
-      "entfernt": 1
+      "bestaetigt": 62,
+      "neu": 1,
+      "entfernt": 0
     },
     {
       "kino": "Studio-Kino Hamburg",
@@ -147,8 +147,8 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2026-12-31",
-      "bestaetigt": 42,
-      "neu": 8,
+      "bestaetigt": 45,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -157,18 +157,13 @@
       "fehler": null,
       "von": "2026-12-03",
       "bis": "2027-02-02",
-      "bestaetigt": 129,
-      "neu": 10,
-      "entfernt": 10
+      "bestaetigt": 131,
+      "neu": 17,
+      "entfernt": 0
     }
   ],
   "neueFilme": [
-    "2 Aile Arasında",
-    "Carol",
-    "Der General",
-    "Die Ideen",
-    "Gohan - Drei Leben auf vier Pfoten",
-    "Kochschule Schwarz"
+    "Krimizeit"
   ],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27)",
