@@ -356,6 +356,16 @@
         "name": "John Carpenter"
       }
     ],
+    "961": [
+      {
+        "id": 10517,
+        "name": "Clyde Bruckman"
+      },
+      {
+        "id": 8635,
+        "name": "Buster Keaton"
+      }
+    ],
     "1366": [
       {
         "id": 16513,
@@ -656,6 +666,12 @@
       {
         "id": 10367,
         "name": "John Waters"
+      }
+    ],
+    "12097": [
+      {
+        "id": 55006,
+        "name": "Olle Hellbom"
       }
     ],
     "12143": [
@@ -1368,6 +1384,12 @@
         "name": "Uwe Schrader"
       }
     ],
+    "258480": [
+      {
+        "id": 16863,
+        "name": "Todd Haynes"
+      }
+    ],
     "261103": [
       {
         "id": 1304466,
@@ -1751,6 +1773,12 @@
       {
         "id": 72467,
         "name": "Thaddeus O'Sullivan"
+      }
+    ],
+    "844409": [
+      {
+        "id": 67570,
+        "name": "Hettie Macdonald"
       }
     ],
     "848700": [
@@ -2734,6 +2762,20 @@
         "name": "Tina Romero"
       }
     ],
+    "1319522": [
+      {
+        "id": 1197896,
+        "name": "นัฐวุฒิ พูนพิริยะ"
+      },
+      {
+        "id": 3943045,
+        "name": "อัตตา เหมวดี"
+      },
+      {
+        "id": 238449,
+        "name": "ชยนพ บุญประกอบ"
+      }
+    ],
     "1321412": [
       {
         "id": 82187,
@@ -3398,6 +3440,12 @@
         "name": "Jannis Lenz"
       }
     ],
+    "1470039": [
+      {
+        "id": 6273,
+        "name": "Dani Levy"
+      }
+    ],
     "1473148": [
       {
         "id": 65062,
@@ -3644,6 +3692,12 @@
       {
         "id": 2408463,
         "name": "Pranav Bhasin"
+      }
+    ],
+    "1532610": [
+      {
+        "id": 2034,
+        "name": "Danny Boyle"
       }
     ],
     "1534205": [
@@ -4704,6 +4758,15 @@
       "regiearbeiten": 11,
       "letterboxd": ""
     },
+    "2034": {
+      "name": "Danny Boyle",
+      "geprueft": "2026-12-03",
+      "geboren": 1956,
+      "ort": "Manchester, England, UK",
+      "foto": "fotos/2034.jpg",
+      "regiearbeiten": 25,
+      "letterboxd": ""
+    },
     "2226": {
       "name": "Sydney Pollack",
       "geprueft": "2026-11-14",
@@ -5064,6 +5127,15 @@
       "regiearbeiten": 25,
       "letterboxd": "ernst-marischka"
     },
+    "6273": {
+      "name": "Dani Levy",
+      "geprueft": "2026-12-03",
+      "geboren": 1957,
+      "ort": "Basel, Switzerland",
+      "foto": "fotos/6273.jpg",
+      "regiearbeiten": 15,
+      "letterboxd": ""
+    },
     "6593": {
       "name": "John Huston",
       "geprueft": "2026-11-23",
@@ -5193,6 +5265,16 @@
       "regiearbeiten": 12,
       "letterboxd": ""
     },
+    "8635": {
+      "name": "Buster Keaton",
+      "geprueft": "2026-12-03",
+      "geboren": 1895,
+      "gestorben": 1966,
+      "ort": "Piqua, Kansas, USA",
+      "foto": "fotos/8635.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": ""
+    },
     "8636": {
       "name": "Cecil B. DeMille",
       "geprueft": "2026-11-29",
@@ -5250,6 +5332,16 @@
       "foto": "fotos/10367.jpg",
       "regiearbeiten": 15,
       "letterboxd": "john-waters"
+    },
+    "10517": {
+      "name": "Clyde Bruckman",
+      "geprueft": "2026-12-03",
+      "geboren": 1894,
+      "gestorben": 1955,
+      "ort": "San Bernardino, California, USA",
+      "foto": "fotos/10517.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": ""
     },
     "10790": {
       "name": "Sam Wood",
@@ -5518,6 +5610,15 @@
       "foto": "fotos/16847.jpg",
       "regiearbeiten": 12,
       "letterboxd": "eli-roth"
+    },
+    "16863": {
+      "name": "Todd Haynes",
+      "geprueft": "2026-12-03",
+      "geboren": 1961,
+      "ort": "Los Angeles, California, USA",
+      "foto": "fotos/16863.jpg",
+      "regiearbeiten": 13,
+      "letterboxd": ""
     },
     "16938": {
       "name": "Renny Harlin",
@@ -6675,6 +6776,15 @@
       "regiearbeiten": 2,
       "letterboxd": "michael-ekbladh"
     },
+    "67570": {
+      "name": "Hettie Macdonald",
+      "geprueft": "2026-12-03",
+      "geboren": 1962,
+      "ort": "Pancras, London, England, UK",
+      "foto": "fotos/67570.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": ""
+    },
     "67727": {
       "name": "Annekatrin Hendel",
       "geprueft": "2026-11-14",
@@ -7460,6 +7570,15 @@
       "regiearbeiten": 2,
       "letterboxd": "genki-kawamura"
     },
+    "238449": {
+      "name": "ชยนพ บุญประกอบ",
+      "geprueft": "2026-12-03",
+      "geboren": 1984,
+      "ort": "Bangkok, Thailand",
+      "foto": "fotos/238449.jpg",
+      "regiearbeiten": 7,
+      "letterboxd": ""
+    },
     "240638": {
       "name": "Regina Schilling",
       "geprueft": "2026-11-14",
@@ -8208,6 +8327,15 @@
       "foto": "fotos/1196816.jpg",
       "regiearbeiten": 10,
       "letterboxd": "jutta-bruckner"
+    },
+    "1197896": {
+      "name": "นัฐวุฒิ พูนพิริยะ",
+      "geprueft": "2026-12-03",
+      "geboren": 1981,
+      "ort": "Bangkok, Thailand",
+      "foto": "fotos/1197896.jpg",
+      "regiearbeiten": 6,
+      "letterboxd": ""
     },
     "1198790": {
       "name": "Stephen Brown",
@@ -9944,6 +10072,15 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 2,
       "letterboxd": "mazen-ashraf"
+    },
+    "3943045": {
+      "name": "อัตตา เหมวดี",
+      "geprueft": "2026-12-03",
+      "geboren": 1991,
+      "ort": "Thailand",
+      "foto": "fotos/3943045.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": ""
     },
     "3975549": {
       "name": "Hanz Rippe Gabriele",
