@@ -953,6 +953,21 @@
     ],
     "jahr": "2023"
   },
+  "Badanta|": {
+    "tmdb": 1794494,
+    "titel": "Badanta",
+    "geprueft": "2026-12-05",
+    "stimmen": 0,
+    "poster": "plakate/1794494.jpg",
+    "imdb": "tt45384616",
+    "regie": "Ion Bors",
+    "kinostart": "",
+    "laufzeit": 100,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "2026"
+  },
   "Bang Boom Bang - Ein todsicheres Ding|": {
     "tmdb": 344,
     "titel": "Bang Boom Bang - Ein todsicheres Ding",
@@ -1170,6 +1185,10 @@
     ],
     "jahr": "1975"
   },
+  "Best of: Tanzfilme!|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-05"
+  },
   "Bethlehem Kudumba Unit|": {
     "tmdb": 1508168,
     "titel": "Bethlehem Kudumba Unit",
@@ -1261,6 +1280,24 @@
   "Bildzauber - Projektionskunst aus Nürnberg|": {
     "nichtGefunden": true,
     "geprueft": "2026-11-06"
+  },
+  "Binti - Es gibt mich!|": {
+    "tmdb": 577285,
+    "titel": "Binti – Es gibt mich!",
+    "geprueft": "2026-12-05",
+    "stimmen": 7,
+    "poster": "plakate/577285.jpg",
+    "bewertung": "5,9",
+    "imdb": "tt6922062",
+    "land": "Belgien",
+    "regie": "Frederike Migom",
+    "kinostart": "2020-09-17",
+    "laufzeit": 82,
+    "genres": [
+      "Familie",
+      "Drama"
+    ],
+    "jahr": "2019"
   },
   "Bitteres Fest|": {
     "tmdb": 1088548,
@@ -5277,6 +5314,25 @@
     ],
     "jahr": "1999"
   },
+  "Fanny und Alexander|": {
+    "tmdb": 5961,
+    "titel": "Fanny und Alexander",
+    "geprueft": "2026-12-05",
+    "stimmen": 935,
+    "poster": "plakate/5961.jpg",
+    "bewertung": "7,8",
+    "imdb": "tt0083922",
+    "land": "Schweden, Frankreich, Deutschland",
+    "regie": "Ingmar Bergman",
+    "kinostart": "1983-10-08",
+    "laufzeit": 188,
+    "genres": [
+      "Fantasy",
+      "Drama",
+      "Mystery"
+    ],
+    "jahr": "1982"
+  },
   "Fantasy|": {
     "tmdb": 539537,
     "titel": "Fantasy Island",
@@ -8674,6 +8730,23 @@
     ],
     "jahr": "1965"
   },
+  "Neues von uns Kindern aus Bullerbü|2025": {
+    "tmdb": 26111,
+    "titel": "Neues von uns Kindern aus Bullerbü",
+    "geprueft": "2026-12-05",
+    "stimmen": 25,
+    "poster": "plakate/26111.jpg",
+    "bewertung": "6,5",
+    "imdb": "tt0093524",
+    "land": "Schweden",
+    "regie": "Lasse Hallström",
+    "kinostart": "1988-09-28",
+    "laufzeit": 86,
+    "genres": [
+      "Familie"
+    ],
+    "jahr": "1987"
+  },
   "News from Home|1976": {
     "tmdb": 86814,
     "titel": "News from Home",
@@ -10492,6 +10565,25 @@
     "nichtGefunden": true,
     "geprueft": "2026-11-06"
   },
+  "Silver Linings|": {
+    "tmdb": 82693,
+    "titel": "Silver Linings",
+    "geprueft": "2026-12-05",
+    "stimmen": 13041,
+    "poster": "plakate/82693.jpg",
+    "bewertung": "7,2",
+    "imdb": "tt1045658",
+    "land": "Vereinigte Staaten",
+    "regie": "David O. Russell",
+    "kinostart": "2013-01-03",
+    "laufzeit": 122,
+    "genres": [
+      "Drama",
+      "Komödie",
+      "Liebesfilm"
+    ],
+    "jahr": "2012"
+  },
   "Silvesterparty 26/27|": {
     "nichtGefunden": true,
     "geprueft": "2026-11-18"
@@ -11610,6 +11702,19 @@
       "Krimi"
     ],
     "jahr": "2025"
+  },
+  "The Metropolitan Opera: Samson et Dalila|2026": {
+    "tmdb": 1703624,
+    "titel": "The Metropolitan Opera: Samson et Dalila",
+    "geprueft": "2026-12-05",
+    "stimmen": 0,
+    "poster": "plakate/1703624.jpg",
+    "imdb": "tt43746565",
+    "regie": "Darko Tresnjak",
+    "kinostart": "2026-12-05",
+    "laufzeit": 240,
+    "genres": [],
+    "jahr": "2026"
   },
   "The Miracle Club|": {
     "tmdb": 830721,
@@ -12771,6 +12876,24 @@
       "Familie"
     ],
     "jahr": "2018"
+  },
+  "Weil es dich gibt|": {
+    "tmdb": 9778,
+    "titel": "Weil es Dich gibt",
+    "geprueft": "2026-12-05",
+    "stimmen": 2259,
+    "poster": "plakate/9778.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0240890",
+    "land": "Vereinigte Staaten",
+    "regie": "Peter Chelsom",
+    "kinostart": "2001-11-29",
+    "laufzeit": 93,
+    "genres": [
+      "Komödie",
+      "Liebesfilm"
+    ],
+    "jahr": "2001"
   },
   "Werwulf|": {
     "tmdb": 1421903,

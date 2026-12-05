@@ -198,6 +198,13 @@
       "jahr": 1952
     }
   ],
+  "5961": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Kamera",
+      "jahr": 1984
+    }
+  ],
   "9281": [
     {
       "preis": "oscar",
@@ -224,6 +231,13 @@
       "preis": "loewe",
       "kategorie": "Goldener Löwe",
       "jahr": 1985
+    }
+  ],
+  "82693": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Hauptdarstellerin",
+      "jahr": 2013
     }
   ],
   "438631": [

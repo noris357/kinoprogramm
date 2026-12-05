@@ -490,6 +490,12 @@
         "name": "Sean Penn"
       }
     ],
+    "5961": [
+      {
+        "id": 6648,
+        "name": "Ingmar Bergman"
+      }
+    ],
     "6011": [
       {
         "id": 47242,
@@ -578,6 +584,12 @@
       {
         "id": 15189,
         "name": "Michelangelo Antonioni"
+      }
+    ],
+    "9778": [
+      {
+        "id": 36804,
+        "name": "Peter Chelsom"
       }
     ],
     "9781": [
@@ -838,6 +850,12 @@
       {
         "id": 93587,
         "name": "Daryl Duke"
+      }
+    ],
+    "26111": [
+      {
+        "id": 5306,
+        "name": "Lasse Hallström"
       }
     ],
     "26405": [
@@ -1168,6 +1186,12 @@
       {
         "id": 57641,
         "name": "Dino Risi"
+      }
+    ],
+    "82693": [
+      {
+        "id": 17883,
+        "name": "David O. Russell"
       }
     ],
     "83217": [
@@ -1647,6 +1671,12 @@
       {
         "id": 1795072,
         "name": "Nia DaCosta"
+      }
+    ],
+    "577285": [
+      {
+        "id": 1292357,
+        "name": "Frederike Migom"
       }
     ],
     "580175": [
@@ -4342,6 +4372,12 @@
         "name": "Annekatrin Hendel"
       }
     ],
+    "1703624": [
+      {
+        "id": 2260678,
+        "name": "Darko Tresnjak"
+      }
+    ],
     "1707378": [
       {
         "id": 4015740,
@@ -4475,6 +4511,12 @@
       {
         "id": 2510737,
         "name": "Michael Venus"
+      }
+    ],
+    "1794494": [
+      {
+        "id": 2472271,
+        "name": "Ion Bors"
       }
     ],
     "1798437": [
@@ -5152,6 +5194,16 @@
       "regiearbeiten": 41,
       "letterboxd": "john-huston"
     },
+    "6648": {
+      "name": "Ingmar Bergman",
+      "geprueft": "2026-12-05",
+      "geboren": 1918,
+      "gestorben": 2007,
+      "ort": "Uppsala, Uppsala län, Sweden",
+      "foto": "fotos/6648.jpg",
+      "regiearbeiten": 62,
+      "letterboxd": ""
+    },
     "6730": {
       "name": "Sacha Baron Cohen",
       "geprueft": "2026-11-14",
@@ -5680,6 +5732,15 @@
       "regiearbeiten": 5,
       "letterboxd": "john-hamburg"
     },
+    "17883": {
+      "name": "David O. Russell",
+      "geprueft": "2026-12-05",
+      "geboren": 1958,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/17883.jpg",
+      "regiearbeiten": 11,
+      "letterboxd": ""
+    },
     "18502": {
       "name": "Alfred Vohrer",
       "geprueft": "2026-11-14",
@@ -6122,6 +6183,15 @@
       "foto": "fotos/36619.jpg",
       "regiearbeiten": 1,
       "letterboxd": "padraic-mckinley"
+    },
+    "36804": {
+      "name": "Peter Chelsom",
+      "geprueft": "2026-12-05",
+      "geboren": 1956,
+      "ort": "Blackpool, Lancashire, England, UK",
+      "foto": "fotos/36804.jpg",
+      "regiearbeiten": 12,
+      "letterboxd": ""
     },
     "37526": {
       "name": "Fernando Trueba",
@@ -8585,6 +8655,12 @@
       "regiearbeiten": 3,
       "letterboxd": "dieter-reifarth"
     },
+    "1292357": {
+      "name": "Frederike Migom",
+      "geprueft": "2026-12-05",
+      "regiearbeiten": 2,
+      "letterboxd": ""
+    },
     "1293017": {
       "name": "Elsbeth Fraanje",
       "geprueft": "2026-11-14",
@@ -9561,6 +9637,12 @@
       "regiearbeiten": 1,
       "letterboxd": "peter-meister"
     },
+    "2260678": {
+      "name": "Darko Tresnjak",
+      "geprueft": "2026-12-05",
+      "regiearbeiten": 3,
+      "letterboxd": ""
+    },
     "2281194": {
       "name": "Destry Allyn Spielberg",
       "geprueft": "2026-11-14",
@@ -9702,6 +9784,12 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 0,
       "letterboxd": "alexander-conrads"
+    },
+    "2472271": {
+      "name": "Ion Bors",
+      "geprueft": "2026-12-05",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "2501284": {
       "name": "Tom Häussler",
