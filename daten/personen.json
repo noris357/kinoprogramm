@@ -112,6 +112,12 @@
         "name": "Mel Stuart"
       }
     ],
+    "254": [
+      {
+        "id": 108,
+        "name": "Peter Jackson"
+      }
+    ],
     "262": [
       {
         "id": 1032,
@@ -2444,6 +2450,7 @@
         "name": "Karsten Kiilerich"
       }
     ],
+    "1220030": [],
     "1223178": [
       {
         "id": 2887522,
@@ -2478,6 +2485,7 @@
         "name": "Ryan Coogler"
       }
     ],
+    "1234054": [],
     "1234139": [
       {
         "id": 1378577,
@@ -2906,6 +2914,12 @@
       {
         "id": 2303,
         "name": "Wim Wenders"
+      }
+    ],
+    "1358336": [
+      {
+        "id": 2845627,
+        "name": "Jim Janicek"
       }
     ],
     "1365598": [
@@ -3906,6 +3920,12 @@
         "name": "Vinicius Couto"
       }
     ],
+    "1571521": [
+      {
+        "id": 21981,
+        "name": "Harald Zwart"
+      }
+    ],
     "1572116": [
       {
         "id": 235215,
@@ -4530,6 +4550,12 @@
       {
         "id": 2501284,
         "name": "Tom Häussler"
+      }
+    ],
+    "1842019": [
+      {
+        "id": 58485,
+        "name": "Matthias Lehmann"
       }
     ],
     "1849703": [
@@ -5989,6 +6015,15 @@
       "regiearbeiten": 16,
       "letterboxd": "marc-rothemund"
     },
+    "21981": {
+      "name": "Harald Zwart",
+      "geprueft": "2026-12-06",
+      "geboren": 1965,
+      "ort": "Leiden, Zuid-Holland, Netherlands",
+      "foto": "fotos/21981.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": ""
+    },
     "22215": {
       "name": "Michael Showalter",
       "geprueft": "2026-11-14",
@@ -6709,6 +6744,14 @@
       "foto": "fotos/58189.jpg",
       "regiearbeiten": 11,
       "letterboxd": "justin-lin"
+    },
+    "58485": {
+      "name": "Matthias Lehmann",
+      "geprueft": "2026-12-06",
+      "geboren": 1969,
+      "foto": "fotos/58485.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": ""
     },
     "58689": {
       "name": "Neil LaBute",
@@ -9908,6 +9951,12 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 1,
       "letterboxd": "jo-pollux"
+    },
+    "2845627": {
+      "name": "Jim Janicek",
+      "geprueft": "2026-12-06",
+      "regiearbeiten": 0,
+      "letterboxd": ""
     },
     "2858959": {
       "name": "Lexie Bean",
