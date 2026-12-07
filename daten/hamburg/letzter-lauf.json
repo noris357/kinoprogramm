@@ -1,121 +1,121 @@
 {
-  "abfragetag": "2026-12-06",
+  "abfragetag": "2026-12-07",
   "kinos": [
     {
       "kino": "3001 Kino",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-27",
-      "bestaetigt": 22,
-      "neu": 5,
-      "entfernt": 0
+      "bestaetigt": 18,
+      "neu": 22,
+      "entfernt": 1
     },
     {
       "kino": "Abaton Hamburg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-15",
-      "bestaetigt": 53,
-      "neu": 12,
+      "bestaetigt": 39,
+      "neu": 15,
       "entfernt": 0
     },
     {
       "kino": "Astor Film Lounge HafenCity",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2027-06-22",
-      "bestaetigt": 33,
-      "neu": 5,
+      "bestaetigt": 27,
+      "neu": 35,
       "entfernt": 0
     },
     {
       "kino": "B-Movie",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-24",
       "bestaetigt": 12,
-      "neu": 1,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Blankeneser Kino",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-23",
-      "bestaetigt": 50,
-      "neu": 5,
+      "bestaetigt": 45,
+      "neu": 6,
       "entfernt": 0
     },
     {
       "kino": "CinemaxX Hamburg-Dammtor",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-09",
-      "bestaetigt": 15,
-      "neu": 36,
-      "entfernt": 24
+      "bestaetigt": 9,
+      "neu": 23,
+      "entfernt": 15
     },
     {
       "kino": "CinemaxX Hamburg-Harburg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-09",
-      "bestaetigt": 7,
-      "neu": 37,
-      "entfernt": 28
+      "bestaetigt": 6,
+      "neu": 23,
+      "entfernt": 18
     },
     {
       "kino": "CinemaxX Hamburg-Wandsbek",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-09",
-      "bestaetigt": 3,
-      "neu": 22,
-      "entfernt": 18
+      "bestaetigt": 2,
+      "neu": 15,
+      "entfernt": 11
     },
     {
       "kino": "Elbe-Kino Hamburg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-16",
-      "bestaetigt": 22,
-      "neu": 4,
+      "bestaetigt": 20,
+      "neu": 2,
       "entfernt": 0
     },
     {
       "kino": "Kinopolis HafenCity",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
-      "bis": "2026-12-12",
-      "bestaetigt": 54,
-      "neu": 26,
+      "von": "2026-12-07",
+      "bis": "2026-12-13",
+      "bestaetigt": 42,
+      "neu": 97,
       "entfernt": 0
     },
     {
       "kino": "Koralle-Kino Hamburg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-31",
-      "bestaetigt": 75,
-      "neu": 10,
-      "entfernt": 0
+      "bestaetigt": 67,
+      "neu": 11,
+      "entfernt": 3
     },
     {
       "kino": "Lichtmeß Kino",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2026-12-14",
       "bestaetigt": 2,
       "neu": 0,
@@ -125,9 +125,9 @@
       "kino": "Metropolis Hamburg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2027-01-01",
-      "bestaetigt": 65,
+      "bestaetigt": 63,
       "neu": 3,
       "entfernt": 0
     },
@@ -135,35 +135,39 @@
       "kino": "Savoy Filmtheater Hamburg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2027-02-28",
-      "bestaetigt": 51,
-      "neu": 2,
+      "bestaetigt": 49,
+      "neu": 12,
       "entfernt": 0
     },
     {
       "kino": "Studio-Kino Hamburg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2027-01-02",
-      "bestaetigt": 33,
-      "neu": 6,
+      "bestaetigt": 27,
+      "neu": 31,
       "entfernt": 0
     },
     {
       "kino": "Zeise Kinos",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-06",
+      "von": "2026-12-07",
       "bis": "2027-02-02",
-      "bestaetigt": 108,
-      "neu": 24,
-      "entfernt": 3
+      "bestaetigt": 107,
+      "neu": 51,
+      "entfernt": 7
     }
   ],
   "neueFilme": [
-    "Between 2 Families"
+    "Arizona Junior",
+    "Carmen (RB+O 2026/27)",
+    "Imagine Peace",
+    "The Holdovers",
+    "Unsere Geschichten auf der Leinwand"
   ],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27)",
