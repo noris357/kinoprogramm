@@ -952,6 +952,12 @@
         "name": "Allen Baron"
       }
     ],
+    "32319": [
+      {
+        "id": 2725,
+        "name": "Rainer Werner Fassbinder"
+      }
+    ],
     "33954": [
       {
         "id": 5970,
@@ -1332,6 +1338,12 @@
         "name": "Cheng Kei-Ying"
       }
     ],
+    "149871": [
+      {
+        "id": 628,
+        "name": "高畑勲"
+      }
+    ],
     "157336": [
       {
         "id": 525,
@@ -1372,6 +1384,12 @@
       {
         "id": 15217,
         "name": "Zack Snyder"
+      }
+    ],
+    "222297": [
+      {
+        "id": 78419,
+        "name": "Pascal Plisson"
       }
     ],
     "241083": [
@@ -1545,6 +1563,18 @@
         "name": "Hermine Huntgeburth"
       }
     ],
+    "384664": [
+      {
+        "id": 5125,
+        "name": "Fatih Akin"
+      }
+    ],
+    "391713": [
+      {
+        "id": 45400,
+        "name": "Greta Gerwig"
+      }
+    ],
     "396535": [
       {
         "id": 939147,
@@ -1593,6 +1623,12 @@
         "name": "Ute von Münchow-Pohl"
       }
     ],
+    "427033": [
+      {
+        "id": 21737,
+        "name": "Marc Rothemund"
+      }
+    ],
     "433763": [
       {
         "id": 1276771,
@@ -1613,6 +1649,12 @@
       {
         "id": 2396600,
         "name": "Michael Schwartz"
+      }
+    ],
+    "470044": [
+      {
+        "id": 66121,
+        "name": "George Tillman Jr."
       }
     ],
     "472451": [
@@ -1715,6 +1757,12 @@
         "name": "Ken Jacobs"
       }
     ],
+    "641373": [
+      {
+        "id": 1289757,
+        "name": "Sarah Winkenstette"
+      }
+    ],
     "646265": [
       {
         "id": 37526,
@@ -1783,6 +1831,18 @@
         "name": "Rob Jabbaz"
       }
     ],
+    "785542": [
+      {
+        "id": 1304847,
+        "name": "Nora Fingscheidt"
+      }
+    ],
+    "787699": [
+      {
+        "id": 101666,
+        "name": "Paul King"
+      }
+    ],
     "791523": [
       {
         "id": 1033661,
@@ -1793,6 +1853,22 @@
       {
         "id": 16938,
         "name": "Renny Harlin"
+      }
+    ],
+    "804370": [
+      {
+        "id": 2134833,
+        "name": "Ugo Bienvenu"
+      }
+    ],
+    "805051": [
+      {
+        "id": 57917,
+        "name": "Toby Genkel"
+      },
+      {
+        "id": 2191393,
+        "name": "Jens Møller"
       }
     ],
     "822653": [
@@ -2316,6 +2392,12 @@
         "name": "Philippe Lacheau"
       }
     ],
+    "1152014": [
+      {
+        "id": 1562548,
+        "name": "Artus"
+      }
+    ],
     "1153576": [
       {
         "id": 922344,
@@ -2497,6 +2579,12 @@
         "name": "Jon Favreau"
       }
     ],
+    "1228841": [
+      {
+        "id": 1834145,
+        "name": "Ann Oren"
+      }
+    ],
     "1233413": [
       {
         "id": 1056121,
@@ -2632,6 +2720,12 @@
       {
         "id": 1110102,
         "name": "Michael Tiddes"
+      }
+    ],
+    "1278853": [
+      {
+        "id": 59338,
+        "name": "Sven Unterwaldt"
       }
     ],
     "1279865": [
@@ -3694,6 +3788,12 @@
         "name": "Georgia Oakley"
       }
     ],
+    "1507275": [
+      {
+        "id": 5155605,
+        "name": "Jamie Whitney"
+      }
+    ],
     "1507796": [
       {
         "id": 1525718,
@@ -4354,6 +4454,12 @@
         "name": "Julien Minguely"
       }
     ],
+    "1666864": [
+      {
+        "id": 213368,
+        "name": "Pegah Ahangarani"
+      }
+    ],
     "1674236": [
       {
         "id": 3003906,
@@ -4605,6 +4711,12 @@
         "name": "Yuka Sato"
       }
     ],
+    "1801393": [
+      {
+        "id": 57763,
+        "name": "Lars Jessen"
+      }
+    ],
     "1807142": [
       {
         "id": 1729849,
@@ -4781,6 +4893,16 @@
       "foto": "fotos/608.jpg",
       "regiearbeiten": 12,
       "letterboxd": "hayao-miyazaki"
+    },
+    "628": {
+      "name": "高畑勲",
+      "geprueft": "2026-12-08",
+      "geboren": 1935,
+      "gestorben": 2018,
+      "ort": "Ujiyamada [now Ise], Mie, Japan",
+      "foto": "fotos/628.jpg",
+      "regiearbeiten": 17,
+      "letterboxd": ""
     },
     "638": {
       "name": "Michael Mann",
@@ -5005,6 +5127,16 @@
       "foto": "fotos/2710.jpg",
       "regiearbeiten": 15,
       "letterboxd": "james-cameron"
+    },
+    "2725": {
+      "name": "Rainer Werner Fassbinder",
+      "geprueft": "2026-12-08",
+      "geboren": 1945,
+      "gestorben": 1982,
+      "ort": "Bad Wörishofen, Germany",
+      "foto": "fotos/2725.jpg",
+      "regiearbeiten": 38,
+      "letterboxd": "rainer-werner-fassbinder"
     },
     "2746": {
       "name": "Elia Kazan",
@@ -6824,6 +6956,15 @@
       "regiearbeiten": 24,
       "letterboxd": "lars-jessen"
     },
+    "57917": {
+      "name": "Toby Genkel",
+      "geprueft": "2026-12-08",
+      "geboren": 1970,
+      "ort": "Hamburg, Germany",
+      "foto": "fotos/57917.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "toby-genkel"
+    },
     "57927": {
       "name": "André Schäfer",
       "geprueft": "2026-11-29",
@@ -6875,6 +7016,15 @@
       "foto": "fotos/59315.jpg",
       "regiearbeiten": 3,
       "letterboxd": "olivia-wilde"
+    },
+    "59338": {
+      "name": "Sven Unterwaldt",
+      "geprueft": "2026-12-08",
+      "geboren": 1965,
+      "ort": "Lübeck, Germany",
+      "foto": "fotos/59338.jpg",
+      "regiearbeiten": 17,
+      "letterboxd": "sven-unterwaldt"
     },
     "60099": {
       "name": "Gideon Raff",
@@ -6974,6 +7124,15 @@
       "foto": "fotos/65460.jpg",
       "regiearbeiten": 8,
       "letterboxd": "georges-gachot"
+    },
+    "66121": {
+      "name": "George Tillman Jr.",
+      "geprueft": "2026-12-08",
+      "geboren": 1969,
+      "ort": "Milwaukee, Wisconsin, USA",
+      "foto": "fotos/66121.jpg",
+      "regiearbeiten": 8,
+      "letterboxd": "george-tillman-jr"
     },
     "67259": {
       "name": "Tony Ching",
@@ -7158,6 +7317,15 @@
       "foto": "fotos/78409.jpg",
       "regiearbeiten": 8,
       "letterboxd": "lena-koppel"
+    },
+    "78419": {
+      "name": "Pascal Plisson",
+      "geprueft": "2026-12-08",
+      "geboren": 1959,
+      "ort": "Paris, France",
+      "foto": "fotos/78419.jpg",
+      "regiearbeiten": 6,
+      "letterboxd": "pascal-plisson"
     },
     "81078": {
       "name": "Pálfi György",
@@ -7679,6 +7847,15 @@
       "foto": "fotos/213051.jpg",
       "regiearbeiten": 21,
       "letterboxd": ""
+    },
+    "213368": {
+      "name": "Pegah Ahangarani",
+      "geprueft": "2026-12-08",
+      "geboren": 1984,
+      "ort": "Arak, Iran",
+      "foto": "fotos/213368.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "pegah-ahangarani"
     },
     "219492": {
       "name": "Ed Herzog",
@@ -8843,6 +9020,15 @@
       "regiearbeiten": 5,
       "letterboxd": "alexs-stadermann"
     },
+    "1304847": {
+      "name": "Nora Fingscheidt",
+      "geprueft": "2026-12-08",
+      "geboren": 1983,
+      "ort": "Braunschweig, Germany",
+      "foto": "fotos/1304847.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": "nora-fingscheidt"
+    },
     "1308863": {
       "name": "Ari Alexander Ergis Magnússon",
       "geprueft": "2026-12-07",
@@ -9227,6 +9413,15 @@
       "regiearbeiten": 2,
       "letterboxd": "olesya-shchukina"
     },
+    "1562548": {
+      "name": "Artus",
+      "geprueft": "2026-12-08",
+      "geboren": 1987,
+      "ort": "Le Chesnay, Yvelines, France",
+      "foto": "fotos/1562548.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "artus"
+    },
     "1564922": {
       "name": "David Austin",
       "geprueft": "2026-11-14",
@@ -9564,6 +9759,13 @@
       "regiearbeiten": 4,
       "letterboxd": "jane-schoenbrun"
     },
+    "1834145": {
+      "name": "Ann Oren",
+      "geprueft": "2026-12-08",
+      "foto": "fotos/1834145.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": "ann-oren"
+    },
     "1841133": {
       "name": "Anna Roller",
       "geprueft": "2026-11-14",
@@ -9755,12 +9957,26 @@
       "regiearbeiten": 1,
       "letterboxd": "tyree-dillihay"
     },
+    "2134833": {
+      "name": "Ugo Bienvenu",
+      "geprueft": "2026-12-08",
+      "geboren": 1987,
+      "foto": "fotos/2134833.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "ugo-bienvenu"
+    },
     "2169664": {
       "name": "Martin Darondeau",
       "geprueft": "2026-11-14",
       "foto": "fotos/2169664.jpg",
       "regiearbeiten": 1,
       "letterboxd": "martin-darondeau"
+    },
+    "2191393": {
+      "name": "Jens Møller",
+      "geprueft": "2026-12-08",
+      "regiearbeiten": 4,
+      "letterboxd": "jens-moller"
     },
     "2200772": {
       "name": "Asgeir Helgestad",
@@ -10539,6 +10755,12 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 0,
       "letterboxd": "florian-moch"
+    },
+    "5155605": {
+      "name": "Jamie Whitney",
+      "geprueft": "2026-12-08",
+      "regiearbeiten": 2,
+      "letterboxd": "jamie-whitney"
     },
     "5170727": {
       "name": "Sean Heuston",

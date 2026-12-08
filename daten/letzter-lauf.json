@@ -1,24 +1,24 @@
 {
-  "abfragetag": "2026-12-07",
+  "abfragetag": "2026-12-08",
   "kinos": [
     {
       "kino": "Admiral Kino Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
-      "bis": "2026-12-14",
-      "bestaetigt": 21,
-      "neu": 28,
+      "von": "2026-12-08",
+      "bis": "2026-12-15",
+      "bestaetigt": 39,
+      "neu": 10,
       "entfernt": 0
     },
     {
       "kino": "Babylon Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
-      "bis": "2026-12-17",
-      "bestaetigt": 17,
-      "neu": 43,
+      "von": "2026-12-08",
+      "bis": "2026-12-18",
+      "bestaetigt": 48,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -26,123 +26,115 @@
       "ok": true,
       "fehler": "",
       "von": "2026-12-03",
-      "bis": "2026-12-09",
-      "bestaetigt": 16,
-      "neu": 79,
-      "entfernt": 0
+      "bis": "2026-12-16",
+      "bestaetigt": 19,
+      "neu": 120,
+      "entfernt": 1
     },
     {
       "kino": "Cinecitta Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
+      "von": "2026-12-08",
       "bis": "2027-06-24",
-      "bestaetigt": 161,
-      "neu": 310,
-      "entfernt": 0
+      "bestaetigt": 398,
+      "neu": 28,
+      "entfernt": 1
     },
     {
       "kino": "Cineplex Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
-      "bis": "2026-12-14",
-      "bestaetigt": 23,
-      "neu": 73,
-      "entfernt": 0
+      "von": "2026-12-08",
+      "bis": "2026-12-15",
+      "bestaetigt": 79,
+      "neu": 17,
+      "entfernt": 1
     },
     {
       "kino": "CineStar Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
+      "von": "2026-12-08",
       "bis": "2027-06-05",
-      "bestaetigt": 71,
-      "neu": 127,
+      "bestaetigt": 172,
+      "neu": 9,
       "entfernt": 0
     },
     {
       "kino": "Filmhaus Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
-      "bis": "2027-01-10",
-      "bestaetigt": 144,
-      "neu": 14,
-      "entfernt": 0
+      "von": "2026-12-08",
+      "bis": "2027-01-27",
+      "bestaetigt": 143,
+      "neu": 76,
+      "entfernt": 1
     },
     {
       "kino": "KommKino Nürnberg",
       "ok": true,
       "fehler": "",
-      "von": "2026-12-07",
+      "von": "2026-12-08",
       "bis": "2026-12-31",
-      "bestaetigt": 9,
-      "neu": 9,
-      "entfernt": 1
+      "bestaetigt": 8,
+      "neu": 10,
+      "entfernt": 0
     },
     {
       "kino": "Lamm-Lichtspiele Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
+      "von": "2026-12-08",
       "bis": "2026-12-29",
-      "bestaetigt": 24,
-      "neu": 41,
+      "bestaetigt": 53,
+      "neu": 6,
       "entfernt": 0
     },
     {
       "kino": "Manhatten Deluxe Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
+      "von": "2026-12-08",
       "bis": "2027-01-04",
-      "bestaetigt": 27,
-      "neu": 2,
+      "bestaetigt": 22,
+      "neu": 29,
       "entfernt": 0
     },
     {
       "kino": "Meisengeige Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
-      "bis": "2026-12-28",
-      "bestaetigt": 8,
-      "neu": 1,
+      "von": "2026-12-08",
+      "bis": "2027-01-03",
+      "bestaetigt": 4,
+      "neu": 30,
       "entfernt": 0
     },
     {
       "kino": "Metropolis Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
-      "bis": "2026-12-28",
-      "bestaetigt": 8,
-      "neu": 2,
+      "von": "2026-12-08",
+      "bis": "2026-12-29",
+      "bestaetigt": 4,
+      "neu": 32,
       "entfernt": 0
     },
     {
       "kino": "Uferpalast Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-07",
-      "bis": "2026-12-07",
+      "von": "2026-12-08",
+      "bis": "2026-12-08",
       "bestaetigt": 0,
-      "neu": 23,
+      "neu": 22,
       "entfernt": 0
     }
   ],
   "neueFilme": [
-    "April X",
-    "Bloody Tennis",
-    "Disney Junior Mitmach-Kino 2027",
-    "Ein Abend im Dezember",
-    "Guten Abend, du Schöne",
-    "Jason‘s Box - Bäume für Grönland",
-    "Jimpa",
-    "Komplizinnen - Vernunft ist keine Lösung",
-    "Sieben Kreise der Hölle",
-    "Umamusume: Pretty Derby - Beginning of a New Era"
+    "Die Legende der Prinzessin Kaguya",
+    "K No Good Men"
   ],
   "ausgeschlossen": [
     "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
