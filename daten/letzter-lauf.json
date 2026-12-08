@@ -7,9 +7,9 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-15",
-      "bestaetigt": 39,
-      "neu": 10,
-      "entfernt": 0
+      "bestaetigt": 43,
+      "neu": 4,
+      "entfernt": 2
     },
     {
       "kino": "Babylon Fürth",
@@ -17,8 +17,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-18",
-      "bestaetigt": 48,
-      "neu": 9,
+      "bestaetigt": 49,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -27,9 +27,9 @@
       "fehler": "",
       "von": "2026-12-03",
       "bis": "2026-12-16",
-      "bestaetigt": 19,
-      "neu": 120,
-      "entfernt": 1
+      "bestaetigt": 67,
+      "neu": 72,
+      "entfernt": 0
     },
     {
       "kino": "Cinecitta Nürnberg",
@@ -37,9 +37,9 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2027-06-24",
-      "bestaetigt": 398,
-      "neu": 28,
-      "entfernt": 1
+      "bestaetigt": 402,
+      "neu": 24,
+      "entfernt": 0
     },
     {
       "kino": "Cineplex Fürth",
@@ -47,9 +47,9 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-15",
-      "bestaetigt": 79,
-      "neu": 17,
-      "entfernt": 1
+      "bestaetigt": 91,
+      "neu": 5,
+      "entfernt": 0
     },
     {
       "kino": "CineStar Erlangen",
@@ -67,9 +67,9 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2027-01-27",
-      "bestaetigt": 143,
-      "neu": 76,
-      "entfernt": 1
+      "bestaetigt": 210,
+      "neu": 9,
+      "entfernt": 0
     },
     {
       "kino": "KommKino Nürnberg",
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2027-01-04",
-      "bestaetigt": 22,
-      "neu": 29,
+      "bestaetigt": 49,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -107,8 +107,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2027-01-03",
-      "bestaetigt": 4,
-      "neu": 30,
+      "bestaetigt": 32,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -117,8 +117,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-29",
-      "bestaetigt": 4,
-      "neu": 32,
+      "bestaetigt": 34,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -132,10 +132,7 @@
       "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "Die Legende der Prinzessin Kaguya",
-    "K No Good Men"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
     "Berliner Philharmoniker: Silvesterkonzert 2026",

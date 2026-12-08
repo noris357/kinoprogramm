@@ -17,8 +17,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-16",
-      "bestaetigt": 24,
-      "neu": 109,
+      "bestaetigt": 117,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -28,7 +28,7 @@
       "von": "2026-12-08",
       "bis": "2027-06-22",
       "bestaetigt": 54,
-      "neu": 4,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -57,8 +57,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-15",
-      "bestaetigt": 11,
-      "neu": 96,
+      "bestaetigt": 98,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-15",
-      "bestaetigt": 12,
-      "neu": 85,
+      "bestaetigt": 90,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-15",
-      "bestaetigt": 7,
-      "neu": 50,
+      "bestaetigt": 53,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2026-12-14",
-      "bestaetigt": 102,
-      "neu": 34,
+      "bestaetigt": 118,
+      "neu": 18,
       "entfernt": 0
     },
     {
@@ -137,8 +137,8 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2027-02-28",
-      "bestaetigt": 58,
-      "neu": 2,
+      "bestaetigt": 59,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -157,27 +157,12 @@
       "fehler": null,
       "von": "2026-12-08",
       "bis": "2027-02-02",
-      "bestaetigt": 139,
-      "neu": 16,
-      "entfernt": 3
+      "bestaetigt": 143,
+      "neu": 12,
+      "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "A Paw Patrol Christmas",
-    "Arco - Eine fantastische Reise ...",
-    "Auf dem Weg zur Schule",
-    "Die Olchis - Willkommen in Schmuddelfing!",
-    "Dieses bescheuerte Herz",
-    "Lady Bird",
-    "Prange 2 - Man ist ja jetzt Paar",
-    "The Hate U Give",
-    "The Outrun",
-    "Tschick",
-    "Was ist schon normal?",
-    "Wonka",
-    "Woodwalkers 2",
-    "Zu weit weg - aber Freunde für immer!"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
