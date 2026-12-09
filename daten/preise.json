@@ -226,6 +226,13 @@
       "jahr": 1954
     }
   ],
+  "30197": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes Originaldrehbuch",
+      "jahr": 1969
+    }
+  ],
   "44018": [
     {
       "preis": "loewe",
@@ -238,6 +245,23 @@
       "preis": "oscar",
       "kategorie": "Beste Hauptdarstellerin",
       "jahr": 2013
+    }
+  ],
+  "313369": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 2017
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Hauptdarstellerin",
+      "jahr": 2017
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Kamera",
+      "jahr": 2017
     }
   ],
   "438631": [

@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-08",
+  "stand": "2026-12-09",
   "vorstellungen": [
     {
       "Kino": "Cinecitta Nürnberg",
@@ -171,6 +171,14 @@
     },
     {
       "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2026-12-18",
+      "Zeit": "19:55",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=CA1CA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
       "Titel": "Avengers: Doomsday",
       "Datum": "2026-12-18",
       "Zeit": "20:10",
@@ -216,6 +224,14 @@
       "Zeit": "14:30",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=636BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Manhatten Deluxe Erlangen",
+      "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-19",
+      "Zeit": "16:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=70000000014CPICFBA&page=seatingplan&performance=97ABA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -279,7 +295,7 @@
       "Datum": "2026-12-20",
       "Zeit": "14:30",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=736BA000023CPICFBA&language=de"
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=256BA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -287,7 +303,15 @@
       "Datum": "2026-12-20",
       "Zeit": "14:30",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=256BA000023CPICFBA&language=de"
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=736BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Manhatten Deluxe Erlangen",
+      "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-20",
+      "Zeit": "16:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=70000000014CPICFBA&page=seatingplan&performance=A7ABA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",

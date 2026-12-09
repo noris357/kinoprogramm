@@ -922,6 +922,12 @@
         "name": "Cecil B. DeMille"
       }
     ],
+    "30197": [
+      {
+        "id": 14639,
+        "name": "Mel Brooks"
+      }
+    ],
     "31388": [
       {
         "id": 110834,
@@ -1484,6 +1490,12 @@
       {
         "id": 84852,
         "name": "JK Youn"
+      }
+    ],
+    "313369": [
+      {
+        "id": 136495,
+        "name": "Damien Chazelle"
       }
     ],
     "324849": [
@@ -2478,6 +2490,16 @@
       {
         "id": 1098477,
         "name": "Cal Brunker"
+      }
+    ],
+    "1195803": [
+      {
+        "id": 566414,
+        "name": "Eleanor Wilson"
+      },
+      {
+        "id": 1786006,
+        "name": "Alex Huston Fischer"
       }
     ],
     "1198746": [
@@ -4296,6 +4318,12 @@
         "name": "Florian Karner"
       }
     ],
+    "1625205": [
+      {
+        "id": 1869,
+        "name": "Sönke Wortmann"
+      }
+    ],
     "1625344": [
       {
         "id": 5154535,
@@ -5023,6 +5051,15 @@
       "foto": "fotos/1524.jpg",
       "regiearbeiten": 11,
       "letterboxd": ""
+    },
+    "1869": {
+      "name": "Sönke Wortmann",
+      "geprueft": "2026-12-09",
+      "geboren": 1959,
+      "ort": "Marl, Germany",
+      "foto": "fotos/1869.jpg",
+      "regiearbeiten": 25,
+      "letterboxd": "sonke-wortmann"
     },
     "2034": {
       "name": "Danny Boyle",
@@ -5818,6 +5855,15 @@
       "foto": "fotos/14502.jpg",
       "regiearbeiten": 2,
       "letterboxd": "john-ireland"
+    },
+    "14639": {
+      "name": "Mel Brooks",
+      "geprueft": "2026-12-09",
+      "geboren": 1926,
+      "ort": "Brooklyn, New York City, New York, USA",
+      "foto": "fotos/14639.jpg",
+      "regiearbeiten": 11,
+      "letterboxd": "mel-brooks"
     },
     "15127": {
       "name": "Luchino Visconti",
@@ -7750,6 +7796,15 @@
       "regiearbeiten": 4,
       "letterboxd": "jacob-chase"
     },
+    "136495": {
+      "name": "Damien Chazelle",
+      "geprueft": "2026-12-09",
+      "geboren": 1985,
+      "ort": "Providence, Rhode Island, USA",
+      "foto": "fotos/136495.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "damien-chazelle"
+    },
     "137427": {
       "name": "Denis Villeneuve",
       "geprueft": "2026-11-14",
@@ -8090,6 +8145,14 @@
       "foto": "fotos/558929.jpg",
       "regiearbeiten": 4,
       "letterboxd": "david-robert-mitchell"
+    },
+    "566414": {
+      "name": "Eleanor Wilson",
+      "geprueft": "2026-12-09",
+      "ort": "Adelaide, South Australia, Australia",
+      "foto": "fotos/566414.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "eleanor-wilson"
     },
     "568711": {
       "name": "Tom Stern",
@@ -9695,6 +9758,13 @@
       "foto": "fotos/1785907.jpg",
       "regiearbeiten": 1,
       "letterboxd": ""
+    },
+    "1786006": {
+      "name": "Alex Huston Fischer",
+      "geprueft": "2026-12-09",
+      "foto": "fotos/1786006.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "alex-huston-fischer"
     },
     "1791262": {
       "name": "Reiner Holzemer",
