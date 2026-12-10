@@ -2989,6 +2989,23 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-06"
   },
+  "Der Apfel ist ab|1948": {
+    "tmdb": 190116,
+    "titel": "Der Apfel ist ab",
+    "geprueft": "2026-12-10",
+    "stimmen": 8,
+    "poster": "plakate/190116.jpg",
+    "bewertung": "6,6",
+    "imdb": "tt0040105",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1948-11-23",
+    "laufzeit": 105,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "1948"
+  },
   "Der Astronaut - Project Hail Mary|": {
     "tmdb": 687163,
     "titel": "Der Astronaut – Project Hail Mary",
@@ -3587,6 +3604,25 @@
     "nichtGefunden": true,
     "geprueft": "2026-11-18"
   },
+  "Der Tod eines Radfahrers|1955": {
+    "tmdb": 72083,
+    "titel": "Der Tod eines Radfahrers",
+    "geprueft": "2026-12-10",
+    "stimmen": 114,
+    "poster": "plakate/72083.jpg",
+    "bewertung": "7,1",
+    "imdb": "tt0048394",
+    "land": "Spanien, Italien",
+    "regie": "Juan Antonio Bardem",
+    "kinostart": "1958-09-19",
+    "laufzeit": 87,
+    "genres": [
+      "Krimi",
+      "Drama",
+      "Thriller"
+    ],
+    "jahr": "1955"
+  },
   "Der unsichtbare Dritte|1959": {
     "tmdb": 213,
     "titel": "Der unsichtbare Dritte",
@@ -3756,6 +3792,23 @@
       "Thriller"
     ],
     "jahr": "2026"
+  },
+  "Die Austernprinzessin|1919": {
+    "tmdb": 48591,
+    "titel": "Die Austernprinzessin",
+    "geprueft": "2026-12-10",
+    "stimmen": 69,
+    "poster": "plakate/48591.jpg",
+    "bewertung": "6,8",
+    "imdb": "tt0009893",
+    "land": "Deutschland",
+    "regie": "Ernst Lubitsch",
+    "kinostart": "1919-06-26",
+    "laufzeit": 58,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "1919"
   },
   "Die Biene Maja - Der Kinofilm|": {
     "tmdb": 261103,
@@ -4216,6 +4269,23 @@
       "Fantasy"
     ],
     "jahr": "1986"
+  },
+  "Die Rote|1962": {
+    "tmdb": 267417,
+    "titel": "Die Rote",
+    "geprueft": "2026-12-10",
+    "stimmen": 11,
+    "poster": "plakate/267417.jpg",
+    "bewertung": "5,9",
+    "imdb": "tt0056429",
+    "land": "Deutschland, Italien",
+    "regie": "Helmut Käutner",
+    "kinostart": "1962-06-29",
+    "laufzeit": 100,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1962"
   },
   "Die Schatzsuche im Blaumeisental|": {
     "tmdb": 989246,
@@ -5231,6 +5301,23 @@
     ],
     "jahr": "2026"
   },
+  "Eins, Zwei, Drei|1961": {
+    "tmdb": 430,
+    "titel": "Eins, zwei, drei",
+    "geprueft": "2026-12-10",
+    "stimmen": 446,
+    "poster": "plakate/430.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt0055256",
+    "land": "Vereinigte Staaten",
+    "regie": "Billy Wilder",
+    "kinostart": "1962-10-18",
+    "laufzeit": 115,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "1961"
+  },
   "Eiserne Wildnis - Heart Of The Beast|2026": {
     "tmdb": 1263337,
     "titel": "Eiserne Wildnis – Heart of the Beast",
@@ -5395,6 +5482,23 @@
       "Liebesfilm"
     ],
     "jahr": "1939"
+  },
+  "Epilog|1950": {
+    "tmdb": 280147,
+    "titel": "Epilog - Das Geheimnis der Orplid",
+    "geprueft": "2026-12-10",
+    "stimmen": 6,
+    "poster": "plakate/280147.jpg",
+    "bewertung": "6,0",
+    "imdb": "tt0042437",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1950-09-28",
+    "laufzeit": 91,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1950"
   },
   "Eröffnungsfilm Predator|": {
     "tmdb": 106,
@@ -6848,6 +6952,24 @@
     ],
     "jahr": "2026"
   },
+  "Himmel ohne Sterne|1955": {
+    "tmdb": 113095,
+    "titel": "Himmel ohne Sterne",
+    "geprueft": "2026-12-10",
+    "stimmen": 15,
+    "poster": "plakate/113095.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt0048169",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1955-10-14",
+    "laufzeit": 109,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1955"
+  },
   "Hirten|2024": {
     "tmdb": 988361,
     "titel": "Hirten",
@@ -7312,6 +7434,23 @@
     ],
     "jahr": "2010"
   },
+  "In jenen Tagen|1947": {
+    "tmdb": 157515,
+    "titel": "In jenen Tagen",
+    "geprueft": "2026-12-10",
+    "stimmen": 12,
+    "poster": "plakate/157515.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt0039490",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1947-06-13",
+    "laufzeit": 98,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1947"
+  },
   "In Liebe, Eure Hilde|2024": {
     "tmdb": 1070319,
     "titel": "In Liebe, eure Hilde",
@@ -7344,6 +7483,23 @@
     "laufzeit": 143,
     "genres": [
       "Komödie"
+    ],
+    "jahr": "2026"
+  },
+  "Influenca – Controlling Crowds|": {
+    "tmdb": 1667919,
+    "titel": "Influenca: Controlling Crowds",
+    "geprueft": "2026-12-10",
+    "stimmen": 0,
+    "poster": "plakate/1667919.jpg",
+    "imdb": "tt42060383",
+    "regie": "Pourya Pour",
+    "kinostart": "2026-10-07",
+    "laufzeit": 82,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Thriller"
     ],
     "jahr": "2026"
   },
@@ -7923,6 +8079,22 @@
   "Kinki - Masarus Fluch|2025": {
     "nichtGefunden": true,
     "geprueft": "2026-11-21"
+  },
+  "Kitty und die Weltkonferenz|1939": {
+    "tmdb": 202945,
+    "titel": "Kitty und die Weltkonferenz",
+    "geprueft": "2026-12-10",
+    "stimmen": 1,
+    "poster": "plakate/202945.jpg",
+    "imdb": "tt0031537",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1939-08-24",
+    "laufzeit": 97,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "1939"
   },
   "Klara und die Sonne|2026": {
     "tmdb": 858035,
@@ -11218,6 +11390,25 @@
     ],
     "jahr": "2026"
   },
+  "Schwarzer Kies|1961": {
+    "tmdb": 267768,
+    "titel": "Schwarzer Kies",
+    "geprueft": "2026-12-10",
+    "stimmen": 12,
+    "poster": "plakate/267768.jpg",
+    "bewertung": "7,1",
+    "imdb": "tt0055418",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1961-04-12",
+    "laufzeit": 113,
+    "genres": [
+      "Drama",
+      "Krimi",
+      "Thriller"
+    ],
+    "jahr": "1961"
+  },
   "Schwarzers Kosmos|": {
     "tmdb": 1748476,
     "titel": "Schwarzers Kosmos",
@@ -14236,6 +14427,24 @@
       "Familie"
     ],
     "jahr": "1986"
+  },
+  "Wir machen Musik|1942": {
+    "tmdb": 255578,
+    "titel": "Wir machen Musik",
+    "geprueft": "2026-12-10",
+    "stimmen": 5,
+    "poster": "plakate/255578.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0035566",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1942-10-08",
+    "laufzeit": 95,
+    "genres": [
+      "Komödie",
+      "Liebesfilm"
+    ],
+    "jahr": "1942"
   },
   "Wir, das Orchester|2025": {
     "tmdb": 1459622,

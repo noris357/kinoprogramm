@@ -190,6 +190,12 @@
         "name": "Andrew Adamson"
       }
     ],
+    "430": [
+      {
+        "id": 3146,
+        "name": "Billy Wilder"
+      }
+    ],
     "457": [
       {
         "id": 6241,
@@ -1098,6 +1104,12 @@
         "name": "Thilo Rothkirch"
       }
     ],
+    "48591": [
+      {
+        "id": 2428,
+        "name": "Ernst Lubitsch"
+      }
+    ],
     "49130": [
       {
         "id": 5561,
@@ -1200,6 +1212,12 @@
         "name": "Enzo G. Castellari"
       }
     ],
+    "72083": [
+      {
+        "id": 71522,
+        "name": "Juan Antonio Bardem"
+      }
+    ],
     "76341": [
       {
         "id": 20629,
@@ -1288,6 +1306,12 @@
       {
         "id": 32940,
         "name": "Yves Boisset"
+      }
+    ],
+    "113095": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
       }
     ],
     "114790": [
@@ -1386,6 +1410,12 @@
         "name": "Frank Cassenti"
       }
     ],
+    "157515": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
     "164128": [
       {
         "id": 18502,
@@ -1398,6 +1428,12 @@
         "name": "Dino Risi"
       }
     ],
+    "190116": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
     "197212": [
       {
         "id": 57641,
@@ -1408,6 +1444,12 @@
       {
         "id": 1185218,
         "name": "Christian Stahl"
+      }
+    ],
+    "202945": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
       }
     ],
     "202986": [
@@ -1474,6 +1516,12 @@
         "name": "Mauro Bolognini"
       }
     ],
+    "255578": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
     "258335": [
       {
         "id": 50015,
@@ -1504,10 +1552,28 @@
         "name": "Eugen York"
       }
     ],
+    "267417": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
+    "267768": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
     "276907": [
       {
         "id": 4723,
         "name": "Brian Helgeland"
+      }
+    ],
+    "280147": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
       }
     ],
     "283043": [
@@ -4584,6 +4650,12 @@
         "name": "Pegah Ahangarani"
       }
     ],
+    "1667919": [
+      {
+        "id": 3235411,
+        "name": "Pourya Pour"
+      }
+    ],
     "1674236": [
       {
         "id": 3003906,
@@ -7395,6 +7467,16 @@
       "geboren": 1969,
       "regiearbeiten": 2,
       "letterboxd": "tom-schreiber"
+    },
+    "71522": {
+      "name": "Juan Antonio Bardem",
+      "geprueft": "2026-12-10",
+      "geboren": 1922,
+      "gestorben": 2002,
+      "ort": "Madrid, Spain",
+      "foto": "fotos/71522.jpg",
+      "regiearbeiten": 21,
+      "letterboxd": ""
     },
     "71797": {
       "name": "Alex Gibney",
@@ -10723,6 +10805,15 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 1,
       "letterboxd": "jelena-ilic"
+    },
+    "3235411": {
+      "name": "Pourya Pour",
+      "geprueft": "2026-12-10",
+      "geboren": 1990,
+      "ort": "Iran",
+      "foto": "fotos/3235411.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "pourya-pour"
     },
     "3246822": {
       "name": "Emre Busse",

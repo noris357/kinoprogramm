@@ -8,7 +8,7 @@
       "von": "2026-12-10",
       "bis": "2026-12-17",
       "bestaetigt": 39,
-      "neu": 5,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-10",
       "bis": "2027-06-24",
-      "bestaetigt": 313,
-      "neu": 26,
+      "bestaetigt": 314,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -58,7 +58,7 @@
       "von": "2026-12-10",
       "bis": "2027-06-05",
       "bestaetigt": 146,
-      "neu": 12,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-10",
       "bis": "2027-01-27",
-      "bestaetigt": 198,
-      "neu": 24,
+      "bestaetigt": 213,
+      "neu": 30,
       "entfernt": 0
     },
     {
@@ -87,38 +87,38 @@
       "fehler": null,
       "von": "2026-12-10",
       "bis": "2027-01-05",
-      "bestaetigt": 43,
-      "neu": 8,
+      "bestaetigt": 46,
+      "neu": 5,
       "entfernt": 0
     },
     {
       "kino": "Manhatten Deluxe Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-10",
+      "von": "2026-12-11",
       "bis": "2027-01-04",
       "bestaetigt": 40,
-      "neu": 3,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Meisengeige Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-10",
+      "von": "2026-12-11",
       "bis": "2027-01-03",
       "bestaetigt": 24,
-      "neu": 3,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Metropolis Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-10",
+      "von": "2026-12-11",
       "bis": "2026-12-30",
       "bestaetigt": 25,
-      "neu": 4,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -132,12 +132,7 @@
       "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "Euphoria",
-    "Lars und die Frauen",
-    "Plan F",
-    "Roland"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
     "Berliner Philharmoniker: Silvesterkonzert 2026",

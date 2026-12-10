@@ -28582,6 +28582,14 @@
       "Datum": "2026-12-19"
     },
     {
+      "Titel": "Schöne Bescherung",
+      "Kino": "Astor Film Lounge HafenCity",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19"
+    },
+    {
       "Titel": "Brazil",
       "Kino": "B-Movie",
       "Land": null,
@@ -31747,6 +31755,14 @@
       "Datum": "2026-12-31"
     },
     {
+      "Titel": "Club Kid",
+      "Kino": "3001 Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-01"
+    },
+    {
       "Titel": "Metropolis",
       "Kino": "Metropolis Hamburg",
       "Land": null,
@@ -32085,6 +32101,14 @@
       "Datum": "2027-01-12"
     },
     {
+      "Titel": "Sneak Preview",
+      "Kino": "3001 Kino",
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
+      "Datum": "2027-01-14"
+    },
+    {
       "Titel": "Drei Kameradinnen",
       "Kino": "Metropolis Hamburg",
       "Land": null,
@@ -32100,6 +32124,14 @@
       "Regisseur:in": "?",
       "Produktionsjahr": 2038,
       "Datum": "2027-01-15"
+    },
+    {
+      "Titel": "Influenca – Controlling Crowds",
+      "Kino": "3001 Kino",
+      "Land": null,
+      "Regisseur:in": "Pourya Pour",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-16"
     },
     {
       "Titel": "Frag nicht, ob ich getötet habe",
@@ -32158,12 +32190,28 @@
       "Datum": "2027-01-18"
     },
     {
+      "Titel": "Nur für Verrückte",
+      "Kino": "3001 Kino",
+      "Land": null,
+      "Regisseur:in": "Matthias Lehmann",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-19"
+    },
+    {
       "Titel": "La La Land",
       "Kino": "Savoy Filmtheater Hamburg",
       "Land": "USA",
       "Regisseur:in": null,
       "Produktionsjahr": "2016",
       "Datum": "2027-01-19"
+    },
+    {
+      "Titel": "Club Kid",
+      "Kino": "3001 Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-20"
     },
     {
       "Titel": "Biermann",

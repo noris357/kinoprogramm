@@ -6,9 +6,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-10",
-      "bis": "2026-12-30",
+      "bis": "2027-01-20",
       "bestaetigt": 30,
-      "neu": 2,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -28,7 +28,7 @@
       "von": "2026-12-10",
       "bis": "2027-06-22",
       "bestaetigt": 46,
-      "neu": 5,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -49,7 +49,7 @@
       "bis": "2026-12-23",
       "bestaetigt": 32,
       "neu": 6,
-      "entfernt": 2
+      "entfernt": 0
     },
     {
       "kino": "CinemaxX Hamburg-Dammtor",
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-10",
       "bis": "2026-12-16",
-      "bestaetigt": 99,
-      "neu": 27,
+      "bestaetigt": 108,
+      "neu": 18,
       "entfernt": 0
     },
     {
@@ -138,7 +138,7 @@
       "von": "2026-12-10",
       "bis": "2027-02-28",
       "bestaetigt": 57,
-      "neu": 2,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -159,10 +159,12 @@
       "bis": "2027-03-21",
       "bestaetigt": 131,
       "neu": 7,
-      "entfernt": 2
+      "entfernt": 0
     }
   ],
-  "neueFilme": [],
+  "neueFilme": [
+    "Influenca – Controlling Crowds"
+  ],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
