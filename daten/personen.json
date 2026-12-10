@@ -520,6 +520,12 @@
         "name": "Alfred Vohrer"
       }
     ],
+    "6615": [
+      {
+        "id": 50767,
+        "name": "Craig Gillespie"
+      }
+    ],
     "6883": [
       {
         "id": 51373,
@@ -642,6 +648,12 @@
       {
         "id": 672,
         "name": "Oskar Roehler"
+      }
+    ],
+    "10574": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
       }
     ],
     "10835": [
@@ -1284,6 +1296,12 @@
         "name": "Helmut Käutner"
       }
     ],
+    "115392": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
     "116149": [
       {
         "id": 101666,
@@ -1344,6 +1362,12 @@
         "name": "Cheng Kei-Ying"
       }
     ],
+    "148044": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
     "149871": [
       {
         "id": 628,
@@ -1354,6 +1378,12 @@
       {
         "id": 525,
         "name": "Christopher Nolan"
+      }
+    ],
+    "157403": [
+      {
+        "id": 548720,
+        "name": "Frank Cassenti"
       }
     ],
     "164128": [
@@ -1396,6 +1426,12 @@
       {
         "id": 78419,
         "name": "Pascal Plisson"
+      }
+    ],
+    "237879": [
+      {
+        "id": 36842,
+        "name": "Rudolf Jugert"
       }
     ],
     "241083": [
@@ -1456,6 +1492,12 @@
         "name": "Alexs Stadermann"
       }
     ],
+    "263630": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
     "266800": [
       {
         "id": 46184,
@@ -1478,6 +1520,12 @@
       {
         "id": 11012,
         "name": "Michael Dougherty"
+      }
+    ],
+    "299208": [
+      {
+        "id": 1175917,
+        "name": "Erica Balqué"
       }
     ],
     "305971": [
@@ -2224,6 +2272,12 @@
         "name": "Charlie McDowell"
       }
     ],
+    "1074074": [
+      {
+        "id": 96690,
+        "name": "Rodrigo Sorogoyen"
+      }
+    ],
     "1075525": [
       {
         "id": 1539858,
@@ -2414,6 +2468,12 @@
       {
         "id": 922344,
         "name": "Kitao Sakurai"
+      }
+    ],
+    "1154730": [
+      {
+        "id": 1988085,
+        "name": "Marine Atlan"
       }
     ],
     "1157869": [
@@ -2940,6 +3000,12 @@
         "name": "Emerald Fennell"
       }
     ],
+    "1316999": [
+      {
+        "id": 4830076,
+        "name": "Leah Nelson"
+      }
+    ],
     "1317149": [
       {
         "id": 64045,
@@ -3120,6 +3186,12 @@
       {
         "id": 43652,
         "name": "Takashi Yamazaki"
+      }
+    ],
+    "1381273": [
+      {
+        "id": 20561,
+        "name": "James Gray"
       }
     ],
     "1382513": [
@@ -3500,6 +3572,12 @@
         "name": "Lukas Dhont"
       }
     ],
+    "1441105": [
+      {
+        "id": 28562,
+        "name": "Katharina Rivilis"
+      }
+    ],
     "1443576": [
       {
         "id": 2229398,
@@ -3670,6 +3748,12 @@
       {
         "id": 1127358,
         "name": "Kai Stänicke"
+      }
+    ],
+    "1476614": [
+      {
+        "id": 1487492,
+        "name": "Ryusuke Hamaguchi"
       }
     ],
     "1477087": [
@@ -4030,6 +4114,12 @@
       {
         "id": 3033709,
         "name": "Matthias Kreter"
+      }
+    ],
+    "1559060": [
+      {
+        "id": 5737478,
+        "name": "Ina Balon"
       }
     ],
     "1559083": [
@@ -4482,6 +4572,12 @@
         "name": "Julien Minguely"
       }
     ],
+    "1661926": [
+      {
+        "id": 1170184,
+        "name": "Abinash Bikram Shah"
+      }
+    ],
     "1666864": [
       {
         "id": 213368,
@@ -4639,6 +4735,18 @@
         "name": "Chris Wright"
       }
     ],
+    "1732097": [
+      {
+        "id": 96172,
+        "name": "Sam Levinson"
+      }
+    ],
+    "1736478": [
+      {
+        "id": 1051381,
+        "name": "Lav Diaz"
+      }
+    ],
     "1741242": [
       {
         "id": 5677416,
@@ -4760,6 +4868,12 @@
       {
         "id": 2501284,
         "name": "Tom Häussler"
+      }
+    ],
+    "1825943": [
+      {
+        "id": 6662013,
+        "name": "Ty McDuffey"
       }
     ],
     "1842019": [
@@ -6170,6 +6284,15 @@
       "regiearbeiten": 3,
       "letterboxd": "jan-ole-gerster"
     },
+    "20561": {
+      "name": "James Gray",
+      "geprueft": "2026-12-10",
+      "geboren": 1969,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/20561.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "james-gray"
+    },
     "20629": {
       "name": "George Miller",
       "geprueft": "2026-11-24",
@@ -6364,6 +6487,12 @@
       "regiearbeiten": 6,
       "letterboxd": "markus-welter"
     },
+    "28562": {
+      "name": "Katharina Rivilis",
+      "geprueft": "2026-12-10",
+      "regiearbeiten": 0,
+      "letterboxd": "katharina-rivilis"
+    },
     "31775": {
       "name": "Joe D'Amato",
       "geprueft": "2026-11-14",
@@ -6493,6 +6622,16 @@
       "foto": "fotos/36804.jpg",
       "regiearbeiten": 12,
       "letterboxd": ""
+    },
+    "36842": {
+      "name": "Rudolf Jugert",
+      "geprueft": "2026-12-10",
+      "geboren": 1907,
+      "gestorben": 1979,
+      "ort": "Hannover, Germany",
+      "foto": "fotos/36842.jpg",
+      "regiearbeiten": 44,
+      "letterboxd": "rudolf-jugert"
     },
     "37526": {
       "name": "Fernando Trueba",
@@ -6763,6 +6902,15 @@
       "foto": "fotos/50739.jpg",
       "regiearbeiten": 34,
       "letterboxd": "enzo-g-castellari"
+    },
+    "50767": {
+      "name": "Craig Gillespie",
+      "geprueft": "2026-12-10",
+      "geboren": 1967,
+      "ort": "Sydney, New South Wales, Australia",
+      "foto": "fotos/50767.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": "craig-gillespie"
     },
     "50838": {
       "name": "Marcus O. Rosenmüller",
@@ -7523,6 +7671,15 @@
       "regiearbeiten": 3,
       "letterboxd": "javier-ambrossi"
     },
+    "96172": {
+      "name": "Sam Levinson",
+      "geprueft": "2026-12-10",
+      "geboren": 1985,
+      "ort": "USA",
+      "foto": "fotos/96172.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": "sam-levinson"
+    },
     "96305": {
       "name": "Philippa Lowthorpe",
       "geprueft": "2026-11-14",
@@ -7540,6 +7697,15 @@
       "foto": "fotos/96657.jpg",
       "regiearbeiten": 7,
       "letterboxd": ""
+    },
+    "96690": {
+      "name": "Rodrigo Sorogoyen",
+      "geprueft": "2026-12-10",
+      "geboren": 1981,
+      "ort": "Madrid, Spain",
+      "foto": "fotos/96690.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "rodrigo-sorogoyen"
     },
     "97202": {
       "name": "Mizoguchi Kenji",
@@ -8102,6 +8268,16 @@
       "regiearbeiten": 7,
       "letterboxd": ""
     },
+    "548720": {
+      "name": "Frank Cassenti",
+      "geprueft": "2026-12-10",
+      "geboren": 1945,
+      "gestorben": 2023,
+      "ort": "Rabat, French Protectorate in Morocco [now Morocco]",
+      "foto": "fotos/548720.jpg",
+      "regiearbeiten": 11,
+      "letterboxd": "frank-cassenti"
+    },
     "550847": {
       "name": "Jens Schanze",
       "geprueft": "2026-11-14",
@@ -8453,6 +8629,15 @@
       "regiearbeiten": 5,
       "letterboxd": "charlie-ahearn"
     },
+    "1051381": {
+      "name": "Lav Diaz",
+      "geprueft": "2026-12-10",
+      "geboren": 1958,
+      "ort": "Columbio, Sultan Kudarat, Philippines",
+      "foto": "fotos/1051381.jpg",
+      "regiearbeiten": 35,
+      "letterboxd": "lav-diaz"
+    },
     "1056121": {
       "name": "Ryan Coogler",
       "geprueft": "2026-12-01",
@@ -8715,6 +8900,13 @@
       "regiearbeiten": 6,
       "letterboxd": ""
     },
+    "1170184": {
+      "name": "Abinash Bikram Shah",
+      "geprueft": "2026-12-10",
+      "foto": "fotos/1170184.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "abinash-bikram-shah"
+    },
     "1171674": {
       "name": "Max Hegewald",
       "geprueft": "2026-11-14",
@@ -8730,6 +8922,15 @@
       "foto": "fotos/1172495.jpg",
       "regiearbeiten": 3,
       "letterboxd": "ben-gregor"
+    },
+    "1175917": {
+      "name": "Erica Balqué",
+      "geprueft": "2026-12-10",
+      "geboren": 1912,
+      "gestorben": 2003,
+      "ort": "Leipzig, Germany",
+      "regiearbeiten": 1,
+      "letterboxd": "erica-balque"
     },
     "1185218": {
       "name": "Christian Stahl",
@@ -9376,6 +9577,15 @@
       "regiearbeiten": 4,
       "letterboxd": "thomas-kail"
     },
+    "1487492": {
+      "name": "Ryusuke Hamaguchi",
+      "geprueft": "2026-12-10",
+      "geboren": 1978,
+      "ort": "Kawasaki, Kanagawa, Japan",
+      "foto": "fotos/1487492.jpg",
+      "regiearbeiten": 20,
+      "letterboxd": "ryusuke-hamaguchi"
+    },
     "1488620": {
       "name": "Simón Mesa Soto",
       "geprueft": "2026-11-14",
@@ -9924,6 +10134,13 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 3,
       "letterboxd": "kristian-petersen"
+    },
+    "1988085": {
+      "name": "Marine Atlan",
+      "geprueft": "2026-12-10",
+      "foto": "fotos/1988085.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "marine-atlan"
     },
     "2011927": {
       "name": "Elsa Bennett",
@@ -10766,6 +10983,13 @@
       "regiearbeiten": 1,
       "letterboxd": "anne-mccabe"
     },
+    "4830076": {
+      "name": "Leah Nelson",
+      "geprueft": "2026-12-10",
+      "foto": "fotos/4830076.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "leah-nelson"
+    },
     "4915607": {
       "name": "Vinicius Couto",
       "geprueft": "2026-11-14",
@@ -10893,6 +11117,12 @@
       "regiearbeiten": 0,
       "letterboxd": ""
     },
+    "5737478": {
+      "name": "Ina Balon",
+      "geprueft": "2026-12-10",
+      "regiearbeiten": 1,
+      "letterboxd": "ina-balon"
+    },
     "5755834": {
       "name": "Tilda Casey Furubrink",
       "geprueft": "2026-11-24",
@@ -11003,6 +11233,12 @@
       "geprueft": "2026-11-23",
       "regiearbeiten": 0,
       "letterboxd": "friedrich-rackwitz"
+    },
+    "6662013": {
+      "name": "Ty McDuffey",
+      "geprueft": "2026-12-10",
+      "regiearbeiten": 0,
+      "letterboxd": "ty-mcduffey"
     }
   }
 }
