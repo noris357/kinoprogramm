@@ -154,6 +154,16 @@
         "name": "Michael Curtiz"
       }
     ],
+    "290": [
+      {
+        "id": 1223,
+        "name": "Joel Coen"
+      },
+      {
+        "id": 1224,
+        "name": "Ethan Coen"
+      }
+    ],
     "344": [
       {
         "id": 4918,
@@ -176,6 +186,16 @@
       {
         "id": 1223,
         "name": "Joel Coen"
+      }
+    ],
+    "379": [
+      {
+        "id": 1223,
+        "name": "Joel Coen"
+      },
+      {
+        "id": 1224,
+        "name": "Ethan Coen"
       }
     ],
     "387": [
@@ -1076,6 +1096,12 @@
         "name": "Sidney J. Furie"
       }
     ],
+    "44826": [
+      {
+        "id": 1032,
+        "name": "Martin Scorsese"
+      }
+    ],
     "46069": [
       {
         "id": 97202,
@@ -1150,6 +1176,12 @@
       {
         "id": 57641,
         "name": "Dino Risi"
+      }
+    ],
+    "58772": [
+      {
+        "id": 228376,
+        "name": "Yael Hersonski"
       }
     ],
     "58899": [
@@ -1252,6 +1284,20 @@
       {
         "id": 57641,
         "name": "Dino Risi"
+      }
+    ],
+    "83542": [
+      {
+        "id": 9339,
+        "name": "Lilly Wachowski"
+      },
+      {
+        "id": 9340,
+        "name": "Lana Wachowski"
+      },
+      {
+        "id": 1071,
+        "name": "Tom Tykwer"
       }
     ],
     "84937": [
@@ -2047,6 +2093,12 @@
       {
         "id": 55934,
         "name": "Taika Waititi"
+      }
+    ],
+    "883101": [
+      {
+        "id": 3265284,
+        "name": "Patience Nitumwesiga"
       }
     ],
     "884692": [
@@ -3022,6 +3074,16 @@
       {
         "id": 1841133,
         "name": "Anna Roller"
+      }
+    ],
+    "1308068": [
+      {
+        "id": 1731548,
+        "name": "Joost van den Bosch"
+      },
+      {
+        "id": 1731549,
+        "name": "Erik Verkerk"
       }
     ],
     "1309373": [
@@ -4056,6 +4118,12 @@
       {
         "id": 2408463,
         "name": "Pranav Bhasin"
+      }
+    ],
+    "1529622": [
+      {
+        "id": 5715970,
+        "name": "Eliana Niño Oviedo"
       }
     ],
     "1532610": [
@@ -5173,6 +5241,15 @@
       "regiearbeiten": 26,
       "letterboxd": "paul-schrader"
     },
+    "1071": {
+      "name": "Tom Tykwer",
+      "geprueft": "2026-12-11",
+      "geboren": 1965,
+      "ort": "Wuppertal, Germany",
+      "foto": "fotos/1071.jpg",
+      "regiearbeiten": 15,
+      "letterboxd": "tom-tykwer"
+    },
     "1090": {
       "name": "John McTiernan",
       "geprueft": "2026-11-14",
@@ -5823,6 +5900,24 @@
       "foto": "fotos/9076.jpg",
       "regiearbeiten": 22,
       "letterboxd": "f-w-murnau"
+    },
+    "9339": {
+      "name": "Lilly Wachowski",
+      "geprueft": "2026-12-11",
+      "geboren": 1967,
+      "ort": "Chicago, Illinois, USA",
+      "foto": "fotos/9339.jpg",
+      "regiearbeiten": 7,
+      "letterboxd": "lilly-wachowski"
+    },
+    "9340": {
+      "name": "Lana Wachowski",
+      "geprueft": "2026-12-11",
+      "geboren": 1965,
+      "ort": "Chicago, Illinois, USA",
+      "foto": "fotos/9340.jpg",
+      "regiearbeiten": 8,
+      "letterboxd": "lana-wachowski"
     },
     "10249": {
       "name": "Volker Schlöndorff",
@@ -8197,6 +8292,13 @@
       "regiearbeiten": 7,
       "letterboxd": "shirley-clarke"
     },
+    "228376": {
+      "name": "Yael Hersonski",
+      "geprueft": "2026-12-11",
+      "geboren": 1976,
+      "regiearbeiten": 1,
+      "letterboxd": "yael-hersonski"
+    },
     "228632": {
       "name": "Marcel Walz",
       "geprueft": "2026-11-24",
@@ -10006,6 +10108,20 @@
       "regiearbeiten": 3,
       "letterboxd": "helena-hufnagel"
     },
+    "1731548": {
+      "name": "Joost van den Bosch",
+      "geprueft": "2026-12-11",
+      "foto": "fotos/1731548.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "joost-van-den-bosch"
+    },
+    "1731549": {
+      "name": "Erik Verkerk",
+      "geprueft": "2026-12-11",
+      "foto": "fotos/1731549.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "erik-verkerk"
+    },
     "1748348": {
       "name": "Julia Lemke",
       "geprueft": "2026-11-24",
@@ -10835,6 +10951,12 @@
       "regiearbeiten": 1,
       "letterboxd": "pablo-guarise"
     },
+    "3265284": {
+      "name": "Patience Nitumwesiga",
+      "geprueft": "2026-12-11",
+      "regiearbeiten": 1,
+      "letterboxd": "patience-nitumwesiga"
+    },
     "3270403": {
       "name": "Francesco Sossai",
       "geprueft": "2026-11-24",
@@ -11207,6 +11329,12 @@
       "geprueft": "2026-11-25",
       "regiearbeiten": 0,
       "letterboxd": ""
+    },
+    "5715970": {
+      "name": "Eliana Niño Oviedo",
+      "geprueft": "2026-12-11",
+      "regiearbeiten": 1,
+      "letterboxd": "eliana-nino-oviedo"
     },
     "5737478": {
       "name": "Ina Balon",

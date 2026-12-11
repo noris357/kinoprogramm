@@ -385,6 +385,10 @@
     ],
     "jahr": "2026"
   },
+  "All das zu verlieren von Leila Slimani|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-11"
+  },
   "All of a Sudden|2026": {
     "tmdb": 1476614,
     "titel": "All of a Sudden",
@@ -460,7 +464,7 @@
   },
   "Alter, was geht? – Filme aus dem Deutschen Generationenfilmpreis|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-11"
+    "geprueft": "2026-12-11"
   },
   "Amadou & Mariam – The Blind Couple from Mali|2026": {
     "tmdb": 1622620,
@@ -632,6 +636,10 @@
       "Dokumentarfilm"
     ],
     "jahr": "2018"
+  },
+  "Archiv der Träume von Carmen Maria Machado|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-11"
   },
   "Arco - Eine fantastische Reise ...|": {
     "tmdb": 804370,
@@ -1165,6 +1173,25 @@
       "Science Fiction"
     ],
     "jahr": "2026"
+  },
+  "Barton Fink|": {
+    "tmdb": 290,
+    "titel": "Barton Fink",
+    "geprueft": "2026-12-11",
+    "stimmen": 2014,
+    "poster": "plakate/290.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt0101410",
+    "land": "Vereinigtes Königreich, Vereinigte Staaten",
+    "regie": "Joel Coen, Ethan Coen",
+    "kinostart": "1991-10-10",
+    "laufzeit": 116,
+    "genres": [
+      "Komödie",
+      "Drama",
+      "Thriller"
+    ],
+    "jahr": "1991"
   },
   "Batman v Superman: Dawn of Justice|2015": {
     "tmdb": 209112,
@@ -2206,6 +2233,24 @@
       "Science Fiction"
     ],
     "jahr": "2026"
+  },
+  "Cloud|": {
+    "tmdb": 83542,
+    "titel": "Cloud Atlas",
+    "geprueft": "2026-12-11",
+    "stimmen": 7839,
+    "poster": "plakate/83542.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt1371111",
+    "land": "Deutschland, Vereinigte Staaten, China, Hongkong, Singapur",
+    "regie": "Lilly Wachowski, Lana Wachowski, Tom Tykwer",
+    "kinostart": "2012-11-15",
+    "laufzeit": 172,
+    "genres": [
+      "Drama",
+      "Science Fiction"
+    ],
+    "jahr": "2012"
   },
   "Club Kid|": {
     "tmdb": 1585239,
@@ -4596,7 +4641,7 @@
   },
   "Dirigenten des Bodens|2025": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-11"
+    "geprueft": "2026-12-11"
   },
   "Dirty Dancing|": {
     "tmdb": 88,
@@ -5393,6 +5438,10 @@
       "Thriller"
     ],
     "jahr": "2026"
+  },
+  "Elliott, das Schmunzelmonster|1977": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-11"
   },
   "Emil and the Detectives|": {
     "tmdb": 4541,
@@ -6356,6 +6405,24 @@
     ],
     "jahr": "1926"
   },
+  "Geheimsache Ghettofilm|2010": {
+    "tmdb": 58772,
+    "titel": "Geheimsache Ghettofilm",
+    "geprueft": "2026-12-11",
+    "stimmen": 35,
+    "poster": "plakate/58772.jpg",
+    "bewertung": "6,4",
+    "imdb": "tt1568923",
+    "land": "Deutschland, Israel",
+    "regie": "Yael Hersonski",
+    "kinostart": "",
+    "laufzeit": 90,
+    "genres": [
+      "Historie",
+      "Dokumentarfilm"
+    ],
+    "jahr": "2010"
+  },
   "Geister|2026": {
     "tmdb": 1447206,
     "titel": "Geister",
@@ -7151,6 +7218,25 @@
       "Thriller"
     ],
     "jahr": "2026"
+  },
+  "Hugo Cabret|2011": {
+    "tmdb": 44826,
+    "titel": "Hugo Cabret",
+    "geprueft": "2026-12-11",
+    "stimmen": 7970,
+    "poster": "plakate/44826.jpg",
+    "bewertung": "7,2",
+    "imdb": "tt0970179",
+    "land": "Vereinigte Staaten",
+    "regie": "Martin Scorsese",
+    "kinostart": "2012-02-08",
+    "laufzeit": 126,
+    "genres": [
+      "Abenteuer",
+      "Drama",
+      "Familie"
+    ],
+    "jahr": "2011"
   },
   "I Am Martin Parr|2024": {
     "tmdb": 1371557,
@@ -9073,6 +9159,25 @@
     ],
     "jahr": "2026"
   },
+  "Miller's Crossing|": {
+    "tmdb": 379,
+    "titel": "Miller's Crossing",
+    "geprueft": "2026-12-11",
+    "stimmen": 1975,
+    "poster": "plakate/379.jpg",
+    "bewertung": "7,4",
+    "imdb": "tt0100150",
+    "land": "Vereinigte Staaten",
+    "regie": "Joel Coen, Ethan Coen",
+    "kinostart": "1991-02-14",
+    "laufzeit": 110,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Krimi"
+    ],
+    "jahr": "1990"
+  },
   "Minions & Monster|2026": {
     "tmdb": 1315772,
     "titel": "Minions & Monster",
@@ -10750,7 +10855,7 @@
   },
   "Puella Magi Madoka Magica Der Film - Walpurgisnacht: Rising|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-11"
+    "geprueft": "2026-12-11"
   },
   "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-|2026": {
     "tmdb": 822653,
@@ -11421,6 +11526,10 @@
     "genres": [],
     "jahr": "2026"
   },
+  "Schwindel von Hengameh Yaghoobifarah|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-11"
+  },
   "Searching For Soul|": {
     "nichtGefunden": true,
     "geprueft": "2026-11-24"
@@ -11440,6 +11549,22 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "Semillas - Bis der Regen fällt|2025": {
+    "tmdb": 1529622,
+    "titel": "Semillas - Bis der Regen fällt",
+    "geprueft": "2026-12-11",
+    "stimmen": 0,
+    "poster": "plakate/1529622.jpg",
+    "imdb": "tt10460810",
+    "land": "Kolumbien, Spanien",
+    "regie": "Eliana Niño Oviedo",
+    "kinostart": "2026-08-13",
+    "laufzeit": 101,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2025"
   },
   "Sense and Sensibility|": {
     "tmdb": 1503762,
@@ -13104,6 +13229,22 @@
     ],
     "jahr": "1939"
   },
+  "The Woman Who Poked the Leopard|2025": {
+    "tmdb": 883101,
+    "titel": "The Woman Who Poked the Leopard",
+    "geprueft": "2026-12-11",
+    "stimmen": 0,
+    "poster": "plakate/883101.jpg",
+    "imdb": "tt38651269",
+    "land": "Uganda, Südafrika, Deutschland, Vereinigte Staaten",
+    "regie": "Patience Nitumwesiga",
+    "kinostart": "",
+    "laufzeit": 107,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2025"
+  },
   "Thelma & Louise|1991": {
     "tmdb": 1541,
     "titel": "Thelma & Louise",
@@ -13206,6 +13347,24 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "Tommy Tom - Ein neuer Freund|2024": {
+    "tmdb": 1308068,
+    "titel": "Tommy Tom - Ein neuer Freund für Tommy Tom",
+    "geprueft": "2026-12-11",
+    "stimmen": 2,
+    "poster": "plakate/1308068.jpg",
+    "imdb": "tt33996084",
+    "land": "Belgien, Niederlande",
+    "regie": "Joost van den Bosch, Erik Verkerk",
+    "kinostart": "2026-01-29",
+    "laufzeit": 62,
+    "genres": [
+      "Familie",
+      "Animation",
+      "Abenteuer"
+    ],
+    "jahr": "2024"
   },
   "Tomorrow - Die Welt ist voller Lösungen|2015": {
     "tmdb": 371492,
@@ -13846,6 +14005,10 @@
       "Thriller"
     ],
     "jahr": "1971"
+  },
+  "Want von Gillian Anderson|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-11"
   },
   "Warm-Up: Digitaler Überraschungsfilm|": {
     "nichtGefunden": true,

@@ -66,6 +66,13 @@
       "jahr": 1944
     }
   ],
+  "290": [
+    {
+      "preis": "palme",
+      "kategorie": "Goldene Palme",
+      "jahr": 1991
+    }
+  ],
   "488": [
     {
       "preis": "oscar",
@@ -238,6 +245,13 @@
       "preis": "loewe",
       "kategorie": "Goldener Löwe",
       "jahr": 1985
+    }
+  ],
+  "44826": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Kamera",
+      "jahr": 2012
     }
   ],
   "82693": [
