@@ -12252,24 +12252,19 @@
                         "jahr":  "2026"
                     },
     "T REX|":  {
-                   "tmdb":  36259,
-                   "titel":  "T. Rex",
-                   "geprueft":  "2026-11-21",
-                   "stimmen":  127,
-                   "poster":  "plakate/36259.jpg",
-                   "bewertung":  "3,6",
-                   "imdb":  "tt0114658",
+                   "tmdb":  1300403,
+                   "titel":  "T. REX",
+                   "geprueft":  "2026-12-12",
+                   "stimmen":  4,
+                   "poster":  "plakate/1300403.jpg",
                    "land":  "Vereinigte Staaten",
-                   "regie":  "Jonathan R. Betuel",
-                   "kinostart":  "1995-12-14",
-                   "laufzeit":  92,
+                   "regie":  "David Clark",
+                   "kinostart":  "",
+                   "laufzeit":  42,
                    "genres":  [
-                                  "Fantasy",
-                                  "Science Fiction",
-                                  "Familie",
-                                  "Komödie"
+                                  "Dokumentarfilm"
                               ],
-                   "jahr":  "1995"
+                   "jahr":  "2024"
                },
     "Tabaluga \u0026 Leo - Der Weihnachtsfilm|":  {
                                                       "nichtGefunden":  true,
