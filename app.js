@@ -143,7 +143,7 @@
     stadt: '', kino: '', land: '', jahrzehnt: '', suche: '',
     ansicht: 'highlights', tag: 'woche', gruppe: 'film',
     sort: { feld: 'bewertung', auf: false }, nurKommend: false, nurNeu: false,
-    regieSort: { feld: 'schnitt', auf: false }, regieOffen: '', allePreviews: false,
+    regieSort: { feld: 'schnitt', auf: false }, regieOffen: '', allePreviews: false, alleKlassiker: false,
     kinoSort: { feld: 'score', auf: false },
     kalModus: 'monat', kalMonat: HEUTE.slice(0, 7), matrixStart: montagVon(HEUTE),
   };
@@ -241,6 +241,9 @@
       const letzter = [...m.values()].sort().pop();
       const rest = tageZwischen(HEUTE, letzter);
       if (rest < 0 || rest > 7) return;
+      // Preview vor dem Kinostart: der Film startet erst noch, also keine letzte Chance
+      const ks = filme[fid].info && filme[fid].info.kinostart;
+      if (ks && String(ks) > letzter) return;
       const eintrag = { f: filme[fid], letzter, rest, kinos: [...m].filter(([, d]) => d === letzter).map(([k]) => kinos[k]) };
       const bestaetigt = [...m].every(([k, d]) => programmDanach(k, d));
       (bestaetigt ? sicher : offen).push(eintrag);
@@ -344,7 +347,8 @@
     return `<article class="filmkarte hl-karte">${plakat(f, 'mittel')}<div>${filmLink(f)}${pokale(f)}${wertung(f)}<div class="meta">${filmMeta(f)}</div>${grundZeile(f)}<div class="vv-liste">${termine}</div></div></article>`;
   }
   // Bis zu zwei Gründe, warum ein Film besonders ist. Wird überall gleich gebildet.
-  function gruende(f) {
+  // ohneChance: für Previews, die starten erst noch
+  function gruende(f, ohneChance) {
     const e = fakten().get(f.id);
     if (!e || OHNE_HIGHLIGHT.test(f.titel)) return [];
     const liste = [];
@@ -357,15 +361,15 @@
     const imKino = (ks) => [...ks].map((k) => kinos[k].name).sort().join(', ');
     const einmal = e.tage.size === 1 && !e.spaeter;
     if (einmal) liste.push(`Nur eine Vorstellung: ${wochentagDatum([...e.tage][0])} ${imOrt(imKino(e.kinos).split(', '))}`);
-    const chance = chanceFilme().get(f.id);
+    const chance = !ohneChance && chanceFilme().get(f.id);
     if (chance && !einmal) liste.push(`Zum letzten Mal am ${wochentagDatum(chance.letzter)}`);
     if (e.neu) liste.push('Neu diese Woche');
     if (e.kinos.size === 1 && !einmal) liste.push(`Nur in einem Kino: ${imKino(e.kinos)}`);
     if (e.serie >= DAUERBRENNER_WOCHEN) liste.push(`Seit ${e.serie} Wochen im Programm`);
     return liste.slice(0, 2);
   }
-  function grundZeile(f) {
-    const g = gruende(f);
+  function grundZeile(f, ohneChance) {
+    const g = gruende(f, ohneChance);
     return g.length ? `<div class="grund">${g.map(esc).join(' · ')}</div>` : '';
   }
 
@@ -391,7 +395,7 @@
     // Nur die Kinos dieser Woche. Die einzelnen Tage stehen in der Filmansicht, hier wären sie zu unübersichtlich.
     const zeilen = [...h.kinos.keys()].sort((a, b) => kinos[a].name.localeCompare(kinos[b].name, 'de'))
       .map((k) => `<li><span class="chip">${esc(kinos[k].name)}</span></li>`).join('');
-    return `<article class="filmkarte hl-karte${gross ? ' hl-gross' : ''}">${plakat(f, gross ? 'gross' : 'mittel')}<div>${filmLink(f)}${pokale(f)}${festivalAbzeichen(h.fest)}${wertung(f)}<div class="meta">${filmMeta(f)}</div>${grundZeile(f)}${h.hinweis ? `<div class="zuletzt">${esc(h.hinweis)}</div>` : ''}<ul class="hl-kinos">${zeilen}</ul></div></article>`;
+    return `<article class="filmkarte hl-karte${gross ? ' hl-gross' : ''}">${plakat(f, gross ? 'gross' : 'mittel')}<div>${filmLink(f)}${pokale(f)}${festivalAbzeichen(h.fest)}${wertung(f)}<div class="meta">${filmMeta(f)}</div>${grundZeile(f, h.preview)}${h.hinweis ? `<div class="zuletzt">${esc(h.hinweis)}</div>` : ''}<ul class="hl-kinos">${zeilen}</ul></div></article>`;
   }
   function zeigeHighlights(daten) {
     const ende = plusTage(HEUTE, 7);
@@ -448,7 +452,7 @@
           .sort((a, b) => a.tage[0].localeCompare(b.tage[0]))
           .map((e) => `${e.tage.map(wochentagDatum).join(', ')} ${imOrt([kinos[e.k].name])}`).join(' · ');
         const start = h.f.info.kinostart ? `Kinostart ${datumKurz(h.f.info.kinostart)}` : 'Kinostart unbekannt';
-        return { ...h, hinweis: `Preview ${wann} · ${start}` };
+        return { ...h, preview: true, hinweis: `Preview ${wann} · ${start}` };
       });
     // Festival diese Woche: läuft gerade oder beginnt in den nächsten sieben Tagen (nur sichere Termine).
     // Bei mehreren das, das zuerst beginnt. Die besten Filme des Festivals in dieser Woche, je Karte mit den Festivaltagen.
@@ -471,27 +475,28 @@
     const previewListe = nimm(previews, zustand.allePreviews ? previewsFrei.length : FILME_JE_RUBRIK);
     const previewKnopf = previewsFrei.length > FILME_JE_RUBRIK
       ? `<button type="button" class="vorbei-knopf mehr-knopf" data-alle-previews aria-expanded="${zustand.allePreviews}">${zustand.allePreviews ? 'Weniger Previews' : `Mehr Previews (${previewsFrei.length - FILME_JE_RUBRIK})`}</button>` : '';
+    // Klassiker: alte Filme mit hohem Score oder Hauptpreis. Zuerst die 3 besten, der Pfeil klappt alle weiteren auf.
+    const alt = (h) => { const j = parseInt(h.f.jahr, 10); return j && jetzt - j >= KLASSIKER_ALTER; };
+    const klassiker = alle.filter((h) => alt(h) && ((h.f.bewertung ?? -1) >= KLASSIKER_SCORE || hatPreis(h)));
+    const klassikerFrei = klassiker.filter((h) => !belegt.has(h.f.id)).length;
+    const klassikerKnopf = (frei) => (frei > FILME_JE_RUBRIK
+      ? `<button type="button" class="vorbei-knopf mehr-knopf" data-alle-klassiker aria-expanded="${zustand.alleKlassiker}">${zustand.alleKlassiker ? '▴ Weniger Klassiker' : `▾ Alle Klassiker (${frei - FILME_JE_RUBRIK} weitere)`}</button>` : '');
     const rubriken = [
       ['Neu diese Woche', 'Weitere Neustarts dieser Woche, die besten zuerst.', neuListe],
       ['Previews', 'Diese Filme laufen schon vor ihrem offiziellen Kinostart. Vorstellungen am Vorabend des Starts zählen nicht.', previewListe, null, previewKnopf],
       ['Festival diese Woche', festText, festListe, null, festFuss],
-      ['Klassiker zum Nachholen', `Mindestens ${KLASSIKER_ALTER} Jahre alt, mit hohem Score oder einem Hauptpreis.`, nimm(alle.filter((h) => {
-        const j = parseInt(h.f.jahr, 10);
-        return j && jetzt - j >= KLASSIKER_ALTER && ((h.f.bewertung ?? -1) >= KLASSIKER_SCORE || hatPreis(h));
-      }))],
-      ['Letzte Chance', 'Diese Filme laufen in den nächsten Tagen zum letzten Mal.', nimm(alle.filter((h) => chanceFilme().has(h.f.id)).map((h) => {
+      ['Klassiker zum Nachholen', `Mindestens ${KLASSIKER_ALTER} Jahre alt, mit hohem Score oder einem Hauptpreis.`, nimm(klassiker, zustand.alleKlassiker ? klassikerFrei : FILME_JE_RUBRIK), null, klassikerKnopf(klassikerFrei)],
+      // Letzte Chance und Geheimtipp ohne alte Filme: die laufen als Klassiker immer wieder
+      ['Letzte Chance', 'Diese Filme laufen in den nächsten Tagen zum letzten Mal.', nimm(alle.filter((h) => chanceFilme().has(h.f.id) && !alt(h)).map((h) => {
         const c = chanceFilme().get(h.f.id);
         return { ...h, hinweis: `Zum letzten Mal ${wochentagDatum(c.letzter)} ${imOrt(c.kinos.map((k) => k.name))}` };
       }))],
       // Blickt über die sieben Tage hinaus und zeigt deshalb alle betroffenen Filme, unabhängig von den anderen Rubriken
       ['Schnell vergriffen', vorverkaufText(), vorverkaufFilme(daten), vorverkaufKarte],
       // Geheimtipp: über die ganze Laufzeit nur in einem Kino und an wenigen Tagen, keine Filme, die schon lange oder breit liefen
-      ['Geheimtipp', 'Hoher Score, aber bisher nur in einem Kino und an wenigen Tagen.', nimm(alle.filter((h) => { const e = fk.get(h.f.id); return (h.f.bewertung ?? -1) >= GEHEIMTIPP_SCORE && e.alleKinos.size === 1 && e.tage.size <= GEHEIMTIPP_MAX_TAGE && e.alleTage.size <= GEHEIMTIPP_MAX_GESAMT; }))],
+      ['Geheimtipp', 'Hoher Score, aber bisher nur in einem Kino und an wenigen Tagen.', nimm(alle.filter((h) => { const e = fk.get(h.f.id); return !alt(h) && (h.f.bewertung ?? -1) >= GEHEIMTIPP_SCORE && e.alleKinos.size === 1 && e.tage.size <= GEHEIMTIPP_MAX_TAGE && e.alleTage.size <= GEHEIMTIPP_MAX_GESAMT; }))],
       ['Nur einmal', 'Nur ein Spieltag in dieser Woche und danach kein Termin mehr.', nimm(alle.filter((h) => (h.f.bewertung ?? -1) >= NUR_EINMAL_SCORE && fk.get(h.f.id).tage.size === 1 && !fk.get(h.f.id).spaeter))],
       ['Ausgezeichnet', 'Laufende Filme mit einem Hauptpreis.', nimm(alle.filter(hatPreis))],
-      ['Dauerbrenner', 'Seit vielen Kinowochen am Stück im Programm.', nimm(alle.filter((h) => fk.get(h.f.id).serie >= DAUERBRENNER_WOCHEN)
-        .sort((a, b) => fk.get(b.f.id).serie - fk.get(a.f.id).serie || nachScore(a.f, b.f))
-        .map((h) => ({ ...h, hinweis: `${fk.get(h.f.id).serie} Kinowochen am Stück` })))],
     ].filter(([, , liste]) => liste.length);
 
     $('#v-highlights').innerHTML = `
@@ -2768,6 +2773,11 @@
     if ((el = ziel('[data-kino-sprung]'))) { const k = $(`#kino-${el.dataset.kinoSprung}`); if (k) k.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     if ((el = ziel('[data-alle-previews]'))) {
       zustand.allePreviews = !zustand.allePreviews;
+      const y = scrollY; zeichne(); scrollTo(0, y);
+      return;
+    }
+    if ((el = ziel('[data-alle-klassiker]'))) {
+      zustand.alleKlassiker = !zustand.alleKlassiker;
       const y = scrollY; zeichne(); scrollTo(0, y);
       return;
     }
