@@ -1,0 +1,185 @@
+{
+    "hinweis":  "Einordnung der Veranstaltungen der Meistersingerhalle (tools/quellen/meistersingerhalle.ps1). film: leinwand (Film mit Live-Orchester), tour (Film-Tour) oder leer (kein Film). Von Hand korrigierbar.",
+    "veranstaltungen":  {
+                            "391208":  {
+                                           "titel":  "FARID",
+                                           "film":  ""
+                                       },
+                            "392398":  {
+                                           "titel":  "Chinesischer Nationalcircus  ZENsation",
+                                           "film":  ""
+                                       },
+                            "396628":  {
+                                           "titel":  "ABBA GOLD - THE CONCERT SHOW",
+                                           "film":  ""
+                                       },
+                            "398118":  {
+                                           "titel":  "The Music Of Queen Live - Mit Valentin Findling",
+                                           "film":  ""
+                                       },
+                            "410636":  {
+                                           "titel":  "Die große Loriot-Deutschlandtour - „Die Ente bleibt draußen!“",
+                                           "film":  ""
+                                       },
+                            "411061":  {
+                                           "titel":  "Let Me Entertain You - The Robbie Williams Tribute Show - a night of greatest hits",
+                                           "film":  ""
+                                       },
+                            "415386":  {
+                                           "titel":  "Yesterday - A tribute to the Beatles",
+                                           "film":  ""
+                                       },
+                            "417201":  {
+                                           "titel":  "Sebastian Knauer \u0026 Johannes Strate: Klassik meets Pop Tour 2027",
+                                           "film":  ""
+                                       },
+                            "418716":  {
+                                           "titel":  "The Simon \u0026 Garfunkel Story",
+                                           "film":  ""
+                                       },
+                            "424686":  {
+                                           "titel":  "One Moment In Time",
+                                           "film":  ""
+                                       },
+                            "425116":  {
+                                           "titel":  "Eiskönigin 1\u00262",
+                                           "film":  ""
+                                       },
+                            "425466":  {
+                                           "titel":  "BEAT IT!",
+                                           "film":  ""
+                                       },
+                            "426881":  {
+                                           "titel":  "The Magical Music of Harry Potter",
+                                           "film":  ""
+                                       },
+                            "427156":  {
+                                           "titel":  "Beyond the Horizon - The sounds of Vangelis",
+                                           "film":  ""
+                                       },
+                            "430026":  {
+                                           "titel":  "Rock Legends In Symphony performed by Symphonika",
+                                           "film":  ""
+                                       },
+                            "432701":  {
+                                           "titel":  "The Best of Ennio Morricone",
+                                           "film":  ""
+                                       },
+                            "432706":  {
+                                           "titel":  "The Magic of Hans Zimmer",
+                                           "film":  ""
+                                       },
+                            "432711":  {
+                                           "titel":  "Der König der Löwen - The Music live in Concert.",
+                                           "film":  ""
+                                       },
+                            "435091":  {
+                                           "titel":  "Drei Haselnüsse für Aschenbrödel - Das Musical",
+                                           "film":  ""
+                                       },
+                            "435646":  {
+                                           "titel":  "Field Commander C. - The Songs of Leonard Cohen",
+                                           "film":  ""
+                                       },
+                            "435836":  {
+                                           "titel":  "Die Schöne und das Biest - Das neue Musical",
+                                           "film":  ""
+                                       },
+                            "437441":  {
+                                           "titel":  "Rumours of Fleetwood Mac",
+                                           "film":  ""
+                                       },
+                            "438031":  {
+                                           "titel":  "ELVIS - Das Musical",
+                                           "film":  ""
+                                       },
+                            "441501":  {
+                                           "titel":  "Die Schöne und das Biest – das Musical",
+                                           "film":  ""
+                                       },
+                            "441706":  {
+                                           "titel":  "Drei Haselnüsse für Aschenbrödel",
+                                           "film":  "leinwand"
+                                       },
+                            "442831":  {
+                                           "titel":  "DRACULA - Das Musical",
+                                           "film":  ""
+                                       },
+                            "443311":  {
+                                           "titel":  "Drachenzähmen leicht gemacht - in Concert",
+                                           "film":  "leinwand"
+                                       },
+                            "443321":  {
+                                           "titel":  "Kevin - Allein zu Haus - In Concert",
+                                           "film":  "leinwand"
+                                       },
+                            "443521":  {
+                                           "titel":  "BEE GEES BY MAINCOURSE",
+                                           "film":  ""
+                                       },
+                            "446396":  {
+                                           "titel":  "The Queens of Soul",
+                                           "film":  ""
+                                       },
+                            "446971":  {
+                                           "titel":  "Moving Shadows",
+                                           "film":  ""
+                                       },
+                            "447006":  {
+                                           "titel":  "Star Wars in Concert",
+                                           "film":  "leinwand"
+                                       },
+                            "448326":  {
+                                           "titel":  "Top Gun",
+                                           "film":  "leinwand"
+                                       },
+                            "448606":  {
+                                           "titel":  "Breakin´ Mozart",
+                                           "film":  ""
+                                       },
+                            "448611":  {
+                                           "titel":  "The Sound of James Bond",
+                                           "film":  ""
+                                       },
+                            "448616":  {
+                                           "titel":  "The Sound of Hans Zimmer \u0026 John Williams",
+                                           "film":  ""
+                                       },
+                            "450221":  {
+                                           "titel":  "Evgeny Chebatkov",
+                                           "film":  ""
+                                       },
+                            "452276":  {
+                                           "titel":  "Die Nacht der Musicals",
+                                           "film":  ""
+                                       },
+                            "457607":  {
+                                           "titel":  "Rammstein Symphonic Tribute. Herzfeuer",
+                                           "film":  ""
+                                       },
+                            "457627":  {
+                                           "titel":  "Filmmusik \u0026 Ballett mit Kammerorchester",
+                                           "film":  ""
+                                       },
+                            "464422":  {
+                                           "titel":  "Das Phantom der Oper - Die Originalproduktion von Sasson/Sautter",
+                                           "film":  ""
+                                       },
+                            "469447":  {
+                                           "titel":  "Irish Celtic",
+                                           "film":  ""
+                                       },
+                            "473302":  {
+                                           "titel":  "Queen \u0026 ABBA Konzert bei Kerzenschein",
+                                           "film":  ""
+                                       },
+                            "473577":  {
+                                           "titel":  "The Firebirds Burlesque Show 2027",
+                                           "film":  ""
+                                       },
+                            "474587":  {
+                                           "titel":  "International OCEAN Film Tour Volume 13",
+                                           "film":  "tour"
+                                       }
+                        }
+}
