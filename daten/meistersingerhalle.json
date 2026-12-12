@@ -1,6 +1,10 @@
 {
     "hinweis":  "Einordnung der Veranstaltungen der Meistersingerhalle (tools/quellen/meistersingerhalle.ps1). film: leinwand (Film mit Live-Orchester), tour (Film-Tour) oder leer (kein Film). Von Hand korrigierbar.",
     "veranstaltungen":  {
+                            "390203":  {
+                                           "titel":  "Filmbörse Nürnberg",
+                                           "film":  ""
+                                       },
                             "391208":  {
                                            "titel":  "FARID",
                                            "film":  ""
@@ -161,6 +165,10 @@
                                            "titel":  "Filmmusik \u0026 Ballett mit Kammerorchester",
                                            "film":  ""
                                        },
+                            "459822":  {
+                                           "titel":  "Banff Centre Mountain Film Festival World Tour 2027",
+                                           "film":  "tour"
+                                       },
                             "464422":  {
                                            "titel":  "Das Phantom der Oper - Die Originalproduktion von Sasson/Sautter",
                                            "film":  ""
@@ -180,6 +188,14 @@
                             "474587":  {
                                            "titel":  "International OCEAN Film Tour Volume 13",
                                            "film":  "tour"
+                                       },
+                            "478252":  {
+                                           "titel":  "European Outdoor Film Tour",
+                                           "film":  "tour"
+                                       },
+                            "483607":  {
+                                           "titel":  "Sandtheater on Tour präsentiert: Meister der Filmmusik  a Tribute to Hans Zimmer",
+                                           "film":  ""
                                        }
                         }
 }

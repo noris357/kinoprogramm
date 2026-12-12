@@ -99,6 +99,27 @@
       "beschreibung": "Queeres Kino im Juni, gemeinsam von Casablanca, Cinecittà und Queer Culture e. V."
     },
     {
+      "id": "eoft-2027", "name": "European Outdoor Film Tour", "art": "Thema",
+      "von": "2027-01-15", "bis": "2027-01-15", "sicher": true,
+      "kinos": ["Meistersingerhalle Nürnberg"], "titel": ["European Outdoor Film Tour"], "nurTitel": true,
+      "link": "https://meistersingerhalle.nuernberg.de/veranstaltung/478252",
+      "beschreibung": "Tournee mit Outdoor- und Abenteuerfilmen, ein Abend in der Meistersingerhalle."
+    },
+    {
+      "id": "ocean-film-tour-2027", "name": "International OCEAN Film Tour", "art": "Thema",
+      "von": "2027-03-06", "bis": "2027-03-06", "sicher": true,
+      "kinos": ["Meistersingerhalle Nürnberg"], "titel": ["OCEAN Film Tour"], "nurTitel": true,
+      "link": "https://meistersingerhalle.nuernberg.de/veranstaltung/474587",
+      "beschreibung": "Tournee mit Filmen rund ums Meer, zwei Vorstellungen in der Meistersingerhalle."
+    },
+    {
+      "id": "banff-2027", "name": "Banff Mountain Film Festival World Tour", "art": "Thema",
+      "von": "2027-04-06", "bis": "2027-04-06", "sicher": true,
+      "kinos": ["Meistersingerhalle Nürnberg"], "titel": ["Banff"], "nurTitel": true,
+      "link": "https://meistersingerhalle.nuernberg.de/veranstaltung/459822",
+      "beschreibung": "Tournee des kanadischen Bergfilmfestivals mit Filmen über Klettern, Ski und Abenteuer, ein Abend in der Meistersingerhalle."
+    },
+    {
       "id": "little-big-films", "name": "Little Big Films", "art": "Kinder",
       "kinos": ["Filmhaus Nürnberg"],
       "link": "https://www.nuernberg.de/internet/kommunikation_stadtmarketing/filmfestivals.html",

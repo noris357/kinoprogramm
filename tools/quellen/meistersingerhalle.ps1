@@ -1,8 +1,9 @@
 ﻿# Ausleser fuer Filmvorfuehrungen in der Meistersingerhalle Nuernberg (Filme mit Live-Orchester, Film-Touren).
 # Die Seite der Halle liest den Veranstaltungskalender der Stadt (vk.nuernberg.de) ueber zwei offene JSON-Schnittstellen:
-#   /api/events/search?tag=...&page=N   Liste, zehn Eintraege je Seite (ein Eintrag je Termin, mit allen Terminen)
-#   /api/event/get?id=N                 Einzelveranstaltung mit Beschreibung
-# Die Rubrik "Filmmusik & Shows" mischt Filmvorfuehrungen mit Konzerten und Musicals. Als Film gilt eine
+#   /api/events/search?text=Film&page=N   Textsuche, zehn Eintraege je Seite (ein Eintrag je Termin, mit allen Terminen)
+#   /api/event/get?id=N                   Einzelveranstaltung mit Beschreibung
+# Die Textsuche nach "Film" findet die Rubrik "Filmmusik & Shows" und Film-Touren ohne Rubrik (EOFT, Banff).
+# Sie mischt Filmvorfuehrungen mit Konzerten und Musicals. Als Film gilt eine
 # Veranstaltung nur, wenn die Beschreibung sagt, dass der Film auf Gross- oder Kinoleinwand gezeigt wird
 # ("Leinwand-Animationen" reiner Filmmusik-Konzerte zaehlen nicht), oder wenn der Titel eine Film-Tour nennt.
 # Die Schnittstelle antwortet langsam (rund 5 s je Abruf). Die Einordnung je Veranstaltung steht deshalb in
@@ -14,7 +15,7 @@ function Test-MeistersingerhalleFilm($v) {
   foreach ($satz in [regex]::Split($text, '(?<=[.!?])\s+')) {
     if (($satz -match '(?i)(gro(ß|ss)(bild)?|kino)leinwand\b(?!-)') -and ($satz -match '(?i)zu sehen|gezeigt|seinen Lauf|projiziert')) { return 'leinwand' }
   }
-  if ("$($v.TITEL)" -match '(?i)\bFilm ?Tour\b|Filmfestival') { return 'tour' }
+  if ("$($v.TITEL)" -match '(?i)\bFilm ?(Tour|Festival)\b|Filmfestival') { return 'tour' }
   return ''
 }
 
@@ -27,11 +28,11 @@ function Get-MeistersingerhalleProgramm {
     $einordnung = @{}
     if (Test-Path $datei) { (Get-Content $datei -Raw -Encoding UTF8 | ConvertFrom-Json).veranstaltungen.PSObject.Properties | ForEach-Object { $einordnung[$_.Name] = $_.Value } }
 
-    # Alle Veranstaltungen der Rubrik mit ihren Terminen
+    # Alle Veranstaltungen der Textsuche mit ihren Terminen
     $veranstaltungen = [ordered]@{}
     $letzterTag = $heute
     for ($seite = 1; $seite -le 30; $seite++) {
-      $liste = Get-Seite ("$basis/api/events/search?tag=" + [uri]::EscapeDataString('Filmmusik & Shows') + "&page=$seite") | ConvertFrom-Json
+      $liste = Get-Seite ("$basis/api/events/search?text=Film&page=$seite") | ConvertFrom-Json
       if (-not $liste.VERANSTALTUNGEN) { break }
       foreach ($v in $liste.VERANSTALTUNGEN) {
         if ($v.ORT -notmatch '^Meistersingerhalle') { continue }
@@ -69,7 +70,7 @@ function Get-MeistersingerhalleProgramm {
     $inhalt = [ordered]@{ hinweis = 'Einordnung der Veranstaltungen der Meistersingerhalle (tools/quellen/meistersingerhalle.ps1). film: leinwand (Film mit Live-Orchester), tour (Film-Tour) oder leer (kein Film). Von Hand korrigierbar.'; veranstaltungen = $sortiert }
     [IO.File]::WriteAllText($datei, ($inhalt | ConvertTo-Json -Depth 4), (New-Object Text.UTF8Encoding $false))
 
-    # Gelesen ist der ganze Kalender der Rubrik bis zum letzten Termin. Auch ohne Filmtermin ist das Ergebnis gueltig,
+    # Gelesen ist der ganze Kalender der Textsuche bis zum letzten Termin. Auch ohne Filmtermin ist das Ergebnis gueltig,
     # damit abgesagte Vorfuehrungen verschwinden.
     $erg.Von = $heute; $erg.Bis = $letzterTag; $erg.Ok = $true
   } catch { $erg.Fehler = $_.Exception.Message }

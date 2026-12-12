@@ -20,6 +20,8 @@
   const ORT_ENDE = /\s*(Nürnberg|Fürth|Erlangen|Hamburg)$/;
   const $ = (sel) => document.querySelector(sel);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // "im Filmhaus", aber "in der Meistersingerhalle": Präposition mit Artikel vor dem ersten Kinonamen einer Liste
+  const imOrt = (namen) => `${/halle\b/i.test(namen[0] || '') ? 'in der' : 'im'} ${namen.join(', ')}`;
   const zahl = (n) => n.toLocaleString('de-DE');
 
   // Score-Stufen für die farbige Hinterlegung der Score-Zahl (ab diesem Score)
@@ -354,7 +356,7 @@
     }
     const imKino = (ks) => [...ks].map((k) => kinos[k].name).sort().join(', ');
     const einmal = e.tage.size === 1 && !e.spaeter;
-    if (einmal) liste.push(`Nur eine Vorstellung: ${wochentagDatum([...e.tage][0])} im ${imKino(e.kinos)}`);
+    if (einmal) liste.push(`Nur eine Vorstellung: ${wochentagDatum([...e.tage][0])} ${imOrt(imKino(e.kinos).split(', '))}`);
     const chance = chanceFilme().get(f.id);
     if (chance && !einmal) liste.push(`Zum letzten Mal am ${wochentagDatum(chance.letzter)}`);
     if (e.neu) liste.push('Neu diese Woche');
@@ -444,7 +446,7 @@
         // Je Kino die Preview-Tage, z. B. "So 22.11.26, Mo 23.11.26 im Uferpalast Fürth"
         const wann = [...h.kinos].map(([k, ds]) => ({ k, tage: [...ds].filter((d) => previewTag(h, d)).sort() })).filter((e) => e.tage.length)
           .sort((a, b) => a.tage[0].localeCompare(b.tage[0]))
-          .map((e) => `${e.tage.map(wochentagDatum).join(', ')} im ${kinos[e.k].name}`).join(' · ');
+          .map((e) => `${e.tage.map(wochentagDatum).join(', ')} ${imOrt([kinos[e.k].name])}`).join(' · ');
         const start = h.f.info.kinostart ? `Kinostart ${datumKurz(h.f.info.kinostart)}` : 'Kinostart unbekannt';
         return { ...h, hinweis: `Preview ${wann} · ${start}` };
       });
@@ -461,7 +463,7 @@
         return { fe, liste };
       }).find((e) => e.liste.length);
     const festListe = festWoche ? nimm(festWoche.liste) : [];
-    const festText = festWoche ? `${esc(festWoche.fe.name)}, ${zeitraumText(festWoche.fe)}${festWoche.fe.kinos.length ? ` im ${festWoche.fe.kinos.map(esc).join(', ')}` : ''}. Die besten Filme des Festivals in dieser Woche.` : '';
+    const festText = festWoche ? `${esc(festWoche.fe.name)}, ${zeitraumText(festWoche.fe)}${festWoche.fe.kinos.length ? ` ${imOrt(festWoche.fe.kinos.map(esc))}` : ''}. Die besten Filme des Festivals in dieser Woche.` : '';
     const festFuss = festWoche ? `<p><button type="button" class="film-link" data-festival-zu="${esc(festWoche.fe.id)}">Mehr zum Festival →</button></p>` : '';
     const neuListe = nimm(neu);
     // Previews: zuerst die 3 besten nach Score, der Knopf darunter zeigt alle weiteren
@@ -479,7 +481,7 @@
       }))],
       ['Letzte Chance', 'Diese Filme laufen in den nächsten Tagen zum letzten Mal.', nimm(alle.filter((h) => chanceFilme().has(h.f.id)).map((h) => {
         const c = chanceFilme().get(h.f.id);
-        return { ...h, hinweis: `Zum letzten Mal ${wochentagDatum(c.letzter)} im ${c.kinos.map((k) => k.name).join(', ')}` };
+        return { ...h, hinweis: `Zum letzten Mal ${wochentagDatum(c.letzter)} ${imOrt(c.kinos.map((k) => k.name))}` };
       }))],
       // Blickt über die sieben Tage hinaus und zeigt deshalb alle betroffenen Filme, unabhängig von den anderen Rubriken
       ['Schnell vergriffen', vorverkaufText(), vorverkaufFilme(daten), vorverkaufKarte],
@@ -583,9 +585,9 @@
   // ---------- Ansicht Letzte Chance ----------
   function chanceZeile(e) {
     const wann = e.rest === 0 ? 'heute' : e.rest === 1 ? 'morgen' : fmtVoll.format(parse(e.letzter));
-    const wo = e.kinos.map((k) => esc(k.name)).join(', ');
+    const wo = imOrt(e.kinos.map((k) => esc(k.name)));
     const zaehler = e.rest === 0 ? '<b>Heute</b><span>letzter Tag</span>' : `<b>${e.rest}</b><span>${e.rest === 1 ? 'Tag' : 'Tage'} übrig</span>`;
-    return `<article class="chance-zeile">${plakat(e.f)}<div class="text">${filmLink(e.f)}${pokale(e.f)}${wertung(e.f)}<div class="meta">${filmMeta(e.f)}</div>${grundZeile(e.f)}<div class="zuletzt">Zum letzten Mal ${wann} im ${wo}</div></div><div class="countdown">${zaehler}</div></article>`;
+    return `<article class="chance-zeile">${plakat(e.f)}<div class="text">${filmLink(e.f)}${pokale(e.f)}${wertung(e.f)}<div class="meta">${filmMeta(e.f)}</div>${grundZeile(e.f)}<div class="zuletzt">Zum letzten Mal ${wann} ${wo}</div></div><div class="countdown">${zaehler}</div></article>`;
   }
   function zeigeChance(daten) {
     const { sicher, offen } = letzteChance(daten);

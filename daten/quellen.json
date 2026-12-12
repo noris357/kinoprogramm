@@ -89,7 +89,7 @@
     {
       "bezeichnung_in_excel": "Meistersingerhalle Nürnberg",
       "programm_url": "https://meistersingerhalle.nuernberg.de/veranstaltungen/suche",
-      "hinweis": "Kein Kino, nur Filme mit Live-Orchester und Film-Touren aus der Rubrik Filmmusik & Shows. rausgegangen.de sperrt Programme.",
+      "hinweis": "Kein Kino, nur Filmvorführungen und Film-Touren aus der Textsuche nach Film, ohne Konzertfassungen. rausgegangen.de sperrt Programme.",
       "bestandszeilen": 0
     },
     { "bezeichnung_in_excel": "CinemaxX Hamburg-Dammtor", "programm_url": "https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor/jetzt-im-kino", "hinweis": "Hamburg" },
