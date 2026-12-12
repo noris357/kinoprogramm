@@ -89014,14 +89014,6 @@
                        "Datum":  "2026-12-10"
                    },
                    {
-                       "Titel":  "Avengers: Doomsday",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  "USA",
-                       "Regisseur:in":  "Joe Russo, Anthony Russo",
-                       "Produktionsjahr":  2026,
-                       "Datum":  "2026-12-10"
-                   },
-                   {
                        "Titel":  "Ebenezer - Eine Weihnachtsgeschichte",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
@@ -90990,31 +90982,31 @@
                        "Link":  "https://www.cinecitta.de/filme/you-can-see-everything/"
                    },
                    {
-                       "Titel":  "Agnes \u0026 Amir",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
-                   },
-                   {
                        "Titel":  "Als der Weihnachtsmann vom Himmel fiel",
                        "Kino":  "Cineplex Fürth",
                        "Land":  "Deutschland",
                        "Regisseur:in":  "Oliver Dieckmann",
                        "Produktionsjahr":  2011,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/augsburger-puppenkiste-als-der-weihnachtsmann-vom-himmel-fiel"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Asterix: The Kingdom of Nubia",
+                       "Titel":  "Asterix und das Königreich Nubien",
                        "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Land":  "Frankreich",
+                       "Regisseur:in":  "Alexandre Heboyan",
+                       "Produktionsjahr":  2026,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Der Perfekte Urlaub",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Deutschland",
+                       "Regisseur:in":  "Bora Dagtekin",
+                       "Produktionsjahr":  2025,
+                       "Datum":  "2026-12-12",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Der Regenbogenfisch",
@@ -91023,7 +91015,16 @@
                        "Regisseur:in":  "Florian Moch",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Die Tribute von Panem - Sunrise on the Reaping",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "Francis Lawrence",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-12",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Ebenezer - Eine Weihnachtsgeschichte",
@@ -91032,7 +91033,7 @@
                        "Regisseur:in":  "Ti West",
                        "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/ebenezer"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Festtagsspaß mit Peppa - Das Kinoerlebnis",
@@ -91041,16 +91042,7 @@
                        "Regisseur:in":  null,
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
-                   },
-                   {
-                       "Titel":  "Focker In-Law",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/focker-in-law"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Glaube",
@@ -91059,7 +91051,7 @@
                        "Regisseur:in":  "Alauda Ruiz de Azúa",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/los-domingos"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Hexed",
@@ -91068,7 +91060,7 @@
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/hexed"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "How to Rob a Bank",
@@ -91077,7 +91069,7 @@
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/how-to-rob-a-bank"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "I Play Rocky",
@@ -91086,7 +91078,25 @@
                        "Regisseur:in":  "Peter Farrelly",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/i-play-rocky"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Lieblingsmenschen",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Deutschland",
+                       "Regisseur:in":  "Helena Hufnagel",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-12",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Meine Frau, unsere Schwiegertochter und ich",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "John Hamburg",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-12",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Other Mommy",
@@ -91095,7 +91105,7 @@
                        "Regisseur:in":  "Rob Savage",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/other-mommy"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Santa\u0027s Workshop",
@@ -91104,7 +91114,7 @@
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Shaun the Sheep: The Beast of Mossy Bottom",
@@ -91113,7 +91123,7 @@
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/shaun-the-sheep-the-beast-of-mossy-bottom"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "The Cat in the Hat",
@@ -91122,34 +91132,16 @@
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "The Hunger Games: Sunrise on the Reaping",
+                       "Titel":  "Violent Night - Eine tödliche Bescherung",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
                        "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
-                   },
-                   {
-                       "Titel":  "The Perfect Holiday",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/der-perfekte-urlaub"
-                   },
-                   {
-                       "Titel":  "Violent Night 2",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-12",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/violent-night-2"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "April X",
@@ -92265,31 +92257,49 @@
                        "Link":  "https://www.cinecitta.de/filme/you-can-see-everything/"
                    },
                    {
-                       "Titel":  "Agnes \u0026 Amir",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
-                   },
-                   {
                        "Titel":  "Als der Weihnachtsmann vom Himmel fiel",
                        "Kino":  "Cineplex Fürth",
                        "Land":  "Deutschland",
                        "Regisseur:in":  "Oliver Dieckmann",
                        "Produktionsjahr":  2011,
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/augsburger-puppenkiste-als-der-weihnachtsmann-vom-himmel-fiel"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Asterix: The Kingdom of Nubia",
+                       "Titel":  "Asterix und das Königreich Nubien",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Frankreich",
+                       "Regisseur:in":  "Alexandre Heboyan",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-13",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Auf Der Suche Nach Der Weihnachtswerkstatt",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Der Kater mit Hut",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  null,
+                       "Regisseur:in":  null,
+                       "Produktionsjahr":  null,
+                       "Datum":  "2026-12-13",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Der Perfekte Urlaub",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Deutschland",
+                       "Regisseur:in":  "Bora Dagtekin",
+                       "Produktionsjahr":  2025,
+                       "Datum":  "2026-12-13",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Der Regenbogenfisch",
@@ -92298,7 +92308,16 @@
                        "Regisseur:in":  "Florian Moch",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Die Tribute von Panem - Sunrise on the Reaping",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "Francis Lawrence",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-13",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Ebenezer - Eine Weihnachtsgeschichte",
@@ -92307,7 +92326,7 @@
                        "Regisseur:in":  "Ti West",
                        "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/ebenezer"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Festtagsspaß mit Peppa - Das Kinoerlebnis",
@@ -92316,25 +92335,7 @@
                        "Regisseur:in":  null,
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
-                   },
-                   {
-                       "Titel":  "Focker In-Law",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/focker-in-law"
-                   },
-                   {
-                       "Titel":  "Hexed",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/hexed"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "I Play Rocky",
@@ -92343,7 +92344,7 @@
                        "Regisseur:in":  "Peter Farrelly",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/i-play-rocky"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Kommissar Jennerwein - Hochsaison",
@@ -92352,7 +92353,16 @@
                        "Regisseur:in":  "Hannu Salonen",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/kommissar-jennerwein-hochsaison"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Lieblingsmenschen",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Deutschland",
+                       "Regisseur:in":  "Helena Hufnagel",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-13",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Mayan - Chapter 1",
@@ -92361,61 +92371,43 @@
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/chapter-1-2026"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Santa\u0027s Workshop",
+                       "Titel":  "Meine Frau, unsere Schwiegertochter und ich",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "John Hamburg",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-13",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Shaun das Schaf - Spuk im Kürbisfeld",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Großbritannien",
+                       "Regisseur:in":  "Steve Cox, Matthew Walker",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-13",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Violent Night - Eine tödliche Bescherung",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
                        "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Shaun the Sheep: The Beast of Mossy Bottom",
+                       "Titel":  "Wie verhext",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Regisseur:in":  "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/shaun-the-sheep-the-beast-of-mossy-bottom"
-                   },
-                   {
-                       "Titel":  "The Cat in the Hat",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
-                   },
-                   {
-                       "Titel":  "The Hunger Games: Sunrise on the Reaping",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
-                   },
-                   {
-                       "Titel":  "The Perfect Holiday",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/der-perfekte-urlaub"
-                   },
-                   {
-                       "Titel":  "Violent Night 2",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-13",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/violent-night-2"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Asterix und das Königreich Nubien",
@@ -93400,31 +93392,40 @@
                        "Link":  "https://www.cinecitta.de/filme/you-can-see-everything/"
                    },
                    {
-                       "Titel":  "Agnes \u0026 Amir",
+                       "Titel":  "Asterix und das Königreich Nubien",
                        "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
-                   },
-                   {
-                       "Titel":  "Asterix: The Kingdom of Nubia",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
-                   },
-                   {
-                       "Titel":  "Avengers: Doomsday",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  "USA",
-                       "Regisseur:in":  "Joe Russo, Anthony Russo",
+                       "Land":  "Frankreich",
+                       "Regisseur:in":  "Alexandre Heboyan",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Auf Der Suche Nach Der Weihnachtswerkstatt",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  null,
+                       "Regisseur:in":  null,
+                       "Produktionsjahr":  null,
+                       "Datum":  "2026-12-14",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Der Kater mit Hut",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  null,
+                       "Regisseur:in":  null,
+                       "Produktionsjahr":  null,
+                       "Datum":  "2026-12-14",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Die Tribute von Panem - Sunrise on the Reaping",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "Francis Lawrence",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-14",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Ebenezer - Eine Weihnachtsgeschichte",
@@ -93433,16 +93434,7 @@
                        "Regisseur:in":  "Ti West",
                        "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/ebenezer"
-                   },
-                   {
-                       "Titel":  "Focker In-Law",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/focker-in-law"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Glaube",
@@ -93451,16 +93443,7 @@
                        "Regisseur:in":  "Alauda Ruiz de Azúa",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/los-domingos"
-                   },
-                   {
-                       "Titel":  "Hexed",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/hexed"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "I Play Rocky",
@@ -93469,43 +93452,43 @@
                        "Regisseur:in":  "Peter Farrelly",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/i-play-rocky"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Santa\u0027s Workshop",
+                       "Titel":  "Lieblingsmenschen",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Deutschland",
+                       "Regisseur:in":  "Helena Hufnagel",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-14",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Meine Frau, unsere Schwiegertochter und ich",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "John Hamburg",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-14",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Violent Night - Eine tödliche Bescherung",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
                        "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "The Cat in the Hat",
+                       "Titel":  "Wie verhext",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Regisseur:in":  "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
-                   },
-                   {
-                       "Titel":  "The Hunger Games: Sunrise on the Reaping",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
-                   },
-                   {
-                       "Titel":  "Violent Night 2",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-14",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/violent-night-2"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Asterix und das Königreich Nubien",
@@ -94425,22 +94408,40 @@
                        "Link":  "https://www.cinecitta.de/filme/you-can-see-everything/"
                    },
                    {
-                       "Titel":  "Agnes \u0026 Amir",
+                       "Titel":  "Asterix und das Königreich Nubien",
                        "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Land":  "Frankreich",
+                       "Regisseur:in":  "Alexandre Heboyan",
+                       "Produktionsjahr":  2026,
                        "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Asterix: The Kingdom of Nubia",
+                       "Titel":  "Auf Der Suche Nach Der Weihnachtswerkstatt",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Der Kater mit Hut",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  null,
+                       "Regisseur:in":  null,
+                       "Produktionsjahr":  null,
+                       "Datum":  "2026-12-15",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Die Tribute von Panem - Sunrise on the Reaping",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "Francis Lawrence",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-15",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Dune: Part Three",
@@ -94449,7 +94450,7 @@
                        "Regisseur:in":  "Denis Villeneuve",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/dune-part-three"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Ebenezer - Eine Weihnachtsgeschichte",
@@ -94458,25 +94459,7 @@
                        "Regisseur:in":  "Ti West",
                        "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/ebenezer"
-                   },
-                   {
-                       "Titel":  "Focker In-Law",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/focker-in-law"
-                   },
-                   {
-                       "Titel":  "Hexed",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/hexed"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "I Play Rocky",
@@ -94485,43 +94468,43 @@
                        "Regisseur:in":  "Peter Farrelly",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/i-play-rocky"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Santa\u0027s Workshop",
+                       "Titel":  "Lieblingsmenschen",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Deutschland",
+                       "Regisseur:in":  "Helena Hufnagel",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-15",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Meine Frau, unsere Schwiegertochter und ich",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "John Hamburg",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-15",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Violent Night - Eine tödliche Bescherung",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
                        "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "The Cat in the Hat",
+                       "Titel":  "Wie verhext",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Regisseur:in":  "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
-                   },
-                   {
-                       "Titel":  "The Hunger Games: Sunrise on the Reaping",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
-                   },
-                   {
-                       "Titel":  "Violent Night 2",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-15",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/violent-night-2"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Asterix und das Königreich Nubien",
@@ -95474,13 +95457,22 @@
                        "Link":  "https://www.cinecitta.de/filme/you-can-see-everything/"
                    },
                    {
-                       "Titel":  "Asterix: The Kingdom of Nubia",
+                       "Titel":  "Asterix und das Königreich Nubien",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "Frankreich",
+                       "Regisseur:in":  "Alexandre Heboyan",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-16",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Auf Der Suche Nach Der Weihnachtswerkstatt",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
                        "Regisseur:in":  null,
                        "Produktionsjahr":  null,
                        "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Avengers: Doomsday",
@@ -95489,7 +95481,25 @@
                        "Regisseur:in":  "Joe Russo, Anthony Russo",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Der Kater mit Hut",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  null,
+                       "Regisseur:in":  null,
+                       "Produktionsjahr":  null,
+                       "Datum":  "2026-12-16",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Die Tribute von Panem - Sunrise on the Reaping",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "Francis Lawrence",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-16",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Dune: Part Three",
@@ -95498,7 +95508,7 @@
                        "Regisseur:in":  "Denis Villeneuve",
                        "Produktionsjahr":  2026,
                        "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/dune-part-three"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Ebenezer - Eine Weihnachtsgeschichte",
@@ -95507,61 +95517,34 @@
                        "Regisseur:in":  "Ti West",
                        "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/ebenezer"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Focker In-Law",
+                       "Titel":  "Meine Frau, unsere Schwiegertochter und ich",
+                       "Kino":  "Cineplex Fürth",
+                       "Land":  "USA",
+                       "Regisseur:in":  "John Hamburg",
+                       "Produktionsjahr":  2026,
+                       "Datum":  "2026-12-16",
+                       "Link":  "https://www.cineplex.de/fuerth/"
+                   },
+                   {
+                       "Titel":  "Violent Night - Eine tödliche Bescherung",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
                        "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/focker-in-law"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
-                       "Titel":  "Hexed",
+                       "Titel":  "Wie verhext",
                        "Kino":  "Cineplex Fürth",
                        "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
+                       "Regisseur:in":  "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+                       "Produktionsjahr":  "2026",
                        "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/hexed"
-                   },
-                   {
-                       "Titel":  "Santa\u0027s Workshop",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
-                   },
-                   {
-                       "Titel":  "The Cat in the Hat",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
-                   },
-                   {
-                       "Titel":  "The Hunger Games: Sunrise on the Reaping",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
-                   },
-                   {
-                       "Titel":  "Violent Night 2",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  null,
-                       "Regisseur:in":  null,
-                       "Produktionsjahr":  null,
-                       "Datum":  "2026-12-16",
-                       "Link":  "https://www.cineamo.com/de-DE/filme/violent-night-2"
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Asterix und das Königreich Nubien",
@@ -95961,7 +95944,8 @@
                        "Land":  "USA",
                        "Regisseur:in":  "Joe Russo, Anthony Russo",
                        "Produktionsjahr":  2026,
-                       "Datum":  "2026-12-17"
+                       "Datum":  "2026-12-17",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Dune: Part Three",
@@ -95969,7 +95953,8 @@
                        "Land":  "USA",
                        "Regisseur:in":  "Denis Villeneuve",
                        "Produktionsjahr":  2026,
-                       "Datum":  "2026-12-17"
+                       "Datum":  "2026-12-17",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Avengers: Doomsday",
@@ -96116,7 +96101,8 @@
                        "Land":  "USA",
                        "Regisseur:in":  "Joe Russo, Anthony Russo",
                        "Produktionsjahr":  2026,
-                       "Datum":  "2026-12-18"
+                       "Datum":  "2026-12-18",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Dune: Part Three",
@@ -96124,7 +96110,8 @@
                        "Land":  "USA",
                        "Regisseur:in":  "Denis Villeneuve",
                        "Produktionsjahr":  2026,
-                       "Datum":  "2026-12-18"
+                       "Datum":  "2026-12-18",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Avengers: Doomsday",
@@ -96296,15 +96283,8 @@
                        "Land":  "USA",
                        "Regisseur:in":  "Joe Russo, Anthony Russo",
                        "Produktionsjahr":  2026,
-                       "Datum":  "2026-12-19"
-                   },
-                   {
-                       "Titel":  "Dune: Part Three",
-                       "Kino":  "Cineplex Fürth",
-                       "Land":  "USA",
-                       "Regisseur:in":  "Denis Villeneuve",
-                       "Produktionsjahr":  2026,
-                       "Datum":  "2026-12-19"
+                       "Datum":  "2026-12-19",
+                       "Link":  "https://www.cineplex.de/fuerth/"
                    },
                    {
                        "Titel":  "Avengers: Doomsday",
