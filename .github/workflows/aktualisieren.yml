@@ -7,12 +7,13 @@ name: Kinoprogramm aktualisieren
 
 on:
   schedule:
-    # Taeglich 06:00 UTC = 7 Uhr Winterzeit, 8 Uhr Sommerzeit. GitHub startet geplante Laeufe oft etwas spaeter.
-    - cron: '0 6 * * *'
-    # Dienstag 17:00 UTC = 18 Uhr Winterzeit: die Cinecitta-Gruppe stellt die neue Woche meist dienstags online
-    - cron: '0 17 * * 2'
-    # Donnerstag 14:00 UTC = 15 Uhr Winterzeit: Casablanca und Lamm-Lichtspiele veroeffentlichen ihre Woche erst donnerstags
-    - cron: '0 14 * * 4'
+    # Startzeiten bewusst nicht zur vollen Stunde: dort staut GitHub geplante Laeufe oft um viele Stunden.
+    # Taeglich 04:17 UTC = 5:17 Uhr Winterzeit, 6:17 Uhr Sommerzeit.
+    - cron: '17 4 * * *'
+    # Dienstag 16:43 UTC = 17:43 Uhr Winterzeit: die Cinecitta-Gruppe stellt die neue Woche meist dienstags online
+    - cron: '43 16 * * 2'
+    # Donnerstag 13:43 UTC = 14:43 Uhr Winterzeit: Casablanca und Lamm-Lichtspiele veroeffentlichen ihre Woche erst donnerstags
+    - cron: '43 13 * * 4'
   workflow_dispatch:
     inputs:
       nur_auslastung:
