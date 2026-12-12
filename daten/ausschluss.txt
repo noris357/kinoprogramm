@@ -41,3 +41,7 @@
 (?i)^H(Ö|OE)RBAR\s*:
 # Musical-Aufzeichnungen
 (?i)\bStarlight Express\b
+# Veranstaltungen ohne Film
+(?i)^Glitzerbrunch
+(?i)^Bildzauber - Projektionskunst
+(?i)^Laterna magica Soir
