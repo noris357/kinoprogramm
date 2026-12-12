@@ -376,7 +376,8 @@
   // ---------- Kopf ----------
   function zeigeKopf() {
     const heute = termine.filter((t) => t.d === HEUTE);
-    const woche = termine.filter((t) => statusVon(t.d) === 'ja');
+    // Sieben Tage wie in der Ansicht Programm: heute und die sechs folgenden Tage
+    const woche = termine.filter((t) => t.d >= HEUTE && t.d <= plusTage(HEUTE, 6));
     const kinosHeute = new Set(heute.map((t) => t.k)).size;
     const chance = letzteChance(termine).sicher.length;
     $('#augenbraue').innerHTML = `${(REGION.id === 'nuernberg' ? REGION.orte : [REGION.kurz]).map(esc).join(' <i></i> ')} <i></i> KW ${kalenderwoche(HEUTE)}`;
@@ -517,14 +518,12 @@
     daten.forEach((t) => { if (!proTag.has(t.d)) proTag.set(t.d, new Set()); proTag.get(t.d).add(t.f); });
     const chanceIds = new Set(letzteChance(daten).sicher.map((e) => e.f.id));
 
-    // Ganze Woche: heute bis einschließlich Dienstag der laufenden Kinowoche (Mittwoch bis Dienstag), vergangene Tage zählen nicht
-    // Am Dienstag (letzter Tag der Kinowoche) gehört die folgende Kinowoche mit dazu
-    let wochenEnde = plusTage(kinowocheVon(HEUTE), 6);
-    if (wochenEnde === HEUTE) wochenEnde = plusTage(wochenEnde, 7);
+    // Sieben Tage: heute und die sechs folgenden Tage
+    const wochenEnde = plusTage(HEUTE, 6);
     const ganzeWoche = zustand.tag === 'woche';
     const wochenFilme = new Set();
     daten.forEach((t) => { if (t.d >= HEUTE && t.d <= wochenEnde) wochenFilme.add(t.f); });
-    const wochenKnopf = `<button class="tag" data-tag="woche" aria-pressed="${ganzeWoche}"><small>Kinowoche</small><b>${wochenFilme.size} ${wochenFilme.size === 1 ? 'Film' : 'Filme'}</b></button>`;
+    const wochenKnopf = `<button class="tag" data-tag="woche" aria-pressed="${ganzeWoche}"><small>7 Tage</small><b>${wochenFilme.size} ${wochenFilme.size === 1 ? 'Film' : 'Filme'}</b></button>`;
 
     const knoepfe = wochenKnopf + Array.from({ length: 8 }, (_, i) => plusTage(HEUTE, i)).map((d, i) => {
       const n = proTag.get(d)?.size || 0;
@@ -547,7 +546,7 @@
     if (!amTag.length) {
       inhalt = zustand.nurNeu
         ? `<p class="leer">Für ${ganzeWoche ? 'diese Woche' : datum(zustand.tag)} gibt es keine Neustarts in dieser Auswahl.</p>`
-        : `<p class="leer">Für ${ganzeWoche ? 'diese Woche' : datum(zustand.tag)} sind keine Vorstellungen eingetragen.<br>Viele Kinos veröffentlichen ihr Programm erst kurzfristig.</p>`;
+        : `<p class="leer">Für ${ganzeWoche ? 'die nächsten sieben Tage' : datum(zustand.tag)} sind keine Vorstellungen eingetragen.<br>Viele Kinos veröffentlichen ihr Programm erst kurzfristig.</p>`;
     } else if (zustand.gruppe === 'film') {
       const nachFilm = new Map();
       amTag.forEach((t) => { if (!nachFilm.has(t.f)) nachFilm.set(t.f, new Set()); nachFilm.get(t.f).add(t.k); });
@@ -575,7 +574,7 @@
         <label class="tag-wahl">Anderer Tag<input type="date" id="tag-wahl" value="${ganzeWoche ? HEUTE : zustand.tag}" min="${ERSTER}" max="${LETZTER}"></label>
       </div>
       <div class="ansicht-kopf">
-        <h2>${ganzeWoche ? `Kinowoche · ${datumKurz(HEUTE)} bis ${datumKurz(wochenEnde)}` : fmtVoll.format(parse(zustand.tag))}</h2>
+        <h2>${ganzeWoche ? `Nächste 7 Tage · ${datumKurz(HEUTE)} bis ${datumKurz(wochenEnde)}` : fmtVoll.format(parse(zustand.tag))}</h2>
         <div class="steuerung">
           <label class="haken"><input type="checkbox" id="nur-neu" ${zustand.nurNeu ? 'checked' : ''}> Start diese Woche</label>
           <div class="umschalter" role="group" aria-label="Gruppierung">
