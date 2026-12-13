@@ -730,6 +730,16 @@
         "name": "John Waters"
       }
     ],
+    "11934": [
+      {
+        "id": 1223,
+        "name": "Joel Coen"
+      },
+      {
+        "id": 1224,
+        "name": "Ethan Coen"
+      }
+    ],
     "12097": [
       {
         "id": 55006,
@@ -1278,6 +1288,12 @@
       {
         "id": 17883,
         "name": "David O. Russell"
+      }
+    ],
+    "82696": [
+      {
+        "id": 5065,
+        "name": "David Frankel"
       }
     ],
     "83217": [
@@ -3040,6 +3056,12 @@
         "name": "Michał Kwieciński"
       }
     ],
+    "1300403": [
+      {
+        "id": 96883,
+        "name": "David Clark"
+      }
+    ],
     "1300926": [
       {
         "id": 93883,
@@ -4004,6 +4026,7 @@
         "name": "Martin Darondeau"
       }
     ],
+    "1497043": [],
     "1498729": [
       {
         "id": 65314,
@@ -4436,6 +4459,16 @@
       {
         "id": 1567552,
         "name": "Magdalena Nieć"
+      }
+    ],
+    "1603262": [
+      {
+        "id": 1403129,
+        "name": "Jimmy Chin"
+      },
+      {
+        "id": 1027910,
+        "name": "Elizabeth Chai Vasarhelyi"
       }
     ],
     "1604480": [
@@ -5600,6 +5633,15 @@
       "foto": "fotos/4918.jpg",
       "regiearbeiten": 7,
       "letterboxd": ""
+    },
+    "5065": {
+      "name": "David Frankel",
+      "geprueft": "2026-12-13",
+      "geboren": 1959,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/5065.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "david-frankel"
     },
     "5091": {
       "name": "Valeska Grisebach",
@@ -7884,6 +7926,12 @@
       "regiearbeiten": 10,
       "letterboxd": "rodrigo-sorogoyen"
     },
+    "96883": {
+      "name": "David Clark",
+      "geprueft": "2026-12-13",
+      "regiearbeiten": 8,
+      "letterboxd": "david-clark"
+    },
     "97202": {
       "name": "Mizoguchi Kenji",
       "geprueft": "2026-11-18",
@@ -8717,6 +8765,15 @@
       "foto": "fotos/1023127.jpg",
       "regiearbeiten": 3,
       "letterboxd": "lee-kirk"
+    },
+    "1027910": {
+      "name": "Elizabeth Chai Vasarhelyi",
+      "geprueft": "2026-12-13",
+      "geboren": 1979,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/1027910.jpg",
+      "regiearbeiten": 14,
+      "letterboxd": "elizabeth-chai-vasarhelyi"
     },
     "1030346": {
       "name": "Michael Schaerer",
@@ -9612,6 +9669,15 @@
       "foto": "fotos/1401876.jpg",
       "regiearbeiten": 4,
       "letterboxd": "natalia-chernysheva"
+    },
+    "1403129": {
+      "name": "Jimmy Chin",
+      "geprueft": "2026-12-13",
+      "geboren": 1973,
+      "ort": "Mankato, Minnesota, USA",
+      "foto": "fotos/1403129.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "jimmy-chin"
     },
     "1405665": {
       "name": "Lance Oppenheim",

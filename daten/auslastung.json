@@ -1,13 +1,13 @@
 {
-  "stand": "2026-12-11",
+  "stand": "2026-12-13",
   "vorstellungen": [
     {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "T REX",
-      "Datum": "2026-12-12",
-      "Zeit": "10:00",
-      "Stufe": "ausverkauft",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=50ADA000023CPICFBA&language=de"
+      "Kino": "Meisengeige Nürnberg",
+      "Titel": "Wild Horse Nine",
+      "Datum": "2026-12-13",
+      "Zeit": "15:35",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=40000000014CPICFBA&page=seatingplan&performance=FADDA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -86,7 +86,7 @@
       "Titel": "Avengers: Doomsday",
       "Datum": "2026-12-16",
       "Zeit": "20:10",
-      "Stufe": "wenige",
+      "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=396BA000023CPICFBA&language=de"
     },
     {
@@ -258,14 +258,6 @@
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=156BA000023CPICFBA&language=de"
     },
     {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Avengers: Doomsday",
-      "Datum": "2026-12-19",
-      "Zeit": "16:25",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=666BA000023CPICFBA&language=de"
-    },
-    {
       "Kino": "Manhatten Deluxe Erlangen",
       "Titel": "Avengers: Doomsday",
       "Datum": "2026-12-19",
@@ -376,6 +368,14 @@
       "Zeit": "12:45",
       "Stufe": "wenige",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=56ECA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "RB&O Live: Alice im Wunderland (Ballett)",
+      "Datum": "2027-03-23",
+      "Zeit": "19:00",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=A467A000023CPICFBA&language=de"
     }
   ]
 }
