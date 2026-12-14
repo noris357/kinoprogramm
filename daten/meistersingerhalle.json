@@ -1,10 +1,6 @@
 {
   "hinweis": "Einordnung der Veranstaltungen der Meistersingerhalle (tools/quellen/meistersingerhalle.ps1). film: leinwand (Film mit Live-Orchester), tour (Film-Tour) oder leer (kein Film). Von Hand korrigierbar.",
   "veranstaltungen": {
-    "390203": {
-      "titel": "Filmbörse Nürnberg",
-      "film": ""
-    },
     "391208": {
       "titel": "FARID",
       "film": ""

@@ -427,6 +427,25 @@
     ],
     "jahr": "2026"
   },
+  "Alraune|1930": {
+    "tmdb": 2970,
+    "titel": "Alraune",
+    "geprueft": "2026-12-14",
+    "stimmen": 9,
+    "poster": "plakate/2970.jpg",
+    "plakatQuelle": "/lHTglu6doHISI6aRAAy2pN8nlmo.jpg",
+    "bewertung": "6,1",
+    "imdb": "tt0020635",
+    "land": "Deutschland",
+    "regie": "Richard Oswald",
+    "kinostart": "1930-03-02",
+    "laufzeit": 103,
+    "genres": [
+      "Science Fiction",
+      "Horror"
+    ],
+    "jahr": "1930"
+  },
   "Als der Weihnachtsmann vom Himmel fiel|2011": {
     "tmdb": 141476,
     "titel": "Als der Weihnachtsmann vom Himmel fiel",
@@ -608,10 +627,11 @@
   "April X|": {
     "tmdb": 1403676,
     "titel": "April X",
-    "geprueft": "2026-12-07",
-    "stimmen": 8,
+    "geprueft": "2026-12-14",
+    "stimmen": 7,
     "poster": "plakate/1403676.jpg",
-    "bewertung": "5,7",
+    "plakatQuelle": "/8ESrQhJW1q3a96CkQ4TZjCIo91r.jpg",
+    "bewertung": "5,9",
     "imdb": "tt30850718",
     "land": "Vereinigte Staaten, Rumänien",
     "regie": "Michel K. Parandi",
@@ -641,6 +661,24 @@
       "Dokumentarfilm"
     ],
     "jahr": "2018"
+  },
+  "Arche Nora|": {
+    "tmdb": 480914,
+    "titel": "Arche Nora",
+    "geprueft": "2026-12-14",
+    "stimmen": 1,
+    "poster": "plakate/480914.jpg",
+    "plakatQuelle": "/A8pAajp17vh3uuvwnyDupCQaeV1.jpg",
+    "imdb": "tt0040110",
+    "land": "Deutschland",
+    "regie": "Werner Klingler",
+    "kinostart": "1948-02-06",
+    "laufzeit": 82,
+    "genres": [
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "1948"
   },
   "Archiv der Träume von Carmen Maria Machado|": {
     "nichtGefunden": true,
@@ -986,6 +1024,23 @@
     ],
     "jahr": "2017"
   },
+  "Augsburger Puppenkiste - Die Weihnachtsgeschichte|": {
+    "tmdb": 427865,
+    "titel": "Augsburger Puppenkiste - Die Weihnachtsgeschichte",
+    "geprueft": "2026-12-14",
+    "stimmen": 1,
+    "poster": "plakate/427865.jpg",
+    "plakatQuelle": "/CNQkjTxz2sFHRqMmwPoQJQF3tz.jpg",
+    "imdb": "tt7362440",
+    "land": "Deutschland",
+    "regie": "Klaus Marschall",
+    "kinostart": "",
+    "laufzeit": 60,
+    "genres": [
+      "Familie"
+    ],
+    "jahr": "2016"
+  },
   "Ausser Atem|": {
     "tmdb": 269,
     "titel": "Außer Atem",
@@ -1035,6 +1090,26 @@
     "geprueft": "2026-11-21",
     "stimmen": 4150,
     "poster": "plakate/1083381.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt26657236",
+    "land": "Vereinigte Staaten, Kanada",
+    "regie": "Kane Parsons",
+    "kinostart": "2026-06-18",
+    "laufzeit": 111,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science Fiction"
+    ],
+    "jahr": "2026"
+  },
+  "Backrooms|2026": {
+    "tmdb": 1083381,
+    "titel": "Backrooms",
+    "geprueft": "2026-12-14",
+    "stimmen": 4327,
+    "poster": "plakate/1083381.jpg",
+    "plakatQuelle": "/nsp6DZb0Z2CAHcaRTsw2kwsN6ul.jpg",
     "bewertung": "7,0",
     "imdb": "tt26657236",
     "land": "Vereinigte Staaten, Kanada",
@@ -1639,10 +1714,11 @@
   "Bloody Tennis|": {
     "tmdb": 1314122,
     "titel": "Bloody Tennis",
-    "geprueft": "2026-12-07",
-    "stimmen": 11,
+    "geprueft": "2026-12-14",
+    "stimmen": 12,
     "poster": "plakate/1314122.jpg",
-    "bewertung": "5,1",
+    "plakatQuelle": "/jIXcigz7kpk0mhNpii95GlHTsPQ.jpg",
+    "bewertung": "4,8",
     "imdb": "tt34735922",
     "land": "Deutschland",
     "regie": "Nikias Chryssos",
@@ -2333,6 +2409,10 @@
     ],
     "jahr": "2025"
   },
+  "Comedie Française|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-14"
+  },
   "Comédie-Française|2026": {
     "tmdb": 1496491,
     "titel": "Comédie Française",
@@ -2855,6 +2935,25 @@
       "Abenteuer"
     ],
     "jahr": "1982"
+  },
+  "Das Mädchen aus der Cherry-Bar|1966": {
+    "tmdb": 28270,
+    "titel": "Das Mädchen aus der Cherry-Bar",
+    "geprueft": "2026-12-14",
+    "stimmen": 181,
+    "poster": "plakate/28270.jpg",
+    "plakatQuelle": "/y1fAkUpL0m4R8eaT5I10C6b2GMi.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0060445",
+    "land": "Vereinigte Staaten",
+    "regie": "Ronald Neame",
+    "kinostart": "1966-12-16",
+    "laufzeit": 109,
+    "genres": [
+      "Komödie",
+      "Krimi"
+    ],
+    "jahr": "1966"
   },
   "Das Mädchen Wadjda|2013": {
     "tmdb": 129112,
@@ -3683,6 +3782,44 @@
     "nichtGefunden": true,
     "geprueft": "2026-11-18"
   },
+  "Der Teufel trägt Prada 2|2026": {
+    "tmdb": 1314481,
+    "titel": "Der Teufel trägt Prada 2",
+    "geprueft": "2026-12-14",
+    "stimmen": 2649,
+    "poster": "plakate/1314481.jpg",
+    "plakatQuelle": "/wnkUQWAhVH72gmc5jlZnFv1K7jK.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt33612209",
+    "land": "Vereinigte Staaten",
+    "regie": "David Frankel",
+    "kinostart": "2026-04-30",
+    "laufzeit": 119,
+    "genres": [
+      "Komödie",
+      "Drama"
+    ],
+    "jahr": "2026"
+  },
+  "Der Teufel trägt Prada|2006": {
+    "tmdb": 350,
+    "titel": "Der Teufel trägt Prada",
+    "geprueft": "2026-12-14",
+    "stimmen": 14548,
+    "poster": "plakate/350.jpg",
+    "plakatQuelle": "/zOfv8xqNVuwW9Ip15uL84i1fn6S.jpg",
+    "bewertung": "7,4",
+    "imdb": "tt0458352",
+    "land": "Vereinigte Staaten",
+    "regie": "David Frankel",
+    "kinostart": "2006-10-11",
+    "laufzeit": 109,
+    "genres": [
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "2006"
+  },
   "Der Tod eines Radfahrers|1955": {
     "tmdb": 72083,
     "titel": "Der Tod eines Radfahrers",
@@ -3790,6 +3927,25 @@
       "Familie"
     ],
     "jahr": "2025"
+  },
+  "Des Teufels General|": {
+    "tmdb": 11295,
+    "titel": "Des Teufels General",
+    "geprueft": "2026-12-14",
+    "stimmen": 49,
+    "poster": "plakate/11295.jpg",
+    "plakatQuelle": "/kg4fZQbuFELjYIS21hTqtMPsT7c.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt0047572",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1955-02-23",
+    "laufzeit": 117,
+    "genres": [
+      "Drama",
+      "Kriegsfilm"
+    ],
+    "jahr": "1955"
   },
   "Detective Conan Film 29: Der gefallene Engel des Highways|": {
     "nichtGefunden": true,
@@ -4107,6 +4263,25 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "Die Herrin von Atlantis|1932": {
+    "tmdb": 3474,
+    "titel": "Die Herrin von Atlantis",
+    "geprueft": "2026-12-14",
+    "stimmen": 11,
+    "poster": "plakate/3474.jpg",
+    "plakatQuelle": "/tx9RYydpi06qfCN3Cu7oID1yRDn.jpg",
+    "bewertung": "6,4",
+    "imdb": "tt0023002",
+    "land": "Deutschland",
+    "regie": "G.W. Pabst",
+    "kinostart": "1932-09-05",
+    "laufzeit": 87,
+    "genres": [
+      "Fantasy",
+      "Abenteuer"
+    ],
+    "jahr": "1932"
   },
   "Die Ideen|": {
     "tmdb": 1767269,
@@ -4559,6 +4734,18 @@
       "Drama"
     ],
     "jahr": "2023"
+  },
+  "Die Verdammten|": {
+    "tmdb": 365555,
+    "titel": "Die Verdammten",
+    "geprueft": "2026-12-14",
+    "stimmen": 0,
+    "kinostart": "2014-12-17",
+    "laufzeit": 80,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2014"
   },
   "Die Verfluchten|": {
     "tmdb": 23439,
@@ -5144,9 +5331,10 @@
   "Ein Abend im Dezember|": {
     "tmdb": 1559053,
     "titel": "Ein Abend im Dezember",
-    "geprueft": "2026-12-07",
+    "geprueft": "2026-12-14",
     "stimmen": 0,
     "poster": "plakate/1559053.jpg",
+    "plakatQuelle": "/y4JsMRLcB1p3VIUsVlvnkXbQgEU.jpg",
     "land": "Deutschland",
     "regie": "Matthias Kreter",
     "kinostart": "2026-12-10",
@@ -6516,6 +6704,24 @@
     ],
     "jahr": "2026"
   },
+  "Gelbe Briefe|": {
+    "tmdb": 1315657,
+    "titel": "Gelbe Briefe",
+    "geprueft": "2026-12-14",
+    "stimmen": 58,
+    "poster": "plakate/1315657.jpg",
+    "plakatQuelle": "/gNrb0GhhSBDIcWgVsmngO4GlGPM.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt32888226",
+    "land": "Frankreich, Deutschland, Türkei",
+    "regie": "İlker Çatak",
+    "kinostart": "2026-03-05",
+    "laufzeit": 128,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2026"
+  },
   "Gentle Monster|2026": {
     "tmdb": 1473148,
     "titel": "Gentle Monster",
@@ -6708,6 +6914,25 @@
     ],
     "jahr": "2026"
   },
+  "Gold|1934": {
+    "tmdb": 170309,
+    "titel": "Gold",
+    "geprueft": "2026-12-14",
+    "stimmen": 13,
+    "poster": "plakate/170309.jpg",
+    "plakatQuelle": "/zzURC7xi3NApgYp2EMolWsZK2hC.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt0025189",
+    "land": "Deutschland",
+    "regie": "Karl Hartl",
+    "kinostart": "1934-03-29",
+    "laufzeit": 120,
+    "genres": [
+      "Krimi",
+      "Science Fiction"
+    ],
+    "jahr": "1934"
+  },
   "Gorgona|2025": {
     "tmdb": 1131573,
     "titel": "Gorgona",
@@ -6834,9 +7059,10 @@
   "Guten Abend, du Schöne|2026": {
     "tmdb": 1759977,
     "titel": "Guten Abend, du Schöne",
-    "geprueft": "2026-12-07",
+    "geprueft": "2026-12-14",
     "stimmen": 0,
     "poster": "plakate/1759977.jpg",
+    "plakatQuelle": "/iWxgc3uS7uAjAjwV8QcPGiujNRh.jpg",
     "land": "Deutschland",
     "regie": "Ina Borrmann",
     "kinostart": "2027-01-14",
@@ -7918,9 +8144,10 @@
   "Jason‘s Box - Bäume für Grönland|2026": {
     "tmdb": 1640576,
     "titel": "Jason's Box",
-    "geprueft": "2026-12-07",
+    "geprueft": "2026-12-14",
     "stimmen": 0,
     "poster": "plakate/1640576.jpg",
+    "plakatQuelle": "/hztDo6r9wv0Jgi4UPVF1j1PisoP.jpg",
     "imdb": "tt40441742",
     "land": "Deutschland",
     "regie": "Michael Strassburger",
@@ -7993,9 +8220,10 @@
   "Jimpa|2025": {
     "tmdb": 1286491,
     "titel": "Jimpa",
-    "geprueft": "2026-12-07",
-    "stimmen": 11,
+    "geprueft": "2026-12-14",
+    "stimmen": 14,
     "poster": "plakate/1286491.jpg",
+    "plakatQuelle": "/7OGKr5zVzSrHf3c2hlyOyUJP9ME.jpg",
     "bewertung": "5,8",
     "imdb": "tt23745668",
     "land": "Australien, Niederlande, Vereinigte Staaten, Finnland, Belgien",
@@ -8327,9 +8555,10 @@
   "Komplizinnen - Vernunft ist keine Lösung|": {
     "tmdb": 1426809,
     "titel": "Komplizinnen - Vernunft ist keine Lösung",
-    "geprueft": "2026-12-07",
+    "geprueft": "2026-12-14",
     "stimmen": 0,
     "poster": "plakate/1426809.jpg",
+    "plakatQuelle": "/hCqVybBLggCjMChezcWcJEgMcuo.jpg",
     "imdb": "tt43716390",
     "land": "Deutschland",
     "regie": "Sonja Heiss",
@@ -9400,9 +9629,54 @@
     ],
     "jahr": "2022"
   },
+  "Mo & Friese Unterwegs: Flugversuche|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-14"
+  },
+  "Moderne Zeiten|1936": {
+    "tmdb": 3082,
+    "titel": "Moderne Zeiten",
+    "geprueft": "2026-12-14",
+    "stimmen": 4312,
+    "poster": "plakate/3082.jpg",
+    "plakatQuelle": "/8UNesp5e8cz8ODqnOgXaJAu0uGe.jpg",
+    "bewertung": "8,3",
+    "imdb": "tt0027977",
+    "land": "Vereinigte Staaten",
+    "regie": "Charlie Chaplin",
+    "kinostart": "1956-03-30",
+    "laufzeit": 87,
+    "genres": [
+      "Komödie",
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1936"
+  },
   "Mögen sie in Frieden ruhen|1967": {
     "nichtGefunden": true,
     "geprueft": "2026-12-06"
+  },
+  "Mona Lisa|1986": {
+    "tmdb": 10002,
+    "titel": "Mona Lisa",
+    "geprueft": "2026-12-14",
+    "stimmen": 323,
+    "poster": "plakate/10002.jpg",
+    "plakatQuelle": "/8OmaiE9oCFi2yUcU1KsdVowlig.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt0091538",
+    "land": "Vereinigtes Königreich",
+    "regie": "Neil Jordan",
+    "kinostart": "1986-12-11",
+    "laufzeit": 104,
+    "genres": [
+      "Krimi",
+      "Drama",
+      "Liebesfilm",
+      "Thriller"
+    ],
+    "jahr": "1986"
   },
   "Monster Mia|2026": {
     "tmdb": 1572116,
@@ -9422,6 +9696,25 @@
       "Familie"
     ],
     "jahr": "2026"
+  },
+  "Mörderspiel|": {
+    "tmdb": 266795,
+    "titel": "Mörderspiel",
+    "geprueft": "2026-12-14",
+    "stimmen": 3,
+    "poster": "plakate/266795.jpg",
+    "plakatQuelle": "/tnHljoN9kHFCW3bUg8Da4HU7kKw.jpg",
+    "imdb": "tt0055212",
+    "land": "Deutschland, Frankreich",
+    "regie": "Helmut Ashley",
+    "kinostart": "1961-10-19",
+    "laufzeit": 79,
+    "genres": [
+      "Krimi",
+      "Drama",
+      "Mystery"
+    ],
+    "jahr": "1961"
   },
   "Morgen vor langer Zeit|2026": {
     "tmdb": 1431129,
@@ -11783,9 +12076,10 @@
   "Sieben Kreise der Hölle|2026": {
     "tmdb": 1807142,
     "titel": "Sieben Kreise der Hölle",
-    "geprueft": "2026-12-07",
+    "geprueft": "2026-12-14",
     "stimmen": 0,
     "poster": "plakate/1807142.jpg",
+    "plakatQuelle": "/rYquXLIoGlRlLqXnOAlF0TN2M5h.jpg",
     "land": "Deutschland",
     "regie": "Andrzej Klamt, Frank Amann",
     "kinostart": "2027-01-14",
@@ -12653,6 +12947,10 @@
       "Western"
     ],
     "jahr": "1994"
+  },
+  "The Devil Wears Drag|2006": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-14"
   },
   "The Devils - Director's Cut|1971": {
     "tmdb": 31767,
