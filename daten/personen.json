@@ -428,6 +428,12 @@
         "name": "Ridley Scott"
       }
     ],
+    "1547": [
+      {
+        "id": 5572,
+        "name": "Joel Schumacher"
+      }
+    ],
     "1580": [
       {
         "id": 2636,
@@ -472,6 +478,12 @@
       {
         "id": 11505,
         "name": "John Hughes"
+      }
+    ],
+    "2640": [
+      {
+        "id": 7145,
+        "name": "Michael Lehmann"
       }
     ],
     "2769": [
@@ -760,6 +772,12 @@
         "name": "John Woo"
       }
     ],
+    "11824": [
+      {
+        "id": 64877,
+        "name": "Rod Daniel"
+      }
+    ],
     "11855": [
       {
         "id": 10367,
@@ -852,6 +870,12 @@
       {
         "id": 21155,
         "name": "Jim Kouf"
+      }
+    ],
+    "16642": [
+      {
+        "id": 30715,
+        "name": "Terrence Malick"
       }
     ],
     "16869": [
@@ -1550,6 +1574,16 @@
         "name": "Dino Risi"
       }
     ],
+    "198013": [
+      {
+        "id": 22836,
+        "name": "Günther Rücker"
+      },
+      {
+        "id": 22911,
+        "name": "Günter Reisch"
+      }
+    ],
     "202927": [
       {
         "id": 1185218,
@@ -1624,6 +1658,32 @@
       {
         "id": 227520,
         "name": "Mauro Bolognini"
+      }
+    ],
+    "255289": [
+      {
+        "id": 110513,
+        "name": "Margreth Olin"
+      },
+      {
+        "id": 55018,
+        "name": "Karim Aïnouz"
+      },
+      {
+        "id": 4135,
+        "name": "Robert Redford"
+      },
+      {
+        "id": 2303,
+        "name": "Wim Wenders"
+      },
+      {
+        "id": 801,
+        "name": "Michael Glawogger"
+      },
+      {
+        "id": 224610,
+        "name": "Michael Madsen"
       }
     ],
     "255578": [
@@ -1906,6 +1966,16 @@
         "name": "Michael Schwartz"
       }
     ],
+    "464061": [
+      {
+        "id": 1487992,
+        "name": "Ivan Abramson"
+      },
+      {
+        "id": 1305305,
+        "name": "Sidney M. Goldin"
+      }
+    ],
     "470044": [
       {
         "id": 66121,
@@ -1940,6 +2010,12 @@
         "name": "Julian Köberer"
       }
     ],
+    "496770": [
+      {
+        "id": 1206370,
+        "name": "Dorothee Wenner"
+      }
+    ],
     "516882": [
       {
         "id": 50211,
@@ -1968,6 +2044,12 @@
       {
         "id": 55075,
         "name": "Jeff Wadlow"
+      }
+    ],
+    "557087": [
+      {
+        "id": 1755699,
+        "name": "Andrej Schwartz"
       }
     ],
     "558073": [
@@ -2178,6 +2260,12 @@
         "name": "Jane Schoenbrun"
       }
     ],
+    "858024": [
+      {
+        "id": 1395183,
+        "name": "Chloé Zhao"
+      }
+    ],
     "858035": [
       {
         "id": 55934,
@@ -2217,6 +2305,12 @@
       {
         "id": 57927,
         "name": "André Schäfer"
+      }
+    ],
+    "920691": [
+      {
+        "id": 23743,
+        "name": "Georg Stefan Troller"
       }
     ],
     "928358": [
@@ -3631,6 +3725,16 @@
       {
         "id": 138781,
         "name": "Robert Eggers"
+      }
+    ],
+    "1422031": [
+      {
+        "id": 5197226,
+        "name": "Jamie Coughlin Silverman"
+      },
+      {
+        "id": 1970352,
+        "name": "Gabriel Silverman"
       }
     ],
     "1422041": [
@@ -5350,6 +5454,16 @@
       "regiearbeiten": 16,
       "letterboxd": ""
     },
+    "801": {
+      "name": "Michael Glawogger",
+      "geprueft": "2026-12-16",
+      "geboren": 1959,
+      "gestorben": 2014,
+      "ort": "Graz, Austria",
+      "foto": "fotos/801.jpg",
+      "regiearbeiten": 16,
+      "letterboxd": "michael-glawogger"
+    },
     "1011": {
       "name": "Susanne Bier",
       "geprueft": "2026-11-14",
@@ -5674,6 +5788,16 @@
       "regiearbeiten": 119,
       "letterboxd": "michael-curtiz"
     },
+    "4135": {
+      "name": "Robert Redford",
+      "geprueft": "2026-12-16",
+      "geboren": 1936,
+      "gestorben": 2025,
+      "ort": "Santa Monica, California, USA",
+      "foto": "fotos/4135.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "robert-redford"
+    },
     "4429": {
       "name": "Jim Jarmusch",
       "geprueft": "2026-11-14",
@@ -5802,6 +5926,16 @@
       "regiearbeiten": 53,
       "letterboxd": ""
     },
+    "5572": {
+      "name": "Joel Schumacher",
+      "geprueft": "2026-12-16",
+      "geboren": 1939,
+      "gestorben": 2020,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/5572.jpg",
+      "regiearbeiten": 25,
+      "letterboxd": "joel-schumacher"
+    },
     "5602": {
       "name": "David Lynch",
       "geprueft": "2026-11-24",
@@ -5913,6 +6047,15 @@
       "foto": "fotos/7087.jpg",
       "regiearbeiten": 6,
       "letterboxd": ""
+    },
+    "7145": {
+      "name": "Michael Lehmann",
+      "geprueft": "2026-12-16",
+      "geboren": 1957,
+      "ort": "San Francisco, California, USA",
+      "foto": "fotos/7145.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": "michael-lehmann"
     },
     "7396": {
       "name": "Peter Farrelly",
@@ -6791,6 +6934,34 @@
       "regiearbeiten": 14,
       "letterboxd": "ole-bornedal"
     },
+    "22836": {
+      "name": "Günther Rücker",
+      "geprueft": "2026-12-16",
+      "geboren": 1924,
+      "gestorben": 2008,
+      "regiearbeiten": 3,
+      "letterboxd": "gunther-rucker"
+    },
+    "22911": {
+      "name": "Günter Reisch",
+      "geprueft": "2026-12-16",
+      "geboren": 1927,
+      "gestorben": 2014,
+      "ort": "Berlin, Germany",
+      "foto": "fotos/22911.jpg",
+      "regiearbeiten": 19,
+      "letterboxd": ""
+    },
+    "23743": {
+      "name": "Georg Stefan Troller",
+      "geprueft": "2026-12-16",
+      "geboren": 1921,
+      "gestorben": 2025,
+      "ort": "Vienna, Austria",
+      "foto": "fotos/23743.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": "georg-stefan-troller"
+    },
     "24380": {
       "name": "Édouard Molinaro",
       "geprueft": "2026-11-24",
@@ -6871,6 +7042,15 @@
       "foto": "fotos/29132.jpg",
       "regiearbeiten": 67,
       "letterboxd": ""
+    },
+    "30715": {
+      "name": "Terrence Malick",
+      "geprueft": "2026-12-16",
+      "geboren": 1943,
+      "ort": "Ottawa, Illinois, USA",
+      "foto": "fotos/30715.jpg",
+      "regiearbeiten": 11,
+      "letterboxd": "terrence-malick"
     },
     "31775": {
       "name": "Joe D'Amato",
@@ -7436,6 +7616,15 @@
       "regiearbeiten": 21,
       "letterboxd": "olle-hellbom"
     },
+    "55018": {
+      "name": "Karim Aïnouz",
+      "geprueft": "2026-12-16",
+      "geboren": 1966,
+      "ort": "Fortaleza, Ceará, Brazil",
+      "foto": "fotos/55018.jpg",
+      "regiearbeiten": 20,
+      "letterboxd": ""
+    },
     "55075": {
       "name": "Jeff Wadlow",
       "geprueft": "2026-11-14",
@@ -7680,6 +7869,16 @@
       "foto": "fotos/64508.jpg",
       "regiearbeiten": 50,
       "letterboxd": ""
+    },
+    "64877": {
+      "name": "Rod Daniel",
+      "geprueft": "2026-12-16",
+      "geboren": 1942,
+      "gestorben": 2016,
+      "ort": "Nashville, Tennessee, USA",
+      "foto": "fotos/64877.jpg",
+      "regiearbeiten": 12,
+      "letterboxd": "rod-daniel"
     },
     "65062": {
       "name": "Marie Kreutzer",
@@ -8248,6 +8447,15 @@
       "regiearbeiten": 7,
       "letterboxd": "sooraj-barjatya"
     },
+    "110513": {
+      "name": "Margreth Olin",
+      "geprueft": "2026-12-16",
+      "geboren": 1970,
+      "ort": "Stranda, Norway",
+      "foto": "fotos/110513.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "margreth-olin"
+    },
     "110601": {
       "name": "Pernille Fischer Christensen",
       "geprueft": "2026-11-18",
@@ -8509,6 +8717,15 @@
       "foto": "fotos/219492.jpg",
       "regiearbeiten": 16,
       "letterboxd": "ed-herzog"
+    },
+    "224610": {
+      "name": "Michael Madsen",
+      "geprueft": "2026-12-16",
+      "geboren": 1971,
+      "ort": "Denmark",
+      "foto": "fotos/224610.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": "michael-madsen"
     },
     "225890": {
       "name": "Alexandre Castagnetti",
@@ -9471,6 +9688,12 @@
       "regiearbeiten": 4,
       "letterboxd": "nina-wels"
     },
+    "1206370": {
+      "name": "Dorothee Wenner",
+      "geprueft": "2026-12-16",
+      "regiearbeiten": 3,
+      "letterboxd": "dorothee-wenner"
+    },
     "1208063": {
       "name": "Klaus Martens",
       "geprueft": "2026-11-14",
@@ -9741,6 +9964,15 @@
       "regiearbeiten": 4,
       "letterboxd": "nora-fingscheidt"
     },
+    "1305305": {
+      "name": "Sidney M. Goldin",
+      "geprueft": "2026-12-16",
+      "geboren": 1878,
+      "gestorben": 1937,
+      "ort": "Odessa, Odessa uyezd, Kherson Governorate, Russian Empire (Odessa Oblast, Ukraine)",
+      "regiearbeiten": 10,
+      "letterboxd": "sidney-m-goldin"
+    },
     "1308863": {
       "name": "Ari Alexander Ergis Magnússon",
       "geprueft": "2026-12-07",
@@ -9852,6 +10084,15 @@
       "foto": "fotos/1380641.jpg",
       "regiearbeiten": 10,
       "letterboxd": "gustavo-vinagre"
+    },
+    "1395183": {
+      "name": "Chloé Zhao",
+      "geprueft": "2026-12-16",
+      "geboren": 1982,
+      "ort": "Beijing, China",
+      "foto": "fotos/1395183.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "chloe-zhao"
     },
     "1397397": {
       "name": "Louis Clichy",
@@ -10042,6 +10283,15 @@
       "foto": "fotos/1487492.jpg",
       "regiearbeiten": 20,
       "letterboxd": "ryusuke-hamaguchi"
+    },
+    "1487992": {
+      "name": "Ivan Abramson",
+      "geprueft": "2026-12-16",
+      "geboren": 1869,
+      "gestorben": 1934,
+      "ort": "Vilnius, Lithuania, Russian Empire [now Lithuania]",
+      "regiearbeiten": 19,
+      "letterboxd": "ivan-abramson"
     },
     "1488620": {
       "name": "Simón Mesa Soto",
@@ -10427,6 +10677,12 @@
       "regiearbeiten": 3,
       "letterboxd": ""
     },
+    "1755699": {
+      "name": "Andrej Schwartz",
+      "geprueft": "2026-12-16",
+      "regiearbeiten": 3,
+      "letterboxd": "andrej-schwartz"
+    },
     "1760947": {
       "name": "Jordan Firstman",
       "geprueft": "2026-11-24",
@@ -10600,6 +10856,12 @@
       "foto": "fotos/1966148.jpg",
       "regiearbeiten": 6,
       "letterboxd": "venky-atluri"
+    },
+    "1970352": {
+      "name": "Gabriel Silverman",
+      "geprueft": "2026-12-16",
+      "regiearbeiten": 2,
+      "letterboxd": "gabriel-silverman"
     },
     "1983009": {
       "name": "Paul Riley",
@@ -11570,6 +11832,12 @@
       "foto": "fotos/5184539.jpg",
       "regiearbeiten": 4,
       "letterboxd": "stillz"
+    },
+    "5197226": {
+      "name": "Jamie Coughlin Silverman",
+      "geprueft": "2026-12-16",
+      "regiearbeiten": 1,
+      "letterboxd": "jamie-coughlin-silverman"
     },
     "5232402": {
       "name": "Achille Ronaimou",

@@ -577,6 +577,10 @@
     ],
     "jahr": "2000"
   },
+  "Analog Resistance|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-16"
+  },
   "Andre Rieu's 2026 Christmas Concert: Let it Snow!|": {
     "tmdb": 1707785,
     "titel": "Andre Rieu's 2026 Christmas Concert Let It Snow",
@@ -3139,6 +3143,25 @@
     ],
     "jahr": "2014"
   },
+  "Days of Heaven|1978": {
+    "tmdb": 16642,
+    "titel": "In der Glut des Südens",
+    "geprueft": "2026-12-16",
+    "stimmen": 1248,
+    "poster": "plakate/16642.jpg",
+    "plakatQuelle": "/xF2P6bMeHxjorDAG3tMXDx66b1K.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt0077405",
+    "land": "Vereinigte Staaten",
+    "regie": "Terrence Malick",
+    "kinostart": "1979-05-25",
+    "laufzeit": 94,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1978"
+  },
   "Dead Bang – Kurzer Prozess|1989": {
     "tmdb": 4925,
     "titel": "Dead Bang - Kurzer Prozess",
@@ -4804,6 +4827,24 @@
   "Die vergessenen Kinder des griechischen Bürgerkrieg|": {
     "nichtGefunden": true,
     "geprueft": "2026-11-18"
+  },
+  "Die Verlobte|": {
+    "tmdb": 198013,
+    "titel": "Die Verlobte",
+    "geprueft": "2026-12-16",
+    "stimmen": 8,
+    "poster": "plakate/198013.jpg",
+    "plakatQuelle": "/9nKkIGmnZ9HHZ39DHjVi4XkGMsi.jpg",
+    "bewertung": "4,9",
+    "imdb": "tt0081711",
+    "land": "East Germany",
+    "regie": "Günther Rücker, Günter Reisch",
+    "kinostart": "",
+    "laufzeit": 112,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1980"
   },
   "Die Vögel|": {
     "tmdb": 571,
@@ -6688,6 +6729,10 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-06"
   },
+  "Geh zum Kuckuck! Abschieds- lesung für Anke Feuchtenberger|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-16"
+  },
   "Geheimnisse einer Seele|1926": {
     "tmdb": 84954,
     "titel": "Geheimnisse einer Seele",
@@ -6785,6 +6830,21 @@
     "land": "Vereinigtes Königreich",
     "regie": "Andy Morahan, David Austin",
     "jahr": "2026"
+  },
+  "Geschichten aus dem Lepratal|2002": {
+    "tmdb": 557087,
+    "titel": "Geschichten aus dem Lepratal",
+    "geprueft": "2026-12-16",
+    "stimmen": 1,
+    "imdb": "tt0488735",
+    "land": "Deutschland",
+    "regie": "Andrej Schwartz",
+    "kinostart": "2002-02-14",
+    "laufzeit": 90,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2002"
   },
   "Gewalt und Leidenschaft | Gruppo di famiglia in un interno|1974": {
     "tmdb": 56142,
@@ -7182,6 +7242,25 @@
     "nichtGefunden": true,
     "geprueft": "2026-11-24"
   },
+  "Hamnet|2025": {
+    "tmdb": 858024,
+    "titel": "Hamnet",
+    "geprueft": "2026-12-16",
+    "stimmen": 1825,
+    "poster": "plakate/858024.jpg",
+    "plakatQuelle": "/Ua43qwtLJNtFcTeAtO3q1SG5NV.jpg",
+    "bewertung": "7,7",
+    "imdb": "tt14905854",
+    "land": "Vereinigtes Königreich, Vereinigte Staaten",
+    "regie": "Chloé Zhao",
+    "kinostart": "2026-01-22",
+    "laufzeit": 125,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "2025"
+  },
   "Hanami|2024": {
     "tmdb": 1315405,
     "titel": "Hanami",
@@ -7254,6 +7333,29 @@
       "Drama"
     ],
     "jahr": "2026"
+  },
+  "Heathers|1989": {
+    "tmdb": 2640,
+    "titel": "Heathers",
+    "geprueft": "2026-12-16",
+    "stimmen": 2011,
+    "poster": "plakate/2640.jpg",
+    "plakatQuelle": "/dGbVfM4WlM7uvIbyRehfPZUIgp2.jpg",
+    "bewertung": "7,3",
+    "imdb": "tt0097493",
+    "land": "Vereinigte Staaten",
+    "regie": "Michael Lehmann",
+    "kinostart": "",
+    "laufzeit": 103,
+    "genres": [
+      "Komödie",
+      "Krimi"
+    ],
+    "jahr": "1989"
+  },
+  "Heiligabend ist zu! - Aber...|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-16"
   },
   "Heimsuchung - Eine Jahrhundertgeschichte|2026": {
     "tmdb": 1477572,
@@ -8415,6 +8517,24 @@
     ],
     "jahr": "2022"
   },
+  "Kathedralen der Kultur|2014": {
+    "tmdb": 255289,
+    "titel": "Kathedralen der Kultur",
+    "geprueft": "2026-12-16",
+    "stimmen": 6,
+    "poster": "plakate/255289.jpg",
+    "plakatQuelle": "/fXlIjytQH4GcGBkShAhpE3Cbh7V.jpg",
+    "bewertung": "5,7",
+    "imdb": "tt2713778",
+    "land": "Österreich, Dänemark, Frankreich, Deutschland, Japan, Norwegen, Vereinigte Staaten",
+    "regie": "Margreth Olin, Karim Aïnouz, Robert Redford, Wim Wenders, Michael Glawogger, Michael Madsen",
+    "kinostart": "2014-05-29",
+    "laufzeit": 156,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2014"
+  },
   "Katyn|2007": {
     "tmdb": 13614,
     "titel": "Das Massaker von Katyn",
@@ -9463,6 +9583,10 @@
     ],
     "jahr": "2026"
   },
+  "Menschen ohne morgen|1921": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-16"
+  },
   "Mes petites amoureuses - Meine kleinen Geliebten|1974": {
     "tmdb": 64296,
     "titel": "Meine kleinen Geliebten",
@@ -10051,6 +10175,10 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "Neue Jugendfilme aus 2026|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-16"
   },
   "Neues vom Hexer|1965": {
     "tmdb": 9635,
@@ -10681,6 +10809,24 @@
     ],
     "jahr": "1986"
   },
+  "Ost und West|1923": {
+    "tmdb": 464061,
+    "titel": "Ost und West",
+    "geprueft": "2026-12-16",
+    "stimmen": 1,
+    "poster": "plakate/464061.jpg",
+    "plakatQuelle": "/vfxteriXig4vBi7oeLy38a9SukL.jpg",
+    "imdb": "tt0014339",
+    "land": "Österreich",
+    "regie": "Ivan Abramson, Sidney M. Goldin",
+    "kinostart": "",
+    "laufzeit": 82,
+    "genres": [
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "1923"
+  },
   "Other Mommy|2026": {
     "tmdb": 1400837,
     "titel": "Other Mommy",
@@ -10954,6 +11100,22 @@
       "Komödie"
     ],
     "jahr": "2026"
+  },
+  "Peace Mission|2008": {
+    "tmdb": 496770,
+    "titel": "Peace Mission",
+    "geprueft": "2026-12-16",
+    "stimmen": 0,
+    "poster": "plakate/496770.jpg",
+    "plakatQuelle": "/8M1fOrlofOjuikq5ZW7DyDDlRMm.jpg",
+    "imdb": "tt1230158",
+    "regie": "Dorothee Wenner",
+    "kinostart": "",
+    "laufzeit": 0,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2008"
   },
   "Pecker|1998": {
     "tmdb": 11855,
@@ -12006,6 +12168,23 @@
     ],
     "jahr": "2026"
   },
+  "Selbstbeschreibung|2017": {
+    "tmdb": 920691,
+    "titel": "Selbstbeschreibung",
+    "geprueft": "2026-12-16",
+    "stimmen": 1,
+    "poster": "plakate/920691.jpg",
+    "plakatQuelle": "/tqUxVCfsyT1O8ufftD702TKb5nY.jpg",
+    "imdb": "tt0362132",
+    "land": "Deutschland",
+    "regie": "Georg Stefan Troller",
+    "kinostart": "2001-12-08",
+    "laufzeit": 80,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2001"
+  },
   "Semillas - Bis der Regen fällt|2025": {
     "tmdb": 1529622,
     "titel": "Semillas - Bis der Regen fällt",
@@ -12827,6 +13006,26 @@
     ],
     "jahr": "1976"
   },
+  "Teen Wolf|1985": {
+    "tmdb": 11824,
+    "titel": "Teen Wolf - Ein Werwolf kommt selten allein",
+    "geprueft": "2026-12-16",
+    "stimmen": 1347,
+    "poster": "plakate/11824.jpg",
+    "plakatQuelle": "/xlSZGHevb182qzedSLLMxOLY6h9.jpg",
+    "bewertung": "6,2",
+    "imdb": "tt0090142",
+    "land": "Vereinigte Staaten",
+    "regie": "Rod Daniel",
+    "kinostart": "1985-12-19",
+    "laufzeit": 91,
+    "genres": [
+      "Komödie",
+      "Fantasy",
+      "Liebesfilm"
+    ],
+    "jahr": "1985"
+  },
   "Teenage Sex and Death at Camp Miasma|2026": {
     "tmdb": 1240889,
     "titel": "Teenage Sex and Death at Camp Miasma",
@@ -13352,6 +13551,26 @@
     ],
     "jahr": "2002"
   },
+  "The Lost Boys|1987": {
+    "tmdb": 1547,
+    "titel": "The Lost Boys",
+    "geprueft": "2026-12-16",
+    "stimmen": 2477,
+    "poster": "plakate/1547.jpg",
+    "plakatQuelle": "/AnekqcqqrRVa3SuKmXqPEgF4qO2.jpg",
+    "bewertung": "7,1",
+    "imdb": "tt0093437",
+    "land": "Vereinigte Staaten",
+    "regie": "Joel Schumacher",
+    "kinostart": "1988-01-14",
+    "laufzeit": 97,
+    "genres": [
+      "Horror",
+      "Komödie",
+      "Thriller"
+    ],
+    "jahr": "1987"
+  },
   "The Mad Dog of Europe|": {
     "tmdb": 1446080,
     "titel": "The Mad Dog of Europe",
@@ -13654,6 +13873,23 @@
       "Thriller"
     ],
     "jahr": "2026"
+  },
+  "The Spies Among Us|2025": {
+    "tmdb": 1422031,
+    "titel": "Spione unter uns",
+    "geprueft": "2026-12-16",
+    "stimmen": 0,
+    "poster": "plakate/1422031.jpg",
+    "plakatQuelle": "/zz4jzGyfCAikaZhGgIbCLWOoaip.jpg",
+    "imdb": "tt35520262",
+    "land": "Vereinigte Staaten",
+    "regie": "Jamie Coughlin Silverman, Gabriel Silverman",
+    "kinostart": "",
+    "laufzeit": 94,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2025"
   },
   "The Story of the Baltic University|": {
     "tmdb": 1633037,

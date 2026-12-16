@@ -226,6 +226,13 @@
       "jahr": 1993
     }
   ],
+  "16642": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Kamera",
+      "jahr": 1979
+    }
+  ],
   "20532": [
     {
       "preis": "loewe",
@@ -297,6 +304,13 @@
       "preis": "tokio",
       "kategorie": "Tokyo Grand Prix",
       "jahr": 2022
+    }
+  ],
+  "858024": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Hauptdarstellerin",
+      "jahr": 2026
     }
   ],
   "878976": [

@@ -101620,12 +101620,76 @@
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Cineplex Fürth",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Jumanji: Open World",
       "Kino": "Cineplex Fürth",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
-      "Datum": "2026-12-23"
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
     },
     {
       "Titel": "Angry Birds 3 - Der Film",
@@ -102046,6 +102110,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-24",
       "Link": "https://www.cinecitta.de/filme/avengers-doomsday/"
+    },
+    {
+      "Titel": "King",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinecitta.de/filme/king/"
     },
     {
       "Titel": "Oceans: Unser blauer Planet",

@@ -8,7 +8,7 @@
       "von": "2026-12-16",
       "bis": "2027-01-23",
       "bestaetigt": 34,
-      "neu": 4,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -28,7 +28,7 @@
       "von": "2026-12-16",
       "bis": "2027-06-22",
       "bestaetigt": 63,
-      "neu": 3,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -57,8 +57,8 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2026-12-23",
-      "bestaetigt": 10,
-      "neu": 61,
+      "bestaetigt": 62,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2026-12-23",
-      "bestaetigt": 10,
-      "neu": 46,
+      "bestaetigt": 49,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2026-12-23",
-      "bestaetigt": 10,
-      "neu": 34,
+      "bestaetigt": 38,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -128,7 +128,7 @@
       "von": "2026-12-16",
       "bis": "2027-01-31",
       "bestaetigt": 84,
-      "neu": 3,
+      "neu": 32,
       "entfernt": 0
     },
     {
@@ -138,7 +138,7 @@
       "von": "2026-12-16",
       "bis": "2027-02-28",
       "bestaetigt": 38,
-      "neu": 4,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -157,27 +157,43 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2027-03-28",
-      "bestaetigt": 146,
-      "neu": 12,
-      "entfernt": 1
+      "bestaetigt": 148,
+      "neu": 14,
+      "entfernt": 0
     }
   ],
   "neueFilme": [
-    "The Angry Birds Movie 3"
+    "Analog Resistance",
+    "Days of Heaven",
+    "Die Verlobte",
+    "Geh zum Kuckuck! Abschieds- lesung für Anke Feuchtenberger",
+    "Geschichten aus dem Lepratal",
+    "Hamnet",
+    "Heathers",
+    "Heiligabend ist zu! - Aber...",
+    "Kathedralen der Kultur",
+    "Menschen ohne morgen",
+    "Neue Jugendfilme aus 2026",
+    "Ost und West",
+    "Peace Mission",
+    "Selbstbeschreibung",
+    "Teen Wolf",
+    "The Lost Boys",
+    "The Spies Among Us"
   ],
   "ausgeschlossen": [
-    "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27)",
+    "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
-    "Cosi fan tutte - Mozart (Royal Ballet & Opera 2026/27 live)",
+    "Cosi fan tutte - Mozart (Royal Ballet & Opera 2026/27)",
     "Der Nussknacker - Tschaikowsky (Royal Ballet & Opera 2026/27)",
     "Film Quiz #5 by Monkey-Quiz (Savoy)",
     "George Michael - The Faith Tour",
-    "Götterdämmerung - Wagner (Royal Ballet & Opera 2026/27 live)",
+    "Götterdämmerung - Wagner (Royal Ballet & Opera 2026/27)",
     "La fanciulla del west - Puccini (MET 2026/27)",
     "Manon - Massenet (MET 2026/27)",
     "Otello - Verdi (MET 2026/27)",
     "Parsifal - Wagner (MET 2026/27)",
-    "Romeo und Julia - Prokofjew (Royal Ballet & Opera 2026/27)",
+    "Romeo und Julia - Prokofjew (Royal Ballet & Opera 2026/27) (Recording from 20.03.2025)",
     "Schwanensee - Tschaikowsky (Royal Ballet & Opera 2026/27)",
     "Tosca - Puccini (Royal Ballet & Opera 2026/27)"
   ]
