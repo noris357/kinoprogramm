@@ -5,10 +5,11 @@
 # Schluessel: Umgebungsvariable MDBLIST_API_KEY (GitHub Actions) oder Datei tools/mdblist.key (lokal, nie hochladen).
 # Ergebnis: daten/wertungen.json je TMDB-ID. Die Einzelwerte erscheinen nicht auf der Website,
 # build-data.ps1 berechnet daraus den eigenen Score.
-# Das kostenlose Kontingent liegt bei etwa 1000 Abfragen pro Tag. Reihenfolge: neue Filme, dann laufende Filme,
+# Das kostenlose Kontingent liegt bei etwa 1000 Abfragen pro Tag. Reihenfolge: neue Filme, dann heute laufende, dann weitere laufende Filme,
 # dann Filme ohne kommende Termine, jeweils die aeltesten Eintraege zuerst.
 
-# Wertungen laufender Filme werden jede Woche aufgefrischt: 6 statt 7 Tage, damit ein etwas frueherer Lauf
+# Filme mit einer Vorstellung am heutigen Tag werden taeglich aufgefrischt (hoechstens einmal pro Kalendertag).
+# Wertungen der uebrigen laufenden Filme werden jede Woche aufgefrischt: 6 statt 7 Tage, damit ein etwas frueherer Lauf
 # (z. B. von Hand am Dienstag oder ein spaet gestarteter Lauf in der Vorwoche) keine Woche auslaesst.
 # Filme ohne kommende Termine einmal im Monat: Nach dem Kinostart kommen viele Stimmen aus dem Heimkino dazu,
 # ein kurzer Hype wird so spaeter noch eingeordnet.
@@ -75,9 +76,15 @@ function ConvertFrom-Wertungen($Obj) {
 $infos = (Get-Content (Join-Path $daten 'filminfos.json') -Raw -Encoding UTF8 | ConvertFrom-Json).PSObject.Properties
 $programm = @(Get-AlleProgrammZeilen)   # alle Regionen
 $heute = (Get-Heute).ToString('yyyy-MM-dd')
-$kommend = @{}
-foreach ($z in $programm) { if ((ConvertTo-IsoText $z.Datum) -ge $heute) { $kommend["$($z.Titel)|$($z.Produktionsjahr)"] = $true } }
+$kommend = @{}; $amTag = @{}
+foreach ($z in $programm) {
+  $tag = ConvertTo-IsoText $z.Datum
+  if ($tag -ge $heute) { $kommend["$($z.Titel)|$($z.Produktionsjahr)"] = $true }
+  if ($tag -eq $heute) { $amTag["$($z.Titel)|$($z.Produktionsjahr)"] = $true }
+}
 $ids = @{}   # TMDB-ID -> laeuft noch?
+$idsHeute = @{}   # TMDB-ID -> Vorstellung heute?
+foreach ($p in $infos) { if ($p.Value.tmdb -and $amTag[$p.Name]) { $idsHeute[[string]$p.Value.tmdb] = $true } }
 foreach ($p in $infos) { if ($p.Value.tmdb) { $id = [string]$p.Value.tmdb; $ids[$id] = $ids[$id] -or [bool]$kommend[$p.Name] } }
 
 $wertungen = [ordered]@{}
@@ -85,12 +92,14 @@ if (Test-Path $ziel) { (Get-Content $ziel -Raw -Encoding UTF8 | ConvertFrom-Json
 
 function Get-AlterTage([string]$Id) { ((Get-Date) - [datetime]::ParseExact((ConvertTo-IsoText $wertungen[$Id].geprueft), 'yyyy-MM-dd', $null)).TotalDays }
 $neu = @($ids.Keys | Where-Object { -not $wertungen.Contains($_) })
-$alt = @($ids.Keys | Where-Object { $wertungen.Contains($_) -and $ids[$_] -and (Get-AlterTage $_) -gt $AlterTage } |
+$taeglich = @($ids.Keys | Where-Object { $wertungen.Contains($_) -and $idsHeute[$_] -and (ConvertTo-IsoText $wertungen[$_].geprueft) -lt $heute } |
+  Sort-Object { ConvertTo-IsoText $wertungen[$_].geprueft })
+$alt = @($ids.Keys | Where-Object { $wertungen.Contains($_) -and $ids[$_] -and -not $idsHeute[$_] -and (Get-AlterTage $_) -gt $AlterTage } |
   Sort-Object { ConvertTo-IsoText $wertungen[$_].geprueft })
 $ruhend = @($ids.Keys | Where-Object { $wertungen.Contains($_) -and -not $ids[$_] -and (Get-AlterTage $_) -gt $AlterTageOhneTermine } |
   Sort-Object { ConvertTo-IsoText $wertungen[$_].geprueft })
-$offen = @($neu + $alt + $ruhend | Select-Object -First $Hoechstens)
-"MDBList: $($ids.Count) Filme mit TMDB-ID, $($neu.Count) neu, $($alt.Count) laufende und $($ruhend.Count) ohne Termine zu aktualisieren, $($offen.Count) in diesem Lauf"
+$offen = @($neu + $taeglich + $alt + $ruhend | Select-Object -First $Hoechstens)
+"MDBList: $($ids.Count) Filme mit TMDB-ID, $($neu.Count) neu, $($taeglich.Count) heute laufende, $($alt.Count) weitere laufende und $($ruhend.Count) ohne Termine zu aktualisieren, $($offen.Count) in diesem Lauf"
 
 function Save-Wertungen {
   $s = [ordered]@{}
