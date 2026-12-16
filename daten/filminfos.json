@@ -485,6 +485,24 @@
     ],
     "jahr": "2026"
   },
+  "Alter weisser Mann|": {
+    "tmdb": 1219560,
+    "titel": "Alter weißer Mann",
+    "geprueft": "2026-12-16",
+    "stimmen": 55,
+    "poster": "plakate/1219560.jpg",
+    "plakatQuelle": "/32rESYjhBkSYo4cXoEIOGJEQMk5.jpg",
+    "bewertung": "6,7",
+    "imdb": "tt32216008",
+    "land": "Deutschland",
+    "regie": "Simon Verhoeven",
+    "kinostart": "2024-10-31",
+    "laufzeit": 114,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "2024"
+  },
   "Alter, was geht? – Filme aus dem Deutschen Generationenfilmpreis|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-11"
@@ -2428,6 +2446,24 @@
     "laufzeit": 85,
     "genres": [
       "Komödie"
+    ],
+    "jahr": "2026"
+  },
+  "Contra|": {
+    "tmdb": 1780005,
+    "titel": "Gegen den Hurrikan",
+    "geprueft": "2026-12-16",
+    "stimmen": 155,
+    "poster": "plakate/1780005.jpg",
+    "plakatQuelle": "/wxG9VUpcp1CC9BErJNNTFTqdQm.jpg",
+    "bewertung": "7,3",
+    "imdb": "tt37961714",
+    "land": "Mexiko",
+    "regie": "Jorge Michel Grau",
+    "kinostart": "",
+    "laufzeit": 97,
+    "genres": [
+      "Drama"
     ],
     "jahr": "2026"
   },
@@ -8088,9 +8124,10 @@
   "Jackpot - Bei Geld hört die Familie auf|": {
     "tmdb": 1625205,
     "titel": "Jackpot - Bei Geld hört die Familie auf",
-    "geprueft": "2026-12-09",
+    "geprueft": "2026-12-16",
     "stimmen": 0,
     "poster": "plakate/1625205.jpg",
+    "plakatQuelle": "/sZKkaMFJmg4v5EQSgiQ4MG6mcHH.jpg",
     "imdb": "tt44567004",
     "land": "Deutschland",
     "regie": "Sönke Wortmann",
@@ -9697,6 +9734,25 @@
     ],
     "jahr": "2026"
   },
+  "Moon, der Panda|": {
+    "tmdb": 1178532,
+    "titel": "Moon, der Panda",
+    "geprueft": "2026-12-16",
+    "stimmen": 53,
+    "poster": "plakate/1178532.jpg",
+    "plakatQuelle": "/4BnjYJJ39LfqkrC3HjLozYn2sCr.jpg",
+    "bewertung": "6,5",
+    "imdb": "tt35705226",
+    "land": "Frankreich",
+    "regie": "Gilles de Maistre",
+    "kinostart": "2025-04-10",
+    "laufzeit": 100,
+    "genres": [
+      "Familie",
+      "Abenteuer"
+    ],
+    "jahr": "2025"
+  },
   "Mörderspiel|": {
     "tmdb": 266795,
     "titel": "Mörderspiel",
@@ -10345,9 +10401,10 @@
   "Objet A|2026": {
     "tmdb": 1228841,
     "titel": "Objet a",
-    "geprueft": "2026-12-08",
+    "geprueft": "2026-12-16",
     "stimmen": 0,
     "poster": "plakate/1228841.jpg",
+    "plakatQuelle": "/bmhrVnEVQnxiNntSSNzYegQUerH.jpg",
     "imdb": "tt29355619",
     "land": "Deutschland, Luxemburg, Griechenland",
     "regie": "Ann Oren",
@@ -11456,9 +11513,10 @@
   "Rehearsals for a Revolution - Fragmente der Freiheit|2026": {
     "tmdb": 1666864,
     "titel": "Rehearsals for a Revolution – Fragmente der Freiheit",
-    "geprueft": "2026-12-08",
+    "geprueft": "2026-12-16",
     "stimmen": 0,
     "poster": "plakate/1666864.jpg",
+    "plakatQuelle": "/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
     "imdb": "tt41593500",
     "land": "Tschechien, Spanien",
     "regie": "Pegah Ahangarani",
@@ -14817,11 +14875,12 @@
   },
   "Wicker|": {
     "tmdb": 1195803,
-    "titel": "Wicker",
-    "geprueft": "2026-12-09",
-    "stimmen": 148,
+    "titel": "Wicker – Kein Mann von der Stange",
+    "geprueft": "2026-12-16",
+    "stimmen": 172,
     "poster": "plakate/1195803.jpg",
-    "bewertung": "7,6",
+    "plakatQuelle": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+    "bewertung": "7,5",
     "imdb": "tt29611136",
     "land": "Vereinigtes Königreich, Vereinigte Staaten",
     "regie": "Eleanor Wilson, Alex Huston Fischer",
@@ -15201,6 +15260,25 @@
       "Abenteuer"
     ],
     "jahr": "2026"
+  },
+  "Wunder|": {
+    "tmdb": 406997,
+    "titel": "Wunder",
+    "geprueft": "2026-12-16",
+    "stimmen": 8516,
+    "poster": "plakate/406997.jpg",
+    "plakatQuelle": "/aFnWohbSYgp3ZxOdRMB4sQwP5qJ.jpg",
+    "bewertung": "8,1",
+    "imdb": "tt2543472",
+    "land": "Vereinigte Staaten",
+    "regie": "Stephen Chbosky",
+    "kinostart": "2018-01-25",
+    "laufzeit": 113,
+    "genres": [
+      "Familie",
+      "Drama"
+    ],
+    "jahr": "2017"
   },
   "Wuthering Heights|": {
     "tmdb": 1316092,

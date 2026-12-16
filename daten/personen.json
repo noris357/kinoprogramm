@@ -1830,6 +1830,12 @@
         "name": "Jon M. Chu"
       }
     ],
+    "406997": [
+      {
+        "id": 19311,
+        "name": "Stephen Chbosky"
+      }
+    ],
     "411678": [
       {
         "id": 2801,
@@ -2717,6 +2723,12 @@
         "name": "Elsa Bennett"
       }
     ],
+    "1178532": [
+      {
+        "id": 49870,
+        "name": "Gilles de Maistre"
+      }
+    ],
     "1179380": [
       {
         "id": 3211806,
@@ -2831,6 +2843,12 @@
       {
         "id": 73098,
         "name": "Karsten Kiilerich"
+      }
+    ],
+    "1219560": [
+      {
+        "id": 18161,
+        "name": "Simon Verhoeven"
       }
     ],
     "1220030": [],
@@ -5075,6 +5093,12 @@
       }
     ],
     "1778515": [],
+    "1780005": [
+      {
+        "id": 557880,
+        "name": "Jorge Michel Grau"
+      }
+    ],
     "1786076": [
       {
         "id": 6518324,
@@ -6465,6 +6489,15 @@
       "regiearbeiten": 11,
       "letterboxd": ""
     },
+    "18161": {
+      "name": "Simon Verhoeven",
+      "geprueft": "2026-12-16",
+      "geboren": 1972,
+      "ort": "Munich, West Germany [now Germany]",
+      "foto": "fotos/18161.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": "simon-verhoeven"
+    },
     "18502": {
       "name": "Alfred Vohrer",
       "geprueft": "2026-11-14",
@@ -6563,6 +6596,15 @@
       "foto": "fotos/19272.jpg",
       "regiearbeiten": 10,
       "letterboxd": ""
+    },
+    "19311": {
+      "name": "Stephen Chbosky",
+      "geprueft": "2026-12-16",
+      "geboren": 1970,
+      "ort": "Pittsburgh, Pennsylvania, USA",
+      "foto": "fotos/19311.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "stephen-chbosky"
     },
     "19769": {
       "name": "David Ayer",
@@ -7219,6 +7261,15 @@
       "foto": "fotos/49208.jpg",
       "regiearbeiten": 41,
       "letterboxd": ""
+    },
+    "49870": {
+      "name": "Gilles de Maistre",
+      "geprueft": "2026-12-16",
+      "geboren": 1960,
+      "ort": "Boulogne-Billancourt, Hauts-de-Seine, France",
+      "foto": "fotos/49870.jpg",
+      "regiearbeiten": 15,
+      "letterboxd": "gilles-de-maistre"
     },
     "50015": {
       "name": "Uwe Schrader",
@@ -8682,6 +8733,15 @@
       "foto": "fotos/556711.jpg",
       "regiearbeiten": 14,
       "letterboxd": "hannes-holm"
+    },
+    "557880": {
+      "name": "Jorge Michel Grau",
+      "geprueft": "2026-12-16",
+      "geboren": 1973,
+      "ort": "Mexico City, Mexico",
+      "foto": "fotos/557880.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "jorge-michel-grau"
     },
     "557984": {
       "name": "Кирилл Серебренников",
