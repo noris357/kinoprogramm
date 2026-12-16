@@ -7,14 +7,6 @@
       "Datum": "2026-12-16",
       "Zeit": "14:10",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=136BA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Avengers: Doomsday",
-      "Datum": "2026-12-16",
-      "Zeit": "14:10",
-      "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=E46BA000023CPICFBA&language=de"
     },
     {
@@ -183,7 +175,7 @@
       "Datum": "2026-12-18",
       "Zeit": "14:30",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=536BA000023CPICFBA&language=de"
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=056BA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -191,7 +183,7 @@
       "Datum": "2026-12-18",
       "Zeit": "14:30",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=056BA000023CPICFBA&language=de"
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=536BA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -232,6 +224,14 @@
       "Zeit": "20:10",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=E56BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-18",
+      "Zeit": "20:10",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=4A6BA000023CPICFBA&language=de"
     },
     {
       "Kino": "Manhatten Deluxe Erlangen",

@@ -17,8 +17,8 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2026-12-27",
-      "bestaetigt": 2,
-      "neu": 98,
+      "bestaetigt": 85,
+      "neu": 15,
       "entfernt": 0
     },
     {
@@ -47,38 +47,38 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2026-12-31",
-      "bestaetigt": 30,
-      "neu": 10,
+      "bestaetigt": 35,
+      "neu": 5,
       "entfernt": 0
     },
     {
       "kino": "CinemaxX Hamburg-Dammtor",
-      "ok": false,
-      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
-      "von": null,
-      "bis": null,
-      "bestaetigt": 0,
-      "neu": 0,
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-16",
+      "bis": "2026-12-23",
+      "bestaetigt": 10,
+      "neu": 61,
       "entfernt": 0
     },
     {
       "kino": "CinemaxX Hamburg-Harburg",
-      "ok": false,
-      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
-      "von": null,
-      "bis": null,
-      "bestaetigt": 0,
-      "neu": 0,
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-16",
+      "bis": "2026-12-23",
+      "bestaetigt": 10,
+      "neu": 46,
       "entfernt": 0
     },
     {
       "kino": "CinemaxX Hamburg-Wandsbek",
-      "ok": false,
-      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
-      "von": null,
-      "bis": null,
-      "bestaetigt": 0,
-      "neu": 0,
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-16",
+      "bis": "2026-12-23",
+      "bestaetigt": 10,
+      "neu": 34,
       "entfernt": 0
     },
     {
@@ -87,8 +87,8 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2026-12-23",
-      "bestaetigt": 10,
-      "neu": 9,
+      "bestaetigt": 17,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2026-12-22",
-      "bestaetigt": 61,
-      "neu": 47,
+      "bestaetigt": 99,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -127,8 +127,8 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2027-01-31",
-      "bestaetigt": 83,
-      "neu": 4,
+      "bestaetigt": 84,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -147,8 +147,8 @@
       "fehler": null,
       "von": "2026-12-16",
       "bis": "2027-01-12",
-      "bestaetigt": 34,
-      "neu": 6,
+      "bestaetigt": 35,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -158,15 +158,12 @@
       "von": "2026-12-16",
       "bis": "2027-03-28",
       "bestaetigt": 146,
-      "neu": 9,
-      "entfernt": 4
+      "neu": 12,
+      "entfernt": 1
     }
   ],
   "neueFilme": [
-    "Alter weisser Mann",
-    "Contra",
-    "Moon, der Panda",
-    "Wunder"
+    "The Angry Birds Movie 3"
   ],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27)",
@@ -181,7 +178,7 @@
     "Otello - Verdi (MET 2026/27)",
     "Parsifal - Wagner (MET 2026/27)",
     "Romeo und Julia - Prokofjew (Royal Ballet & Opera 2026/27)",
-    "Schwanensee - Tschaikowsky (Royal Ballet & Opera 2026/27 live)",
-    "Tosca - Puccini (Royal Ballet & Opera 2026/27 live)"
+    "Schwanensee - Tschaikowsky (Royal Ballet & Opera 2026/27)",
+    "Tosca - Puccini (Royal Ballet & Opera 2026/27)"
   ]
 }

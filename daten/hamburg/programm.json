@@ -28063,10 +28063,26 @@
       "Datum": "2026-12-16"
     },
     {
+      "Titel": "Geister",
+      "Kino": "Zeise Kinos",
+      "Land": "Deutschland",
+      "Regisseur:in": "Fatih Akin",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-16"
+    },
+    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Zeise Kinos",
       "Land": "Deutschland",
       "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-16"
+    },
+    {
+      "Titel": "Naza",
+      "Kino": "Zeise Kinos",
+      "Land": "Großbritannien",
+      "Regisseur:in": "Yuval Abraham, Rachel Szor",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-16"
     },
@@ -28287,6 +28303,15 @@
       "Datum": "2026-12-17"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -28294,6 +28319,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-17",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
     },
     {
       "Titel": "Dune: Part Three",
@@ -28305,6 +28348,42 @@
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/ebenezer"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX Hamburg-Harburg",
       "Land": "USA",
@@ -28314,6 +28393,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Harburg",
       "Land": "USA",
@@ -28321,6 +28409,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-17",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -28330,6 +28436,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-17",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-17",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
     },
     {
       "Titel": "Dune: Part Three",
@@ -28992,6 +29116,15 @@
       "Datum": "2026-12-18"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -29001,6 +29134,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -29008,6 +29159,33 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-18",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -29019,6 +29197,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Harburg",
       "Land": "USA",
@@ -29026,6 +29222,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-18",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -29037,6 +29251,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Wandsbek",
       "Land": "USA",
@@ -29044,6 +29267,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-18",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-18",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -29441,14 +29673,6 @@
       "Datum": "2026-12-18"
     },
     {
-      "Titel": "Kevin allein zu Haus",
-      "Kino": "Zeise Kinos",
-      "Land": "USA",
-      "Regisseur:in": null,
-      "Produktionsjahr": "1990",
-      "Datum": "2026-12-18"
-    },
-    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Zeise Kinos",
       "Land": "Deutschland",
@@ -29697,6 +29921,15 @@
       "Datum": "2026-12-19"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -29706,6 +29939,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -29713,6 +29964,42 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-19",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -29724,6 +30011,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Harburg",
       "Land": "USA",
@@ -29731,6 +30027,42 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-19",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -29742,6 +30074,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Wandsbek",
       "Land": "USA",
@@ -29749,6 +30090,33 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-19",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-19",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -30540,6 +30908,15 @@
       "Datum": "2026-12-20"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -30549,6 +30926,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -30556,6 +30951,78 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-20",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "Hadoota",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Ägypten",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/hdot"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "2 Aile Arasında",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/2-aile-arasinda"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -30567,6 +31034,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Harburg",
       "Land": "USA",
@@ -30574,6 +31050,42 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-20",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -30585,6 +31097,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Wandsbek",
       "Land": "USA",
@@ -30592,6 +31113,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-20",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-20",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -31085,6 +31624,14 @@
       "Datum": "2026-12-20"
     },
     {
+      "Titel": "Naza",
+      "Kino": "Zeise Kinos",
+      "Land": "Großbritannien",
+      "Regisseur:in": "Yuval Abraham, Rachel Szor",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-20"
+    },
+    {
       "Titel": "No Good Men",
       "Kino": "Zeise Kinos",
       "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
@@ -31341,6 +31888,15 @@
       "Datum": "2026-12-21"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -31350,6 +31906,42 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-perfekte-urlaub"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": "USA",
@@ -31357,6 +31949,78 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-21",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Violent Night - Eine tödliche Bescherung",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/violent-night-2"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "2 Aile Arasında",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/2-aile-arasinda"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -31368,6 +32032,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Harburg",
       "Land": "USA",
@@ -31375,6 +32057,42 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-21",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/ebenezer"
+    },
+    {
+      "Titel": "Violent Night - Eine tödliche Bescherung",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/violent-night-2"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -31386,6 +32104,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX Hamburg-Wandsbek",
       "Land": "USA",
@@ -31393,6 +32129,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-21",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -32135,6 +32889,204 @@
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/focker-in-law"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "2 Aile Arasında",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/2-aile-arasinda"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-22",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Elbe-Kino Hamburg",
       "Land": "Frankreich",
       "Regisseur:in": "Alexandre Heboyan",
@@ -32855,6 +33807,141 @@
       "Regisseur:in": "Philippe Béziat",
       "Produktionsjahr": "2025",
       "Datum": "2026-12-23"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds Movie 3",
+      "Kino": "CinemaxX Hamburg-Harburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -35842,6 +36929,14 @@
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
+      "Datum": "2027-01-10"
+    },
+    {
+      "Titel": "Naza",
+      "Kino": "Zeise Kinos",
+      "Land": "Großbritannien",
+      "Regisseur:in": "Yuval Abraham, Rachel Szor",
+      "Produktionsjahr": 2026,
       "Datum": "2027-01-10"
     },
     {
