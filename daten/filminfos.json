@@ -3163,6 +3163,26 @@
     ],
     "jahr": "1978"
   },
+  "De Gaulle: Zeit des Widerstands|2026": {
+    "tmdb": 1165366,
+    "titel": "De Gaulle: Zeit des Widerstands",
+    "geprueft": "2026-12-17",
+    "stimmen": 316,
+    "poster": "plakate/1165366.jpg",
+    "plakatQuelle": "/pNaHwxMkymhGky2VXl3ARd3hc7o.jpg",
+    "bewertung": "7,8",
+    "imdb": "tt28553375",
+    "land": "Frankreich, Belgien, Vereinigte Staaten",
+    "regie": "Antonin Baudry",
+    "kinostart": "2027-02-04",
+    "laufzeit": 160,
+    "genres": [
+      "Historie",
+      "Drama",
+      "Kriegsfilm"
+    ],
+    "jahr": "2026"
+  },
   "Dead Bang – Kurzer Prozess|1989": {
     "tmdb": 4925,
     "titel": "Dead Bang - Kurzer Prozess",
@@ -6727,6 +6747,20 @@
       "Drama"
     ],
     "jahr": "2026"
+  },
+  "Garten der Hoffnung|2026": {
+    "tmdb": 1783749,
+    "titel": "Garten der Hoffnung",
+    "geprueft": "2026-12-17",
+    "stimmen": 0,
+    "land": "Deutschland",
+    "regie": "Dieter Schumann",
+    "kinostart": "2027-02-04",
+    "laufzeit": 119,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2027"
   },
   "Gaza: Eyewitnesses|2025": {
     "nichtGefunden": true,

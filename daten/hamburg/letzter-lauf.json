@@ -57,8 +57,8 @@
       "fehler": null,
       "von": "2026-12-17",
       "bis": "2026-12-24",
-      "bestaetigt": 56,
-      "neu": 11,
+      "bestaetigt": 59,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -67,9 +67,9 @@
       "fehler": null,
       "von": "2026-12-17",
       "bis": "2026-12-24",
-      "bestaetigt": 44,
-      "neu": 10,
-      "entfernt": 2
+      "bestaetigt": 49,
+      "neu": 2,
+      "entfernt": 0
     },
     {
       "kino": "CinemaxX Hamburg-Wandsbek",
@@ -77,9 +77,9 @@
       "fehler": null,
       "von": "2026-12-17",
       "bis": "2026-12-24",
-      "bestaetigt": 35,
-      "neu": 10,
-      "entfernt": 2
+      "bestaetigt": 40,
+      "neu": 2,
+      "entfernt": 0
     },
     {
       "kino": "Elbe-Kino Hamburg",
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-17",
       "bis": "2026-12-23",
-      "bestaetigt": 86,
-      "neu": 32,
+      "bestaetigt": 105,
+      "neu": 13,
       "entfernt": 0
     },
     {
@@ -127,8 +127,8 @@
       "fehler": null,
       "von": "2026-12-17",
       "bis": "2027-01-31",
-      "bestaetigt": 110,
-      "neu": 4,
+      "bestaetigt": 111,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -138,7 +138,7 @@
       "von": "2026-12-17",
       "bis": "2027-02-28",
       "bestaetigt": 35,
-      "neu": 2,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -157,14 +157,12 @@
       "fehler": null,
       "von": "2026-12-17",
       "bis": "2027-03-28",
-      "bestaetigt": 141,
-      "neu": 11,
-      "entfernt": 3
+      "bestaetigt": 124,
+      "neu": 10,
+      "entfernt": 18
     }
   ],
-  "neueFilme": [
-    "Hypno"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",

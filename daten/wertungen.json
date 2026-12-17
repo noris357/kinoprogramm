@@ -12428,6 +12428,39 @@
       }
     }
   },
+  "1165366": {
+    "geprueft": "2026-12-17",
+    "quellen": {
+      "imdb": {
+        "wert": 75.0,
+        "stimmen": 6156
+      },
+      "metacritic": {
+        "wert": 73.0,
+        "stimmen": 4
+      },
+      "trakt": {
+        "wert": 84.0,
+        "stimmen": 945
+      },
+      "tomatoes": {
+        "wert": 96.0,
+        "stimmen": 23
+      },
+      "popcorn": {
+        "wert": 87.0,
+        "stimmen": 50
+      },
+      "tmdb": {
+        "wert": 78.0,
+        "stimmen": 315
+      },
+      "letterboxd": {
+        "wert": 74.0,
+        "stimmen": 74763
+      }
+    }
+  },
   "1169789": {
     "geprueft": "2026-12-06",
     "quellen": {
@@ -20193,6 +20226,10 @@
         "stimmen": 10199
       }
     }
+  },
+  "1783749": {
+    "geprueft": "2026-12-17",
+    "quellen": {}
   },
   "1786076": {
     "geprueft": "2026-12-06",

@@ -98505,7 +98505,7 @@
       "Regisseur:in": "Viktor Alexandrowitsch Turin",
       "Produktionsjahr": 1929,
       "Datum": "2026-12-20",
-      "Link": "https://www.casablanca-nuernberg.de/event/archivnegativ"
+      "Link": "https://www.casablanca-nuernberg.de/event/turksib"
     },
     {
       "Titel": "Wir, das Orchester",
@@ -104637,6 +104637,33 @@
       "Produktionsjahr": null,
       "Datum": "2027-02-03",
       "Link": "https://www.cinestar.de/kino-erlangen/film/ice-age-am-siedepunkt"
+    },
+    {
+      "Titel": "De Gaulle: Zeit des Widerstands",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Antonin Baudry",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-02-04",
+      "Link": "https://www.casablanca-nuernberg.de/event/degaulle"
+    },
+    {
+      "Titel": "Garten der Hoffnung",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Dieter Schumann",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-02-04",
+      "Link": "https://www.casablanca-nuernberg.de/event/garten_hoffnung"
+    },
+    {
+      "Titel": "The Beloved - Mein liebster Mensch",
+      "Kino": "Casablanca Nürnberg",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Rodrigo Sorogoyen",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-02-04",
+      "Link": "https://www.casablanca-nuernberg.de/event/beloved"
     },
     {
       "Titel": "Roland",

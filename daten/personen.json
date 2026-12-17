@@ -2795,6 +2795,12 @@
         "name": "Jim Jarmusch"
       }
     ],
+    "1165366": [
+      {
+        "id": 2194514,
+        "name": "Antonin Baudry"
+      }
+    ],
     "1169789": [
       {
         "id": 2826360,
@@ -5207,6 +5213,12 @@
       {
         "id": 557880,
         "name": "Jorge Michel Grau"
+      }
+    ],
+    "1783749": [
+      {
+        "id": 1064183,
+        "name": "Dieter Schumann"
       }
     ],
     "1786076": [
@@ -9327,6 +9339,13 @@
       "regiearbeiten": 5,
       "letterboxd": ""
     },
+    "1064183": {
+      "name": "Dieter Schumann",
+      "geprueft": "2026-12-17",
+      "geboren": 1953,
+      "regiearbeiten": 6,
+      "letterboxd": "dieter-schumann"
+    },
     "1078358": {
       "name": "Michal Kosakowski",
       "geprueft": "2026-11-14",
@@ -11028,6 +11047,15 @@
       "geprueft": "2026-12-08",
       "regiearbeiten": 4,
       "letterboxd": "jens-moller"
+    },
+    "2194514": {
+      "name": "Antonin Baudry",
+      "geprueft": "2026-12-17",
+      "geboren": 1975,
+      "ort": "Paris, France",
+      "foto": "fotos/2194514.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "antonin-baudry"
     },
     "2200772": {
       "name": "Asgeir Helgestad",
