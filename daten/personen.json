@@ -1178,6 +1178,12 @@
         "name": "Martin Scorsese"
       }
     ],
+    "45714": [
+      {
+        "id": 43792,
+        "name": "Sidney Hayers"
+      }
+    ],
     "46069": [
       {
         "id": 97202,
@@ -7330,6 +7336,15 @@
       "foto": "fotos/43652.jpg",
       "regiearbeiten": 22,
       "letterboxd": "takashi-yamazaki"
+    },
+    "43792": {
+      "name": "Sidney Hayers",
+      "geprueft": "2026-12-17",
+      "geboren": 1921,
+      "gestorben": 2000,
+      "ort": "Edinburgh, Scotland, UK",
+      "regiearbeiten": 25,
+      "letterboxd": "sidney-hayers"
     },
     "44664": {
       "name": "Frank Amann",
