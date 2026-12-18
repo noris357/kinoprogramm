@@ -1406,6 +1406,12 @@
         "name": "Chantal Akerman"
       }
     ],
+    "96114": [
+      {
+        "id": 42309,
+        "name": "Tibor Takács"
+      }
+    ],
     "96288": [
       {
         "id": 116799,
@@ -4706,6 +4712,12 @@
         "name": "Ipek Sorak"
       }
     ],
+    "1609274": [
+      {
+        "id": 582149,
+        "name": "Sophie Heldman"
+      }
+    ],
     "1611111": [
       {
         "id": 1715755,
@@ -7331,6 +7343,15 @@
       "regiearbeiten": 3,
       "letterboxd": ""
     },
+    "42309": {
+      "name": "Tibor Takács",
+      "geprueft": "2026-12-18",
+      "geboren": 1954,
+      "ort": "Budapest, Hungary",
+      "foto": "fotos/42309.jpg",
+      "regiearbeiten": 37,
+      "letterboxd": "tibor-takacs"
+    },
     "42457": {
       "name": "Gregor Schnitzler",
       "geprueft": "2026-11-14",
@@ -9036,6 +9057,14 @@
       "foto": "fotos/581136.jpg",
       "regiearbeiten": 9,
       "letterboxd": ""
+    },
+    "582149": {
+      "name": "Sophie Heldman",
+      "geprueft": "2026-12-18",
+      "geboren": 1973,
+      "ort": "Hamburg, Germany",
+      "regiearbeiten": 1,
+      "letterboxd": "sophie-heldman"
     },
     "583517": {
       "name": "David Dietl",
