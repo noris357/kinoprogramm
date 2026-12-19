@@ -240,6 +240,12 @@
         "name": "Ernst Marischka"
       }
     ],
+    "475": [
+      {
+        "id": 6448,
+        "name": "Arthur Penn"
+      }
+    ],
     "488": [
       {
         "id": 6593,
@@ -6020,6 +6026,16 @@
       "foto": "fotos/6273.jpg",
       "regiearbeiten": 15,
       "letterboxd": ""
+    },
+    "6448": {
+      "name": "Arthur Penn",
+      "geprueft": "2026-12-19",
+      "geboren": 1922,
+      "gestorben": 2010,
+      "ort": "Philadelphia, Pennsylvania, USA",
+      "foto": "fotos/6448.jpg",
+      "regiearbeiten": 23,
+      "letterboxd": "arthur-penn"
     },
     "6593": {
       "name": "John Huston",
