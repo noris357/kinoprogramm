@@ -42,6 +42,14 @@
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=666BA000023CPICFBA&language=de"
     },
     {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2026-12-19",
+      "Zeit": "16:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=7A1CA000023CPICFBA&language=de"
+    },
+    {
       "Kino": "Manhatten Deluxe Erlangen",
       "Titel": "Avengers: Doomsday",
       "Datum": "2026-12-19",
@@ -120,6 +128,14 @@
       "Zeit": "20:10",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=F56BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-19",
+      "Zeit": "20:10",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=5A6BA000023CPICFBA&language=de"
     },
     {
       "Kino": "Manhatten Deluxe Erlangen",

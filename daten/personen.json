@@ -2771,6 +2771,12 @@
         "name": "Ben Gregor"
       }
     ],
+    "1145110": [
+      {
+        "id": 35785,
+        "name": "Siddharth Anand"
+      }
+    ],
     "1145899": [
       {
         "id": 1186076,
@@ -7210,6 +7216,14 @@
       "foto": "fotos/34682.jpg",
       "regiearbeiten": 7,
       "letterboxd": "jeremiah-s-chechik"
+    },
+    "35785": {
+      "name": "Siddharth Anand",
+      "geprueft": "2026-12-19",
+      "geboren": 1983,
+      "foto": "fotos/35785.jpg",
+      "regiearbeiten": 8,
+      "letterboxd": "siddharth-anand"
     },
     "36564": {
       "name": "Sonja Heiss",

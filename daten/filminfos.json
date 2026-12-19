@@ -8736,23 +8736,22 @@
     "geprueft": "2026-11-06"
   },
   "King|": {
-    "tmdb": 254,
-    "titel": "King Kong",
-    "geprueft": "2026-12-05",
-    "stimmen": 8907,
-    "poster": "plakate/254.jpg",
-    "bewertung": "6,9",
-    "imdb": "tt0360717",
-    "land": "Neuseeland, Vereinigte Staaten, Deutschland",
-    "regie": "Peter Jackson",
-    "kinostart": "2005-12-14",
-    "laufzeit": 188,
+    "tmdb": 1145110,
+    "titel": "King",
+    "geprueft": "2026-12-19",
+    "stimmen": 0,
+    "poster": "plakate/1145110.jpg",
+    "plakatQuelle": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "imdb": "tt28228084",
+    "land": "Indien",
+    "regie": "Siddharth Anand",
+    "kinostart": "2026-12-24",
+    "laufzeit": 160,
     "genres": [
-      "Abenteuer",
-      "Drama",
-      "Action"
+      "Action",
+      "Thriller"
     ],
-    "jahr": "2005"
+    "jahr": "2026"
   },
   "Kinki - Masarus Fluch|2025": {
     "nichtGefunden": true,

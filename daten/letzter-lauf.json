@@ -7,8 +7,8 @@
       "fehler": null,
       "von": "2026-12-19",
       "bis": "2026-12-26",
-      "bestaetigt": 27,
-      "neu": 28,
+      "bestaetigt": 47,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -39,7 +39,7 @@
       "bis": "2027-06-24",
       "bestaetigt": 367,
       "neu": 28,
-      "entfernt": 1
+      "entfernt": 0
     },
     {
       "kino": "Cineplex Fürth",
@@ -47,8 +47,8 @@
       "fehler": null,
       "von": "2026-12-19",
       "bis": "2026-12-26",
-      "bestaetigt": 56,
-      "neu": 13,
+      "bestaetigt": 57,
+      "neu": 12,
       "entfernt": 0
     },
     {
@@ -58,7 +58,7 @@
       "von": "2026-12-19",
       "bis": "2027-06-05",
       "bestaetigt": 83,
-      "neu": 21,
+      "neu": 19,
       "entfernt": 0
     },
     {
@@ -142,11 +142,7 @@
       "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "Bonnie & Clyde",
-    "Rehersals For a Revolution",
-    "The Wicker - Kein Mann von der Stange"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
     "Berliner Philharmoniker: Silvesterkonzert 2026",
