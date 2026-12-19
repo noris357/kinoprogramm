@@ -1,4 +1,4 @@
-﻿# Ausleser fuer Passage Kino, Magazin Filmkunsttheater, Hansa Filmstudio Bergedorf sowie nestkino (critic.de).
+﻿# Ausleser fuer Passage Kino, Magazin Filmkunsttheater, Hansa Filmstudio Bergedorf sowie nestkino und Holi (critic.de).
 # Nutzt Add-Termin und Complete-KinoErgebnis aus programmkinos.ps1.
 
 # Passage: Die Seite /spielplan/ ist laut robots.txt gesperrt. Wir lesen deshalb nur die Startseite (Filmliste)
@@ -74,13 +74,14 @@ function Get-MagazinProgramm {
 # Die Seite zeigt etwa eine Woche. Link je Termin: die Programmseite des Kinos selbst.
 $script:CriticKinos = @(
   @{ Kino = 'nestkino Hamburg'; Seite = 'https://schanzenkino-73-hamburg.critic.de/kinoprogramm/'; Link = 'https://nestkino.de/programm/' }
+  # Holi: Bei critic.de fehlten am 19.12.2026 8 von 23 Terminen der CinemaxX-Seite. critic.de ergaenzt deshalb nur
+  # und entfernt nichts. Vollstaendig liest das Holi weiter der lokale Lauf (cinemaxx.ps1), der auch Ausfaelle entfernt.
+  @{ Kino = 'Holi Hamburg'; Seite = 'https://holi-hamburg.critic.de/kinoprogramm/'; Link = 'https://www.cinemaxx.de/kinoprogramm/holi-hamburg/jetzt-im-kino'; NurErgaenzen = $true }
 )
-# Holi gibt es unter https://holi-hamburg.critic.de/kinoprogramm/, dort fehlten am 19.12.2026 aber 8 von 23 Terminen
-# der CinemaxX-Seite. Holi kommt deshalb weiter nur ueber den lokalen Lauf (cinemaxx.ps1).
 function Get-CriticProgramme {
-  foreach ($k in $script:CriticKinos) { Get-CriticProgramm $k.Kino $k.Seite $k.Link }
+  foreach ($k in $script:CriticKinos) { Get-CriticProgramm $k.Kino $k.Seite $k.Link ([bool]$k.NurErgaenzen) }
 }
-function Get-CriticProgramm([string]$Kino, [string]$Url, [string]$Link) {
+function Get-CriticProgramm([string]$Kino, [string]$Url, [string]$Link, [bool]$NurErgaenzen = $false) {
   $erg = New-KinoErgebnis $Kino $Link
   $einmal = @{}
   try {
@@ -107,7 +108,10 @@ function Get-CriticProgramm([string]$Kino, [string]$Url, [string]$Link) {
       }
     }
   } catch { $erg.Fehler = $_.Exception.Message }
-  Complete-KinoErgebnis $erg
+  $erg = Complete-KinoErgebnis $erg
+  # Nur ergaenzen: Zeitraum auf heute setzen, dann ersetzt aktualisieren.ps1 keine spaeteren Termine
+  if ($NurErgaenzen) { $erg.Bis = $erg.Von }
+  $erg
 }
 
 # Hansa Filmstudio Bergedorf: Seite /programm mit JSON-LD (ScreeningEvent mit name, startDate, offers.url).

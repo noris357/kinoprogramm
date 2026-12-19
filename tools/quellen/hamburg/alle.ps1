@@ -16,7 +16,7 @@ function Get-HamburgProgramme {
   Get-PassageProgramm
   Get-MagazinProgramm
   Get-HansaBergedorfProgramm
-  Get-CriticProgramme              # nestkino ueber critic.de
+  Get-CriticProgramme              # nestkino ueber critic.de, Holi nur ergaenzend
 }
 
 # Lokal auf dem eigenen Rechner (tools/lokal.ps1), weil die Seiten Abrufe aus der Cloud sperren

@@ -13,7 +13,7 @@ Die Website wählt die Region über `?region=` oder die zuletzt gewählte (index
 CinemaxX und UCI (Hamburg) sperren Abrufe aus der Cloud. Sie laufen nur lokal über `tools/lokal.ps1`
 (Windows-Aufgabe „Kinoprogramm lokal“, täglich 12:30, Protokoll `tools/lokal.log`), nicht im Workflow.
 Cineplex Fürth, CinemaxX Hamburg, FilmRaum Hamburg und die laufende Woche von UCI Mundsburg und Wandsbek kommen über cineamo.com.
-nestkino (Hamburg) kommt über critic.de. Holi gibt es dort auch, aber unvollständig, es bleibt beim lokalen Lauf. Cineplex Fürth ergänzend aus gespeicherten Seiten:
+nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und ergänzt im Cloud-Lauf nur, vollständig liest es der lokale Lauf. Cineplex Fürth ergänzend aus gespeicherten Seiten:
 `eingang/` (lokal) und ein per Link freigegebener Google-Drive-Ordner (Secret `CINEPLEX_DRIVE_ORDNER`, täglich geprüft).
 
 - `index.html`, `style.css`, `app.js`: die Website, reines HTML/CSS/JavaScript ohne Build-Schritt
