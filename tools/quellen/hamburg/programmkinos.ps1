@@ -144,15 +144,22 @@ function Get-MetropolisHamburgProgramm {
   Complete-KinoErgebnis $erg
 }
 
-# Lichtmess: Programmseite mit Eintraegen <time datetime="JJJJ-MM-TT HH:MM"> und <div class="program-list__title">
+# Lichtmess: Programmseite mit Eintraegen <time datetime="JJJJ-MM-TT HH:MM"> und <div class="program-list__title">.
+# Je Monat eine Seite (?month=M-JJJJ), die Monate stehen im Untermenue. Ohne Angabe kommt der laufende Monat.
 function Get-LichtmessProgramm {
   $url = 'https://lichtmess-kino.de/programm/'
   $erg = New-KinoErgebnis 'Lichtmeß Kino' $url
   $einmal = @{}
   try {
     $html = Get-Seite $url
-    foreach ($m in [regex]::Matches($html, '(?s)<time datetime="(\d{4}-\d\d-\d\d)[^"]*">.*?program-list__title[^"]*">([^<]+)<')) {
-      Add-Termin $erg $einmal ([System.Net.WebUtility]::HtmlDecode($m.Groups[2].Value)) $m.Groups[1].Value
+    $seiten = @($html)
+    foreach ($monat in [regex]::Matches($html, 'href="\./\?month=(\d{1,2}-\d{4})"') | ForEach-Object { $_.Groups[1].Value } | Select-Object -Unique | Select-Object -Skip 1) {
+      try { $seiten += Get-Seite "$url`?month=$monat" } catch { }
+    }
+    foreach ($s in $seiten) {
+      foreach ($m in [regex]::Matches($s, '(?s)<time datetime="(\d{4}-\d\d-\d\d)[^"]*">.*?program-list__title[^"]*">([^<]+)<')) {
+        Add-Termin $erg $einmal ([System.Net.WebUtility]::HtmlDecode($m.Groups[2].Value)) $m.Groups[1].Value
+      }
     }
   } catch { $erg.Fehler = $_.Exception.Message }
   Complete-KinoErgebnis $erg

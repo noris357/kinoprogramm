@@ -95,7 +95,7 @@
     { "bezeichnung_in_excel": "CinemaxX Hamburg-Dammtor", "programm_url": "https://www.cinemaxx.de/kinoprogramm/hamburg-dammtor/jetzt-im-kino", "hinweis": "Hamburg" },
     { "bezeichnung_in_excel": "CinemaxX Hamburg-Wandsbek", "programm_url": "https://www.cinemaxx.de/kinoprogramm/hamburg-wandsbek/jetzt-im-kino", "hinweis": "Hamburg" },
     { "bezeichnung_in_excel": "CinemaxX Hamburg-Harburg", "programm_url": "https://www.cinemaxx.de/kinoprogramm/hamburg-harburg/jetzt-im-kino", "hinweis": "Hamburg" },
-    { "bezeichnung_in_excel": "Holi Hamburg", "programm_url": "https://www.cinemaxx.de/kinoprogramm/holi-hamburg/jetzt-im-kino", "hinweis": "Hamburg, gehört zu CinemaxX" },
+    { "bezeichnung_in_excel": "Holi Hamburg", "programm_url": "https://www.cinemaxx.de/kinoprogramm/holi-hamburg/jetzt-im-kino", "hinweis": "Hamburg, gehört zu CinemaxX. Lokal über CinemaxX. critic.de (https://holi-hamburg.critic.de/kinoprogramm/) ist unvollständig." },
     { "bezeichnung_in_excel": "Astor Film Lounge HafenCity", "programm_url": "https://hamburg.premiumkino.de/", "hinweis": "Hamburg" },
     { "bezeichnung_in_excel": "Savoy Filmtheater Hamburg", "programm_url": "https://savoy.premiumkino.de/", "hinweis": "Hamburg" },
     { "bezeichnung_in_excel": "UCI Hamburg-Mundsburg", "programm_url": "https://www.uci-kinowelt.de/kinoprogramm/hh-mundsburg/52/poster", "hinweis": "Hamburg" },
@@ -110,6 +110,11 @@
     { "bezeichnung_in_excel": "3001 Kino", "programm_url": "https://www.3001-kino.de/spielplan/", "hinweis": "Hamburg" },
     { "bezeichnung_in_excel": "B-Movie", "programm_url": "https://www.b-movie.de/programm/", "hinweis": "Hamburg" },
     { "bezeichnung_in_excel": "Metropolis Hamburg", "programm_url": "https://www.metropoliskino.de/kalender", "hinweis": "Hamburg" },
-    { "bezeichnung_in_excel": "Lichtmeß Kino", "programm_url": "https://lichtmess-kino.de/programm/", "hinweis": "Hamburg" }
+    { "bezeichnung_in_excel": "Lichtmeß Kino", "programm_url": "https://lichtmess-kino.de/programm/", "hinweis": "Hamburg" },
+    { "bezeichnung_in_excel": "Passage Kino Hamburg", "programm_url": "https://www.das-passage.de/", "hinweis": "Hamburg. Nur Startseite und Filmseiten, /spielplan/ ist in robots.txt gesperrt." },
+    { "bezeichnung_in_excel": "Magazin Filmkunsttheater", "programm_url": "https://www.magazinfilmkunst.de/", "hinweis": "Hamburg. Reisevorträge werden ausgelassen." },
+    { "bezeichnung_in_excel": "Hansa Filmstudio Bergedorf", "programm_url": "https://bergedorf-kino.de/programm", "hinweis": "Hamburg" },
+    { "bezeichnung_in_excel": "FilmRaum Hamburg", "programm_url": "https://www.cineamo.com/de-DE/kinos/filmraum", "hinweis": "Hamburg, über Cineamo (eigenes Programm nur über kinoheld)" },
+    { "bezeichnung_in_excel": "nestkino Hamburg", "programm_url": "https://schanzenkino-73-hamburg.critic.de/kinoprogramm/", "hinweis": "Hamburg, über critic.de (eigene Seite bettet nur kinoheld ein)" }
   ]
 }

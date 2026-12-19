@@ -1,5 +1,6 @@
 ﻿# Ausleser fuer Kinos ueber die Plattform cineamo.com (robots.txt erlaubt alle Abrufe).
-# Genutzt fuer Kinos, deren eigene Seiten automatische Abrufe sperren: Cineplex Fuerth und CinemaxX Hamburg.
+# Genutzt fuer Kinos, deren eigene Seiten automatische Abrufe sperren oder nur ueber kinoheld laufen:
+# Cineplex Fuerth, CinemaxX Hamburg, UCI Hamburg (Mundsburg, Wandsbek) und FilmRaum Hamburg.
 # Die Kinoseite /de-DE/kinos/<kennung> enthaelt das Programm der naechsten etwa sieben Tage im eingebetteten
 # Seitenzustand: je Film ein Link /de-DE/filme/<name> (Titel dort oft englisch), darunter Listeneintraege je Tag
 # ("li","JJJJ-MM-TT"). Den deutschen Titel und das Jahr liefert die Filmseite: <title>Titel (2026) – ...</title>.
@@ -12,6 +13,10 @@ $script:CineamoKinos = @(
   @{ Kino = 'CinemaxX Hamburg-Dammtor'; Kennung = 'cinemaxx-hamburg-dammtor'; Region = 'hamburg' }
   @{ Kino = 'CinemaxX Hamburg-Wandsbek'; Kennung = 'cinemaxx-hamburg-wandsbek'; Region = 'hamburg' }
   @{ Kino = 'CinemaxX Hamburg-Harburg'; Kennung = 'cinemaxx-hamburg-harburg'; Region = 'hamburg' }
+  @{ Kino = 'FilmRaum Hamburg'; Kennung = 'filmraum'; Region = 'hamburg' }   # eigene Seite nur ueber kinoheld
+  # UCI sperrt die Cloud. Ueber Cineamo kommt die laufende Woche, den laengeren Vorverkauf liefert der lokale Lauf (uci.ps1).
+  @{ Kino = 'UCI Hamburg-Mundsburg'; Kennung = 'uci-kinowelt-mundsburg'; Region = 'hamburg' }
+  @{ Kino = 'UCI Hamburg-Wandsbek'; Kennung = 'uci-kinowelt-wandsbek'; Region = 'hamburg' }
 )
 $script:CineamoTitel = @{}   # Filmseite -> deutscher Titel und Jahr, einmal je Lauf abrufen
 
