@@ -1,243 +1,264 @@
 {
-    "abfragetag":  "2026-12-19",
-    "kinos":  [
-                  {
-                      "kino":  "CinemaxX Hamburg-Dammtor",
-                      "ok":  false,
-                      "fehler":  "Timeout für den Vorgang wurde überschritten.",
-                      "von":  null,
-                      "bis":  null,
-                      "bestaetigt":  0,
-                      "neu":  0,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "CinemaxX Hamburg-Wandsbek",
-                      "ok":  false,
-                      "fehler":  "Timeout für den Vorgang wurde überschritten.",
-                      "von":  null,
-                      "bis":  null,
-                      "bestaetigt":  0,
-                      "neu":  0,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "CinemaxX Hamburg-Harburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-26",
-                      "bestaetigt":  42,
-                      "neu":  2,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "FilmRaum Hamburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-23",
-                      "bestaetigt":  12,
-                      "neu":  0,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "UCI Hamburg-Mundsburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-26",
-                      "bestaetigt":  74,
-                      "neu":  11,
-                      "entfernt":  8
-                  },
-                  {
-                      "kino":  "UCI Hamburg-Wandsbek",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-26",
-                      "bestaetigt":  79,
-                      "neu":  14,
-                      "entfernt":  12
-                  },
-                  {
-                      "kino":  "Astor Film Lounge HafenCity",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-06-22",
-                      "bestaetigt":  50,
-                      "neu":  0,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Savoy Filmtheater Hamburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-02-28",
-                      "bestaetigt":  35,
-                      "neu":  0,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Kinopolis HafenCity",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-25",
-                      "bestaetigt":  105,
-                      "neu":  18,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Studio-Kino Hamburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-01-12",
-                      "bestaetigt":  47,
-                      "neu":  7,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Elbe-Kino Hamburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-30",
-                      "bestaetigt":  25,
-                      "neu":  2,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Blankeneser Kino",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-31",
-                      "bestaetigt":  50,
-                      "neu":  4,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Koralle-Kino Hamburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-31",
-                      "bestaetigt":  79,
-                      "neu":  7,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Abaton Hamburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-27",
-                      "bestaetigt":  71,
-                      "neu":  9,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Zeise Kinos",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-03-28",
-                      "bestaetigt":  121,
-                      "neu":  11,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "3001 Kino",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-01-23",
-                      "bestaetigt":  23,
-                      "neu":  4,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "B-Movie",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2026-12-24",
-                      "bestaetigt":  4,
-                      "neu":  3,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Metropolis Hamburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-01-31",
-                      "bestaetigt":  103,
-                      "neu":  5,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Lichtmeß Kino",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-01-28",
-                      "bestaetigt":  3,
-                      "neu":  0,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Passage Kino Hamburg",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-02-10",
-                      "bestaetigt":  32,
-                      "neu":  0,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Magazin Filmkunsttheater",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-10-30",
-                      "bestaetigt":  89,
-                      "neu":  3,
-                      "entfernt":  0
-                  },
-                  {
-                      "kino":  "Hansa Filmstudio Bergedorf",
-                      "ok":  true,
-                      "fehler":  null,
-                      "von":  "2026-12-19",
-                      "bis":  "2027-01-06",
-                      "bestaetigt":  96,
-                      "neu":  0,
-                      "entfernt":  0
-                  }
-              ],
-    "neueFilme":  [
-
-                  ],
-    "ausgeschlossen":  [
-                           "Alice im Wunderland - Wheeldon (Royal Ballet \u0026 Opera 2026/27) (Recording from 15.10.2024)",
-                           "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
-                           "Cosi fan tutte - Mozart (Royal Ballet \u0026 Opera 2026/27)",
-                           "Film Quiz #5 by Monkey-Quiz (Savoy)",
-                           "George Michael - The Faith Tour",
-                           "Götterdämmerung - Wagner (Royal Ballet \u0026 Opera 2026/27)",
-                           "La fanciulla del west - Puccini (MET 2026/27)",
-                           "Manon - Massenet (MET 2026/27)",
-                           "Otello - Verdi (MET 2026/27)",
-                           "Parsifal - Wagner (MET 2026/27)",
-                           "Romeo und Julia - Prokofjew (Royal Ballet \u0026 Opera 2026/27) (Recording from 20.03.2025)",
-                           "Schwanensee - Tschaikowsky (Royal Ballet \u0026 Opera 2026/27)",
-                           "Tosca - Puccini (Royal Ballet \u0026 Opera 2026/27)"
-                       ]
+  "abfragetag": "2026-12-20",
+  "kinos": [
+    {
+      "kino": "3001 Kino",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-01-23",
+      "bestaetigt": 18,
+      "neu": 5,
+      "entfernt": 0
+    },
+    {
+      "kino": "Abaton Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-27",
+      "bestaetigt": 60,
+      "neu": 11,
+      "entfernt": 0
+    },
+    {
+      "kino": "Astor Film Lounge HafenCity",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-06-22",
+      "bestaetigt": 44,
+      "neu": 6,
+      "entfernt": 0
+    },
+    {
+      "kino": "B-Movie",
+      "ok": false,
+      "fehler": "Resource temporarily unavailable (www.b-movie.de:443)",
+      "von": "2026-12-20",
+      "bis": "2026-12-20",
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Blankeneser Kino",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-31",
+      "bestaetigt": 46,
+      "neu": 4,
+      "entfernt": 0
+    },
+    {
+      "kino": "CinemaxX Hamburg-Dammtor",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-26",
+      "bestaetigt": 41,
+      "neu": 8,
+      "entfernt": 0
+    },
+    {
+      "kino": "CinemaxX Hamburg-Harburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-27",
+      "bestaetigt": 33,
+      "neu": 10,
+      "entfernt": 0
+    },
+    {
+      "kino": "CinemaxX Hamburg-Wandsbek",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-27",
+      "bestaetigt": 29,
+      "neu": 6,
+      "entfernt": 0
+    },
+    {
+      "kino": "Elbe-Kino Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-30",
+      "bestaetigt": 23,
+      "neu": 2,
+      "entfernt": 0
+    },
+    {
+      "kino": "FilmRaum Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-25",
+      "bestaetigt": 8,
+      "neu": 5,
+      "entfernt": 0
+    },
+    {
+      "kino": "Hansa Filmstudio Bergedorf",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-01-06",
+      "bestaetigt": 90,
+      "neu": 6,
+      "entfernt": 0
+    },
+    {
+      "kino": "Holi Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-20",
+      "bestaetigt": 0,
+      "neu": 16,
+      "entfernt": 0
+    },
+    {
+      "kino": "Kinopolis HafenCity",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-26",
+      "bestaetigt": 87,
+      "neu": 35,
+      "entfernt": 0
+    },
+    {
+      "kino": "Koralle-Kino Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-31",
+      "bestaetigt": 71,
+      "neu": 8,
+      "entfernt": 0
+    },
+    {
+      "kino": "Lichtmeß Kino",
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 502 (Proxy Error).",
+      "von": "2026-12-20",
+      "bis": "2026-12-20",
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Magazin Filmkunsttheater",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-10-30",
+      "bestaetigt": 85,
+      "neu": 4,
+      "entfernt": 0
+    },
+    {
+      "kino": "Metropolis Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-01-31",
+      "bestaetigt": 100,
+      "neu": 3,
+      "entfernt": 0
+    },
+    {
+      "kino": "nestkino Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-26",
+      "bestaetigt": 7,
+      "neu": 7,
+      "entfernt": 0
+    },
+    {
+      "kino": "Passage Kino Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-02-10",
+      "bestaetigt": 24,
+      "neu": 11,
+      "entfernt": 0
+    },
+    {
+      "kino": "Savoy Filmtheater Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-02-28",
+      "bestaetigt": 33,
+      "neu": 2,
+      "entfernt": 0
+    },
+    {
+      "kino": "Studio-Kino Hamburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-01-17",
+      "bestaetigt": 42,
+      "neu": 6,
+      "entfernt": 0
+    },
+    {
+      "kino": "UCI Hamburg-Mundsburg",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-27",
+      "bestaetigt": 69,
+      "neu": 14,
+      "entfernt": 6
+    },
+    {
+      "kino": "UCI Hamburg-Wandsbek",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2026-12-27",
+      "bestaetigt": 78,
+      "neu": 14,
+      "entfernt": 9
+    },
+    {
+      "kino": "Zeise Kinos",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-20",
+      "bis": "2027-03-28",
+      "bestaetigt": 112,
+      "neu": 18,
+      "entfernt": 2
+    }
+  ],
+  "neueFilme": [
+    "Same Sun - Mit dem Fahrrad durch Afrika",
+    "Zealandia"
+  ],
+  "ausgeschlossen": [
+    "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
+    "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
+    "Cosi fan tutte - Mozart (Royal Ballet & Opera 2026/27)",
+    "Film Quiz #5 by Monkey-Quiz (Savoy)",
+    "George Michael - The Faith Tour",
+    "Götterdämmerung - Wagner (Royal Ballet & Opera 2026/27)",
+    "La fanciulla del west - Puccini (MET 2026/27)",
+    "Manon - Massenet (MET 2026/27)",
+    "Otello - Verdi (MET 2026/27)",
+    "Parsifal - Wagner (MET 2026/27)",
+    "Romeo und Julia - Prokofjew (Royal Ballet & Opera 2026/27) (Recording from 20.03.2025)",
+    "Schwanensee - Tschaikowsky (Royal Ballet & Opera 2026/27)",
+    "Tosca - Puccini (Royal Ballet & Opera 2026/27)"
+  ]
 }

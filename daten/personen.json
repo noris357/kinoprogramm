@@ -222,6 +222,12 @@
         "name": "Billy Wilder"
       }
     ],
+    "433": [
+      {
+        "id": 5834,
+        "name": "Robert Stevenson"
+      }
+    ],
     "457": [
       {
         "id": 6241,
@@ -298,6 +304,12 @@
       {
         "id": 8858,
         "name": "Ivan Reitman"
+      }
+    ],
+    "621": [
+      {
+        "id": 8876,
+        "name": "Randal Kleiser"
       }
     ],
     "630": [
@@ -398,6 +410,12 @@
       {
         "id": 4600,
         "name": "Joe Dante"
+      }
+    ],
+    "936": [
+      {
+        "id": 1927,
+        "name": "Blake Edwards"
       }
     ],
     "948": [
@@ -1084,6 +1102,12 @@
         "name": "Rainer Werner Fassbinder"
       }
     ],
+    "33719": [
+      {
+        "id": 1085093,
+        "name": "William R. Kowalchuk Jr."
+      }
+    ],
     "33954": [
       {
         "id": 5970,
@@ -1422,6 +1446,12 @@
       {
         "id": 116799,
         "name": "Greta Schiller"
+      }
+    ],
+    "96509": [
+      {
+        "id": 1193299,
+        "name": "Eduard von Borsody"
       }
     ],
     "101299": [
@@ -2112,6 +2142,12 @@
         "name": "Joe Begos"
       }
     ],
+    "611078": [
+      {
+        "id": 1310265,
+        "name": "Hans Schweikart"
+      }
+    ],
     "633756": [
       {
         "id": 930709,
@@ -2178,6 +2214,12 @@
       {
         "id": 122423,
         "name": "Yorgos Lanthimos"
+      }
+    ],
+    "752764": [
+      {
+        "id": 2060816,
+        "name": "Bruno Du Bois"
       }
     ],
     "762504": [
@@ -2323,6 +2365,16 @@
       {
         "id": 57927,
         "name": "André Schäfer"
+      }
+    ],
+    "920167": [
+      {
+        "id": 931823,
+        "name": "Hikaru Kondou"
+      },
+      {
+        "id": 1620254,
+        "name": "竹内將"
       }
     ],
     "920691": [
@@ -3299,6 +3351,12 @@
       {
         "id": 1011,
         "name": "Susanne Bier"
+      }
+    ],
+    "1303343": [
+      {
+        "id": 1482665,
+        "name": "Marie Wilke"
       }
     ],
     "1303657": [
@@ -4908,6 +4966,12 @@
         "name": "David Austin"
       }
     ],
+    "1650016": [
+      {
+        "id": 6064451,
+        "name": "Fabienne Engel"
+      }
+    ],
     "1654025": [
       {
         "id": 6080332,
@@ -5616,6 +5680,16 @@
       "regiearbeiten": 25,
       "letterboxd": "sonke-wortmann"
     },
+    "1927": {
+      "name": "Blake Edwards",
+      "geprueft": "2026-12-20",
+      "geboren": 1922,
+      "gestorben": 2010,
+      "ort": "Tulsa, Oklahoma, USA",
+      "foto": "fotos/1927.jpg",
+      "regiearbeiten": 42,
+      "letterboxd": "blake-edwards"
+    },
     "2034": {
       "name": "Danny Boyle",
       "geprueft": "2026-12-03",
@@ -6004,6 +6078,16 @@
       "regiearbeiten": 1,
       "letterboxd": ""
     },
+    "5834": {
+      "name": "Robert Stevenson",
+      "geprueft": "2026-12-20",
+      "geboren": 1905,
+      "gestorben": 1986,
+      "ort": "Buxton, Derbyshire, England, UK",
+      "foto": "fotos/5834.jpg",
+      "regiearbeiten": 48,
+      "letterboxd": "robert-stevenson"
+    },
     "5970": {
       "name": "Pier Paolo Pasolini",
       "geprueft": "2026-11-14",
@@ -6230,6 +6314,15 @@
       "foto": "fotos/8858.jpg",
       "regiearbeiten": 17,
       "letterboxd": "ivan-reitman"
+    },
+    "8876": {
+      "name": "Randal Kleiser",
+      "geprueft": "2026-12-20",
+      "geboren": 1946,
+      "ort": "Lebanon, Pennsylvania, USA",
+      "foto": "fotos/8876.jpg",
+      "regiearbeiten": 18,
+      "letterboxd": "randal-kleiser"
     },
     "9049": {
       "name": "Victor Fleming",
@@ -9225,6 +9318,14 @@
       "regiearbeiten": 3,
       "letterboxd": ""
     },
+    "931823": {
+      "name": "Hikaru Kondou",
+      "geprueft": "2026-12-20",
+      "geboren": 1969,
+      "ort": "Tokushima, Japan",
+      "regiearbeiten": 3,
+      "letterboxd": ""
+    },
     "932161": {
       "name": "Albert Serra",
       "geprueft": "2026-11-24",
@@ -9438,6 +9539,14 @@
       "ort": "München, Germany",
       "regiearbeiten": 6,
       "letterboxd": "norbert-lechner"
+    },
+    "1085093": {
+      "name": "William R. Kowalchuk Jr.",
+      "geprueft": "2026-12-20",
+      "geboren": 1943,
+      "ort": "Toronto, Ontario, Canada",
+      "regiearbeiten": 21,
+      "letterboxd": "william-r-kowalchuk-jr"
     },
     "1086487": {
       "name": "Jonas D'Adesky",
@@ -9732,6 +9841,15 @@
       "foto": "fotos/1189539.jpg",
       "regiearbeiten": 12,
       "letterboxd": "viesturs-kairiss"
+    },
+    "1193299": {
+      "name": "Eduard von Borsody",
+      "geprueft": "2026-12-20",
+      "geboren": 1898,
+      "gestorben": 1970,
+      "ort": "Wien, Austria",
+      "regiearbeiten": 31,
+      "letterboxd": "eduard-von-borsody"
     },
     "1194699": {
       "name": "Joe Begos",
@@ -10074,6 +10192,15 @@
       "regiearbeiten": 10,
       "letterboxd": ""
     },
+    "1310265": {
+      "name": "Hans Schweikart",
+      "geprueft": "2026-12-20",
+      "geboren": 1895,
+      "gestorben": 1975,
+      "ort": "Berlin, Germany",
+      "regiearbeiten": 25,
+      "letterboxd": "hans-schweikart"
+    },
     "1311556": {
       "name": "Andrea Eckerbom",
       "geprueft": "2026-11-26",
@@ -10359,6 +10486,12 @@
       "regiearbeiten": 3,
       "letterboxd": "visar-morina"
     },
+    "1482665": {
+      "name": "Marie Wilke",
+      "geprueft": "2026-12-20",
+      "regiearbeiten": 3,
+      "letterboxd": "marie-wilke"
+    },
     "1485823": {
       "name": "Thomas Kail",
       "geprueft": "2026-11-14",
@@ -10591,6 +10724,12 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 2,
       "letterboxd": "monika-grassl"
+    },
+    "1620254": {
+      "name": "竹内將",
+      "geprueft": "2026-12-20",
+      "regiearbeiten": 1,
+      "letterboxd": ""
     },
     "1625469": {
       "name": "Anu Aun",
@@ -11061,6 +11200,13 @@
       "foto": "fotos/2044648.jpg",
       "regiearbeiten": 3,
       "letterboxd": "lauris-abele"
+    },
+    "2060816": {
+      "name": "Bruno Du Bois",
+      "geprueft": "2026-12-20",
+      "geboren": 1980,
+      "regiearbeiten": 0,
+      "letterboxd": "bruno-du-bois"
     },
     "2085029": {
       "name": "Eva Müller",
@@ -12060,6 +12206,12 @@
       "geprueft": "2026-12-07",
       "regiearbeiten": 0,
       "letterboxd": ""
+    },
+    "6064451": {
+      "name": "Fabienne Engel",
+      "geprueft": "2026-12-20",
+      "regiearbeiten": 1,
+      "letterboxd": "fabienne-engel"
     },
     "6080332": {
       "name": "Felix Länge",
