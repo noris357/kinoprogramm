@@ -33,12 +33,12 @@
     },
     {
       "kino": "B-Movie",
-      "ok": false,
-      "fehler": "Resource temporarily unavailable (www.b-movie.de:443)",
+      "ok": true,
+      "fehler": null,
       "von": "2026-12-20",
-      "bis": "2026-12-20",
-      "bestaetigt": 0,
-      "neu": 0,
+      "bis": "2026-12-24",
+      "bestaetigt": 3,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -58,7 +58,7 @@
       "von": "2026-12-20",
       "bis": "2026-12-26",
       "bestaetigt": 41,
-      "neu": 8,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-20",
       "bis": "2026-12-27",
-      "bestaetigt": 33,
-      "neu": 10,
+      "bestaetigt": 35,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-20",
       "bis": "2026-12-27",
-      "bestaetigt": 29,
-      "neu": 6,
+      "bestaetigt": 31,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-20",
       "bis": "2026-12-25",
-      "bestaetigt": 8,
-      "neu": 5,
+      "bestaetigt": 9,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -127,8 +127,8 @@
       "fehler": null,
       "von": "2026-12-20",
       "bis": "2026-12-26",
-      "bestaetigt": 87,
-      "neu": 35,
+      "bestaetigt": 104,
+      "neu": 18,
       "entfernt": 0
     },
     {
@@ -144,7 +144,7 @@
     {
       "kino": "Lichtmeß Kino",
       "ok": false,
-      "fehler": "Response status code does not indicate success: 502 (Proxy Error).",
+      "fehler": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing.",
       "von": "2026-12-20",
       "bis": "2026-12-20",
       "bestaetigt": 0,
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-20",
       "bis": "2026-12-26",
-      "bestaetigt": 7,
-      "neu": 7,
+      "bestaetigt": 9,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -187,8 +187,8 @@
       "fehler": null,
       "von": "2026-12-20",
       "bis": "2027-02-10",
-      "bestaetigt": 24,
-      "neu": 11,
+      "bestaetigt": 27,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -207,8 +207,8 @@
       "fehler": null,
       "von": "2026-12-20",
       "bis": "2027-01-17",
-      "bestaetigt": 42,
-      "neu": 6,
+      "bestaetigt": 43,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -218,8 +218,8 @@
       "von": "2026-12-20",
       "bis": "2026-12-27",
       "bestaetigt": 69,
-      "neu": 14,
-      "entfernt": 6
+      "neu": 13,
+      "entfernt": 0
     },
     {
       "kino": "UCI Hamburg-Wandsbek",
@@ -228,8 +228,8 @@
       "von": "2026-12-20",
       "bis": "2026-12-27",
       "bestaetigt": 78,
-      "neu": 14,
-      "entfernt": 9
+      "neu": 16,
+      "entfernt": 0
     },
     {
       "kino": "Zeise Kinos",
@@ -237,15 +237,12 @@
       "fehler": null,
       "von": "2026-12-20",
       "bis": "2027-03-28",
-      "bestaetigt": 112,
-      "neu": 18,
-      "entfernt": 2
+      "bestaetigt": 117,
+      "neu": 13,
+      "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "Same Sun - Mit dem Fahrrad durch Afrika",
-    "Zealandia"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",

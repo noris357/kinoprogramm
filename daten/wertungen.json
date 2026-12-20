@@ -13918,6 +13918,27 @@
       }
     }
   },
+  "1266800": {
+    "geprueft": "2026-12-20",
+    "quellen": {
+      "imdb": {
+        "wert": 64.0,
+        "stimmen": 466
+      },
+      "trakt": {
+        "wert": 72.0,
+        "stimmen": 64
+      },
+      "tmdb": {
+        "wert": 74.0,
+        "stimmen": 37
+      },
+      "letterboxd": {
+        "wert": 56.0,
+        "stimmen": 1735
+      }
+    }
+  },
   "1266805": {
     "geprueft": "2026-12-06",
     "quellen": {
