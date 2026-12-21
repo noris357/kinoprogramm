@@ -1,5 +1,5 @@
 {
-  "hinweis": "Übersichtsseiten für tools/festivals-pruefen.ps1, je Region (Schlüssel wie in regionen.json). Dazu kommen von selbst alle Seiten aus dem Feld link in den festivals.json. erledigt: geprüfte Funde, die nicht in den Festivalkalender gehören, als schluessel aus festival-pruefliste.json.",
+  "hinweis": "Übersichtsseiten für tools/festivals-pruefen.ps1, je Region (Schlüssel wie in regionen.json). Dazu kommen von selbst alle Seiten aus dem Feld link in den festivals.json. uebersichten nennen auch anderes, dort zählen nur Termine mit Filmbezug. festivalseiten: weitere Seiten einzelner Festivals, dort zählt jeder Termin. erledigt: geprüfte Funde, die nicht in den Festivalkalender gehören, als schluessel aus festival-pruefliste.json.",
   "uebersichten": {
     "nuernberg": [
       "https://www.casablanca-nuernberg.de/veranstaltungen",
@@ -14,8 +14,26 @@
       "https://szene-hamburg.com/filmfestivals-in-hamburg/"
     ],
     "berlin": [
-      "https://www.berlin.de/kino/filmfestivals/"
+      "https://www.berlin.de/kino/filmfestivals/",
+      "https://www.berlin.de/kino/filmfestivals/?atpg=2",
+      "https://www.berlin.de/kino/filmfestivals/?atpg=3",
+      "https://www.berlin.de/kino/filmfestivals/?atpg=4",
+      "https://www.berlin.de/kino/filmfestivals/?atpg=5"
     ]
   },
-  "erledigt": []
+  "festivalseiten": {
+    "nuernberg": [
+      "https://www.nihrff.de/en/",
+      "https://www.fftd.net/",
+      "https://www.nuernberg.de/internet/stadtportal/filmfestival_tuerkei_deutschland.html"
+    ]
+  },
+  "erledigt": [
+    "berlin|2026-11-16|2026-12-27",
+    "berlin|2026-12-15|2026-12-21",
+    "berlin|2026-12-15|2026-12-26",
+    "berlin|2027-02-12|2027-02-17",
+    "hamburg|2027-01-21|2027-01-24",
+    "hamburg|2027-01-28|2027-01-31"
+  ]
 }

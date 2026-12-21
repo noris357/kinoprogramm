@@ -1,7 +1,7 @@
 ﻿# Sucht auf den Festivalseiten aller Regionen nach Terminen, die im Festivalkalender fehlen oder dort anders stehen.
 # Schreibt daten/festival-pruefliste.json. Der Kalender (festivals.json) wird nie automatisch geaendert.
 # Bewusst eine Datei und kein GitHub-Issue: Issues und Kommentare loesen Mails aus.
-# Seiten: Uebersichten aus daten/festival-quellen.json und alle Links aus den festivals.json. Gesperrte Seiten werden uebersprungen.
+# Seiten: Uebersichten und Festivalseiten aus daten/festival-quellen.json und alle Links aus den festivals.json. Gesperrte Seiten werden uebersprungen.
 # "seit" ist der Tag, an dem ein Fund zum ersten Mal auf der Liste stand.
 
 . "$PSScriptRoot/gemeinsam.ps1"
@@ -28,7 +28,7 @@ foreach ($r in Get-Regionen) {
   $bekannt = @{}
   foreach ($k in $kalender) { if ($k.von) { $bekannt["$(ConvertTo-IsoTag $k.von)|$(ConvertTo-IsoTag $k.bis)"] = $true } }
   $uebersichten = @($quellen.uebersichten.($r.id))
-  $seiten = @(@($uebersichten) + @($kalender | ForEach-Object { $_.link }) | Where-Object { $_ } | Select-Object -Unique)
+  $seiten = @(@($uebersichten) + @($quellen.festivalseiten.($r.id)) + @($kalender | ForEach-Object { $_.link }) | Where-Object { $_ } | Select-Object -Unique)
   $gemeldet = @{}
   foreach ($url in $seiten) {
     if (-not $texte.ContainsKey($url)) {
@@ -55,6 +55,8 @@ foreach ($r in Get-Regionen) {
     foreach ($t in $termine) {
       if ($t.bis -lt $tag -or $t.von -gt $grenze) { continue }
       if ($bekannt.ContainsKey("$($t.von)|$($t.bis)")) { continue }
+      # Hinweis von berlin.de auf jeder Seite, kein Festival
+      if ($t.text -match 'Wochenend-Tipps') { continue }
       # Uebersichten nennen auch Theater und Musik: nur Termine mit Filmbezug im Umfeld
       if ($uebersicht -and $t.text -notmatch '(?i)film|kino|cinema|movie') { continue }
       $schluessel = "$($r.id)|$($t.von)|$($t.bis)"
