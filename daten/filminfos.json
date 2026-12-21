@@ -16,8 +16,20 @@
     "jahr": "2026"
   },
   "2 Aile Arasinda|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-01"
+    "tmdb": 1301248,
+    "titel": "2 Aile Arasında",
+    "geprueft": "2026-12-01",
+    "stimmen": 0,
+    "poster": "plakate/1301248.jpg",
+    "imdb": "tt43350807",
+    "land": "Türkei",
+    "regie": "Ozan Açıktan",
+    "kinostart": "2026-12-03",
+    "laufzeit": 143,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "2026"
   },
   "2 Aile Arasında|": {
     "tmdb": 1301248,
