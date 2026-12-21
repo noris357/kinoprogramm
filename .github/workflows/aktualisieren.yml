@@ -25,6 +25,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -123,6 +124,15 @@ jobs:
             git commit -m "${{ env.NUR_AUSLASTUNG == 'true' && 'Auslastung aktualisiert' || 'Kinoprogramm aktualisiert' }} $(TZ=Europe/Berlin date +%Y-%m-%d)"
             git push
           fi
+
+      - name: Filme ohne TMDB-Treffer zur Pruefung vorlegen
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Pflegt das Issue "Filme ohne TMDB-Treffer". Faellt der Schritt aus, erscheint die Website trotzdem
+        continue-on-error: true
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./tools/pruefliste.ps1
 
       - name: GitHub Pages vorbereiten
         uses: actions/configure-pages@v5
