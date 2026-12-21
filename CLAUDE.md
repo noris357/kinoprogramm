@@ -39,6 +39,9 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
 ## Regeln
 
 - Termine bis einschließlich zum Abfragetag nie entfernen oder ändern. Spätere Termine eines Kinos nur im tatsächlich gelesenen Zeitraum ersetzen.
+- Auf der Website stehen nur Filme. Partys, Lesungen, Führungen, Quiz, Werbung und Hinweise auf Schließtage kommen als Muster in `daten/ausschluss.txt`,
+  ebenso moderierte Veranstaltungen, bei denen das Kino keinen Film nennt. Vorher auf der Kinoseite prüfen, ob ein Film läuft. Im Zweifel den Besitzer fragen.
+  Kurzfilmabende bleiben und heißen „Kurzfilmprogramm“ (`daten/titel-korrekturen.json`). „Genussvolles Kino“ (Zoo Palast) bleibt auf Wunsch des Besitzers.
 - Keine API-Schlüssel ins Repository. Schlüssel liegen nur als GitHub-Secrets (`TMDB_API_KEY`, `MDBL_API_KEY`).
 - Keine fremden Seiten mit Bot-Schutz umgehen (Cineplex, kinoheld). Keine Plakate von Kinoseiten übernehmen.
 - PowerShell-Skripte müssen unter Windows PowerShell 5.1 und PowerShell 7 laufen. `.ps1`-Dateien als UTF-8 mit BOM speichern, sonst liest Windows PowerShell Umlaute falsch.
