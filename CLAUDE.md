@@ -33,6 +33,9 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
 - `daten/festivals-erkannt.json`: von `build-data.ps1` aus den Filmhaus-Reihen erkannte Festivals (Feld `Reihe` in `programm.json`), nicht von Hand bearbeiten.
 - `tools/aktualisieren.ps1`: liest die Kinoseiten aus (`tools/quellen/*.ps1`) und gleicht mit dem Bestand ab
 - `tools/tmdb.ps1`, `tools/mdblist.ps1`, `tools/preise.ps1`: Zusatzdaten
+- `tools/pruefliste.ps1`: legt nach jedem Programmlauf kommende Filme ohne TMDB-Treffer im Issue „Filme ohne TMDB-Treffer“ vor. Der Besitzer entscheidet je Film im Chat:
+  Titel korrigieren (`titel-korrekturen.json`), Nummer eintragen (`tmdb-zuordnung.json`), ausschließen (`ausschluss.txt`) oder so lassen (`null` in `tmdb-zuordnung.json`).
+  Vorschläge vorher recherchieren und belegen. Schlüssel in `tmdb-zuordnung.json` ist „Titel|Produktionsjahr“ genau wie im Bestand.
 - `tools/auslastung.ps1`: Auslastungsstufen der Cinecitta-Gruppe nach `daten/auslastung.json` (Rubrik „Schnell vergriffen“)
 - `.github/workflows/aktualisieren.yml`: Programmlauf täglich morgens, zusätzlich dienstags abends und donnerstags nachmittags, Veröffentlichung
 
