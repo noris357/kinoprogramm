@@ -21,6 +21,11 @@ $faelle = [ordered]@{
   # Weihnachtsfilme unter dem Titel, den TMDB kennt
   "National Lampoon's X-Mas Vacation" = 'Schöne Bescherung'
   'Tabaluga & Leo - Der Weihnachtsfilm' = 'Tabaluga - Der Weihnachtsfilm'
+  # Tippfehler, Sprachangaben und Reihennamen der Kinos
+  'Mein Frau, unsere Schwiegertochter und ich' = 'Meine Frau, unsere Schwiegertochter und ich'
+  '2 Aile Arasinda (türk.)' = '2 Aile Arasında'
+  'Der Schöne Mittwoch präsentiert von radioeins: Eine Schule für Jane Cumming' = 'Eine Schule für Jane Cumming'
+  'The Angry Birds Movie 3' = 'Angry Birds 3 - Der Film'
 }
 $fehler = 0
 foreach ($f in $faelle.GetEnumerator()) {
