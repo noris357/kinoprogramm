@@ -11,12 +11,13 @@
   const DAUERBRENNER_WOCHEN = 6;     // mindestens so viele Kinowochen am Stück
   const FILME_JE_RUBRIK = 3;         // höchstens so viele Filme je Rubrik
   const NEU_HOECHSTALTER = 1;        // "neu": Produktionsjahr höchstens so viele Jahre zurück, damit Wiederaufführungen nicht als Neustart zählen
-  // ---------- Statistik: ausgeblendete Diagramme (Zeile entfernen zeigt das Diagramm wieder) ----------
+  // ---------- Statistik und Kinos: ausgeblendete Diagramme (Zeile entfernen zeigt das Diagramm wieder) ----------
   const DIAGRAMME_AUS = [
     'd-sankey',    // Lebenslauf der Neustarts
     'd-karte',     // Ø Score nach Produktionsland
     'd-hantel',    // Spieltage je Produktionsjahr
     'd-laender',   // Filme pro Tag nach Land
+    'd-ueberschneidung',   // Kinos: Welche Kinos spielen dasselbe?
   ];
   const OHNE_HIGHLIGHT = /^(Sneak Preview|Kult Sneak|Kurzfilmprogramm)$/;
 
@@ -26,6 +27,9 @@
   // Ortsangaben am Ende von Kinonamen, die in der Anzeige wegfallen (Monogramm, kurze Namen)
   const ORT_ENDE = /\s*(Nürnberg|Fürth|Erlangen|Hamburg|Berlin)$/;
   const $ = (sel) => document.querySelector(sel);
+  // Ausgeblendete Diagramme (DIAGRAMME_AUS) aus der Seite nehmen und nicht zeichnen
+  const entferneAusgeblendete = () => DIAGRAMME_AUS.forEach((id) => { const e = document.getElementById(id); if (e) e.remove(); });
+  const zeichneWenn = (id, zeichner) => { if (!DIAGRAMME_AUS.includes(id)) zeichner(id); };
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   // "im Filmhaus", aber "in der Meistersingerhalle": Präposition mit Artikel vor dem ersten Kinonamen einer Liste
   const imOrt = (namen) => `${/halle\b/i.test(namen[0] || '') ? 'in der' : 'im'} ${namen.join(', ')}`;
@@ -1006,8 +1010,7 @@
         <div class="tafel"><h3>Nach Land</h3><p class="hinweis">Die zwölf häufigsten Produktionsländer. Koproduktionen zählen für jedes Land.</p>${laender.length ? balken(laender, 'land') : '<p class="leer">Keine Daten.</p>'}</div>
       </div>`;
 
-    DIAGRAMME_AUS.forEach((id) => { const e = document.getElementById(id); if (e) e.remove(); });
-    const zeige = (id, zeichner) => { if (!DIAGRAMME_AUS.includes(id)) zeichner(id); };
+    entferneAusgeblendete();
 
     const maxFilme = Math.max(1, ...reiheAb.map((p) => p.n));
     const stF = schritt(maxFilme);
@@ -1026,11 +1029,11 @@
       tipp: (p) => (p.n == null ? `${datum(p.d)}<br>keine Filme mit Score` : `${datum(p.d)}<br>Ø Score <b>${p.n.toLocaleString('de-DE', { maximumFractionDigits: 1 })}</b> aus ${p.anzahl} ${p.anzahl === 1 ? 'Film' : 'Filmen'}`),
       beschreibung: 'Liniendiagramm: durchschnittlicher Score pro Tag',
     });
-    zeige('d-laender', (id) => laenderLinien(id, laenderTag));
-    zeige('d-streu', (id) => streuDiagramm(id, daten));
-    zeige('d-karte', (id) => weltkarte(id, daten));
-    zeige('d-sankey', (id) => sankeyNeustarts(id, daten));
-    zeige('d-hantel', (id) => hantelDiagramm(id, daten));
+    zeichneWenn('d-laender', (id) => laenderLinien(id, laenderTag));
+    zeichneWenn('d-streu', (id) => streuDiagramm(id, daten));
+    zeichneWenn('d-karte', (id) => weltkarte(id, daten));
+    zeichneWenn('d-sankey', (id) => sankeyNeustarts(id, daten));
+    zeichneWenn('d-hantel', (id) => hantelDiagramm(id, daten));
   }
 
   // Filme pro Tag nach Land: gleiche Zeitachse wie "Ø Score pro Tag" (Projektstart bis zum letzten Tag mit Terminen).
@@ -2031,7 +2034,8 @@
       </div>
       <h2 class="statistik-zwischentitel">Die Kinos im Einzelnen</h2>
       <div class="kino-raster">${karten}</div>`;
-    kinoHeatmap('d-ueberschneidung', liste);
+    entferneAusgeblendete();
+    zeichneWenn('d-ueberschneidung', (id) => kinoHeatmap(id, liste));
     kinoScoreVerteilung('d-kinoscore', liste);
   }
 
@@ -2085,8 +2089,12 @@
     }).filter((z) => z.fs.length).sort((a, b) => b.median - a.median);
     if (!zeilen.length) { ziel.innerHTML = '<p class="leer">Keine Filme mit Score.</p>'; return; }
     const B = Math.max(ziel.clientWidth, 280), schmal = B < 500;
-    const links = schmal ? 52 : 170, zeile = 26, H = zeilen.length * zeile + 30;
-    const kurzV = kurzNamen(zeilen.map((z) => z.e.k.name));
+    // Kinonamen immer ausgeschrieben: neben der Zeile, solange sie höchstens ein Drittel der Breite brauchen, sonst darüber
+    const stift = document.createElement('canvas').getContext('2d');
+    stift.font = `11px ${getComputedStyle(rahmen).fontFamily}`;
+    const nameBreite = Math.ceil(Math.max(...zeilen.map((z) => stift.measureText(z.e.k.name).width))) + 14;
+    const darueber = schmal || nameBreite > B / 3;
+    const links = darueber ? 10 : Math.max(170, nameBreite), kopf = darueber ? 16 : 0, zeile = 26 + kopf, H = zeilen.length * zeile + 30;
     const alle = zeilen.flatMap((z) => z.fs.map((f) => f.genau ?? f.bewertung));
     const sMin = Math.floor(Math.min(...alle) / 10) * 10, sMax = Math.ceil(Math.max(...alle) / 10) * 10;
     const x = (s) => links + ((s - sMin) / (sMax - sMin)) * (B - links - 10);
@@ -2094,14 +2102,14 @@
     for (let s = sMin; s <= sMax; s += 10) { gitter += `<line x1="${x(s)}" x2="${x(s)}" y1="4" y2="${H - 22}"/>`; ticks += `<text x="${x(s)}" y="${H - 6}" text-anchor="middle">${s}</text>`; }
     const punkte = [];
     const reihen = zeilen.map((z, i) => {
-      const ym = 4 + i * zeile + zeile / 2;
+      const ym = 4 + i * zeile + kopf + 13;
       const kreise = z.fs.map((f) => {
-        const versatz = ((((f.id * 9301 + 49297) % 233280) / 233280) - 0.5) * (zeile - 10);
+        const versatz = ((((f.id * 9301 + 49297) % 233280) / 233280) - 0.5) * 16;
         const p = { f, x: x(f.genau ?? f.bewertung), y: ym + versatz, kino: z.e.k.name };
         punkte.push(p);
         return `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${schmal ? 2 : 2.5}"/>`;
       }).join('');
-      return `<text class="kinoname" x="${links - 8}" y="${ym + 4}" text-anchor="end">${esc(schmal ? kurzV[i] : z.e.k.name)}</text>${kreise}<line class="median" x1="${x(z.median)}" x2="${x(z.median)}" y1="${ym - zeile / 2 + 3}" y2="${ym + zeile / 2 - 3}"/>`;
+      return `<text class="kinoname" x="${darueber ? 0 : links - 8}" y="${darueber ? ym - 15 : ym + 4}" text-anchor="${darueber ? 'start' : 'end'}">${esc(z.e.k.name)}</text>${kreise}<line class="median" x1="${x(z.median)}" x2="${x(z.median)}" y1="${ym - 10}" y2="${ym + 10}"/>`;
     }).join('');
     ziel.innerHTML = `<svg viewBox="0 0 ${B} ${H}" role="img" aria-label="Score-Verteilung je Kino"><g class="gitter">${gitter}</g><g class="streu">${reihen}</g><circle class="markiert" r="5" hidden/><g class="achse">${ticks}</g></svg>`;
     const svg = ziel.querySelector('svg'), mark = svg.querySelector('.markiert');
