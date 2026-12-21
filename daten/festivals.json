@@ -24,9 +24,9 @@
     },
     {
       "id": "fftd-2027", "name": "Filmfestival Türkei/Deutschland", "art": "Länderfokus",
-      "von": "2027-03-05", "bis": "2027-03-14", "sicher": true,
+      "von": "2027-03-08", "bis": "2027-03-14", "sicher": true,
       "kinos": ["Filmhaus Nürnberg"], "reihe": "Türkei", "land": "Türkei",
-      "link": "https://www.nuernberg.de/internet/kommunikation_stadtmarketing/filmfestivals.html",
+      "link": "https://www.fftd.net/",
       "beschreibung": "Bundesweit wichtigstes Festival für den Dialog zwischen deutschem und türkischem Kino, mit Öngören-Preis für Demokratie und Menschenrechte."
     },
     {
@@ -45,9 +45,9 @@
     },
     {
       "id": "nihrff-2027", "name": "Nuremberg International Human Rights Film Festival", "art": "Thema",
-      "von": "2027-10-01", "bis": "2027-10-31", "sicher": false, "zeitraumText": "Oktober 2027",
+      "von": "2027-10-13", "bis": "2027-10-20", "sicher": true,
       "kinos": [],
-      "link": "https://www.nuernberg.de/internet/kommunikation_stadtmarketing/filmfestivals.html",
+      "link": "https://www.nihrff.de/en/",
       "beschreibung": "Filmfestival der Menschenrechte, alle zwei Jahre im Oktober, mit dem Nürnberger Filmpreis der Menschenrechte."
     },
     {
