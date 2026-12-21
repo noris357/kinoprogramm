@@ -32,7 +32,10 @@ function Get-YorckProgramme {
       $html = Get-Seite $url
       $m = [regex]::Match($html, '<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', 'Singleline')
       if (-not $m.Success) { throw 'Kein __NEXT_DATA__ gefunden' }
-      $filme = @(($m.Groups[1].Value | ConvertFrom-Json).props.pageProps.filmsSpecials)
+      # PowerShell 7 wandelt Datumstexte beim JSON-Einlesen in DateTime um (Format und Zeitzone gingen verloren).
+      # Ein vorangestelltes "@" haelt startTime als Text, unten wird es wieder entfernt.
+      $json = $m.Groups[1].Value -replace '"startTime":"', '"startTime":"@'
+      $filme = @(($json | ConvertFrom-Json).props.pageProps.filmsSpecials)
       $heute = (Get-Heute).ToString('yyyy-MM-dd')
 
       # Anfangszeit -> Name der Reihe (nur Film Series und Festival)
@@ -46,8 +49,9 @@ function Get-YorckProgramme {
         $link = if ($f.fields.slug) { "https://www.yorck.de/de/filme/$($f.fields.slug)" } else { $url }
         foreach ($s in @($f.fields.sessions)) {
           $zeit = [string]$s.fields.startTime
-          if ($zeit.Length -lt 10) { continue }
-          $tag = $zeit.Substring(0, 10)
+          $iso = $zeit.TrimStart('@')
+          if ($iso -notmatch '^\d{4}-\d\d-\d\d') { continue }
+          $tag = $iso.Substring(0, 10)
           if ($tag -lt $heute) { continue }
           Add-Termin $erg $einmal $titel $tag @{ Link = $link; Reihe = $reihen[$zeit] }
         }
