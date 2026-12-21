@@ -18,6 +18,9 @@ $faelle = [ordered]@{
   'Buster Keaton Shorts' = 'Buster Keaton Shorts'
   'Preview: We Are All Strangers' = 'We Are All Strangers'
   'Sneak Preview' = 'Sneak Preview'
+  # Weihnachtsfilme unter dem Titel, den TMDB kennt
+  "National Lampoon's X-Mas Vacation" = 'Schöne Bescherung'
+  'Tabaluga & Leo - Der Weihnachtsfilm' = 'Tabaluga - Der Weihnachtsfilm'
 }
 $fehler = 0
 foreach ($f in $faelle.GetEnumerator()) {

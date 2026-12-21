@@ -11688,8 +11688,21 @@
     "jahr": "2026"
   },
   "National Lampoon's X-Mas Vacation|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-21"
+    "tmdb": 5825,
+    "titel": "Schöne Bescherung",
+    "geprueft": "2026-11-23",
+    "stimmen": 2857,
+    "poster": "plakate/5825.jpg",
+    "bewertung": "7,2",
+    "imdb": "tt0097958",
+    "land": "Vereinigte Staaten",
+    "regie": "Jeremiah S. Chechik",
+    "kinostart": "1990-11-14",
+    "laufzeit": 97,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "1989"
   },
   "National Theatre Live: Fleabag|": {
     "tmdb": 620350,
@@ -14884,10 +14897,6 @@
       "Dokumentarfilm"
     ],
     "jahr": "2024"
-  },
-  "Tabaluga & Leo - Der Weihnachtsfilm|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-11-24"
   },
   "Tafiti - Ab durch die Wüste|": {
     "tmdb": 1437198,
