@@ -1,6 +1,13 @@
 {
-  "hinweis": "Festivalkalender der Region Hamburg, Aufbau wie daten/festivals.json (Nürnberg). Felder und Zuordnungsregeln stehen dort im Feld hinweis.",
+  "hinweis": "Festivalkalender der Region Hamburg, Aufbau wie daten/festivals.json (Nürnberg). Felder und Zuordnungsregeln stehen dort im Feld hinweis. Termine von hamburg.de, szene-hamburg.com und den Seiten der Festivals, Stand 21.12.2026. reihe: Vorstellungen zählen erst, wenn das Kino sie unter dieser Reihe führt (bisher Metropolis und Magazin).",
   "festivals": [
+    {
+      "id": "franzoesische-filmwoche-hamburg-2026", "name": "Französische Filmwoche", "art": "Länderfokus",
+      "von": "2026-11-19", "bis": "2026-11-25", "sicher": true,
+      "kinos": ["Metropolis Hamburg"], "reihe": "Französische Filmwoche",
+      "link": "https://lepetitjournal.com/hambourg/agenda/cinema/semaine-du-film-francais-2026-a-hambourg",
+      "beschreibung": "Neue Filme aus Frankreich, viele davon aus dem Programm von Cannes. Unsere Hamburger Daten beginnen erst am 23. November, frühere Vorstellungen fehlen."
+    },
     {
       "id": "fantasy-filmfest-white-nights-hamburg-2027", "name": "Fantasy Filmfest White Nights", "art": "Genre",
       "von": "2027-02-04", "bis": "2027-02-07", "sicher": true,
@@ -9,11 +16,85 @@
       "beschreibung": "Winterausgabe des Genrefestivals: rund 17 Filme an einem Wochenende. Der Spielort in Hamburg steht noch nicht fest."
     },
     {
+      "id": "abgedreht-2027", "name": "abgedreht!", "art": "Thema",
+      "von": "2027-03-24", "bis": "2027-03-25", "sicher": true,
+      "kinos": ["Zeise Kinos"], "reihe": "abgedreht",
+      "link": "https://www.hamburg-tourism.de/sehen-erleben/veranstaltungen/veranstaltungskalender/hamburger-nachwuchsfilmfestival-abgedreht/",
+      "beschreibung": "37. Hamburger Nachwuchsfilmfestival in den Zeise Kinos."
+    },
+    {
+      "id": "klappe-auf-2027", "name": "Klappe auf!", "art": "Thema",
+      "von": "2027-04-02", "bis": "2027-04-03", "sicher": true,
+      "kinos": ["Metropolis Hamburg"], "reihe": "Klappe auf",
+      "link": "https://filmfreeway.com/KLAPPEAUFKurzfilmfestival",
+      "beschreibung": "Inklusives und barrierearmes Kurzfilmfestival, alle zwei Jahre im Metropolis."
+    },
+    {
+      "id": "dokumentarfilmwoche-hamburg-2027", "name": "dokumentarfilmwoche hamburg", "art": "Thema",
+      "von": "2027-04-20", "bis": "2027-04-25", "sicher": true,
+      "kinos": ["Metropolis Hamburg", "3001 Kino", "Lichtmeß Kino", "B-Movie"], "reihe": "dokumentarfilmwoche",
+      "link": "https://www.hamburg.de/kultur/festival/dokumentarfilmwoche-382006",
+      "beschreibung": "24. Ausgabe: sechs Tage Dokumentarfilme abseits des Mainstreams in mehreren Programmkinos."
+    },
+    {
+      "id": "chinese-film-festival-hamburg-2027", "name": "Chinese Film Festival Hamburg", "art": "Länderfokus",
+      "von": "2027-05-05", "bis": "2027-05-09", "sicher": true,
+      "kinos": ["Metropolis Hamburg", "Lichtmeß Kino"], "reihe": "Chinese Film Festival",
+      "link": "https://chinesefilmfest.de",
+      "beschreibung": "Lang- und Kurzfilme aus China und der chinesischen Community."
+    },
+    {
+      "id": "kurzfilm-festival-hamburg-2027", "name": "Kurzfilm Festival Hamburg", "art": "Thema",
+      "von": "2027-06-01", "bis": "2027-06-06", "sicher": true,
+      "kinos": [], "reihe": "Kurzfilm Festival Hamburg",
+      "link": "https://festival.shortfilm.com/en/home",
+      "beschreibung": "43. Ausgabe mit internationalem und deutschem Wettbewerb. Die Kinos für 2027 stehen noch nicht fest."
+    },
+    {
+      "id": "mo-und-friese-2027", "name": "Mo&Friese", "art": "Kinder",
+      "von": "2027-06-01", "bis": "2027-06-06", "sicher": true,
+      "kinos": ["3001 Kino", "Abaton Hamburg", "Metropolis Hamburg", "Zeise Kinos"], "reihe": "Friese",
+      "link": "https://www.hamburg.de/kultur/festival/junges-kurzfilm-festival-381642",
+      "beschreibung": "29. Junges Kurzfilm Festival Hamburg mit Kurzfilmen für Kinder und Jugendliche, zeitgleich mit dem Kurzfilm Festival."
+    },
+    {
+      "id": "japan-filmfest-hamburg-2027", "name": "Japan-Filmfest Hamburg", "art": "Länderfokus",
+      "von": "2027-06-16", "bis": "2027-06-20", "sicher": true,
+      "kinos": ["Metropolis Hamburg", "Studio-Kino Hamburg"], "reihe": "Japan-Filmfest",
+      "link": "https://jffh.de/",
+      "beschreibung": "28. Ausgabe des Festivals für aktuelles und klassisches Kino aus Japan."
+    },
+    {
       "id": "filmfest-hamburg-2027", "name": "Filmfest Hamburg", "art": "Thema",
-      "von": "2027-09-23", "bis": "2027-10-02", "sicher": false, "zeitraumText": "voraussichtlich Ende September 2027",
-      "kinos": [],
+      "von": "2027-09-30", "bis": "2027-10-09", "sicher": true,
+      "kinos": ["Abaton Hamburg", "CinemaxX Hamburg-Dammtor", "Metropolis Hamburg", "Passage Kino Hamburg", "Studio-Kino Hamburg"], "reihe": "Filmfest Hamburg",
       "link": "https://www.filmfesthamburg.de/",
-      "beschreibung": "Großes internationales Filmfestival mit Premieren aus aller Welt in vielen Hamburger Kinos."
+      "beschreibung": "Großes internationales Filmfestival mit Premieren aus aller Welt."
+    },
+    {
+      "id": "queer-film-festival-hamburg-2027", "name": "Hamburg International Queer Film Festival", "art": "Thema",
+      "von": "2027-10-19", "bis": "2027-10-24", "sicher": true,
+      "kinos": ["Metropolis Hamburg", "Passage Kino Hamburg", "3001 Kino", "B-Movie"], "reihe": "Queer Film Festival",
+      "link": "https://www.hamburg.de/kultur/festival/hamburg-international-queer-film-festival-382072",
+      "beschreibung": "Das älteste queere Filmfestival Deutschlands. Kinos nach der Ausgabe 2026, das Programm für 2027 folgt."
+    },
+    {
+      "id": "fantasy-filmfest-hamburg", "name": "Fantasy Filmfest", "art": "Genre",
+      "kinos": [],
+      "link": "https://fantasyfilmfest.com/",
+      "beschreibung": "Hauptausgabe des Genrefestivals mit Horror, Thriller und Science Fiction, voraussichtlich im September 2027."
+    },
+    {
+      "id": "binnenalster-filmfest", "name": "Binnenalster Filmfest", "art": "Open Air",
+      "kinos": [],
+      "link": "https://www.hamburg.de/kultur/festival",
+      "beschreibung": "Kostenloses Open-Air-Kino am Jungfernstieg mit Leinwand auf der Alster, voraussichtlich im September 2027."
+    },
+    {
+      "id": "juedische-filmtage-hamburg", "name": "Jüdische Filmtage Hamburg", "art": "Thema",
+      "kinos": ["Zeise Kinos", "Abaton Hamburg", "Metropolis Hamburg"], "reihe": "Jüdische Filmtage",
+      "link": "https://szene-hamburg.com/filmfestivals-in-hamburg/",
+      "beschreibung": "Filme zu jüdischem Leben und jüdischer Geschichte in drei Hamburger Kinos."
     }
   ]
 }
