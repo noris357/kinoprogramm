@@ -94,6 +94,54 @@ function Get-Scores($FilmeRoh, $BezugRoh, $Einstellungen) {
   @{ werte = $ergebnis; statistik = $statistik }
 }
 
+# ---------- Kritik und Publikum ----------
+# Zwei Teilwerte aus denselben Quellen und Gewichten wie der Score. Kritiken vergeben andere Skalen und streuen staerker als das Publikum.
+# Deshalb werden beide Seiten ueber alle Filme mit genug Wertungen auf denselben Mittelwert und dieselbe Streuung gebracht:
+# Gleiche Zahlen heissen, dass der Film bei beiden im Vergleich zu anderen Filmen gleich gut ankommt.
+$script:kritikQuellen = @('metacritic', 'tomatoes')
+$script:publikumQuellen = @('letterboxd', 'imdb', 'tmdb', 'popcorn', 'metacriticuser')
+$script:minKritiken = 10       # so viele Kritiken und
+$script:minStimmen = 200       # so viele Publikumsstimmen braucht ein Film mindestens
+
+function Get-GruppenWert($Film, $Quellen, $Statistik, $Gewichte, [double]$MinStimmen) {
+  $sz = 0.0; $sw = 0.0; $stimmen = 0.0
+  foreach ($q in $Quellen) {
+    if (-not $Film.ContainsKey($q) -or -not $Statistik.ContainsKey($q)) { continue }
+    if ($Film[$q].stimmen) { $stimmen += $Film[$q].stimmen }
+    $sz += $Gewichte[$q] * ($Film[$q].angepasst - $Statistik[$q].mittel) / $Statistik[$q].sd; $sw += $Gewichte[$q]
+  }
+  if ($sw -le 0 -or $stimmen -lt $MinStimmen) { return $null }
+  $sz / $sw
+}
+function Get-Verteilung($Werte) {
+  $m = ($Werte | Measure-Object -Average).Average
+  $sd = [math]::Sqrt((($Werte | ForEach-Object { ($_ - $m) * ($_ - $m) } | Measure-Object -Sum).Sum) / [math]::Max(1, @($Werte).Count - 1))
+  @{ mittel = $m; sd = $sd }
+}
+# Rueckgabe: ID -> @{ kritik; publikum } (ganze Zahlen). Vorher muss Get-Scores mit denselben Filmen gelaufen sein ('angepasst').
+# $BezugWerte: Scores der Bezugsgruppe.
+function Get-KritikPublikum($FilmeRoh, $BezugRoh, $Statistik, $BezugWerte, $Einstellungen) {
+  $paar = {
+    param($Film)
+    $k = Get-GruppenWert $Film $script:kritikQuellen $Statistik $Einstellungen.gewichte $script:minKritiken
+    $p = Get-GruppenWert $Film $script:publikumQuellen $Statistik $Einstellungen.gewichte $script:minStimmen
+    if ($null -ne $k -and $null -ne $p) { @{ k = $k; p = $p } }
+  }
+  $basis = @{}
+  foreach ($id in $BezugRoh.Keys) { $x = & $paar $BezugRoh[$id]; if ($x) { $basis[$id] = $x } }
+  $aus = @{}
+  if ($basis.Count -lt 20) { return $aus }
+  $vk = Get-Verteilung @($basis.Values | ForEach-Object { $_.k })
+  $vp = Get-Verteilung @($basis.Values | ForEach-Object { $_.p })
+  $ziel = Get-Verteilung @($basis.Keys | ForEach-Object { $BezugWerte[$_] })
+  $skala = { param($z, $v) [int][math]::Max(1, [math]::Min(99, [math]::Round($ziel.mittel + $ziel.sd * ($z - $v.mittel) / $v.sd))) }
+  foreach ($id in $FilmeRoh.Keys) {
+    $x = & $paar $FilmeRoh[$id]
+    if ($x) { $aus[$id] = @{ kritik = (& $skala $x.k $vk); publikum = (& $skala $x.p $vp) } }
+  }
+  $aus
+}
+
 # ---------- Verlauf (daten/score-verlauf.json) ----------
 # Im Speicher: @{ schnitt = Liste; filme = @{ TMDB-ID = Liste } }, Listeneintraege @{ tag; wert }
 function ConvertTo-ScorePunkte($Liste) {

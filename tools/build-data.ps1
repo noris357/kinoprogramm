@@ -195,6 +195,9 @@ foreach ($g in $gruppen.Values) {
 $bezugRoh = Get-ScoreBezug $infos.Values $mdb $scoreEinstellungen
 $ergebnis = Get-Scores $wertRoh $bezugRoh $scoreEinstellungen
 $statistik = $ergebnis.statistik
+# Kritik und Publikum getrennt. Die Scores der Bezugsgruppe geben die gemeinsame Skala vor.
+$bezugWerte = (Get-Scores $bezugRoh $bezugRoh $scoreEinstellungen).werte
+$kritikPublikum = Get-KritikPublikum $wertRoh $bezugRoh $statistik $bezugWerte $scoreEinstellungen
 $scores = @{}
 $scoresGenau = @{}
 foreach ($id in $ergebnis.werte.Keys) {
@@ -266,6 +269,7 @@ foreach ($g in $gruppen.Values) {
     foreach ($f in 'poster', 'tmdb', 'kinostart', 'laufzeit') { if ($i.$f) { $zusatz[$f] = $i.$f } }
     if ($i.genres) { $zusatz.genres = @($i.genres) }
     if ($scores.ContainsKey($g.Id)) { $zusatz.score = $scores[$g.Id]; $zusatz.scoreGenau = $scoresGenau[$g.Id] }
+    if ($kritikPublikum.ContainsKey($g.Id)) { $zusatz.kritik = $kritikPublikum[$g.Id].kritik; $zusatz.publikum = $kritikPublikum[$g.Id].publikum }
     if ($i.tmdb -and $preise.ContainsKey([string]$i.tmdb)) { $zusatz.preise = $preise[[string]$i.tmdb] }
     if ($zusatz.Count) { $eintrag += , $zusatz }
   }
