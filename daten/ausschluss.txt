@@ -69,3 +69,8 @@
 (?i)^(Heiligabend|Silvester) ist zu!
 # Offener Abend im B-Movie: die Filme des Abends stehen einzeln im Programm
 (?i)^Special: Heiligabend zusammen\b
+# Moderierte Veranstaltungen, bei denen das Kino keinen Film nennt
+(?i)^Krimizeit$
+(?i)^Hamburg soll gesund bleiben\b
+# Konzertfilm, der nicht ins Programm soll
+(?i)^Raye presents\b
