@@ -1,14 +1,12 @@
-﻿# Legt dem Besitzer kommende Filme ohne TMDB-Treffer zur Pruefung vor: ein GitHub-Issue "Filme ohne TMDB-Treffer".
-# Aufruf im Workflow nach tools/tmdb.ps1 (braucht gh und GH_TOKEN). Neue Filme meldet zusaetzlich ein Kommentar,
-# denn nur Kommentare loesen eine Benachrichtigung aus. Ist nichts mehr offen, wird das Issue geschlossen.
+﻿# Schreibt kommende Filme ohne TMDB-Treffer nach daten/pruefliste.json, damit Claude sie dem Besitzer vorlegen kann.
+# Bewusst eine Datei und kein GitHub-Issue: Issues und Kommentare loesen Mails aus.
+# Aufruf im Workflow nach tools/tmdb.ps1. "seit" ist der Tag, an dem ein Film zum ersten Mal auf der Liste stand.
 # Erledigt ist ein Film, sobald er in daten/tmdb-zuordnung.json steht (Nummer oder null fuer "kein TMDB-Eintrag"),
 # in daten/titel-korrekturen.json umbenannt oder in daten/ausschluss.txt ausgeschlossen ist.
-# -NurAnzeigen gibt die Liste aus, ohne GitHub anzusprechen.
-param([switch]$NurAnzeigen)
 
 . "$PSScriptRoot/gemeinsam.ps1"
 $daten = (Resolve-Path "$PSScriptRoot/../daten").Path
-$issueTitel = 'Filme ohne TMDB-Treffer'
+$ziel = "$daten/pruefliste.json"
 $heute = (Get-Heute).ToString('yyyy-MM-dd')
 
 $infos = @{}
@@ -16,8 +14,9 @@ $infos = @{}
 $zuordnung = @{}
 (Get-Content "$daten/tmdb-zuordnung.json" -Raw -Encoding UTF8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $zuordnung[$_.Name] = $true }
 
-# Titel stammen von fremden Seiten: als Code setzen, damit sie weder Formatierung noch Erwaehnungen ausloesen
-function ConvertTo-Zelle([string]$Text) { '`' + ([regex]::Replace($Text, '[`|\r\n]', ' ')).Trim() + '`' }
+# Seit wann steht ein Film auf der Liste? Aus der vorherigen Fassung uebernehmen
+$seit = @{}
+if (Test-Path $ziel) { foreach ($f in (Get-Content $ziel -Raw -Encoding UTF8 | ConvertFrom-Json).filme) { $seit[$f.schluessel] = ConvertTo-IsoTag $f.seit } }
 
 $offen = [ordered]@{}
 foreach ($r in Get-Regionen) {
@@ -35,73 +34,16 @@ foreach ($r in Get-Regionen) {
     if (-not $f.Link -and $z.PSObject.Properties['Link'] -and "$($z.Link)" -match '^https?://[^\s<>()|]+$') { $f.Link = $z.Link }
   }
 }
-# Kennung je Film, unsichtbar im Text des Issues. Daran erkennt der naechste Lauf, was schon gemeldet ist.
-$sha = [Security.Cryptography.SHA256]::Create()
-function Get-Kennung([string]$Text) { 'film:' + (-join ($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($Text))[0..7] | ForEach-Object { $_.ToString('x2') })) }
-
-$liste = @($offen.GetEnumerator() | Sort-Object { $_.Value.Datum }, { $_.Value.Titel } | ForEach-Object {
+$filme = @($offen.GetEnumerator() | Sort-Object { $_.Value.Datum }, { $_.Value.Titel } | ForEach-Object {
   $f = $_.Value
-  $d = $f.Datum.Substring(8, 2) + '.' + $f.Datum.Substring(5, 2) + '.' + $f.Datum.Substring(0, 4)
-  $angaben = (@($f.Jahr, $f.Regie) | Where-Object { $_ }) -join ', '
-  $suche = 'https://www.themoviedb.org/search?query=' + [uri]::EscapeDataString((Get-BereinigterTitel $f.Titel)).Replace('(', '%28').Replace(')', '%29')
-  $links = "[TMDB]($suche)" + $(if ($f.Link) { " · [Kino]($($f.Link))" })
-  [pscustomobject]@{ Kennung = Get-Kennung $_.Key; Zeile = "| $(ConvertTo-Zelle $f.Titel) | $(if ($angaben) { ConvertTo-Zelle $angaben }) | $d | $(ConvertTo-Zelle $f.Kino) | $links |" }
-})
-$kopf = "| Titel | Angaben | Erster Termin | Kino | Links |`n| --- | --- | --- | --- | --- |`n"
-$text = @"
-Diese Filme mit kommenden Terminen hat TMDB nicht gefunden. Je Eintrag gibt es vier Möglichkeiten:
-
-- **Titel korrigieren**, wenn der Film dort anders heißt
-- **TMDB-Nummer nennen**, wenn du den Eintrag gefunden hast
-- **Ausschließen**, wenn es kein Film ist
-- **So lassen**, dann wird er nicht mehr vorgelegt
-
-Die Entscheidung am besten Claude im Chat nennen. Die Liste aktualisiert sich nach jedem Programmlauf.
-
-"@ -replace "`r", ''
-$text += "`n" + $kopf + (($liste | ForEach-Object Zeile) -join "`n") + "`n`n<!-- " + (($liste | ForEach-Object Kennung) -join ' ') + " -->`n"
-
-"Prüfliste: $($liste.Count) Filme ohne TMDB-Treffer"
-if ($NurAnzeigen) { $text; return }
-
-$repo = "repos/$env:GITHUB_REPOSITORY"
-function Invoke-Gh([string[]]$Argumente) {
-  $aus = & gh api @Argumente
-  if ($LASTEXITCODE -ne 0) { throw "gh api $($Argumente -join ' ') ist fehlgeschlagen" }
-  return (($aus -join "`n") | ConvertFrom-Json)
-}
-function Save-Text([string]$Inhalt) {
-  $datei = [IO.Path]::GetTempFileName()
-  [IO.File]::WriteAllText($datei, $Inhalt, (New-Object Text.UTF8Encoding $false))
-  return $datei
-}
-
-# Nur das eigene Issue des Workflows verwenden: im oeffentlichen Repository kann jeder eines mit gleichem Titel anlegen
-$alle = @(Invoke-Gh @("$repo/issues?state=all&creator=github-actions%5Bbot%5D&per_page=100") | ForEach-Object { $_ })
-$issue = @($alle | Where-Object { $_.title -eq $issueTitel -and -not $_.pull_request } | Sort-Object number -Descending) | Select-Object -First 1
-$pfad = if ($issue) { "$repo/issues/$($issue.number)" }
-
-if (-not $liste.Count) {
-  if ($issue -and $issue.state -eq 'open') {
-    $null = Invoke-Gh @('-X', 'PATCH', $pfad, '-f', 'state=closed', '-F', "body=@$(Save-Text "Alle Filme sind geklärt.")")
-    "Issue $($issue.number) geschlossen"
+  [ordered]@{
+    schluessel = $_.Key; titel = $f.Titel; jahr = $f.Jahr; regie = $f.Regie; kino = $f.Kino; ersterTermin = $f.Datum; link = $f.Link
+    seit = $(if ($seit[$_.Key]) { $seit[$_.Key] } else { $heute })
   }
-  return
+})
+$ausgabe = [ordered]@{
+  hinweis = 'Kommende Filme ohne TMDB-Treffer, erzeugt von tools/pruefliste.ps1, nicht von Hand bearbeiten.'
+  filme = $filme
 }
-$datei = Save-Text $text
-if (-not $issue) {
-  $i = Invoke-Gh @("$repo/issues", '-f', "title=$issueTitel", '-f', "assignees[]=$env:GITHUB_REPOSITORY_OWNER", '-F', "body=@$datei")
-  "Issue $($i.number) angelegt"
-  return
-}
-$bekannt = [string]$issue.body
-$neu = @($liste | Where-Object { -not $bekannt.Contains($_.Kennung) })
-# Geschlossen und nichts Neues: der Besitzer hat die Liste selbst abgehakt, dann geschlossen lassen
-$argumente = @('-X', 'PATCH', $pfad, '-F', "body=@$datei")
-if ($neu.Count) { $argumente += '-f', 'state=open' }
-$null = Invoke-Gh $argumente
-if ($neu.Count) {
-  $k = Save-Text ("Neu ohne TMDB-Treffer:`n`n" + $kopf + (($neu | ForEach-Object Zeile) -join "`n") + "`n")
-  $null = Invoke-Gh @("$pfad/comments", '-F', "body=@$k")
-}
-"Issue $($issue.number) aktualisiert, $($neu.Count) neu"
+[IO.File]::WriteAllText($ziel, ($ausgabe | ConvertTo-Json -Depth 4), (New-Object Text.UTF8Encoding $false))
+"Pruefliste: $($filme.Count) Filme ohne TMDB-Treffer, davon $(@($filme | Where-Object { $_.seit -eq $heute }).Count) neu"
