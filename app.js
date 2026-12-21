@@ -11,6 +11,13 @@
   const DAUERBRENNER_WOCHEN = 6;     // mindestens so viele Kinowochen am Stück
   const FILME_JE_RUBRIK = 3;         // höchstens so viele Filme je Rubrik
   const NEU_HOECHSTALTER = 1;        // "neu": Produktionsjahr höchstens so viele Jahre zurück, damit Wiederaufführungen nicht als Neustart zählen
+  // ---------- Statistik: ausgeblendete Diagramme (Zeile entfernen zeigt das Diagramm wieder) ----------
+  const DIAGRAMME_AUS = [
+    'd-sankey',    // Lebenslauf der Neustarts
+    'd-karte',     // Ø Score nach Produktionsland
+    'd-hantel',    // Spieltage je Produktionsjahr
+    'd-laender',   // Filme pro Tag nach Land
+  ];
   const OHNE_HIGHLIGHT = /^(Sneak Preview|Kult Sneak|Kurzfilmprogramm)$/;
 
   const D = window.KINO_DATA;
@@ -975,8 +982,8 @@
       </div>
       <div class="tafel diagramm abstand" id="d-streu">
         <h3>Score und Produktionsjahr</h3>
-        <p class="hinweis">Jeder Punkt ist ein Film, der seit Beginn der Erfassung lief. Die Linien zeigen den Ø Score je Jahrzehnt. Rechts der gestrichelten Linie sind die 2020er gestreckt, weil dort die meisten Filme liegen. Ein Klick auf einen Punkt öffnet den Film.</p>
-        <div class="legende-laender"><span><i class="punkt-laeuft"></i>läuft noch</span><span><i class="punkt-vorbei"></i>lief schon</span><span><i class="strich-schnitt"></i>Ø je Jahrzehnt</span></div>
+        <p class="hinweis">Jeder Punkt ist ein Film, der seit Beginn der Erfassung lief. Die Linien zeigen den Ø Score je Jahrzehnt, ab 2020 für jedes Jahr mit Zahl. Rechts der gestrichelten Linie sind die 2020er gestreckt, weil dort die meisten Filme liegen. Ein Klick auf einen Punkt öffnet den Film.</p>
+        <div class="legende-laender"><span><i class="punkt-laeuft"></i>läuft noch</span><span><i class="punkt-vorbei"></i>lief schon</span><span><i class="strich-schnitt"></i>Ø je Jahrzehnt, ab 2020 je Jahr</span></div>
         <div class="flaeche"></div>
         <div class="tooltip" hidden></div>
       </div>
@@ -999,6 +1006,9 @@
         <div class="tafel"><h3>Nach Land</h3><p class="hinweis">Die zwölf häufigsten Produktionsländer. Koproduktionen zählen für jedes Land.</p>${laender.length ? balken(laender, 'land') : '<p class="leer">Keine Daten.</p>'}</div>
       </div>`;
 
+    DIAGRAMME_AUS.forEach((id) => { const e = document.getElementById(id); if (e) e.remove(); });
+    const zeige = (id, zeichner) => { if (!DIAGRAMME_AUS.includes(id)) zeichner(id); };
+
     const maxFilme = Math.max(1, ...reiheAb.map((p) => p.n));
     const stF = schritt(maxFilme);
     linienDiagramm('d-filme', reiheAb, {
@@ -1016,11 +1026,11 @@
       tipp: (p) => (p.n == null ? `${datum(p.d)}<br>keine Filme mit Score` : `${datum(p.d)}<br>Ø Score <b>${p.n.toLocaleString('de-DE', { maximumFractionDigits: 1 })}</b> aus ${p.anzahl} ${p.anzahl === 1 ? 'Film' : 'Filmen'}`),
       beschreibung: 'Liniendiagramm: durchschnittlicher Score pro Tag',
     });
-    laenderLinien('d-laender', laenderTag);
-    streuDiagramm('d-streu', daten);
-    weltkarte('d-karte', daten);
-    sankeyNeustarts('d-sankey', daten);
-    hantelDiagramm('d-hantel', daten);
+    zeige('d-laender', (id) => laenderLinien(id, laenderTag));
+    zeige('d-streu', (id) => streuDiagramm(id, daten));
+    zeige('d-karte', (id) => weltkarte(id, daten));
+    zeige('d-sankey', (id) => sankeyNeustarts(id, daten));
+    zeige('d-hantel', (id) => hantelDiagramm(id, daten));
   }
 
   // Filme pro Tag nach Land: gleiche Zeitachse wie "Ø Score pro Tag" (Projektstart bis zum letzten Tag mit Terminen).
@@ -1518,11 +1528,16 @@
       for (let j = BRUCH; j < jMax; j += B < 500 ? 2 : 1) ticks += `<text x="${x(j + 0.5)}" y="${H - 6}" text-anchor="middle">${B < 500 ? `’${String(j).slice(2)}` : j}</text>`;
       bruch = `<line class="bruch" x1="${x(BRUCH)}" x2="${x(BRUCH)}" y1="${r.o}" y2="${H - r.u}"/>`;
     }
-    // Ø Score je Jahrzehnt als kurze waagerechte Linie über das Jahrzehnt
+    // Ø Score als kurze waagerechte Linie: bis 2019 je Jahrzehnt, ab 2020 je Jahr (dort mit Zahl)
+    const abschnitt = (j) => (j < BRUCH ? Math.floor(j / 10) * 10 : j);
     const jz = new Map();
-    punkte.forEach((p) => { const d = Math.floor(p.j / 10) * 10; if (!jz.has(d)) jz.set(d, []); jz.get(d).push(p.s); });
-    const schnitte = [...jz].map(([d, w]) => ({ d, n: w.length, s: w.reduce((a, b) => a + b, 0) / w.length }));
-    const linien = schnitte.map((e) => `<line class="schnitt" x1="${x(e.d) + 3}" x2="${x(Math.min(e.d + 10, jMax)) - 3}" y1="${y(e.s)}" y2="${y(e.s)}"/>`).join('');
+    punkte.forEach((p) => { const d = abschnitt(p.j); if (!jz.has(d)) jz.set(d, []); jz.get(d).push(p.s); });
+    const schnitte = [...jz].map(([d, w]) => ({ d, bis: d < BRUCH ? d + 10 : d + 1, n: w.length, s: w.reduce((a, b) => a + b, 0) / w.length }));
+    const linien = schnitte.map((e) => {
+      const x1 = x(e.d), x2 = x(Math.min(e.bis, jMax)), rand = Math.min(3, (x2 - x1) * 0.15);
+      const wert = e.d >= BRUCH && x2 - x1 >= 14 ? `<text x="${((x1 + x2) / 2).toFixed(1)}" y="${(y(e.s) - 6).toFixed(1)}" text-anchor="middle">${Math.round(e.s)}</text>` : '';
+      return `<line class="schnitt" x1="${x1 + rand}" x2="${x2 - rand}" y1="${y(e.s)}" y2="${y(e.s)}"/>${wert}`;
+    }).join('');
     // Vergangene zuerst, laufende darüber
     const kreise = [...punkte].sort((a, b) => a.laeuft - b.laeuft)
       .map((p) => `<circle class="${p.laeuft ? 'laeuft' : 'vorbei'}" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${B < 500 ? 2.5 : 3}"/>`).join('');
@@ -1533,7 +1548,7 @@
       <circle class="markiert" r="6" hidden/>
       <g class="achse">${ticks}</g></svg>`;
     const svg = ziel.querySelector('svg'), mark = svg.querySelector('.markiert');
-    // Nächster Punkt zur Maus (Trefferfläche größer als der Punkt), sonst Ø des Jahrzehnts unter der Maus
+    // Nächster Punkt zur Maus (Trefferfläche größer als der Punkt), sonst keiner
     const naechster = (ev) => {
       const b = svg.getBoundingClientRect(), mx = (ev.clientX - b.left) * (B / b.width), my = (ev.clientY - b.top) * (H / b.height);
       let best = null, bd = 14 * 14;
@@ -1545,9 +1560,9 @@
       if (!p) { tip.hidden = true; mark.setAttribute('hidden', ''); svg.style.cursor = ''; return; }
       mark.removeAttribute('hidden'); mark.setAttribute('cx', p.x); mark.setAttribute('cy', p.y);
       svg.style.cursor = 'pointer';
-      const e = schnitte.find((s) => s.d === Math.floor(p.j / 10) * 10);
+      const e = schnitte.find((s) => s.d === abschnitt(p.j));
       setzeTipp(rahmen, tip, svg, B, p.x, p.y - 6,
-        `<b>${esc(p.f.titel)}</b><br>${esc(p.f.jahr)} · Score <b>${p.f.bewertung}</b>${p.f.regie ? `<br>${esc(p.f.regie)}` : ''}<br><span class="meta">Ø ${e.d}er: ${Math.round(e.s)} (${e.n} ${e.n === 1 ? 'Film' : 'Filme'})</span>`);
+        `<b>${esc(p.f.titel)}</b><br>${esc(p.f.jahr)} · Score <b>${p.f.bewertung}</b>${p.f.regie ? `<br>${esc(p.f.regie)}` : ''}<br><span class="meta">Ø ${e.d < BRUCH ? `${e.d}er` : e.d}: ${Math.round(e.s)} (${e.n} ${e.n === 1 ? 'Film' : 'Filme'})</span>`);
     });
     svg.addEventListener('pointerleave', () => { tip.hidden = true; mark.setAttribute('hidden', ''); });
     svg.addEventListener('click', (ev) => { const p = naechster(ev); if (p) zeigeFilm(p.f.id); });

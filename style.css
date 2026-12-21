@@ -475,6 +475,7 @@ tr.gesehen:hover > td:not(.mitte) { opacity: .85; }
 .diagramm .streu circle { stroke: var(--surface); stroke-width: 1; }
 .diagramm .streu .laeuft { fill: var(--gold); }
 .diagramm .streu .vorbei { fill: #6f6758; }
+.diagramm .schnitte text { fill: var(--text); font-size: 12px; font-weight: 700; paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
 .diagramm .schnitte .schnitt { stroke: var(--rot-hell); stroke-width: 2; stroke-linecap: round; }
 .diagramm .markiert { fill: none; stroke: var(--gold-hell); stroke-width: 1.5; pointer-events: none; }
 .legende-laender .punkt-laeuft, .legende-laender .punkt-vorbei { border-radius: 50%; }
