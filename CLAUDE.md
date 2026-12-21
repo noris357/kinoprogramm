@@ -13,6 +13,7 @@ zusätzlich über yorck.de (`__NEXT_DATA__` der Kinoseiten, Sondervorstellungen 
 über cineamo.com, CineStar über die CineStar-API, Zoo Palast über premiumkino. Filmkunst 66 und Königstadt fehlen.
 `aktualisieren.ps1` und `build-data.ps1` nehmen `-Region hamburg` oder `-Region berlin`, Standard ist Nürnberg. Filmangaben
 (filminfos, wertungen, preise, personen, titel-korrekturen, ausschluss) sind für alle Regionen gemeinsam.
+Neue Stadt oder Region: immer nach `docs/neue-region.md` vorgehen. `tests/regionen.test.js` prüft, ob eine Region überall eingetragen ist.
 Die Website wählt die Region über `?region=` oder die zuletzt gewählte (index.html).
 CinemaxX und UCI (Hamburg) sperren Abrufe aus der Cloud. Sie laufen nur lokal über `tools/lokal.ps1`
 (Windows-Aufgabe „Kinoprogramm lokal“, täglich 12:30, Protokoll `tools/lokal.log`), nicht im Workflow.
