@@ -30,6 +30,9 @@ $faelle = [ordered]@{
   'The Devil Wears Drag' = 'Double Feature: Der Teufel trägt Prada 1 + 2'
   'Best of: Tanzfilme!' = 'Kurzfilmprogramm'
   'PaderPorn: Moving In / Moving Out' = 'Kurzfilmprogramm'
+  'Twilight: Breaking Dawn Part 1 + Part 2' = 'Double Feature: Twilight: Breaking Dawn 1 + 2'
+  'Mo & Friese Unterwegs: Flugversuche' = 'Kurzfilmprogramm'
+  'Anishort Festival - Special' = 'Kurzfilmprogramm'
 }
 $fehler = 0
 foreach ($f in $faelle.GetEnumerator()) {
