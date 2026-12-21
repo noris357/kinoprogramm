@@ -80,6 +80,13 @@
       "beschreibung": "12. Ausgabe des Festivals für aktuelles griechisches Kino, mit Gästen."
     },
     {
+      "id": "hive-film-days-2027", "name": "Hive Film Days", "art": "Thema",
+      "von": "2027-03-18", "bis": "2027-03-21", "sicher": true,
+      "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/7742157-2020379-hive-film-days.html",
+      "beschreibung": "Internationales Kurzfilmfestival mit Schwerpunkt Vielfalt, im Flutgraben in Berlin."
+    },
+    {
       "id": "11mm-2027", "name": "11mm Fußballfilmfestival", "art": "Thema",
       "von": "2027-04-08", "bis": "2027-04-11", "sicher": true,
       "kinos": ["Colosseum Berlin"], "nurTitel": true,
@@ -101,11 +108,25 @@
       "beschreibung": "18. Ausgabe mit Filmen aus der arabischen Welt und der Diaspora."
     },
     {
+      "id": "sehsuechte-2027", "name": "Sehsüchte", "art": "Thema",
+      "von": "2027-04-21", "bis": "2027-04-25", "sicher": true,
+      "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/2463798-2020379-sehsuechte.html",
+      "beschreibung": "56. Ausgabe des internationalen Studierendenfilmfestivals der Filmuniversität Babelsberg, in Potsdam."
+    },
+    {
       "id": "juedisches-filmfestival-2027", "name": "Jüdisches Filmfestival Berlin Brandenburg", "art": "Thema",
       "von": "2027-05-04", "bis": "2027-05-09", "sicher": true,
       "kinos": [],
       "link": "https://www.jfbb.info/",
       "beschreibung": "33. Ausgabe des Festivals für jüdisches Kino, an verschiedenen Orten in Berlin und Potsdam."
+    },
+    {
+      "id": "prevyou-2027", "name": "PrevYou Kurzfilmfestival", "art": "Thema",
+      "von": "2027-05-28", "bis": "2027-05-30", "sicher": true,
+      "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/9602296-2020379-prevyou.html",
+      "beschreibung": "Kurzfilme junger Filmschaffender, dazu Workshops und Gespräche. 2026 im Kulturhaus Peter Edel in Weißensee."
     },
     {
       "id": "kuki-2027", "name": "KUKI Junges Kurzfilmfestival", "art": "Kinder",

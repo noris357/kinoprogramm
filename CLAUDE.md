@@ -32,7 +32,7 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
   Felder und Zuordnungsregeln stehen im Feld `hinweis` der Datei.
 - `tools/festivals-pruefen.ps1` (Workflow `festivals.yml`, 1. und 15. im Monat): sucht auf den Festivalseiten aller Regionen Zeiträume, die nicht im Kalender stehen,
   und schreibt sie nach `daten/festival-pruefliste.json`. Ändert den Kalender nie. Übersichtsseiten und erledigte Funde stehen in `daten/festival-quellen.json`,
-  dazu kommen alle Links aus den `festivals.json`. Vor dem Eintragen auf der Seite prüfen. Test: `tests/festivals.test.ps1`
+  dazu kommen alle Links aus den `festivals.json`. Vor dem Eintragen auf der Seite prüfen. Test: `tests/festivals.test.ps1`. Die geplante Aufgabe „Kinoprogramm Prüfliste“ legt neue Funde im Chat vor.
 - `daten/festivals-erkannt.json`: von `build-data.ps1` aus den Filmhaus-Reihen erkannte Festivals (Feld `Reihe` in `programm.json`), nicht von Hand bearbeiten.
 - `tools/aktualisieren.ps1`: liest die Kinoseiten aus (`tools/quellen/*.ps1`) und gleicht mit dem Bestand ab
 - `tools/tmdb.ps1`, `tools/mdblist.ps1`, `tools/preise.ps1`: Zusatzdaten
