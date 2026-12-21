@@ -25,7 +25,6 @@ on:
 
 permissions:
   contents: write
-  issues: write
   pages: write
   id-token: write
 
@@ -98,6 +97,13 @@ jobs:
           ./tools/build-data.ps1 -Region hamburg
           ./tools/build-data.ps1 -Region berlin
 
+      - name: Pruefliste der Filme ohne TMDB-Treffer schreiben
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Faellt der Schritt aus, erscheint die Website trotzdem
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/pruefliste.ps1
+
       - name: Auslastung der Cinecitta-Vorstellungen lesen
         if: github.event_name != 'push'
         # Faellt die Auslastung aus, laeuft der Rest trotzdem weiter
@@ -118,21 +124,13 @@ jobs:
           git add data-berlin.js daten/berlin 2>/dev/null || true
           git add daten/filminfos.json daten/wertungen.json daten/preise.json daten/preise-geprueft.json plakate 2>/dev/null || true
           git add daten/personen.json fotos 2>/dev/null || true
+          git add daten/pruefliste.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Keine Aenderungen im Programm."
           else
             git commit -m "${{ env.NUR_AUSLASTUNG == 'true' && 'Auslastung aktualisiert' || 'Kinoprogramm aktualisiert' }} $(TZ=Europe/Berlin date +%Y-%m-%d)"
             git push
           fi
-
-      - name: Filme ohne TMDB-Treffer zur Pruefung vorlegen
-        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
-        # Pflegt das Issue "Filme ohne TMDB-Treffer". Faellt der Schritt aus, erscheint die Website trotzdem
-        continue-on-error: true
-        shell: pwsh
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: ./tools/pruefliste.ps1
 
       - name: GitHub Pages vorbereiten
         uses: actions/configure-pages@v5

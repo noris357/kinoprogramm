@@ -1,0 +1,205 @@
+{
+  "hinweis": "Kommende Filme ohne TMDB-Treffer, erzeugt von tools/pruefliste.ps1, nicht von Hand bearbeiten.",
+  "filme": [
+    {
+      "schluessel": "3D: Blauwale - Die Rückkehr der Giganten|",
+      "titel": "3D: Blauwale - Die Rückkehr der Giganten",
+      "jahr": null,
+      "regie": "Hugh Pearson",
+      "kino": "Zeiss-Großplanetarium",
+      "ersterTermin": "2026-12-21",
+      "link": "https://www.planetarium.berlin/termine-tickets#/?location=&types=Kino&languages=&date=",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965|",
+      "titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
+      "jahr": null,
+      "regie": null,
+      "kino": "Zeise Kinos",
+      "ersterTermin": "2026-12-21",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "3D: Antarctica|2020",
+      "titel": "3D: Antarctica",
+      "jahr": "2020",
+      "regie": "Fredi Devas",
+      "kino": "Zeiss-Großplanetarium",
+      "ersterTermin": "2026-12-23",
+      "link": "https://www.planetarium.berlin/termine-tickets#/?location=&types=Kino&languages=&date=",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Familienweihnachten|",
+      "titel": "Familienweihnachten",
+      "jahr": null,
+      "regie": null,
+      "kino": "CineStar Erlangen",
+      "ersterTermin": "2026-12-24",
+      "link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Down and Out in Paris|2026",
+      "titel": "Down and Out in Paris",
+      "jahr": "2026",
+      "regie": "Valérie Donzelli",
+      "kino": "Magazin Filmkunsttheater",
+      "ersterTermin": "2026-12-25",
+      "link": "https://www.magazinfilmkunst.de/programmvorschau/#tag-2026-12-25",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Mo & Friese Unterwegs: Flugversuche|",
+      "titel": "Mo & Friese Unterwegs: Flugversuche",
+      "jahr": null,
+      "regie": null,
+      "kino": "Babylon Fürth",
+      "ersterTermin": "2026-12-27",
+      "link": "https://babylon-kino-fuerth.de/de/movie/975/mo-friese-unterwegs-flugversuche",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Ach, diese Lücke, diese entsetzliche Lücke|",
+      "titel": "Ach, diese Lücke, diese entsetzliche Lücke",
+      "jahr": null,
+      "regie": "Simon Verhoeven",
+      "kino": "Blankeneser Kino",
+      "ersterTermin": "2026-12-31",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Kingdom of the Evening + We the Surfers|",
+      "titel": "Kingdom of the Evening + We the Surfers",
+      "jahr": null,
+      "regie": null,
+      "kino": "Delphi Lux",
+      "ersterTermin": "2027-01-08",
+      "link": "https://www.yorck.de/de/filme/kingdom-of-the-evening-we-the-surfers",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Eine unbekannte Frau|",
+      "titel": "Eine unbekannte Frau",
+      "jahr": null,
+      "regie": null,
+      "kino": "Filmtheater am Friedrichshain",
+      "ersterTermin": "2027-01-13",
+      "link": "https://www.yorck.de/de/filme/eine-unbekannte-frau",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Analog Resistance|",
+      "titel": "Analog Resistance",
+      "jahr": null,
+      "regie": null,
+      "kino": "Metropolis Hamburg",
+      "ersterTermin": "2027-01-15",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Frag nicht, ob ich getötet habe|",
+      "titel": "Frag nicht, ob ich getötet habe",
+      "jahr": null,
+      "regie": null,
+      "kino": "Zeise Kinos",
+      "ersterTermin": "2027-01-16",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Tatort – Zwei minus Eins gleich Null|",
+      "titel": "Tatort – Zwei minus Eins gleich Null",
+      "jahr": null,
+      "regie": null,
+      "kino": "Delphi Filmpalast",
+      "ersterTermin": "2027-01-19",
+      "link": "https://www.yorck.de/de/filme/tatort-zwei-minus-eins-gleich-null",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Neue Jugendfilme aus 2026|",
+      "titel": "Neue Jugendfilme aus 2026",
+      "jahr": null,
+      "regie": null,
+      "kino": "Metropolis Hamburg",
+      "ersterTermin": "2027-01-22",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Anishort Festival - Special|2026",
+      "titel": "Anishort Festival - Special",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-29",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Menschen ohne morgen|1921",
+      "titel": "Menschen ohne morgen",
+      "jahr": "1921",
+      "regie": "Aleksander Hertz",
+      "kino": "Metropolis Hamburg",
+      "ersterTermin": "2027-01-30",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Iconic Movie|",
+      "titel": "Iconic Movie",
+      "jahr": null,
+      "regie": null,
+      "kino": "UCI Hamburg-Mundsburg",
+      "ersterTermin": "2027-02-04",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Süsskirschen – Ein Punkrock-Roadmovie|",
+      "titel": "Süsskirschen – Ein Punkrock-Roadmovie",
+      "jahr": null,
+      "regie": null,
+      "kino": "Kant Kino",
+      "ersterTermin": "2027-02-13",
+      "link": "https://www.yorck.de/de/filme/susskirschen-ein-punkrock-roadmovie",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Dirigenten des Bodens|2025",
+      "titel": "Dirigenten des Bodens",
+      "jahr": "2025",
+      "regie": "Tim Hamelberg und Andreas Heinrich",
+      "kino": "Casablanca Nürnberg",
+      "ersterTermin": "2027-02-21",
+      "link": "https://www.casablanca-nuernberg.de/agenda2030_dirigenten",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Wer weiß schon, was ein Leben ist?|2026",
+      "titel": "Wer weiß schon, was ein Leben ist?",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-03-13",
+      "link": null,
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Twilight: Breaking Dawn Part 1 + Part 2|",
+      "titel": "Twilight: Breaking Dawn Part 1 + Part 2",
+      "jahr": null,
+      "regie": null,
+      "kino": "Odeon Berlin",
+      "ersterTermin": "2027-03-17",
+      "link": "https://www.yorck.de/de/filme/twilight-breaking-dawn-part-1-part-2",
+      "seit": "2026-12-21"
+    }
+  ]
+}
