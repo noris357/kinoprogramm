@@ -109,6 +109,18 @@
       "jahr": 1991
     }
   ],
+  "595": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes adaptiertes Drehbuch",
+      "jahr": 1963
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Hauptdarsteller",
+      "jahr": 1963
+    }
+  ],
   "606": [
     {
       "preis": "oscar",
@@ -151,6 +163,40 @@
       "preis": "oscar",
       "kategorie": "Bester Film",
       "jahr": 1955
+    }
+  ],
+  "665": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Film",
+      "jahr": 1960
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Hauptdarsteller",
+      "jahr": 1960
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 1960
+    }
+  ],
+  "705": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes adaptiertes Drehbuch",
+      "jahr": 1951
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Film",
+      "jahr": 1951
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 1951
     }
   ],
   "875": [
@@ -212,6 +258,30 @@
       "jahr": 1952
     }
   ],
+  "3116": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes adaptiertes Drehbuch",
+      "jahr": 1970
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 1970
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Film",
+      "jahr": 1970
+    }
+  ],
+  "5143": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes Originaldrehbuch",
+      "jahr": 1987
+    }
+  ],
   "5961": [
     {
       "preis": "oscar",
@@ -240,11 +310,62 @@
       "jahr": 1979
     }
   ],
+  "16858": [
+    {
+      "preis": "palme",
+      "kategorie": "Goldene Palme",
+      "jahr": 1980
+    }
+  ],
+  "17281": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 1959
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Film",
+      "jahr": 1959
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes adaptiertes Drehbuch",
+      "jahr": 1959
+    }
+  ],
   "20532": [
     {
       "preis": "loewe",
       "kategorie": "Goldener Löwe",
       "jahr": 1954
+    }
+  ],
+  "28580": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Hauptdarsteller",
+      "jahr": 1946
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 1946
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes adaptiertes Drehbuch",
+      "jahr": 1946
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Film",
+      "jahr": 1946
+    },
+    {
+      "preis": "palme",
+      "kategorie": "Goldene Palme",
+      "jahr": 1946
     }
   ],
   "30197": [
