@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const lies = (datei) => fs.readFileSync(path.join(__dirname, '..', datei), 'utf8');
 
-for (const datei of ['data.js', 'data-hamburg.js', 'data-berlin.js']) {
+for (const { datei } of JSON.parse(lies('daten/regionen.json').replace(/^\uFEFF/, '')).regionen) {
   test(`${datei}: kein eigener Film „Open Screen“`, () => {
     const window = {};
     new Function('window', lies(datei))(window);
