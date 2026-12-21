@@ -1,12 +1,25 @@
-﻿# Ausleser fuer das CineStar Erlangen.
+﻿# Ausleser fuer CineStar-Kinos (Erlangen und Berlin).
 # Die Website laedt das Programm aus /api/cinema/<id>/show/: je Film "title" und "showtimes" mit "datetime"
-# in Ortszeit, z. B. "2026-11-05 17:00 CET". Erlangen hat die Kino-ID 19.
+# in Ortszeit, z. B. "2026-11-05 17:00 CET". Die Kino-IDs stehen in /api/cinema/.
 
 function Get-CineStarProgramm {
-  $erg = New-KinoErgebnis 'CineStar Erlangen' 'https://www.cinestar.de/api/cinema/19/show/'
+  Get-CineStarKino 19 'CineStar Erlangen'
+}
+
+# Berlin: Cubix am Alexanderplatz (3), Tegel (5), Hellersdorf (6), Kino in der KulturBrauerei (9)
+function Get-CineStarBerlinProgramme {
+  Get-CineStarKino 3 'CineStar Cubix am Alexanderplatz'
+  Get-CineStarKino 5 'CineStar Tegel'
+  Get-CineStarKino 6 'CineStar Hellersdorf'
+  Get-CineStarKino 9 'Kino in der KulturBrauerei'
+}
+
+function Get-CineStarKino([int]$Id, [string]$Kino) {
+  $erg = New-KinoErgebnis $Kino "https://www.cinestar.de/api/cinema/$Id/show/"
   try {
     # Windows PowerShell 5.1 gibt ein JSON-Array als ein einzelnes Objekt zurueck, daher ausrollen
     $filme = @(Invoke-RestMethod -Uri $erg.Url -UserAgent $script:UserAgent -TimeoutSec 40 | ForEach-Object { $_ })
+    Start-Sleep -Milliseconds 800
     foreach ($f in $filme) {
       if (-not $f.title) { continue }
       foreach ($s in @($f.showtimes)) {

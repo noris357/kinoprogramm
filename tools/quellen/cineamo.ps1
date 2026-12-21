@@ -1,6 +1,6 @@
 ﻿# Ausleser fuer Kinos ueber die Plattform cineamo.com (robots.txt erlaubt alle Abrufe).
 # Genutzt fuer Kinos, deren eigene Seiten automatische Abrufe sperren oder nur ueber kinoheld laufen:
-# Cineplex Fuerth, CinemaxX Hamburg, UCI Hamburg (Mundsburg, Wandsbek) und FilmRaum Hamburg.
+# Cineplex Fuerth, CinemaxX Hamburg, UCI Hamburg (Mundsburg, Wandsbek), FilmRaum Hamburg und die Berliner Ketten.
 # Die Kinoseite /de-DE/kinos/<kennung> enthaelt das Programm der naechsten etwa sieben Tage im eingebetteten
 # Seitenzustand: je Film ein Link /de-DE/filme/<name> (Titel dort oft englisch), darunter Listeneintraege je Tag
 # ("li","JJJJ-MM-TT"). Den deutschen Titel und das Jahr liefert die Filmseite: <title>Titel (2026) – ...</title>.
@@ -17,6 +17,21 @@ $script:CineamoKinos = @(
   # UCI sperrt die Cloud. Ueber Cineamo kommt die laufende Woche, den laengeren Vorverkauf liefert der lokale Lauf (uci.ps1).
   @{ Kino = 'UCI Hamburg-Mundsburg'; Kennung = 'uci-kinowelt-mundsburg'; Region = 'hamburg' }
   @{ Kino = 'UCI Hamburg-Wandsbek'; Kennung = 'uci-kinowelt-wandsbek'; Region = 'hamburg' }
+  # Berlin: Ketten, deren eigene Seiten sperren (cineplex.de, cinemaxx.de) oder die Cloud sperren (UCI),
+  # und kleinere Kinos, die nicht bei indiekino stehen
+  @{ Kino = 'Cineplex Alhambra'; Kennung = 'cineplex-alhambra-berlin'; Region = 'berlin' }
+  @{ Kino = 'Cineplex Neukölln Arcaden'; Kennung = 'cineplex-neukoelln'; Region = 'berlin' }
+  @{ Kino = 'Cineplex Spandau'; Kennung = 'cineplex-spandau'; Region = 'berlin' }
+  @{ Kino = 'Cineplex Titania'; Kennung = 'cineplex-titania'; Region = 'berlin' }
+  @{ Kino = 'CinemaxX Potsdamer Platz'; Kennung = 'cinemaxx-berlin'; Region = 'berlin' }
+  @{ Kino = 'UCI Kinowelt am Eastgate'; Kennung = 'uci-kinowelt-am-eastgate'; Region = 'berlin' }
+  @{ Kino = 'UCI Kinowelt Gropius Passagen'; Kennung = 'uci-kinowelt-gropius-passagen-luxe'; Region = 'berlin' }
+  @{ Kino = 'UCI Luxe Mercedes Platz'; Kennung = 'uci-east-side-gallery-luxe'; Region = 'berlin' }
+  @{ Kino = 'CineMotion Hohenschönhausen'; Kennung = 'cinemotion-berlin-hohenschoenhausen'; Region = 'berlin' }
+  @{ Kino = 'Colosseum Berlin'; Kennung = 'colosseum-filmtheater'; Region = 'berlin' }
+  @{ Kino = 'Astra Filmpalast'; Kennung = 'astra-filmpalast-berlin'; Region = 'berlin' }
+  @{ Kino = 'Kino Spreehöfe'; Kennung = 'kino-spreehoefe'; Region = 'berlin' }
+  @{ Kino = 'Thalia Movie Magic'; Kennung = 'thalia-kino-berlin'; Region = 'berlin' }
 )
 $script:CineamoTitel = @{}   # Filmseite -> deutscher Titel und Jahr, einmal je Lauf abrufen
 

@@ -74,6 +74,13 @@ jobs:
         shell: pwsh
         run: ./tools/aktualisieren.ps1 -Region hamburg
 
+      - name: Kinoseiten in Berlin auslesen
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Faellt Berlin aus, laufen die anderen Regionen trotzdem weiter
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/aktualisieren.ps1 -Region berlin
+
       - name: Plakate, Filmangaben und Wertungen ergaenzen, Score berechnen
         if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
         shell: pwsh
@@ -88,6 +95,7 @@ jobs:
           ./tools/preise.ps1
           ./tools/build-data.ps1
           ./tools/build-data.ps1 -Region hamburg
+          ./tools/build-data.ps1 -Region berlin
 
       - name: Auslastung der Cinecitta-Vorstellungen lesen
         if: github.event_name != 'push'
@@ -106,6 +114,7 @@ jobs:
           git add data.js daten/programm.json daten/letzter-lauf.json daten/auslastung.json daten/festivals-erkannt.json
           git add daten/meistersingerhalle.json 2>/dev/null || true
           git add data-hamburg.js daten/hamburg 2>/dev/null || true
+          git add data-berlin.js daten/berlin 2>/dev/null || true
           git add daten/filminfos.json daten/wertungen.json daten/preise.json daten/preise-geprueft.json plakate 2>/dev/null || true
           git add daten/personen.json fotos 2>/dev/null || true
           if git diff --cached --quiet; then

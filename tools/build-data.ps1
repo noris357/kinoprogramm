@@ -64,6 +64,8 @@ $landAlias = @{
   ("Côte d$([char]0x2019)Ivoire")='Elfenbeinküste'; "Côte d'Ivoire"='Elfenbeinküste'; 'Volksrepublik China'='China'
   'Russische Föderation'='Russland'; 'Korea'='Südkorea'; 'Republik Korea'='Südkorea'; 'Weißrussland'='Belarus'
   'Tschechische Republik'='Tschechien'; 'Holland'='Niederlande'
+  # Kuerzel von indiekino.de (Berlin)
+  'D'='Deutschland'; 'F'='Frankreich'; 'I'='Italien'; 'B'='Belgien'; 'J'='Japan'; 'MEX'='Mexiko'; 'SN'='Senegal'; 'Hong Kong'='Hongkong'
 }
 $unbekannteLaender = @{}
 function Get-EinheitlicheLaender([string]$Text) {

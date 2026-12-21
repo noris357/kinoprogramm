@@ -7,7 +7,11 @@ Live unter https://noris357.github.io/kinoprogramm/ (GitHub Pages, öffentlich).
 
 Regionen (`daten/regionen.json`): Nürnberg/Fürth/Erlangen (Daten in `daten/`, Website-Daten `data.js`) und Hamburg
 (Daten in `daten/hamburg/`, Website-Daten `data-hamburg.js`, Ausleser in `tools/quellen/hamburg/`).
-`aktualisieren.ps1` und `build-data.ps1` nehmen `-Region hamburg`, Standard ist Nürnberg. Filmangaben
+Berlin (seit 20.12.2026, Daten in `daten/berlin/`, Website-Daten `data-berlin.js`, Ausleser in `tools/quellen/berlin/`):
+47 Programmkinos samt Yorck über indiekino.de (eine Seite, reicht nur bis zum nächsten Mittwoch), die 14 Yorck-Kinos
+zusätzlich über yorck.de (`__NEXT_DATA__` der Kinoseiten, Sondervorstellungen Wochen im Voraus, ohne Jahr, Regie und Land), Ketten und einige kleinere Kinos
+über cineamo.com, CineStar über die CineStar-API, Zoo Palast über premiumkino. Filmkunst 66 und Königstadt fehlen.
+`aktualisieren.ps1` und `build-data.ps1` nehmen `-Region hamburg` oder `-Region berlin`, Standard ist Nürnberg. Filmangaben
 (filminfos, wertungen, preise, personen, titel-korrekturen, ausschluss) sind für alle Regionen gemeinsam.
 Die Website wählt die Region über `?region=` oder die zuletzt gewählte (index.html).
 CinemaxX und UCI (Hamburg) sperren Abrufe aus der Cloud. Sie laufen nur lokal über `tools/lokal.ps1`
