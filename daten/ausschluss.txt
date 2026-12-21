@@ -45,3 +45,8 @@
 (?i)^Glitzerbrunch
 (?i)^Bildzauber - Projektionskunst
 (?i)^Laterna magica Soir
+# Keine Filme: abgefilmtes Theater und weitere Opernuebertragungen
+(?i)\bNational Theatre (Live|London)\b
+(?i)^NT( Live)?:
+(?i)\bMetropolitan Opera\b
+(?i)\bMET live im Kino\b
