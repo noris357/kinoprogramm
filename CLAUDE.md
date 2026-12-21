@@ -21,7 +21,7 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
 `eingang/` (lokal) und ein per Link freigegebener Google-Drive-Ordner (Secret `CINEPLEX_DRIVE_ORDNER`, täglich geprüft).
 
 - `index.html`, `style.css`, `app.js`: die Website, reines HTML/CSS/JavaScript ohne Build-Schritt
-- `regeln.js`: Regeln ohne Seitenbezug (Preview), getestet in `tests/`. Tests: `node --test "tests/*.test.js"` und `tests/titel.test.ps1`
+- `regeln.js`: Regeln ohne Seitenbezug (Preview), getestet in `tests/`. Tests: `node --test "tests/*.test.js"` und `tests/titel.test.ps1`, `tests/score.test.ps1`
 - `data.js`: erzeugt von `tools/build-data.ps1`, nie von Hand bearbeiten
 - `daten/programm.json`: Bestand, eine Zeile je Film, Kino und Tag
 - `daten/filminfos.json` (TMDB), `daten/wertungen.json` (MDBList), `daten/preise.json` (Wikidata): Zwischenspeicher der Abrufe
@@ -33,6 +33,9 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
 - `daten/festivals-erkannt.json`: von `build-data.ps1` aus den Filmhaus-Reihen erkannte Festivals (Feld `Reihe` in `programm.json`), nicht von Hand bearbeiten.
 - `tools/aktualisieren.ps1`: liest die Kinoseiten aus (`tools/quellen/*.ps1`) und gleicht mit dem Bestand ab
 - `tools/tmdb.ps1`, `tools/mdblist.ps1`, `tools/preise.ps1`: Zusatzdaten
+- `tools/score.ps1`: Berechnung des Scores, eingebunden von `build-data.ps1` und `score-verlauf.ps1`
+- `tools/score-verlauf.ps1`: schreibt nach jedem Programmlauf den Score neu gemessener Filme mit Datum nach `daten/score-verlauf.json` (Kurve im Filmfenster, die Website
+  lädt die Datei direkt). Frühere Tage nicht ändern. Bei einer Änderung der Score-Formel mit dem Besitzer klären, ob der Verlauf neu berechnet wird (Rohwerte in der Git-Historie von `wertungen.json`).
 - `tools/pruefliste.ps1`: schreibt nach jedem Programmlauf kommende Filme ohne TMDB-Treffer nach `daten/pruefliste.json`. Eine geplante Aufgabe legt sie dem Besitzer morgens
   mit Vorschlägen im Chat vor. Keine GitHub-Issues oder Kommentare dafür, der Besitzer möchte keine Mails von GitHub. Er entscheidet je Film:
   Titel korrigieren (`titel-korrekturen.json`), Nummer eintragen (`tmdb-zuordnung.json`), ausschließen (`ausschluss.txt`) oder so lassen (`null` in `tmdb-zuordnung.json`).

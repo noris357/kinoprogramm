@@ -2254,7 +2254,7 @@
     // auch wenn der Film danach regulär weiterläuft.
     const festivals = [...new Set(termine.filter((t) => t.f === fid && t.d >= HEUTE).map(festivalVon).filter(Boolean))];
     const festZeile = festivals.length ? `<div class="fd-festivals"><span class="meta">Festival</span> ${festivals.map(festivalAbzeichen).join(' ')}</div>` : '';
-    $('#fd-inhalt').innerHTML = `${zurueckAuswertung}<div class="dialog-kopf">${plakat(f, 'gross')}<div><h2 id="fd-titel">${esc(f.titel)}</h2>${pokale(f)}${wertung(f)}<div class="meta">${filmMeta(f, true)}</div>${genreZeile}${festZeile}${laufzeitZeile(f, alleTage)}${grundZeile(f)}${preisListe(f)}<div id="fd-gesehen">${gesehenKnopf(f)}</div><p class="meta">Gold markiert kommende Tage, grau vergangene.</p></div></div>${knopf}<div id="fd-termine">${gruppenHtml()}</div>`;
+    $('#fd-inhalt').innerHTML = `${zurueckAuswertung}<div class="dialog-kopf">${plakat(f, 'gross')}<div><h2 id="fd-titel">${esc(f.titel)}</h2>${pokale(f)}${wertung(f)}<div class="meta">${filmMeta(f, true)}</div>${genreZeile}${festZeile}${laufzeitZeile(f, alleTage)}${grundZeile(f)}${preisListe(f)}<div id="fd-gesehen">${gesehenKnopf(f)}</div></div></div><div id="fd-verlauf" class="diagramm" hidden></div><p class="meta">Gold markiert kommende Tage, grau vergangene.</p>${knopf}<div id="fd-termine">${gruppenHtml()}</div>`;
     const knopfEl = $('#fd-inhalt .vorbei-knopf');
     if (knopfEl) {
       knopfEl.addEventListener('click', () => {
@@ -2265,6 +2265,91 @@
       });
     }
     $('#film-dialog').showModal();
+    zeigeScoreVerlauf(f);
+  }
+
+  // ---------- Score-Verlauf im Filmfenster ----------
+  // Quelle ist daten/score-verlauf.json (tools/score-verlauf.ps1), geladen beim ersten geöffneten Film.
+  // Gold: Score des Films an den Tagen mit neuer Messung. Gestrichelt: durchschnittlicher Score aller Filme.
+  const VERLAUF_MIN_PUNKTE = 3;   // darunter keine Kurve
+  let verlaufDaten = null;
+  function ladeVerlauf() {
+    if (!verlaufDaten) {
+      verlaufDaten = fetch('daten/score-verlauf.json', { cache: 'no-cache' })
+        .then((a) => (a.ok ? a.json() : Promise.reject(new Error(String(a.status)))))
+        .catch(() => { verlaufDaten = null; return null; });   // beim nächsten Film erneut versuchen
+    }
+    return verlaufDaten;
+  }
+  function zeigeScoreVerlauf(f) {
+    if (f.bewertung == null || !f.info.tmdb || istSneak(f) || istKurzfilm(f)) return;
+    ladeVerlauf().then((v) => {
+      const rahmen = $('#fd-verlauf');
+      if (!v || offenerFilm !== f.id || !rahmen) return;
+      const punkte = (v.filme[f.info.tmdb] || []).map(([d, n]) => ({ d, n }));
+      if (punkte.length < VERLAUF_MIN_PUNKTE) return;
+      // Der letzte Punkt entspricht dem angezeigten Score
+      punkte[punkte.length - 1].n = f.genau ?? f.bewertung;
+      zeichneVerlauf(rahmen, f, punkte, v.schnitt.map(([d, n]) => ({ d, n })));
+    });
+  }
+  function zeichneVerlauf(rahmen, f, punkte, schnittAlle) {
+    const von = punkte[0].d, bis = punkte[punkte.length - 1].d;
+    // Durchschnitt am Tag d: letzter bekannter Stand bis dahin
+    const schnittAm = (d) => (schnittAlle.filter((p) => p.d <= d).pop() || schnittAlle[0]).n;
+    const schnitt = [{ d: von, n: schnittAm(von) }, ...schnittAlle.filter((p) => p.d > von && p.d < bis), { d: bis, n: schnittAm(bis) }];
+    const diff = f.bewertung - Math.round(punkte[0].n), abstand = f.bewertung - Math.round(schnittAm(bis));
+    const vorzeichen = (n) => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '±0');
+    const lage = abstand === 0 ? 'genau im Durchschnitt aller Filme' : `${Math.abs(abstand)} ${Math.abs(abstand) === 1 ? 'Punkt' : 'Punkte'} ${abstand > 0 ? 'über' : 'unter'} dem Durchschnitt aller Filme`;
+    rahmen.innerHTML = `<h3>Score-Verlauf</h3>
+      <p class="hinweis"><b>${vorzeichen(diff)}</b> seit ${datumKurz(von)}, aktuell ${lage}.</p>
+      <div class="legende-laender"><span><i class="strich-film"></i>dieser Film</span><span><i class="strich-alle"></i>Ø aller Filme</span></div>
+      <div class="flaeche"></div><div class="tooltip" hidden></div>`;
+    rahmen.hidden = false;
+    const ziel = rahmen.querySelector('.flaeche'), tip = rahmen.querySelector('.tooltip');
+    const B = Math.max(ziel.clientWidth, 260), H = 190, r = { l: 28, o: 16, u: 24, re: 30 };
+    const alle = [...punkte, ...schnitt].map((p) => p.n);
+    const yMin = Math.max(0, Math.floor((Math.min(...alle) - 2) / 5) * 5), yMax = Math.min(100, Math.ceil((Math.max(...alle) + 2) / 5) * 5);
+    const spanne = Math.max(1, tageZwischen(von, bis));
+    const x = (d) => r.l + (tageZwischen(von, d) / spanne) * (B - r.l - r.re);
+    const y = (n) => r.o + (1 - (n - yMin) / (yMax - yMin)) * (H - r.o - r.u);
+    const pfad = (l) => l.map((p, i) => `${i ? 'L' : 'M'}${x(p.d).toFixed(1)},${y(p.n).toFixed(1)}`).join('');
+    const schrittY = yMax - yMin > 30 ? 10 : 5;
+    let gitter = '', ticks = '';
+    for (let v = Math.ceil(yMin / schrittY) * schrittY; v <= yMax; v += schrittY) {
+      gitter += `<line x1="${r.l}" x2="${B - r.re}" y1="${y(v)}" y2="${y(v)}"/>`;
+      ticks += `<text x="${r.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+    }
+    const tag = (d) => `${d.slice(8)}.${d.slice(5, 7)}.`;
+    ticks += `<text x="${x(von)}" y="${H - 6}" text-anchor="start">${tag(von)}</text><text x="${x(bis)}" y="${H - 6}" text-anchor="end">${tag(bis)}</text>`;
+    // Kinostart als senkrechte Linie, wenn er im Zeitraum liegt. Davor beruht der Score oft auf wenigen Stimmen.
+    const ks = f.info.kinostart ? String(f.info.kinostart) : '';
+    let start = '';
+    if (ks > von && ks <= bis) {
+      const xs = x(ks), rechts = xs > B / 2;
+      start = `<line class="bruch" x1="${xs}" x2="${xs}" y1="${r.o - 4}" y2="${H - r.u}"/><g class="achse"><text x="${xs + (rechts ? -5 : 5)}" y="${r.o + 2}" text-anchor="${rechts ? 'end' : 'start'}">Kinostart</text></g>`;
+    }
+    // Endwerte direkt an den Linien, bei fast gleichen Werten auseinandergerückt
+    let yFilm = y(punkte[punkte.length - 1].n) + 4, yAlle = y(schnittAm(bis)) + 4;
+    if (Math.abs(yFilm - yAlle) < 13) { const m = (yFilm + yAlle) / 2, h = abstand >= 0 ? -6.5 : 6.5; yFilm = m + h; yAlle = m - h; }
+    ziel.innerHTML = `<svg viewBox="0 0 ${B} ${H}" role="img" aria-label="Score von ${esc(f.titel)}: ${Math.round(punkte[0].n)} am ${datumKurz(von)}, ${f.bewertung} am ${datumKurz(bis)}. Durchschnitt aller Filme ${Math.round(schnittAm(bis))}.">
+      <g class="gitter">${gitter}</g>${start}
+      <line class="basis" x1="${r.l}" x2="${B - r.re}" y1="${H - r.u}" y2="${H - r.u}"/>
+      <g class="achse">${ticks}</g>
+      <path class="linie alle" d="${pfad(schnitt)}"/><path class="linie" d="${pfad(punkte)}"/>
+      <g class="messung">${punkte.map((p) => `<circle cx="${x(p.d).toFixed(1)}" cy="${y(p.n).toFixed(1)}" r="2.5"/>`).join('')}</g>
+      <text class="endwert" x="${B - r.re + 7}" y="${yFilm.toFixed(1)}">${f.bewertung}</text><text class="endwert alle" x="${B - r.re + 7}" y="${yAlle.toFixed(1)}">${Math.round(schnittAm(bis))}</text>
+      <circle class="markiert" r="6" hidden/></svg>`;
+    const svg = ziel.querySelector('svg'), mark = svg.querySelector('.markiert');
+    const zeige = (ev) => {
+      const b = svg.getBoundingClientRect(), mx = (ev.clientX - b.left) * (B / b.width);
+      const p = punkte.reduce((a, q) => (Math.abs(x(q.d) - mx) < Math.abs(x(a.d) - mx) ? q : a));
+      mark.removeAttribute('hidden'); mark.setAttribute('cx', x(p.d)); mark.setAttribute('cy', y(p.n));
+      setzeTipp(rahmen, tip, svg, B, x(p.d), y(p.n) - 6, `${datum(p.d)}<br>Score <b>${Math.round(p.n)}</b> · Ø aller Filme ${Math.round(schnittAm(p.d))}`);
+    };
+    svg.addEventListener('pointermove', zeige);
+    svg.addEventListener('pointerdown', zeige);
+    svg.addEventListener('pointerleave', () => { tip.hidden = true; mark.setAttribute('hidden', ''); });
   }
 
   // ---------- Ansicht Baukasten: eigene Streudiagramme und Sankeys ----------

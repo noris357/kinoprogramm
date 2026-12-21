@@ -483,6 +483,17 @@ tr.gesehen:hover > td:not(.mitte) { opacity: .85; }
 .legende-laender .punkt-vorbei { background: #6f6758; }
 .legende-laender .strich-schnitt { height: 2px !important; background: var(--rot-hell); align-self: center; }
 .diagramm .bruch { stroke: var(--line-strong); stroke-width: 1; stroke-dasharray: 3 4; }
+/* Score-Verlauf im Filmfenster */
+#fd-verlauf { position: relative; margin: 18px 0; padding-top: 14px; border-top: 1px solid var(--line); }
+#fd-verlauf h3 { margin: 0 0 4px; }
+#fd-verlauf .hinweis { margin: 0 0 8px; }
+#fd-verlauf .hinweis b { color: var(--text); }
+.diagramm .linie.alle { stroke: var(--text-2); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.diagramm .messung circle { fill: var(--gold); stroke: var(--surface); stroke-width: 1; }
+.diagramm .endwert { fill: var(--gold-hell); font-size: 13px; font-weight: 700; }
+.diagramm .endwert.alle { fill: var(--text-2); font-weight: 600; }
+.legende-laender .strich-film { height: 2px !important; background: var(--gold); align-self: center; }
+.legende-laender .strich-alle { height: 0 !important; border-top: 2px dashed var(--text-2); border-radius: 0 !important; width: 16px !important; align-self: center; background: none; }
 /* Höchst- und Tiefstwert in den Tagesverläufen */
 .diagramm .marke circle { stroke: var(--surface); stroke-width: 2; }
 .diagramm .marke.hoch circle { fill: var(--gold-hell); }
