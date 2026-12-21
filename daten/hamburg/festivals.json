@@ -16,6 +16,34 @@
       "beschreibung": "Winterausgabe des Genrefestivals: rund 17 Filme an einem Wochenende. Der Spielort in Hamburg steht noch nicht fest."
     },
     {
+      "id": "ocean-film-tour-hamburg-2027-02", "name": "International OCEAN Film Tour", "art": "Thema",
+      "von": "2027-02-16", "bis": "2027-02-18", "sicher": true,
+      "kinos": ["CinemaxX Hamburg-Dammtor"], "titel": ["OCEAN Film Tour"], "nurTitel": true,
+      "link": "https://outdoor-ticket.net/events/int-ocean-film-tour-volume-13/",
+      "beschreibung": "Tournee mit Filmen rund ums Meer, Volume 13. Premiere am 16. Februar in der Laeiszhalle, am 17. und 18. Februar im CinemaxX Dammtor."
+    },
+    {
+      "id": "banff-hamburg-2027-02", "name": "Banff Mountain Film Festival World Tour", "art": "Thema",
+      "von": "2027-02-24", "bis": "2027-02-24", "sicher": true,
+      "kinos": ["CinemaxX Hamburg-Dammtor"], "titel": ["Banff"], "nurTitel": true,
+      "link": "https://outdoor-ticket.net/events/banff-mountain-film-festival-2027/",
+      "beschreibung": "Tournee des kanadischen Bergfilmfestivals mit Filmen über Klettern, Ski und Abenteuer. Weiterer Abend am 18. März."
+    },
+    {
+      "id": "ocean-film-tour-hamburg-2027-03", "name": "International OCEAN Film Tour", "art": "Thema",
+      "von": "2027-03-04", "bis": "2027-03-04", "sicher": true,
+      "kinos": ["CinemaxX Hamburg-Dammtor"], "titel": ["OCEAN Film Tour"], "nurTitel": true,
+      "link": "https://outdoor-ticket.net/events/int-ocean-film-tour-volume-13/",
+      "beschreibung": "Tournee mit Filmen rund ums Meer, Volume 13. Zusätzlicher Abend im CinemaxX Dammtor."
+    },
+    {
+      "id": "banff-hamburg-2027-03", "name": "Banff Mountain Film Festival World Tour", "art": "Thema",
+      "von": "2027-03-18", "bis": "2027-03-18", "sicher": true,
+      "kinos": ["CinemaxX Hamburg-Dammtor"], "titel": ["Banff"], "nurTitel": true,
+      "link": "https://outdoor-ticket.net/events/banff-mountain-film-festival-2027/",
+      "beschreibung": "Tournee des kanadischen Bergfilmfestivals mit Filmen über Klettern, Ski und Abenteuer. Zweiter Abend im CinemaxX Dammtor."
+    },
+    {
       "id": "abgedreht-2027", "name": "abgedreht!", "art": "Thema",
       "von": "2027-03-24", "bis": "2027-03-25", "sicher": true,
       "kinos": ["Zeise Kinos"], "reihe": "abgedreht",
@@ -30,6 +58,20 @@
       "beschreibung": "Inklusives und barrierearmes Kurzfilmfestival, alle zwei Jahre im Metropolis."
     },
     {
+      "id": "ocean-film-tour-hamburg-2027-04-08", "name": "International OCEAN Film Tour", "art": "Thema",
+      "von": "2027-04-08", "bis": "2027-04-08", "sicher": true,
+      "kinos": ["CinemaxX Hamburg-Dammtor"], "titel": ["OCEAN Film Tour"], "nurTitel": true,
+      "link": "https://outdoor-ticket.net/events/int-ocean-film-tour-volume-13/",
+      "beschreibung": "Tournee mit Filmen rund ums Meer, Volume 13. Zusätzlicher Abend im CinemaxX Dammtor."
+    },
+    {
+      "id": "ocean-film-tour-hamburg-2027-04-18", "name": "International OCEAN Film Tour", "art": "Thema",
+      "von": "2027-04-18", "bis": "2027-04-18", "sicher": true,
+      "kinos": ["CinemaxX Hamburg-Dammtor"], "titel": ["OCEAN Film Tour"], "nurTitel": true,
+      "link": "https://outdoor-ticket.net/events/int-ocean-film-tour-volume-13/",
+      "beschreibung": "Tournee mit Filmen rund ums Meer, Volume 13. Letzter Hamburger Abend im CinemaxX Dammtor."
+    },
+    {
       "id": "dokumentarfilmwoche-hamburg-2027", "name": "dokumentarfilmwoche hamburg", "art": "Thema",
       "von": "2027-04-20", "bis": "2027-04-25", "sicher": true,
       "kinos": ["Metropolis Hamburg", "3001 Kino", "Lichtmeß Kino", "B-Movie"], "reihe": "dokumentarfilmwoche",
@@ -40,8 +82,8 @@
       "id": "chinese-film-festival-hamburg-2027", "name": "Chinese Film Festival Hamburg", "art": "Länderfokus",
       "von": "2027-05-05", "bis": "2027-05-09", "sicher": true,
       "kinos": ["Metropolis Hamburg", "Lichtmeß Kino"], "reihe": "Chinese Film Festival",
-      "link": "https://chinesefilmfest.de",
-      "beschreibung": "Lang- und Kurzfilme aus China und der chinesischen Community."
+      "link": "https://chinesefilmfest.de/en/",
+      "beschreibung": "5. Ausgabe: Lang- und Kurzfilme aus China und der chinesischen Community."
     },
     {
       "id": "kurzfilm-festival-hamburg-2027", "name": "Kurzfilm Festival Hamburg", "art": "Thema",
@@ -63,6 +105,13 @@
       "kinos": ["Metropolis Hamburg", "Studio-Kino Hamburg"], "reihe": "Japan-Filmfest",
       "link": "https://jffh.de/",
       "beschreibung": "28. Ausgabe des Festivals für aktuelles und klassisches Kino aus Japan."
+    },
+    {
+      "id": "tink-2027", "name": "tink", "art": "Thema",
+      "von": "2027-06-18", "bis": "2027-06-20", "sicher": true,
+      "kinos": [],
+      "link": "https://tinkino.org/en/call-for-films-2027-now-online/",
+      "beschreibung": "Trans inter non-binary kino hamburg: Filme aus trans, inter und nichtbinären Perspektiven. Der Spielort für 2027 steht noch nicht fest."
     },
     {
       "id": "filmfest-hamburg-2027", "name": "Filmfest Hamburg", "art": "Thema",
