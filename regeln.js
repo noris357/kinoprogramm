@@ -3,11 +3,14 @@
 (function (ziel) {
   const tagDavor = (s) => { const d = new Date(`${s}T12:00:00Z`); d.setUTCDate(d.getUTCDate() - 1); return d.toISOString().slice(0, 10); };
 
-  // Preview: nur bei bekanntem deutschem Kinostart (TMDB) und einer Vorstellung davor.
+  // Preview: Vorstellung vor dem deutschen Kinostart (TMDB).
   // Der Vorabend zählt nicht: Viele Kinos zeigen Mittwochabend schon den Donnerstagsstart.
-  // Ohne Kinostart ist es ein normaler Film, auch bei nur einer Vorstellung.
-  function istPreviewTag(kinostart, tag) {
-    return Boolean(kinostart) && tag < tagDavor(String(kinostart));
+  // Ersatzregel ohne Kinostart: neuer Film (Produktionsjahr dieses oder letztes Jahr oder unbekannt),
+  // der bei uns noch nie gelaufen ist (erster Termin überhaupt heute oder später). Dann zählen alle Termine der Woche.
+  function istPreviewTag({ kinostart, jahr, erster, heute }, tag) {
+    if (kinostart) return tag < tagDavor(String(kinostart));
+    const j = parseInt(jahr, 10);
+    return (!j || j >= Number(heute.slice(0, 4)) - 1) && erster >= heute;
   }
 
   const regeln = { istPreviewTag };

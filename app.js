@@ -435,16 +435,16 @@
     const film = neu[0] || null;
     if (film) belegt.add(film.f.id);
     const hatPreis = (h) => preisGruppen(h.f).length > 0;
-    // Previews: Vorstellungen vor dem bekannten deutschen Kinostart (Regel in regeln.js).
-    // Filme ohne Kinostart sind normale Filme und kommen für die übrigen Rubriken infrage.
-    const previewTag = (h, d) => KinoRegeln.istPreviewTag(h.f.info.kinostart, d);
+    // Previews: Vorstellungen vor dem deutschen Kinostart, mit Ersatzregel für neue Filme ohne Kinostart (regeln.js)
+    const previewTag = (h, d) => KinoRegeln.istPreviewTag({ kinostart: h.f.info.kinostart, jahr: h.f.jahr, erster: fk.get(h.f.id).erster, heute: HEUTE }, d);
     const previews = alle.filter((h) => [...h.kinos.values()].some((ds) => [...ds].some((d) => previewTag(h, d))))
       .map((h) => {
         // Je Kino die Preview-Tage, z. B. "So 22.11.26, Mo 23.11.26 im Uferpalast Fürth"
         const wann = [...h.kinos].map(([k, ds]) => ({ k, tage: [...ds].filter((d) => previewTag(h, d)).sort() })).filter((e) => e.tage.length)
           .sort((a, b) => a.tage[0].localeCompare(b.tage[0]))
           .map((e) => `${e.tage.map(wochentagDatum).join(', ')} ${imOrt([kinos[e.k].name])}`).join(' · ');
-        return { ...h, preview: true, hinweis: `Preview ${wann} · Kinostart ${datumKurz(String(h.f.info.kinostart))}` };
+        const start = h.f.info.kinostart ? `Kinostart ${datumKurz(String(h.f.info.kinostart))}` : 'Kinostart unbekannt';
+        return { ...h, preview: true, hinweis: `Preview ${wann} · ${start}` };
       });
     // Festival diese Woche: läuft gerade oder beginnt in den nächsten sieben Tagen (nur sichere Termine).
     // Bei mehreren das, das zuerst beginnt. Die besten Filme des Festivals in dieser Woche, je Karte mit den Festivaltagen.
