@@ -1,0 +1,51 @@
+# Prueft am 1. und 15. jedes Monats die Festivalseiten in Franken, Hamburg und Berlin auf neue oder geaenderte Termine.
+# Ergebnis in daten/festival-pruefliste.json. Festivalkalender und Website bleiben unveraendert.
+# Manuell starten: im Repository unter "Actions" > "Festivalseiten pruefen" > "Run workflow".
+# In Pull Requests, die die Pruefung selbst aendern, laeuft sie zur Probe und speichert nichts.
+
+name: Festivalseiten pruefen
+
+on:
+  schedule:
+    # 03:37 UTC = 4:37 Uhr Winterzeit, vor dem taeglichen Programmlauf
+    - cron: '37 3 1,15 * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/festivals.yml'
+      - 'tools/festivals-pruefen.ps1'
+      - 'tools/festival-termine.ps1'
+      - 'tests/festivals.test.ps1'
+      - 'daten/festival-quellen.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: festivals-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Repository holen
+        uses: actions/checkout@v4
+
+      - name: Terminerkennung testen
+        shell: pwsh
+        run: ./tests/festivals.test.ps1
+
+      - name: Festivalseiten lesen und mit dem Kalender vergleichen
+        shell: pwsh
+        run: ./tools/festivals-pruefen.ps1
+
+      - name: Pruefliste speichern
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daten/festival-pruefliste.json
+          git commit -m "Festivalseiten geprueft $(TZ=Europe/Berlin date +%Y-%m-%d)" || exit 0
+          git pull --rebase -q && git push
