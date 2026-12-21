@@ -97,6 +97,13 @@ jobs:
           ./tools/build-data.ps1 -Region hamburg
           ./tools/build-data.ps1 -Region berlin
 
+      - name: Score-Verlauf fortschreiben
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Faellt der Schritt aus, erscheint die Website trotzdem
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/score-verlauf.ps1
+
       - name: Pruefliste der Filme ohne TMDB-Treffer schreiben
         if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
         # Faellt der Schritt aus, erscheint die Website trotzdem
@@ -125,6 +132,7 @@ jobs:
           git add daten/filminfos.json daten/wertungen.json daten/preise.json daten/preise-geprueft.json plakate 2>/dev/null || true
           git add daten/personen.json fotos 2>/dev/null || true
           git add daten/pruefliste.json 2>/dev/null || true
+          git add daten/score-verlauf.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Keine Aenderungen im Programm."
           else

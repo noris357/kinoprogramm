@@ -165,22 +165,11 @@ foreach ($z in $zeilen) {
 }
 
 # ---------- Eigener Score ----------
-# Je Quelle (0-100): 1. wenige Stimmen zum Durchschnitt der Quelle ziehen (Daempfung),
-# 2. auf Abstand vom Mittelwert umrechnen (z-Wert), damit z. B. ein Tomatometer von 95 % nicht automatisch
-#    mehr zaehlt als ein IMDb-Wert von 7,5, 3. gewichtet mitteln, 4. zurueck auf eine Skala von 0 bis 100,
-# 5. nach oben auf den hoechsten Einzelwert des Films begrenzen.
+# Die Berechnung steht in tools/score.ps1 (auch von tools/score-verlauf.ps1 genutzt).
 # Gewichte, Daempfung, Umverteilung und Mindeststreuung stehen in daten/score-gewichte.json. Einzelwerte erscheinen nicht auf der Website.
-$scoreDatei = "$PSScriptRoot/../daten/score-gewichte.json"
+. (Join-Path $PSScriptRoot 'score.ps1')
+$scoreEinstellungen = Get-ScoreEinstellungen "$PSScriptRoot/../daten/score-gewichte.json"
 $wertungsDatei = "$PSScriptRoot/../daten/wertungen.json"
-$gewichte = @{}; $daempfung = @{}
-$umverteilung = 1.0; $mindestStreuung = 1.0
-if (Test-Path $scoreDatei) {
-  $sg = Get-Content $scoreDatei -Raw -Encoding UTF8 | ConvertFrom-Json
-  if ($null -ne $sg.umverteilung) { $umverteilung = [double]$sg.umverteilung }
-  if ($null -ne $sg.mindeststreuung) { $mindestStreuung = [double]$sg.mindeststreuung }
-  $sg.gewichte.PSObject.Properties | ForEach-Object { $gewichte[$_.Name] = [double]$_.Value }
-  $sg.daempfung.PSObject.Properties | ForEach-Object { $daempfung[$_.Name] = [double]$_.Value }
-}
 # Gewonnene Hauptpreise je TMDB-ID (tools/preise.ps1), in fester Reihenfolge fuer die Anzeige
 $preisDatei = "$PSScriptRoot/../daten/preise.json"
 $preisReihenfolge = @{ oscar = 1; palme = 2; baer = 3; loewe = 4; tokio = 5 }
@@ -195,85 +184,25 @@ $mdb = @{}
 if (Test-Path $wertungsDatei) { (Get-Content $wertungsDatei -Raw -Encoding UTF8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $mdb[$_.Name] = $_.Value } }
 
 # Rohwerte je Film sammeln
-function Get-Quellwerte($Info) {
-  $q = @{}
-  $m = $mdb[[string]$Info.tmdb]
-  if ($m -and $m.quellen) {
-    foreach ($p in $m.quellen.PSObject.Properties) {
-      if (-not $gewichte.ContainsKey($p.Name)) { continue }
-      $wert = [double]$p.Value.wert
-      # Absicherung: Werte ausserhalb von 0-100 (z. B. doppelt umgerechnet) nicht verwenden
-      if ($wert -le 0 -or $wert -gt 100) { continue }
-      $q[$p.Name] = @{ wert = $wert; stimmen = $(if ($p.Value.stimmen) { [double]$p.Value.stimmen } else { $null }) }
-    }
-  }
-  # TMDB-Wertung aus filminfos.json, falls MDBList sie nicht liefert
-  if (-not $q.ContainsKey('tmdb') -and $Info.bewertung) {
-    $q['tmdb'] = @{ wert = 10 * [double](([string]$Info.bewertung).Replace(',', '.')); stimmen = $(if ($Info.stimmen) { [double]$Info.stimmen } else { $null }) }
-  }
-  $q
-}
 $wertRoh = @{}   # Gruppen-ID -> @{ quelle = @{ wert; stimmen } }
 foreach ($g in $gruppen.Values) {
   if (-not $g.Info -or -not $g.Info.tmdb) { continue }
-  $q = Get-Quellwerte $g.Info
+  $q = Get-Quellwerte $g.Info $mdb $scoreEinstellungen
   if ($q.Count) { $wertRoh[$g.Id] = $q }
 }
 # Bezugsgruppe fuer Mittelwert und Streuung: alle Filme aller Regionen (filminfos.json, je TMDB-ID einmal).
 # So bekommt ein Film in jeder Region denselben Score.
-$bezugRoh = @{}
-foreach ($i in $infos.Values) {
-  if (-not $i -or $i.nichtGefunden -or -not $i.tmdb -or $bezugRoh.ContainsKey([string]$i.tmdb)) { continue }
-  $q = Get-Quellwerte $i
-  if ($q.Count) { $bezugRoh[[string]$i.tmdb] = $q }
-}
-
-# Kennzahlen je Quelle ueber alle Filme der Bezugsgruppe
-$statistik = @{}
-foreach ($quellName in $gewichte.Keys) {
-  $werte = @($bezugRoh.Values | Where-Object { $_.ContainsKey($quellName) } | ForEach-Object { $_[$quellName].wert })
-  if ($werte.Count -lt 10) { continue }   # zu wenige Filme fuer eine verlaessliche Verteilung
-  $mittel = ($werte | Measure-Object -Average).Average
-  # Daempfung: (Stimmen * Wert + k * Mittel) / (Stimmen + k), fuer die Bezugsgruppe und die Filme der Region
-  $k = $daempfung[$quellName]
-  foreach ($film in @($bezugRoh.Values) + @($wertRoh.Values)) {
-    if (-not $film.ContainsKey($quellName)) { continue }
-    $e = $film[$quellName]
-    $e.angepasst = if ($k -and $null -ne $e.stimmen) { ($e.stimmen * $e.wert + $k * $mittel) / ($e.stimmen + $k) } else { $e.wert }
-  }
-  $angepasst = @($bezugRoh.Values | Where-Object { $_.ContainsKey($quellName) } | ForEach-Object { $_[$quellName].angepasst })
-  $m2 = ($angepasst | Measure-Object -Average).Average
-  $sd = [math]::Sqrt((($angepasst | ForEach-Object { ($_ - $m2) * ($_ - $m2) } | Measure-Object -Sum).Sum) / [math]::Max(1, $angepasst.Count - 1))
-  # Mindeststreuung: bei eng streuenden Quellen wuerden kleine Unterschiede sonst zu grossen z-Werten
-  if ($sd -lt $mindestStreuung) { $sd = $mindestStreuung }
-  $statistik[$quellName] = @{ mittel = $m2; sd = $sd }
-}
-# Bezugsskala: gewichtetes Mittel der Quellen, damit der Score wie eine gewohnte 0-100-Wertung aussieht
-$summeG = ($statistik.Keys | ForEach-Object { $gewichte[$_] } | Measure-Object -Sum).Sum
-$bezugMittel = if ($summeG) { ($statistik.Keys | ForEach-Object { $gewichte[$_] * $statistik[$_].mittel } | Measure-Object -Sum).Sum / $summeG } else { 0 }
-$bezugSd = if ($summeG) { ($statistik.Keys | ForEach-Object { $gewichte[$_] * $statistik[$_].sd } | Measure-Object -Sum).Sum / $summeG } else { 0 }
-
+$bezugRoh = Get-ScoreBezug $infos.Values $mdb $scoreEinstellungen
+$ergebnis = Get-Scores $wertRoh $bezugRoh $scoreEinstellungen
+$statistik = $ergebnis.statistik
 $scores = @{}
 $scoresGenau = @{}
-foreach ($id in $wertRoh.Keys) {
-  $sz = 0.0; $sw = 0.0; $roh = @()
-  foreach ($quellName in $statistik.Keys) {
-    if (-not $wertRoh[$id].ContainsKey($quellName)) { continue }
-    $z = ($wertRoh[$id][$quellName].angepasst - $statistik[$quellName].mittel) / $statistik[$quellName].sd
-    $sz += $gewichte[$quellName] * $z; $sw += $gewichte[$quellName]; $roh += $wertRoh[$id][$quellName].angepasst
-  }
-  if ($sw -gt 0) {
-    # Fehlende Quellen: nur der Anteil $umverteilung ihres Gewichts geht an die uebrigen, der Rest zaehlt wie ein Durchschnittswert (z = 0)
-    $nenner = $sw + (1 - $umverteilung) * ($summeG - $sw)
-    $wert = $bezugMittel + $bezugSd * $sz / $nenner
-    # Nie ueber dem hoechsten Einzelwert des Films (nach Daempfung, sonst wuerden Wertungen mit wenigen Stimmen den Score festlegen).
-    # Bewusst keine Untergrenze: bei nur einer Quelle wuerde sie den Score auf deren Rohwert festlegen.
-    $wert = [math]::Min($wert, ($roh | Measure-Object -Maximum).Maximum)
-    $scores[$id] = [int][math]::Max(1, [math]::Min(99, [math]::Round($wert)))
-    # Genauer Wert mit drei Nachkommastellen, nur fuer die Rangfolge (angezeigt wird die ganze Zahl)
-    # 1.0 statt 1: sonst waehlt PowerShell Max(int, int) und schneidet die Nachkommastellen ab
-    $scoresGenau[$id] = [math]::Round([math]::Max(1.0, [math]::Min(99.499, [double]$wert)), 3)
-  }
+foreach ($id in $ergebnis.werte.Keys) {
+  $wert = $ergebnis.werte[$id]
+  $scores[$id] = [int][math]::Max(1, [math]::Min(99, [math]::Round($wert)))
+  # Genauer Wert mit drei Nachkommastellen, nur fuer die Rangfolge (angezeigt wird die ganze Zahl)
+  # 1.0 statt 1: sonst waehlt PowerShell Max(int, int) und schneidet die Nachkommastellen ab
+  $scoresGenau[$id] = [math]::Round([math]::Max(1.0, [math]::Min(99.499, [double]$wert)), 3)
 }
 
 # ---------- Ausgabe aufbauen ----------
