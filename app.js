@@ -973,6 +973,16 @@
         <div class="flaeche"></div>
         <div class="tooltip" hidden></div>
       </div>
+      <div class="tafel diagramm abstand" id="d-kritik">
+        <h3>Kritik gegen Publikum</h3>
+        <p class="hinweis">Jeder Punkt ist ein Film. Auf der gestrichelten Linie sind sich beide einig, darüber gefällt der Film dem Publikum besser, darunter der Kritik. Beide Werte sind auf dieselbe Skala gebracht, weil die Kritik stärker streut. Enthalten sind Filme mit mindestens 10 Kritiken und 200 Publikumsstimmen.</p>
+        <div class="legende-laender"><span><i class="punkt-laeuft"></i>läuft noch</span><span><i class="punkt-vorbei"></i>lief schon</span></div>
+        <div class="kp-raster">
+          <div class="flaeche"></div>
+          <div><h4 class="kp-titel">Größte Unterschiede im aktuellen Programm</h4><div class="kp-listen"></div></div>
+        </div>
+        <div class="tooltip" hidden></div>
+      </div>
       <div class="tafel diagramm abstand" id="d-wertung">
         <h3>Ø Score pro Tag</h3>
         <p class="hinweis">Ab Projektstart am ${datumKurz(PROJEKT_START)}. Durchschnittlicher Score aller Filme, die an diesem Tag laufen. Jeder Film zählt pro Tag nur einmal, Filme ohne Score bleiben außen vor. Markiert sind Höchst- und Tiefstwert der vergangenen Tage.</p>
@@ -1045,6 +1055,7 @@
     });
     zeichneWenn('d-laender', (id) => laenderLinien(id, laenderTag));
     zeichneWenn('d-vergleich', (id) => scoreVergleich(id));
+    zeichneWenn('d-kritik', (id) => kritikDiagramm(id, daten));
     zeichneWenn('d-streu', (id) => streuDiagramm(id, daten));
     zeichneWenn('d-karte', (id) => weltkarte(id, daten));
     zeichneWenn('d-sankey', (id) => sankeyNeustarts(id, daten));
@@ -2168,6 +2179,7 @@
           <p><strong>3. Gewichten.</strong> Letterboxd 50 %, Metacritic Kritik 15,7 %, IMDb 10,7 %, Tomatometer 9,3 %, TMDB 5,7 %, Popcornmeter 5,7 %, Metacritic Publikum 2,9 %. Fehlt eine Quelle, geht die Hälfte ihres Gewichts an die übrigen. Die andere Hälfte zählt wie ein durchschnittlicher Wert.</p>
           <p><strong>4. Zurückrechnen.</strong> Das gewichtete Ergebnis wird auf eine Skala von 0 bis 100 übertragen, deren Mitte dem gewichteten Durchschnitt der Quellen entspricht.</p>
           <p><strong>5. Begrenzen.</strong> Der Score liegt nie über der besten Einzelwertung eines Films.</p>
+          <p><strong>Kritik und Publikum.</strong> Für die Kritik zählen Metacritic (Kritik) und der Tomatometer, für das Publikum Letterboxd, IMDb, TMDB, Popcornmeter und Metacritic (Publikum), mit denselben Gewichten wie im Score. Beide Seiten werden auf denselben Durchschnitt und dieselbe Streuung gebracht. Gleiche Zahlen bedeuten, dass ein Film bei beiden im Vergleich zu anderen Filmen gleich gut ankommt. Der Score kann deshalb etwas außerhalb der beiden Werte liegen.</p>
         </details>
         <p>Flaggen: Twemoji von Twitter, Lizenz <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC-BY 4.0</a>. Schriften Figtree und Italiana unter der SIL Open Font License.</p>
         <h3>Kinos und Marken</h3>
@@ -2269,7 +2281,7 @@
     // auch wenn der Film danach regulär weiterläuft.
     const festivals = [...new Set(termine.filter((t) => t.f === fid && t.d >= HEUTE).map(festivalVon).filter(Boolean))];
     const festZeile = festivals.length ? `<div class="fd-festivals"><span class="meta">Festival</span> ${festivals.map(festivalAbzeichen).join(' ')}</div>` : '';
-    $('#fd-inhalt').innerHTML = `${zurueckAuswertung}<div class="dialog-kopf">${plakat(f, 'gross')}<div><h2 id="fd-titel">${esc(f.titel)}</h2>${pokale(f)}${wertung(f)}<div class="meta">${filmMeta(f, true)}</div>${genreZeile}${festZeile}${laufzeitZeile(f, alleTage)}${grundZeile(f)}${preisListe(f)}<div id="fd-gesehen">${gesehenKnopf(f)}</div></div></div><p class="meta">Gold markiert kommende Tage, grau vergangene.</p>${knopf}<div id="fd-termine">${gruppenHtml()}</div><div id="fd-verlauf" class="diagramm" hidden></div>`;
+    $('#fd-inhalt').innerHTML = `${zurueckAuswertung}<div class="dialog-kopf">${plakat(f, 'gross')}<div><h2 id="fd-titel">${esc(f.titel)}</h2>${pokale(f)}${wertung(f)}<div class="meta">${filmMeta(f, true)}</div>${genreZeile}${festZeile}${laufzeitZeile(f, alleTage)}${grundZeile(f)}${preisListe(f)}<div id="fd-gesehen">${gesehenKnopf(f)}</div></div></div><p class="meta">Gold markiert kommende Tage, grau vergangene.</p>${knopf}<div id="fd-termine">${gruppenHtml()}</div>${kritikPublikumBlock(f)}<div id="fd-verlauf" class="diagramm" hidden></div>`;
     const knopfEl = $('#fd-inhalt .vorbei-knopf');
     if (knopfEl) {
       knopfEl.addEventListener('click', () => {
@@ -2281,6 +2293,65 @@
     }
     $('#film-dialog').showModal();
     zeigeScoreVerlauf(f);
+  }
+
+  // ---------- Kritik und Publikum ----------
+  // Beide Werte kommen aus data.js (Get-KritikPublikum in tools/score.ps1) und liegen auf derselben Skala.
+  const UNTERSCHIED_AB = 5;   // kleinere Abstände gelten als einig
+  const kpAbstand = (f) => f.info.publikum - f.info.kritik;
+  const hatKritikPublikum = (f) => f.info.kritik != null && f.info.publikum != null && f.bewertung != null && !istSneak(f) && !istKurzfilm(f);
+  const kpUrteil = (f) => {
+    const d = kpAbstand(f), n = Math.abs(d), punkte = `${n} ${n === 1 ? 'Punkt' : 'Punkte'}`;
+    return n < UNTERSCHIED_AB ? 'Kritik und Publikum sind sich weitgehend einig.' : d > 0 ? `Beim Publikum kommt der Film besser an (${punkte}).` : `Bei der Kritik kommt der Film besser an (${punkte}).`;
+  };
+  function kritikPublikumBlock(f) {
+    if (!hatKritikPublikum(f)) return '';
+    const zeile = (name, wert, klasse) => `<div class="kp-zeile"><span>${name}</span><span class="kp-bahn"><i class="${klasse}" style="width:${wert}%"></i></span><b>${wert}</b></div>`;
+    return `<div id="fd-kp"><h3>Kritik und Publikum</h3><p class="hinweis">${kpUrteil(f)}</p>${zeile('Kritik', f.info.kritik, 'kritik')}${zeile('Publikum', f.info.publikum, 'publikum')}</div>`;
+  }
+  // Statistik: x = Kritik, y = Publikum, Diagonale = einig. Dazu die größten Unterschiede unter den Filmen mit kommenden Terminen.
+  function kritikDiagramm(id, daten) {
+    const rahmen = document.getElementById(id), ziel = rahmen.querySelector('.flaeche'), tip = rahmen.querySelector('.tooltip'), listen = rahmen.querySelector('.kp-listen');
+    const kommend = new Set(daten.filter((t) => t.d >= HEUTE).map((t) => t.f));
+    const punkte = [...new Set(daten.map((t) => t.f))].map((i) => filme[i]).filter(hatKritikPublikum).map((f) => ({ f, k: f.info.kritik, p: f.info.publikum, laeuft: kommend.has(f.id) }));
+    if (!punkte.length) { ziel.innerHTML = '<p class="leer">Keine Filme mit genug Wertungen von Kritik und Publikum.</p>'; listen.innerHTML = ''; return; }
+    const laufend = punkte.filter((e) => e.laeuft).sort((a, b) => kpAbstand(b.f) - kpAbstand(a.f));
+    const liste = (titel, l) => `<div><h4>${titel}</h4>${l.length ? `<ol class="rangliste">${l.map(({ f }) => `<li>${plakat(f, 'mini')}<div>${filmLink(f)}<div class="meta">Kritik ${f.info.kritik} · Publikum ${f.info.publikum}</div></div></li>`).join('')}</ol>` : '<p class="meta">Zurzeit kein Film mit deutlichem Unterschied.</p>'}</div>`;
+    listen.innerHTML = liste('Publikum mag ihn lieber', laufend.filter((e) => kpAbstand(e.f) >= UNTERSCHIED_AB).slice(0, 5)) + liste('Kritik mag ihn lieber', laufend.filter((e) => kpAbstand(e.f) <= -UNTERSCHIED_AB).reverse().slice(0, 5));
+    // Gleiche Achsen und quadratische Fläche, damit die Diagonale stimmt
+    const B = Math.max(ziel.clientWidth, 280), seite = Math.min(B - 44, 460), r = { l: 34, o: 10, u: 40 }, H = r.o + seite + r.u;
+    const werte = punkte.flatMap((e) => [e.k, e.p]);
+    const min = Math.max(0, Math.floor(Math.min(...werte) / 10) * 10), max = Math.min(100, Math.ceil(Math.max(...werte) / 10) * 10);
+    const x = (v) => r.l + ((v - min) / (max - min)) * seite, y = (v) => r.o + (1 - (v - min) / (max - min)) * seite;
+    let gitter = '', ticks = '';
+    for (let v = min; v <= max; v += 10) {
+      gitter += `<line x1="${r.l}" x2="${r.l + seite}" y1="${y(v)}" y2="${y(v)}"/><line x1="${x(v)}" x2="${x(v)}" y1="${r.o}" y2="${r.o + seite}"/>`;
+      ticks += `<text x="${r.l - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text><text x="${x(v)}" y="${r.o + seite + 16}" text-anchor="middle">${v}</text>`;
+    }
+    // Fester Versatz von höchstens einem halben Punkt, damit Filme mit gleichen ganzen Zahlen nicht aufeinanderliegen
+    const versatz = (n) => ((n * 9301 + 49297) % 233280) / 233280 - 0.5;
+    punkte.forEach((e) => { e.x = x(Math.min(max, Math.max(min, e.k + versatz(e.f.id)))); e.y = y(Math.min(max, Math.max(min, e.p + versatz(e.f.id + 7919)))); });
+    const kreise = [...punkte].sort((a, b) => a.laeuft - b.laeuft).map((e) => `<circle class="${e.laeuft ? 'laeuft' : 'vorbei'}" cx="${e.x.toFixed(1)}" cy="${e.y.toFixed(1)}" r="${B < 500 ? 3 : 4}"/>`).join('');
+    ziel.innerHTML = `<svg viewBox="0 0 ${B} ${H}" role="img" aria-label="Streudiagramm: ${punkte.length} Filme nach Wert der Kritik und des Publikums">
+      <g class="gitter">${gitter}</g><line class="kp-einig" x1="${x(min)}" y1="${y(min)}" x2="${x(max)}" y2="${y(max)}"/>
+      <g class="streu">${kreise}</g><circle class="markiert" r="7" hidden/>
+      <g class="achse">${ticks}<text x="${r.l + seite / 2}" y="${H - 6}" text-anchor="middle">Kritik →</text><text x="${r.l + 8}" y="${r.o + 34}">↑ Publikum</text></g>
+      <g class="kp-ecken"><text x="${r.l + 8}" y="${r.o + 18}">Publikum mag ihn lieber</text><text x="${r.l + seite - 8}" y="${r.o + seite - 10}" text-anchor="end">Kritik mag ihn lieber</text></g></svg>`;
+    const svg = ziel.querySelector('svg'), mark = svg.querySelector('.markiert');
+    const naechster = (ev) => {
+      const b = svg.getBoundingClientRect(), mx = (ev.clientX - b.left) * (B / b.width), my = (ev.clientY - b.top) * (H / b.height);
+      let best = null, bd = 16 * 16;
+      punkte.forEach((e) => { const d = (e.x - mx) ** 2 + (e.y - my) ** 2; if (d < bd) { bd = d; best = e; } });
+      return best;
+    };
+    svg.addEventListener('pointermove', (ev) => {
+      const e = naechster(ev);
+      if (!e) { tip.hidden = true; mark.setAttribute('hidden', ''); svg.style.cursor = ''; return; }
+      mark.removeAttribute('hidden'); mark.setAttribute('cx', e.x); mark.setAttribute('cy', e.y); svg.style.cursor = 'pointer';
+      setzeTipp(rahmen, tip, svg, B, e.x, e.y - 6, `<b>${esc(e.f.titel)}</b><br>Kritik <b>${e.k}</b> · Publikum <b>${e.p}</b><br><span class="meta">Score ${e.f.bewertung}</span>`);
+    });
+    svg.addEventListener('pointerleave', () => { tip.hidden = true; mark.setAttribute('hidden', ''); });
+    svg.addEventListener('click', (ev) => { const e = naechster(ev); if (e) zeigeFilm(e.f.id); });
   }
 
   // ---------- Score-Verlauf im Filmfenster ----------

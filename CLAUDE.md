@@ -33,7 +33,7 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
 - `daten/festivals-erkannt.json`: von `build-data.ps1` aus den Filmhaus-Reihen erkannte Festivals (Feld `Reihe` in `programm.json`), nicht von Hand bearbeiten.
 - `tools/aktualisieren.ps1`: liest die Kinoseiten aus (`tools/quellen/*.ps1`) und gleicht mit dem Bestand ab
 - `tools/tmdb.ps1`, `tools/mdblist.ps1`, `tools/preise.ps1`: Zusatzdaten
-- `tools/score.ps1`: Berechnung des Scores, eingebunden von `build-data.ps1` und `score-verlauf.ps1`
+- `tools/score.ps1`: Berechnung des Scores, eingebunden von `build-data.ps1` und `score-verlauf.ps1`. Dort auch Kritik und Publikum getrennt (Felder `kritik` und `publikum` in `data.js`, gemeinsame Skala, keine Einzelwertungen)
 - `tools/score-verlauf.ps1`: schreibt nach jedem Programmlauf den Score neu gemessener Filme mit Datum nach `daten/score-verlauf.json` (Kurve im Filmfenster, die Website
   lädt die Datei direkt). Frühere Tage nicht ändern. Bei einer Änderung der Score-Formel mit dem Besitzer klären, ob der Verlauf neu berechnet wird (Rohwerte in der Git-Historie von `wertungen.json`).
 - `tools/pruefliste.ps1`: schreibt nach jedem Programmlauf kommende Filme ohne TMDB-Treffer nach `daten/pruefliste.json`. Eine geplante Aufgabe legt sie dem Besitzer morgens
