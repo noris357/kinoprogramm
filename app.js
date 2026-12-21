@@ -955,14 +955,14 @@
     });
     const jahrzehnte = [...jz].sort((a, b) => a[0].localeCompare(b[0]));
     const laender = [...la].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'de')).slice(0, 12);
-    const rankingHinweis = `Nur Neustarts (deutscher Kinostart im jeweiligen Zeitraum), ab Projektstart am ${datumKurz(PROJEKT_START)}. Spieltage sind die Tage, an denen ein Film läuft. Mehrere Kinos am selben Tag zählen nur einmal. Einzelne Vorstellungen und Uhrzeiten erfassen wir nicht.`;
+    const rankingHinweis = `Nur Neustarts (deutscher Kinostart im jeweiligen Zeitraum), ab Projektstart am ${datumKurz(PROJEKT_START)}. Spieltage zählen in den Rankings jeden Tag in jedem Kino, an dem ein Film läuft. Einzelne Vorstellungen und Uhrzeiten erfassen wir nicht.`;
 
     $('#v-statistik').innerHTML = `
       <h2 class="statistik-zwischentitel erst">Rankings je Monat</h2>
       <p class="hinweis">${rankingHinweis}</p>
       ${zeitRankings(daten, 'monat')}
       <h2 class="statistik-zwischentitel">Rankings je Jahr</h2>
-      <p class="hinweis">Nur Neustarts (deutscher Kinostart im jeweiligen Jahr). Anders als bei den Monaten zählen hier auch die Spieltage vor dem Projektstart aus den übernommenen Daten. Diese Daten haben Lücken, vor allem Ende August bis Mitte Oktober 2026. Spieltage sind die Tage, an denen ein Film läuft. Mehrere Kinos am selben Tag zählen nur einmal.</p>
+      <p class="hinweis">Nur Neustarts (deutscher Kinostart im jeweiligen Jahr). Anders als bei den Monaten zählen hier auch die Spieltage vor dem Projektstart aus den übernommenen Daten. Diese Daten haben Lücken, vor allem Ende August bis Mitte Oktober 2026. Spieltage zählen in den Rankings jeden Tag in jedem Kino, an dem ein Film läuft.</p>
       ${zeitRankings(daten, 'jahr')}
       <div class="tafel diagramm abstand" id="d-vergleich">
         <h3>Score-Verlauf im Vergleich</h3>
@@ -1473,7 +1473,8 @@
   }
 
   // ---------- Rankings je Monat: meiste Spieltage und bester Score ----------
-  // Erst ab Projektstart und nur bis zum laufenden Monat. Spieltage: Kalendertage mit dem Film, mehrere Kinos am selben Tag zählen einmal.
+  // Erst ab Projektstart und nur bis zum laufenden Monat. Spieltage: Tage je Kino mit dem Film (Uhrzeiten erfassen wir nicht),
+  // damit auch zählt, wie breit ein Film läuft. Überall sonst sind Spieltage Kalendertage.
   // Nur Neustarts des Monats: deutscher Kinostart (TMDB) in diesem Monat. Ohne Kinostart: erster Termin überhaupt
   // in diesem Monat und kein alter Film (Produktionsjahr höchstens NEU_HOECHSTALTER Jahre zurück oder unbekannt).
   // art 'monat' oder 'jahr'. Spieltage bis heute, je Monat ab Projektstart, je Jahr auch davor. Der laufende Zeitraum ist aufgeklappt,
@@ -1497,15 +1498,13 @@
       if (k > bis || !istNeustart(f, k)) return;
       if (!m.has(k)) m.set(k, new Map());
       const jeFilm = m.get(k);
-      if (!jeFilm.has(t.f)) jeFilm.set(t.f, new Set());
-      jeFilm.get(t.f).add(t.d);
+      jeFilm.set(t.f, (jeFilm.get(t.f) || 0) + 1);
     });
     const zeiten = [...m].sort((a, b) => b[0].localeCompare(a[0]));
     if (!zeiten.length) return '<p class="leer">Noch keine Daten ab Projektstart.</p>';
     const liste = (eintraege, wert) => `<ol class="rangliste">${eintraege.map(([fid, n]) => `<li>${plakat(filme[fid], 'mini')}<div>${filmLink(filme[fid])}<div class="meta">${wert(filme[fid], n)}</div></div></li>`).join('')}</ol>`;
     const spieltage = (n) => `${n} ${n === 1 ? 'Spieltag' : 'Spieltage'}`;
-    return zeiten.map(([zeit, tageJeFilm]) => {
-      const jeFilm = new Map([...tageJeFilm].map(([fid, ds]) => [fid, ds.size]));
+    return zeiten.map(([zeit, jeFilm]) => {
       const nachTagen = [...jeFilm].sort((a, b) => b[1] - a[1] || nachScore(filme[a[0]], filme[b[0]])).slice(0, 3);
       const nachScoreListe = [...jeFilm].filter(([fid]) => filme[fid].bewertung != null).sort((a, b) => nachScore(filme[a[0]], filme[b[0]])).slice(0, 3);
       const laufend = zeit === bis;
