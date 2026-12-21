@@ -1,4 +1,196 @@
 {
-  "hinweis": "Festivalkalender der Region Berlin, Aufbau wie daten/festivals.json (Nürnberg). Felder und Zuordnungsregeln stehen dort im Feld hinweis.",
-  "festivals": []
+  "hinweis": "Festivalkalender der Region Berlin, Aufbau wie daten/festivals.json (Nürnberg). Felder und Zuordnungsregeln stehen dort im Feld hinweis. Termine aus https://www.berlin.de/kino/filmfestivals/ (Abruf nur mit ehrlicher Kennung) und den Seiten der Festivals, Stand 21.12.2026. nurTitel ohne titel: Kinos werden nur angezeigt, Vorstellungen erst zugeordnet, sobald das Programm bekannt und titel gefüllt ist.",
+  "festivals": [
+    {
+      "id": "weihnachtsfilmfestival-2026", "name": "Weihnachtsfilmfestival", "art": "Thema",
+      "von": "2026-12-24", "bis": "2026-12-26", "sicher": true,
+      "kinos": ["Moviemento"], "titel": ["Weihnachtsfilmfestival", "10 Years 10 Shorts"], "nurTitel": true,
+      "link": "https://weihnachtsfilmfestival.de/",
+      "beschreibung": "Zehn Kurzfilme aus zehn Ländern rund um Weihnachten, zum zehnten Geburtstag des Festivals. Originalsprachen mit englischen Untertiteln."
+    },
+    {
+      "id": "unknown-pleasures-2027", "name": "Unknown Pleasures", "art": "Länderfokus",
+      "von": "2027-01-01", "bis": "2027-01-21", "sicher": true,
+      "kinos": ["Arsenal Kino"], "nurTitel": true,
+      "titel": ["Chronovisor", "John Lilly and the Earth Coincidence", "Maddie's Secret", "What Can't Be Mentioned", "Next Life", "Heather McAdams", "Revelations of Divine Love", "My Little Nothing", "Suicide Note"],
+      "link": "https://www.arsenal-berlin.de/kino/filmreihe/unknown-pleasures-16-american-independent-film-festival/",
+      "beschreibung": "16. Ausgabe des Festivals für unabhängiges Kino aus den USA: neue Spielfilme, Kurzfilme und zwei historische Programme mit restaurierten 16-mm-Kopien."
+    },
+    {
+      "id": "british-shorts-2027", "name": "British Shorts", "art": "Länderfokus",
+      "von": "2027-01-13", "bis": "2027-01-22", "sicher": true,
+      "kinos": ["City Kino Wedding", "Sputnik Südstern", "Acud Kino", "Kino Intimes", "Xenon", "Klick Kino"], "titel": ["British Shorts"], "nurTitel": true,
+      "link": "https://www.britishshorts.de/",
+      "beschreibung": "20. Ausgabe mit rund 170 Kurzfilmen aus Großbritannien und Irland. Eröffnung im HAU1. Das ganze Programm und Tickets gibt es ab 2. Januar."
+    },
+    {
+      "id": "fantasy-filmfest-white-nights-berlin-2027", "name": "Fantasy Filmfest White Nights", "art": "Genre",
+      "von": "2027-01-21", "bis": "2027-01-24", "sicher": true,
+      "kinos": ["Zoo Palast"], "genres": ["Horror", "Thriller", "Science Fiction", "Fantasy", "Mystery"], "hoechstensTage": 2,
+      "link": "https://fantasyfilmfest.com/tickets-white-nights-berlin/",
+      "beschreibung": "Winterausgabe des Genrefestivals: rund 17 Filme an einem Wochenende im Zoo Palast. Einzeltickets ab 4. Januar."
+    },
+    {
+      "id": "woche-der-kritik-2027", "name": "Woche der Kritik", "art": "Thema",
+      "von": "2027-02-09", "bis": "2027-02-18", "sicher": true,
+      "kinos": [],
+      "link": "https://wochederkritik.de/",
+      "beschreibung": "Parallel zur Berlinale: ausgewählte Filme mit anschließenden Debatten über Kino und Kritik. Auftakt in der Akademie der Künste, das Filmprogramm folgt."
+    },
+    {
+      "id": "berlinale-2027", "name": "Berlinale", "art": "Thema",
+      "von": "2027-02-10", "bis": "2027-02-21", "sicher": true,
+      "kinos": [],
+      "link": "https://www.berlinale.de/",
+      "beschreibung": "77. Internationale Filmfestspiele Berlin, eines der größten Filmfestivals der Welt. Spielplan ab 2. Februar, Vorverkauf ab 8. Februar, Publikumstage am 20. und 21. Februar."
+    },
+    {
+      "id": "berlin-independent-film-festival-2027", "name": "Berlin Independent Film Festival", "art": "Thema",
+      "von": "2027-02-22", "bis": "2027-02-24", "sicher": true,
+      "kinos": ["Babylon Mitte"], "nurTitel": true,
+      "link": "https://berlinfest.com/",
+      "beschreibung": "Unabhängige Filme mit kleinem Budget aus aller Welt, direkt nach der Berlinale."
+    },
+    {
+      "id": "final-girls-berlin-2027", "name": "Final Girls Berlin", "art": "Genre",
+      "von": "2027-03-03", "bis": "2027-03-07", "sicher": false, "zeitraumText": "geplant 3. bis 7. März 2027",
+      "kinos": ["City Kino Wedding"], "nurTitel": true,
+      "link": "https://www.finalgirlsberlin.com/",
+      "beschreibung": "Feministisches und queeres Horrorfilmfestival. Die Finanzierung für 2027 ist laut Festival noch nicht gesichert."
+    },
+    {
+      "id": "albanisches-filmfestival-2027", "name": "Albanisches Filmfestival", "art": "Länderfokus",
+      "von": "2027-03-04", "bis": "2027-03-08", "sicher": true,
+      "kinos": ["Babylon Mitte"], "land": "Albanien",
+      "link": "https://www.berlin.de/kino/filmfestivals/10217137-2020379-albanisches-filmfestival.html",
+      "beschreibung": "Spiel-, Dokumentar- und Kurzfilme aus Albanien und der albanischen Diaspora."
+    },
+    {
+      "id": "st-patricks-filmfestival-2027", "name": "St. Patrick's Filmfestival", "art": "Länderfokus",
+      "von": "2027-03-12", "bis": "2027-03-17", "sicher": true,
+      "kinos": ["Babylon Mitte"], "land": "Irland",
+      "link": "https://www.berlin.de/kino/filmfestivals/9519529-2020379-st-patricks-irish-festival.html",
+      "beschreibung": "Irische Filme und Livemusik rund um den St. Patrick's Day."
+    },
+    {
+      "id": "griechisches-filmfestival-berlin-2027", "name": "The Greek Film Festival in Berlin", "art": "Länderfokus",
+      "von": "2027-03-17", "bis": "2027-03-21", "sicher": true,
+      "kinos": ["Babylon Mitte"], "land": "Griechenland",
+      "link": "https://thegreekfilmfestivalinberlin.com/",
+      "beschreibung": "12. Ausgabe des Festivals für aktuelles griechisches Kino, mit Gästen."
+    },
+    {
+      "id": "11mm-2027", "name": "11mm Fußballfilmfestival", "art": "Thema",
+      "von": "2027-04-08", "bis": "2027-04-11", "sicher": true,
+      "kinos": ["Colosseum Berlin"], "nurTitel": true,
+      "link": "https://11mm.de/",
+      "beschreibung": "Internationale Spiel-, Dokumentar- und Kurzfilme rund um den Fußball."
+    },
+    {
+      "id": "achtung-berlin-2027", "name": "achtung berlin", "art": "Thema",
+      "von": "2027-04-14", "bis": "2027-04-21", "sicher": true,
+      "kinos": [],
+      "link": "https://achtungberlin.de/",
+      "beschreibung": "23. Ausgabe des Festivals für neues Kino aus Berlin und Brandenburg, in mehreren Berliner Kinos."
+    },
+    {
+      "id": "alfilm-2027", "name": "ALFILM Arabisches Filmfestival", "art": "Länderfokus",
+      "von": "2027-04-21", "bis": "2027-04-27", "sicher": true,
+      "kinos": ["City Kino Wedding", "Kino in der KulturBrauerei", "Sinema Transtopia", "Wolf Kino", "Sputnik Südstern"], "titel": ["ALFILM"], "nurTitel": true,
+      "link": "https://alfilm.berlin/",
+      "beschreibung": "18. Ausgabe mit Filmen aus der arabischen Welt und der Diaspora."
+    },
+    {
+      "id": "juedisches-filmfestival-2027", "name": "Jüdisches Filmfestival Berlin Brandenburg", "art": "Thema",
+      "von": "2027-05-04", "bis": "2027-05-09", "sicher": true,
+      "kinos": [],
+      "link": "https://www.jfbb.info/",
+      "beschreibung": "33. Ausgabe des Festivals für jüdisches Kino, an verschiedenen Orten in Berlin und Potsdam."
+    },
+    {
+      "id": "kuki-2027", "name": "KUKI Junges Kurzfilmfestival", "art": "Kinder",
+      "von": "2027-11-07", "bis": "2027-11-14", "sicher": false, "zeitraumText": "voraussichtlich 7. bis 14. November 2027",
+      "kinos": [],
+      "link": "https://www.interfilm.de/",
+      "beschreibung": "20. Ausgabe des Kurzfilmfestivals für Kinder und Jugendliche, veranstaltet von interfilm."
+    },
+    {
+      "id": "interfilm-2027", "name": "interfilm Kurzfilmfestival", "art": "Thema",
+      "von": "2027-11-09", "bis": "2027-11-14", "sicher": false, "zeitraumText": "voraussichtlich 9. bis 14. November 2027",
+      "kinos": [],
+      "link": "https://www.interfilm.de/",
+      "beschreibung": "Internationales Kurzfilmfestival mit rund 500 Filmen in mehreren Berliner Häusern."
+    },
+    {
+      "id": "xposed", "name": "Xposed Queer Film Festival", "art": "Thema", "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/2836322-2020379-xposed-queer-film-festival.html",
+      "beschreibung": "Aktuelle Filme und Klassiker des queeren Kinos, 2027 zum 21. Mal."
+    },
+    {
+      "id": "filmpolska", "name": "filmPOLSKA", "art": "Länderfokus", "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/2463197-2020379-filmpolska.html",
+      "beschreibung": "Festival des polnischen Films in zahlreichen Berliner Kinos."
+    },
+    {
+      "id": "fantasy-filmfest-berlin", "name": "Fantasy Filmfest", "art": "Genre",
+      "kinos": ["Zoo Palast"], "nurTitel": true,
+      "link": "https://fantasyfilmfest.com/",
+      "beschreibung": "Horror, Thriller und Science-Fiction, die große Ausgabe des Genrefestivals im Zoo Palast."
+    },
+    {
+      "id": "down-under-berlin", "name": "Down Under Berlin", "art": "Länderfokus", "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/2783913-2020379-down-under-australian-film-festival.html",
+      "beschreibung": "Filme aus Australien und Neuseeland."
+    },
+    {
+      "id": "ukrainisches-filmfestival-berlin", "name": "Ukrainisches Filmfestival", "art": "Länderfokus", "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/7826396-2020379-ukrainisches-filmfestival.html",
+      "beschreibung": "Aktuelle Filme, kuratierte Programme und Retrospektiven des ukrainischen Kinos."
+    },
+    {
+      "id": "kurdisches-filmfestival-berlin", "name": "Kurdisches Filmfestival", "art": "Länderfokus",
+      "kinos": ["Babylon Mitte"], "nurTitel": true,
+      "link": "https://www.berlin.de/kino/filmfestivals/7801209-2020379-kurdisches-filmfestival.html",
+      "beschreibung": "Kurdisches Kino, seit vielen Jahren fester Teil des Berliner Festivalkalenders."
+    },
+    {
+      "id": "festival-of-animation-berlin", "name": "Festival of Animation", "art": "Genre",
+      "kinos": ["City Kino Wedding"], "nurTitel": true,
+      "link": "https://www.berlin.de/kino/filmfestivals/7763163-2020379-festival-of-animation.html",
+      "beschreibung": "Alles rund um den Animationsfilm, im City Kino Wedding und im silent green."
+    },
+    {
+      "id": "film-restored", "name": "Film Restored", "art": "Klassiker", "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/6333125-2020379-film-restored.html",
+      "beschreibung": "Filmerbe-Festival mit restaurierten Werken der Filmgeschichte."
+    },
+    {
+      "id": "stummfilm-live-babylon", "name": "Stummfilm Live", "art": "Klassiker",
+      "kinos": ["Babylon Mitte"], "nurTitel": true,
+      "link": "https://www.berlin.de/kino/filmfestivals/8407782-2020379-100-jahre-stummfilm.html",
+      "beschreibung": "Stummfilmklassiker mit Livemusik im Babylon, zuletzt im September 2026."
+    },
+    {
+      "id": "afrikamera", "name": "Afrikamera", "art": "Länderfokus", "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/2122467-2020379-afrikamera.html",
+      "beschreibung": "Aktuelles Kino aus Afrika, bis 2027 mit jährlich wechselndem Schwerpunkt."
+    },
+    {
+      "id": "italian-film-festival-berlin", "name": "Italian Film Festival", "art": "Länderfokus",
+      "kinos": ["Kino in der KulturBrauerei"], "nurTitel": true,
+      "link": "https://www.berlin.de/kino/filmfestivals/7061734-2020379-italian-film-festival.html",
+      "beschreibung": "Neues italienisches Kino in der Kulturbrauerei."
+    },
+    {
+      "id": "franzoesische-filmwoche-berlin", "name": "Französische Filmwoche", "art": "Länderfokus", "kinos": [],
+      "link": "https://www.berlin.de/kino/filmfestivals/2137756-2020379-franzoesische-filmwoche.html",
+      "beschreibung": "Neue Filme aus Frankreich in mehreren Berliner Kinos."
+    },
+    {
+      "id": "around-the-world-berlin", "name": "Around the World in 14 Films", "art": "Thema",
+      "kinos": ["Kino in der KulturBrauerei", "Delphi Lux", "Neues Off"], "nurTitel": true,
+      "link": "https://www.14films.de/",
+      "beschreibung": "Außergewöhnliche Werke des jungen Weltkinos, zuletzt vom 26. November bis 6. Dezember 2026."
+    }
+  ]
 }
