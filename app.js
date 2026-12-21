@@ -933,6 +933,11 @@
   // Farben für Länder (Filme pro Tag nach Land) und Gruppen im Baukasten, feste Reihenfolge
   const LANDFARBEN = ['#3987e5', '#d95926', '#199e70', '#c98500', '#d55181', '#008300', '#9085e9'];
   const FARBE_ANDERE = '#6b6760';
+  // Score-Verlauf im Vergleich: Filme je Farbplatz, damit ein Film seine Farbe behält, wenn ein anderer entfernt wird
+  const VERGLEICH_MAX = 4;
+  const VERGLEICH_VORLAUF = 14;      // so viele Tage vor dem Kinostart werden gezeigt
+  const VERGLEICH_MAX_ABSTAND = 60;  // erste Messung höchstens so viele Tage nach dem Kinostart, sonst fehlt der Anfang
+  let vergleichPlaetze = null;       // Film-Nummern oder null, je Platz
   function zeigeStatistik(daten) {
     const reihe = tagesreihe(daten);
     // Die Tagesverläufe erst ab Projektstart: davor sind die Daten aus der Übergabe lückenhaft
@@ -959,6 +964,15 @@
       <h2 class="statistik-zwischentitel">Rankings je Jahr</h2>
       <p class="hinweis">Nur Neustarts (deutscher Kinostart im jeweiligen Jahr). Anders als bei den Monaten zählen hier auch die Spieltage vor dem Projektstart aus den übernommenen Daten. Diese Daten haben Lücken, vor allem Ende August bis Mitte Oktober 2026. Spieltage sind die Tage, an denen ein Film läuft. Mehrere Kinos am selben Tag zählen nur einmal.</p>
       ${zeitRankings(daten, 'jahr')}
+      <div class="tafel diagramm abstand" id="d-vergleich">
+        <h3>Score-Verlauf im Vergleich</h3>
+        <p class="hinweis">Wie sich der Score nach dem Kinostart entwickelt, gezählt in Tagen ab dem Start. Bis zu ${VERGLEICH_MAX} Filme lassen sich vergleichen. Gestrichelt: der aktuelle Durchschnitt aller Filme. Vor dem Start beruht der Score oft auf wenigen Stimmen. Die Filter oben gelten hier nicht.</p>
+        <div class="vergleich-auswahl"></div>
+        <label class="vergleich-suche"><span class="meta">Film hinzufügen</span><input type="search" class="feld" placeholder="Titel suchen" autocomplete="off"></label>
+        <div class="vergleich-treffer"></div>
+        <div class="flaeche"></div>
+        <div class="tooltip" hidden></div>
+      </div>
       <div class="tafel diagramm abstand" id="d-wertung">
         <h3>Ø Score pro Tag</h3>
         <p class="hinweis">Ab Projektstart am ${datumKurz(PROJEKT_START)}. Durchschnittlicher Score aller Filme, die an diesem Tag laufen. Jeder Film zählt pro Tag nur einmal, Filme ohne Score bleiben außen vor. Markiert sind Höchst- und Tiefstwert der vergangenen Tage.</p>
@@ -1030,6 +1044,7 @@
       beschreibung: 'Liniendiagramm: durchschnittlicher Score pro Tag',
     });
     zeichneWenn('d-laender', (id) => laenderLinien(id, laenderTag));
+    zeichneWenn('d-vergleich', (id) => scoreVergleich(id));
     zeichneWenn('d-streu', (id) => streuDiagramm(id, daten));
     zeichneWenn('d-karte', (id) => weltkarte(id, daten));
     zeichneWenn('d-sankey', (id) => sankeyNeustarts(id, daten));
@@ -2254,7 +2269,7 @@
     // auch wenn der Film danach regulär weiterläuft.
     const festivals = [...new Set(termine.filter((t) => t.f === fid && t.d >= HEUTE).map(festivalVon).filter(Boolean))];
     const festZeile = festivals.length ? `<div class="fd-festivals"><span class="meta">Festival</span> ${festivals.map(festivalAbzeichen).join(' ')}</div>` : '';
-    $('#fd-inhalt').innerHTML = `${zurueckAuswertung}<div class="dialog-kopf">${plakat(f, 'gross')}<div><h2 id="fd-titel">${esc(f.titel)}</h2>${pokale(f)}${wertung(f)}<div class="meta">${filmMeta(f, true)}</div>${genreZeile}${festZeile}${laufzeitZeile(f, alleTage)}${grundZeile(f)}${preisListe(f)}<div id="fd-gesehen">${gesehenKnopf(f)}</div></div></div><div id="fd-verlauf" class="diagramm" hidden></div><p class="meta">Gold markiert kommende Tage, grau vergangene.</p>${knopf}<div id="fd-termine">${gruppenHtml()}</div>`;
+    $('#fd-inhalt').innerHTML = `${zurueckAuswertung}<div class="dialog-kopf">${plakat(f, 'gross')}<div><h2 id="fd-titel">${esc(f.titel)}</h2>${pokale(f)}${wertung(f)}<div class="meta">${filmMeta(f, true)}</div>${genreZeile}${festZeile}${laufzeitZeile(f, alleTage)}${grundZeile(f)}${preisListe(f)}<div id="fd-gesehen">${gesehenKnopf(f)}</div></div></div><p class="meta">Gold markiert kommende Tage, grau vergangene.</p>${knopf}<div id="fd-termine">${gruppenHtml()}</div><div id="fd-verlauf" class="diagramm" hidden></div>`;
     const knopfEl = $('#fd-inhalt .vorbei-knopf');
     if (knopfEl) {
       knopfEl.addEventListener('click', () => {
@@ -2346,6 +2361,99 @@
       const p = punkte.reduce((a, q) => (Math.abs(x(q.d) - mx) < Math.abs(x(a.d) - mx) ? q : a));
       mark.removeAttribute('hidden'); mark.setAttribute('cx', x(p.d)); mark.setAttribute('cy', y(p.n));
       setzeTipp(rahmen, tip, svg, B, x(p.d), y(p.n) - 6, `${datum(p.d)}<br>Score <b>${Math.round(p.n)}</b> · Ø aller Filme ${Math.round(schnittAm(p.d))}`);
+    };
+    svg.addEventListener('pointermove', zeige);
+    svg.addEventListener('pointerdown', zeige);
+    svg.addEventListener('pointerleave', () => { tip.hidden = true; mark.setAttribute('hidden', ''); });
+  }
+
+  // ---------- Score-Verlauf im Vergleich (Statistik) ----------
+  function scoreVergleich(id) {
+    const rahmen = document.getElementById(id), ziel = rahmen.querySelector('.flaeche'), tip = rahmen.querySelector('.tooltip');
+    const auswahl = rahmen.querySelector('.vergleich-auswahl'), suche = rahmen.querySelector('.vergleich-suche'), feld = suche.querySelector('input'), treffer = rahmen.querySelector('.vergleich-treffer');
+    ladeVerlauf().then((v) => {
+      if (!v || !rahmen.isConnected) { if (!v) ziel.innerHTML = '<p class="leer">Der Verlauf ist gerade nicht erreichbar.</p>'; return; }
+      // Wählbar: Filme mit Kinostart, deren Messungen rund um den Start beginnen
+      const reihen = new Map();
+      filme.forEach((f) => {
+        const ks = f.info.kinostart ? String(f.info.kinostart) : '';
+        if (!ks || f.bewertung == null || !f.info.tmdb || istSneak(f) || istKurzfilm(f)) return;
+        const roh = v.filme[f.info.tmdb] || [];
+        const punkte = roh.map(([d, n], i) => ({ d, n: i === roh.length - 1 ? f.genau ?? n : n, t: tageZwischen(ks, d) })).filter((p) => p.t >= -VERGLEICH_VORLAUF);
+        if (punkte.length < VERLAUF_MIN_PUNKTE || punkte[0].t > VERGLEICH_MAX_ABSTAND || punkte[punkte.length - 1].t < 1) return;
+        reihen.set(f.id, { f, punkte });
+      });
+      const schnitt = v.schnitt[v.schnitt.length - 1][1];
+      if (!vergleichPlaetze) {
+        // Vorauswahl: die Neustarts der letzten 30 Tage mit den meisten kommenden Terminen
+        const anzahl = new Map();
+        termine.forEach((t) => { if (t.d >= HEUTE && reihen.has(t.f)) anzahl.set(t.f, (anzahl.get(t.f) || 0) + 1); });
+        const neu = [...anzahl].filter(([fid]) => tageZwischen(String(filme[fid].info.kinostart), HEUTE) <= 30).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([fid]) => fid);
+        vergleichPlaetze = Array.from({ length: VERGLEICH_MAX }, (_, i) => neu[i] ?? null);
+      }
+      const zeichneAuswahl = () => {
+        const voll = vergleichPlaetze.every((p) => p != null);
+        auswahl.innerHTML = vergleichPlaetze.map((fid, i) => (fid == null ? '' : `<button type="button" class="vergleich-film" data-platz="${i}" aria-label="${esc(filme[fid].titel)} entfernen"><i style="background:${LANDFARBEN[i]}"></i>${esc(filme[fid].titel)} <b>${filme[fid].bewertung}</b><span aria-hidden="true">×</span></button>`)).join('');
+        feld.disabled = voll;
+        feld.placeholder = voll ? `Höchstens ${VERGLEICH_MAX} Filme, erst einen entfernen` : 'Titel suchen';
+      };
+      const zeichneTreffer = () => {
+        const wort = normTitel(feld.value);
+        const schonDa = wort && vergleichPlaetze.some((fid) => fid != null && normTitel(filme[fid].titel).includes(wort));
+        const liste = wort ? [...reihen.values()].filter((e) => !vergleichPlaetze.includes(e.f.id) && normTitel(e.f.titel).includes(wort))
+          .sort((a, b) => String(b.f.info.kinostart).localeCompare(String(a.f.info.kinostart))).slice(0, 6) : [];
+        treffer.innerHTML = liste.map((e) => `<button type="button" class="vergleich-film" data-dazu="${e.f.id}">+ ${esc(e.f.titel)}</button>`).join('')
+          || (schonDa ? '<p class="meta">Dieser Film ist schon ausgewählt.</p>' : wort ? '<p class="meta">Kein passender Film. Wählbar sind Filme mit deutschem Kinostart und mindestens drei Messungen.</p>' : '');
+      };
+      const neuZeichnen = () => { zeichneAuswahl(); zeichneTreffer(); zeichneVergleich(rahmen, ziel, tip, vergleichPlaetze.map((fid, i) => (fid != null && reihen.has(fid) ? { ...reihen.get(fid), farbe: LANDFARBEN[i] } : null)).filter(Boolean), schnitt); };
+      auswahl.addEventListener('click', (ev) => {
+        const b = ev.target.closest('[data-platz]');
+        if (b) { vergleichPlaetze[Number(b.dataset.platz)] = null; neuZeichnen(); }
+      });
+      treffer.addEventListener('click', (ev) => {
+        const b = ev.target.closest('[data-dazu]'), frei = vergleichPlaetze.indexOf(null);
+        if (b && frei >= 0) { vergleichPlaetze[frei] = Number(b.dataset.dazu); feld.value = ''; neuZeichnen(); }
+      });
+      feld.addEventListener('input', zeichneTreffer);
+      neuZeichnen();
+    });
+  }
+  function zeichneVergleich(rahmen, ziel, tip, reihen, schnitt) {
+    tip.hidden = true;
+    if (!reihen.length) { ziel.innerHTML = '<p class="leer">Noch kein Film ausgewählt.</p>'; return; }
+    const B = Math.max(ziel.clientWidth, 280), H = B < 500 ? 260 : 320, r = { l: 30, o: 18, u: 40, re: 34 };
+    const alle = reihen.flatMap((e) => e.punkte);
+    const tMin = Math.min(0, ...alle.map((p) => p.t)), tMax = Math.max(1, ...alle.map((p) => p.t));
+    const werte = [...alle.map((p) => p.n), schnitt];
+    const yMin = Math.max(0, Math.floor((Math.min(...werte) - 2) / 5) * 5), yMax = Math.min(100, Math.ceil((Math.max(...werte) + 2) / 5) * 5);
+    const x = (t) => r.l + ((t - tMin) / (tMax - tMin)) * (B - r.l - r.re);
+    const y = (n) => r.o + (1 - (n - yMin) / (yMax - yMin)) * (H - r.o - r.u);
+    let gitter = '', ticks = '';
+    const sy = yMax - yMin > 30 ? 10 : 5;
+    for (let w = Math.ceil(yMin / sy) * sy; w <= yMax; w += sy) { gitter += `<line x1="${r.l}" x2="${B - r.re}" y1="${y(w)}" y2="${y(w)}"/>`; ticks += `<text x="${r.l - 6}" y="${y(w) + 4}" text-anchor="end">${w}</text>`; }
+    const st = [1, 2, 5, 7, 14, 28, 56, 112].find((n) => (tMax - tMin) / n <= (B < 500 ? 6 : 10)) || 112;
+    for (let t = Math.ceil(tMin / st) * st; t <= tMax; t += st) ticks += `<text x="${x(t)}" y="${H - r.u + 16}" text-anchor="middle">${t > 0 ? `+${t}` : t < 0 ? `−${-t}` : '0'}</text>`;
+    const linien = reihen.map((e) => {
+      const pfad = e.punkte.map((p, i) => `${i ? 'L' : 'M'}${x(p.t).toFixed(1)},${y(p.n).toFixed(1)}`).join('');
+      return `<path class="linie" style="stroke:${e.farbe}" d="${pfad}"/><g class="messung">${e.punkte.map((p) => `<circle style="fill:${e.farbe}" cx="${x(p.t).toFixed(1)}" cy="${y(p.n).toFixed(1)}" r="3"/>`).join('')}</g>`;
+    }).join('');
+    ziel.innerHTML = `<svg viewBox="0 0 ${B} ${H}" role="img" aria-label="Score nach Tagen ab Kinostart: ${esc(reihen.map((e) => `${e.f.titel} ${e.f.bewertung}`).join(', '))}. Durchschnitt aller Filme ${Math.round(schnitt)}.">
+      <g class="gitter">${gitter}</g>
+      <line class="bruch" x1="${x(0)}" x2="${x(0)}" y1="${r.o - 4}" y2="${H - r.u}"/>
+      <line class="basis" x1="${r.l}" x2="${B - r.re}" y1="${H - r.u}" y2="${H - r.u}"/>
+      <g class="achse">${ticks}<text x="${x(0) + 5}" y="${r.o + 2}">Kinostart</text><text x="${(r.l + B - r.re) / 2}" y="${H - 6}" text-anchor="middle">Tage ab Kinostart</text></g>
+      <line class="linie alle" x1="${r.l}" x2="${B - r.re}" y1="${y(schnitt)}" y2="${y(schnitt)}"/>${linien}
+      <text class="endwert alle" x="${B - r.re + 6}" y="${(y(schnitt) + 4).toFixed(1)}">Ø ${Math.round(schnitt)}</text>
+      <circle class="markiert" r="6" hidden/></svg>`;
+    const svg = ziel.querySelector('svg'), mark = svg.querySelector('.markiert');
+    const zeige = (ev) => {
+      const b = svg.getBoundingClientRect(), mx = (ev.clientX - b.left) * (B / b.width), my = (ev.clientY - b.top) * (H / b.height);
+      let best = null, bd = 40 * 40;
+      reihen.forEach((e) => e.punkte.forEach((p) => { const d = (x(p.t) - mx) ** 2 + (y(p.n) - my) ** 2; if (d < bd) { bd = d; best = { e, p }; } }));
+      if (!best) { tip.hidden = true; mark.setAttribute('hidden', ''); return; }
+      const { e, p } = best, wann = p.t === 0 ? 'am Kinostart' : `${Math.abs(p.t)} ${Math.abs(p.t) === 1 ? 'Tag' : 'Tage'} ${p.t > 0 ? 'nach' : 'vor'} Kinostart`;
+      mark.removeAttribute('hidden'); mark.setAttribute('cx', x(p.t)); mark.setAttribute('cy', y(p.n));
+      setzeTipp(rahmen, tip, svg, B, x(p.t), y(p.n) - 6, `<b>${esc(e.f.titel)}</b><br>Score <b>${Math.round(p.n)}</b> · ${datumKurz(p.d)}<br><span class="meta">${wann}</span>`);
     };
     svg.addEventListener('pointermove', zeige);
     svg.addEventListener('pointerdown', zeige);
@@ -2950,8 +3058,11 @@
   });
   $('#fuss').addEventListener('click', (e) => { if (e.target.closest('[data-impressum]')) { wechsleAnsicht('impressum'); scrollTo(0, 0); } });
 
-  let warte;
+  // Nur bei neuer Breite: Die Bildschirmtastatur ändert nur die Höhe und würde sonst das Suchfeld im Score-Vergleich leeren
+  let warte, letzteBreite = innerWidth;
   window.addEventListener('resize', () => {
+    if (innerWidth === letzteBreite) return;
+    letzteBreite = innerWidth;
     clearTimeout(warte);
     warte = setTimeout(() => { if (zustand.ansicht === 'statistik') zeichne(); }, 150);
   });

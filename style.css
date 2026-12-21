@@ -483,6 +483,15 @@ tr.gesehen:hover > td:not(.mitte) { opacity: .85; }
 .legende-laender .punkt-vorbei { background: #6f6758; }
 .legende-laender .strich-schnitt { height: 2px !important; background: var(--rot-hell); align-self: center; }
 .diagramm .bruch { stroke: var(--line-strong); stroke-width: 1; stroke-dasharray: 3 4; }
+/* Score-Verlauf im Vergleich */
+.vergleich-auswahl, .vergleich-treffer { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 10px; }
+.vergleich-film { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; padding: 7px 12px; border: 1px solid var(--line-strong); border-radius: 999px; background: none; color: var(--text); font-size: 13px; text-align: left; cursor: pointer; }
+.vergleich-film:hover { background: var(--gold-wash); }
+.vergleich-film i { flex: none; width: 14px; height: 3px; border-radius: 2px; }
+.vergleich-film b { color: var(--gold-hell); font-variant-numeric: tabular-nums; }
+.vergleich-film span { color: var(--muted); font-size: 16px; line-height: 1; }
+.vergleich-suche { display: flex; flex-direction: column; gap: 4px; max-width: 340px; margin: 0 0 10px; }
+.vergleich-suche input:disabled { opacity: .55; }
 /* Score-Verlauf im Filmfenster */
 #fd-verlauf { position: relative; margin: 18px 0; padding-top: 14px; border-top: 1px solid var(--line); }
 #fd-verlauf h3 { margin: 0 0 4px; }
