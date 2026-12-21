@@ -107,6 +107,13 @@
       "beschreibung": "28. Ausgabe des Festivals für aktuelles und klassisches Kino aus Japan."
     },
     {
+      "id": "tink-2027", "name": "tink", "art": "Thema",
+      "von": "2027-06-18", "bis": "2027-06-20", "sicher": true,
+      "kinos": [],
+      "link": "https://tinkino.org/en/call-for-films-2027-now-online/",
+      "beschreibung": "Trans inter non-binary kino hamburg: Filme aus trans, inter und nichtbinären Perspektiven. Der Spielort für 2027 steht noch nicht fest."
+    },
+    {
       "id": "filmfest-hamburg-2027", "name": "Filmfest Hamburg", "art": "Thema",
       "von": "2027-09-30", "bis": "2027-10-09", "sicher": true,
       "kinos": ["Abaton Hamburg", "CinemaxX Hamburg-Dammtor", "Metropolis Hamburg", "Passage Kino Hamburg", "Studio-Kino Hamburg"], "reihe": "Filmfest Hamburg",
