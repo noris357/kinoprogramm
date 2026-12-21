@@ -26,6 +26,10 @@ $faelle = [ordered]@{
   '2 Aile Arasinda (türk.)' = '2 Aile Arasında'
   'Der Schöne Mittwoch präsentiert von radioeins: Eine Schule für Jane Cumming' = 'Eine Schule für Jane Cumming'
   'The Angry Birds Movie 3' = 'Angry Birds 3 - Der Film'
+  # Doppelvorstellung und Kurzfilmabende ohne "Kurzfilm" im Titel
+  'The Devil Wears Drag' = 'Double Feature: Der Teufel trägt Prada 1 + 2'
+  'Best of: Tanzfilme!' = 'Kurzfilmprogramm'
+  'PaderPorn: Moving In / Moving Out' = 'Kurzfilmprogramm'
 }
 $fehler = 0
 foreach ($f in $faelle.GetEnumerator()) {
