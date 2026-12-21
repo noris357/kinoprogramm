@@ -13959,14 +13959,6 @@
       "Datum": "2026-12-05"
     },
     {
-      "Titel": "The Metropolitan Opera: Samson et Dalila",
-      "Kino": "CinemaxX Hamburg-Wandsbek",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": "2026",
-      "Datum": "2026-12-05"
-    },
-    {
       "Titel": "The Perfect Holiday",
       "Kino": "CinemaxX Hamburg-Wandsbek",
       "Land": null,
@@ -14148,14 +14140,6 @@
       "Land": "Indien",
       "Regisseur:in": "Nitesh Tiwari",
       "Produktionsjahr": 2026,
-      "Datum": "2026-12-05"
-    },
-    {
-      "Titel": "Saint-Saens: Samson et Dalila (MET live im Kino)",
-      "Kino": "Kinopolis HafenCity",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": "2026",
       "Datum": "2026-12-05"
     },
     {
@@ -24672,14 +24656,6 @@
       "Datum": "2026-12-13"
     },
     {
-      "Titel": "NT: Fleabag",
-      "Kino": "Savoy Filmtheater Hamburg",
-      "Land": "England",
-      "Regisseur:in": null,
-      "Produktionsjahr": "2019",
-      "Datum": "2026-12-13"
-    },
-    {
       "Titel": "Wildwood",
       "Kino": "Savoy Filmtheater Hamburg",
       "Land": "USA, Großbritannien, Kanada",
@@ -25825,14 +25801,6 @@
       "Produktionsjahr": "2024",
       "Datum": "2026-12-14",
       "Reihe": "Hamburger Kinoforum Kinohafen"
-    },
-    {
-      "Titel": "NT: Fleabag",
-      "Kino": "Savoy Filmtheater Hamburg",
-      "Land": "England",
-      "Regisseur:in": null,
-      "Produktionsjahr": "2019",
-      "Datum": "2026-12-14"
     },
     {
       "Titel": "Wildwood",
@@ -34621,6 +34589,15 @@
       "Link": "https://nestkino.de/programm/"
     },
     {
+      "Titel": "Naza",
+      "Kino": "nestkino Hamburg",
+      "Land": "Großbritannien",
+      "Regisseur:in": "Yuval Abraham, Rachel Szor",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-22",
+      "Link": "https://nestkino.de/programm/"
+    },
+    {
       "Titel": "Umamusume: Pretty Derby - Beginning of a New Era",
       "Kino": "nestkino Hamburg",
       "Land": null,
@@ -35724,14 +35701,6 @@
       "Datum": "2026-12-23"
     },
     {
-      "Titel": "Wildwood",
-      "Kino": "Kinopolis HafenCity",
-      "Land": "USA, Großbritannien, Kanada",
-      "Regisseur:in": "Travis Knight",
-      "Produktionsjahr": 2026,
-      "Datum": "2026-12-23"
-    },
-    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Koralle-Kino Hamburg",
       "Land": "Frankreich",
@@ -35850,11 +35819,11 @@
       "Link": "https://nestkino.de/programm/"
     },
     {
-      "Titel": "The Holdovers",
+      "Titel": "Lebewohl, meine Konkubine",
       "Kino": "nestkino Hamburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
       "Datum": "2026-12-23",
       "Link": "https://nestkino.de/programm/"
     },
@@ -36189,14 +36158,6 @@
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": "2026",
-      "Datum": "2026-12-23"
-    },
-    {
-      "Titel": "Comédie-Française",
-      "Kino": "Zeise Kinos",
-      "Land": "Frankreich",
-      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
-      "Produktionsjahr": 2026,
       "Datum": "2026-12-23"
     },
     {
@@ -38063,11 +38024,11 @@
       "Link": "https://nestkino.de/programm/"
     },
     {
-      "Titel": "The Holdovers",
+      "Titel": "Lebewohl, meine Konkubine",
       "Kino": "nestkino Hamburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
       "Datum": "2026-12-26",
       "Link": "https://nestkino.de/programm/"
     },
@@ -38357,6 +38318,14 @@
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": "2026",
+      "Datum": "2026-12-26"
+    },
+    {
+      "Titel": "Fjord",
+      "Kino": "Zeise Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
       "Datum": "2026-12-26"
     },
     {
@@ -38867,6 +38836,51 @@
       "Reihe": "Specials & Premieren"
     },
     {
+      "Titel": "A New Dawn",
+      "Kino": "nestkino Hamburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://nestkino.de/programm/"
+    },
+    {
+      "Titel": "Drei Kameradinnen",
+      "Kino": "nestkino Hamburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://nestkino.de/programm/"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "nestkino Hamburg",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-27",
+      "Link": "https://nestkino.de/programm/"
+    },
+    {
+      "Titel": "The Holdovers",
+      "Kino": "nestkino Hamburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://nestkino.de/programm/"
+    },
+    {
+      "Titel": "Umamusume: Pretty Derby - Beginning of a New Era",
+      "Kino": "nestkino Hamburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://nestkino.de/programm/"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "Savoy Filmtheater Hamburg",
       "Land": "USA",
@@ -39219,6 +39233,15 @@
       "Datum": "2026-12-28"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
       "Titel": "Jumanji: Open World",
       "Kino": "CinemaxX Hamburg-Dammtor",
       "Land": null,
@@ -39253,6 +39276,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Jumanji: Open World",
@@ -39499,44 +39531,13 @@
       "Datum": "2026-12-28"
     },
     {
-      "Titel": "Asterix und das Königreich Nubien",
-      "Kino": "UCI Hamburg-Mundsburg",
-      "Land": "Frankreich",
-      "Regisseur:in": "Alexandre Heboyan",
-      "Produktionsjahr": 2026,
-      "Datum": "2026-12-28"
-    },
-    {
-      "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
-      "Kino": "UCI Hamburg-Mundsburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": "2026",
-      "Datum": "2026-12-28"
-    },
-    {
       "Titel": "Avengers: Doomsday",
       "Kino": "UCI Hamburg-Mundsburg",
       "Land": "USA",
       "Regisseur:in": "Joe Russo, Anthony Russo",
       "Produktionsjahr": 2026,
-      "Datum": "2026-12-28"
-    },
-    {
-      "Titel": "Der Kater mit Hut",
-      "Kino": "UCI Hamburg-Mundsburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-28"
-    },
-    {
-      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
-      "Kino": "UCI Hamburg-Mundsburg",
-      "Land": "USA",
-      "Regisseur:in": "Francis Lawrence",
-      "Produktionsjahr": 2026,
-      "Datum": "2026-12-28"
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
       "Titel": "Dune: Part Three",
@@ -39544,7 +39545,8 @@
       "Land": "USA",
       "Regisseur:in": "Denis Villeneuve",
       "Produktionsjahr": 2026,
-      "Datum": "2026-12-28"
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Jumanji: Open World",
@@ -39552,15 +39554,8 @@
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
-      "Datum": "2026-12-28"
-    },
-    {
-      "Titel": "Lieblingsmenschen",
-      "Kino": "UCI Hamburg-Mundsburg",
-      "Land": "Deutschland",
-      "Regisseur:in": "Helena Hufnagel",
-      "Produktionsjahr": 2026,
-      "Datum": "2026-12-28"
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
     },
     {
       "Titel": "Shaun das Schaf - Spuk im Kürbisfeld",
@@ -39568,7 +39563,8 @@
       "Land": "Großbritannien",
       "Regisseur:in": "Steve Cox, Matthew Walker",
       "Produktionsjahr": 2026,
-      "Datum": "2026-12-28"
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/shaun-the-sheep-the-beast-of-mossy-bottom"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -39576,15 +39572,8 @@
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
-      "Datum": "2026-12-28"
-    },
-    {
-      "Titel": "Wie verhext",
-      "Kino": "UCI Hamburg-Mundsburg",
-      "Land": null,
-      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
-      "Produktionsjahr": null,
-      "Datum": "2026-12-28"
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -40826,22 +40815,6 @@
       "Datum": "2026-12-31"
     },
     {
-      "Titel": "Club Kid",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-31"
-    },
-    {
-      "Titel": "Comédie-Française",
-      "Kino": "Zeise Kinos",
-      "Land": "Frankreich",
-      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
-      "Produktionsjahr": 2026,
-      "Datum": "2026-12-31"
-    },
-    {
       "Titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
       "Kino": "Zeise Kinos",
       "Land": null,
@@ -41031,14 +41004,6 @@
     {
       "Titel": "Werwulf",
       "Kino": "UCI Hamburg-Wandsbek",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-01"
-    },
-    {
-      "Titel": "Das Debüt",
-      "Kino": "Zeise Kinos",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
@@ -42376,16 +42341,16 @@
       "Reihe": "Specials & Premieren"
     },
     {
-      "Titel": "Disney Junior Mitmach-Kino 2027",
-      "Kino": "UCI Hamburg-Wandsbek",
+      "Titel": "Re-Animator",
+      "Kino": "Studio-Kino Hamburg",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2027-01-16"
     },
     {
-      "Titel": "Frag nicht, ob ich getötet habe",
-      "Kino": "Zeise Kinos",
+      "Titel": "Disney Junior Mitmach-Kino 2027",
+      "Kino": "UCI Hamburg-Wandsbek",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
@@ -42554,22 +42519,6 @@
       "Produktionsjahr": "1932",
       "Datum": "2027-01-18",
       "Reihe": "BRIGITTE HELM"
-    },
-    {
-      "Titel": "Club Kid",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-18"
-    },
-    {
-      "Titel": "Eine Schule für Jane Cumming",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-18"
     },
     {
       "Titel": "Nur für Verrückte",

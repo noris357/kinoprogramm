@@ -36,6 +36,14 @@
     {
       "Kino": "Cinecitta Nürnberg",
       "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-22",
+      "Zeit": "21:20",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=F36BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Avengers: Doomsday",
       "Datum": "2026-12-23",
       "Zeit": "14:10",
       "Stufe": "hoch",

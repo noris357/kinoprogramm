@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 26,
-      "neu": 7,
+      "bestaetigt": 27,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -127,9 +127,9 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-27",
-      "bestaetigt": 100,
+      "bestaetigt": 99,
       "neu": 19,
-      "entfernt": 0
+      "entfernt": 1
     },
     {
       "kino": "Koralle-Kino Hamburg",
@@ -176,10 +176,10 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-26",
-      "bestaetigt": 7,
-      "neu": 6,
-      "entfernt": 0
+      "bis": "2026-12-27",
+      "bestaetigt": 5,
+      "neu": 10,
+      "entfernt": 2
     },
     {
       "kino": "Passage Kino Hamburg",
@@ -208,7 +208,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-17",
       "bestaetigt": 40,
-      "neu": 3,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -216,10 +216,10 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
-      "bestaetigt": 64,
+      "bis": "2026-12-28",
+      "bestaetigt": 69,
       "neu": 11,
-      "entfernt": 0
+      "entfernt": 6
     },
     {
       "kino": "UCI Hamburg-Wandsbek",
@@ -237,9 +237,9 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-03-28",
-      "bestaetigt": 96,
-      "neu": 12,
-      "entfernt": 0
+      "bestaetigt": 89,
+      "neu": 13,
+      "entfernt": 7
     }
   ],
   "neueFilme": [],

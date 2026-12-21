@@ -2442,14 +2442,6 @@
       "Datum": "2026-12-20"
     },
     {
-      "Titel": "National Theatre London: Fleabag",
-      "Kino": "Kino International",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-20"
-    },
-    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Kino Intimes",
       "Land": "Frankreich",
@@ -3855,22 +3847,6 @@
       "Land": "Deutschland",
       "Regisseur:in": "Helena Hufnagel",
       "Produktionsjahr": 2026,
-      "Datum": "2026-12-20"
-    },
-    {
-      "Titel": "National Theatre Live: Fleabag",
-      "Kino": "Yorck Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-20"
-    },
-    {
-      "Titel": "National Theatre London: Fleabag",
-      "Kino": "Yorck Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
       "Datum": "2026-12-20"
     },
     {
@@ -6121,6 +6097,15 @@
       "Link": "https://www.cinestar.de/berlin-kino-in-der-kulturbrauerei/film/lieblingsmenschen"
     },
     {
+      "Titel": "National Lampoon's X-Mas Vacation",
+      "Kino": "Kino in der KulturBrauerei",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.cinestar.de/berlin-kino-in-der-kulturbrauerei/film/national-lampoons-x-mas-vacation"
+    },
+    {
       "Titel": "The Miracle Club",
       "Kino": "Kino in der KulturBrauerei",
       "Land": null,
@@ -7305,24 +7290,6 @@
       "Land": null,
       "Regisseur:in": "Iain Forsyth und Jane Pollard",
       "Produktionsjahr": "2026",
-      "Datum": "2026-12-21",
-      "Link": "https://www.yorck.de/kinos/yorck"
-    },
-    {
-      "Titel": "National Theatre Live: Fleabag",
-      "Kino": "Yorck Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-21",
-      "Link": "https://www.yorck.de/de/filme/national-theatre-live-fleabag"
-    },
-    {
-      "Titel": "National Theatre London: Fleabag",
-      "Kino": "Yorck Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
       "Datum": "2026-12-21",
       "Link": "https://www.yorck.de/kinos/yorck"
     },
@@ -11465,15 +11432,6 @@
       "Link": "https://www.balikino-berlin.de/tickets/"
     },
     {
-      "Titel": "Kino & Kaffee im Kiez",
-      "Kino": "Blauer Stern Pankow",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-23",
-      "Link": "https://www.yorck.de/kinos/blauer-stern"
-    },
-    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Blauer Stern Pankow",
       "Land": "Deutschland",
@@ -11488,6 +11446,15 @@
       "Land": "Frankreich",
       "Regisseur:in": "Éric Toledano, Olivier Nakache",
       "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.yorck.de/kinos/blauer-stern"
+    },
+    {
+      "Titel": "Sneak Preview",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
       "Datum": "2026-12-23",
       "Link": "https://www.yorck.de/kinos/blauer-stern"
     },
@@ -11564,20 +11531,20 @@
       "Link": "https://www.indiekino.de/film/de/wir_das_orchester"
     },
     {
-      "Titel": "Kino & Kaffee im Kiez",
-      "Kino": "Capitol Dahlem",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-23",
-      "Link": "https://www.yorck.de/kinos/capitol-dahlem"
-    },
-    {
       "Titel": "Nur geträumt",
       "Kino": "Capitol Dahlem",
       "Land": "Frankreich",
       "Regisseur:in": "Éric Toledano, Olivier Nakache",
       "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.yorck.de/kinos/capitol-dahlem"
+    },
+    {
+      "Titel": "Sneak Preview",
+      "Kino": "Capitol Dahlem",
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
       "Datum": "2026-12-23",
       "Link": "https://www.yorck.de/kinos/capitol-dahlem"
     },
@@ -12878,15 +12845,6 @@
       "Link": "https://www.yorck.de/kinos/filmtheater-am-friedrichshain"
     },
     {
-      "Titel": "Kino & Kaffee im Kiez",
-      "Kino": "Filmtheater am Friedrichshain",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-23",
-      "Link": "https://www.yorck.de/kinos/filmtheater-am-friedrichshain"
-    },
-    {
       "Titel": "La bola negra",
       "Kino": "Filmtheater am Friedrichshain",
       "Land": "Spanien, Frankreich",
@@ -12910,6 +12868,15 @@
       "Land": "Frankreich",
       "Regisseur:in": "Éric Toledano, Olivier Nakache",
       "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.yorck.de/kinos/filmtheater-am-friedrichshain"
+    },
+    {
+      "Titel": "Sneak Preview",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
       "Datum": "2026-12-23",
       "Link": "https://www.yorck.de/kinos/filmtheater-am-friedrichshain"
     },
@@ -13103,15 +13070,6 @@
       "Link": "https://www.yorck.de/kinos/kant-kino"
     },
     {
-      "Titel": "Kino & Kaffee im Kiez",
-      "Kino": "Kant Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-23",
-      "Link": "https://www.yorck.de/kinos/kant-kino"
-    },
-    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Kant Kino",
       "Land": "Deutschland",
@@ -13135,6 +13093,15 @@
       "Land": "Frankreich",
       "Regisseur:in": "Éric Toledano, Olivier Nakache",
       "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.yorck.de/kinos/kant-kino"
+    },
+    {
+      "Titel": "Sneak Preview",
+      "Kino": "Kant Kino",
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
       "Datum": "2026-12-23",
       "Link": "https://www.yorck.de/kinos/kant-kino"
     },
@@ -14579,24 +14546,6 @@
       "Link": "https://www.yorck.de/kinos/yorck"
     },
     {
-      "Titel": "National Theatre Live: Fleabag",
-      "Kino": "Yorck Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-23",
-      "Link": "https://www.yorck.de/de/filme/national-theatre-live-fleabag"
-    },
-    {
-      "Titel": "National Theatre London: Fleabag",
-      "Kino": "Yorck Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-23",
-      "Link": "https://www.yorck.de/kinos/yorck"
-    },
-    {
       "Titel": "Nur geträumt",
       "Kino": "Yorck Kino",
       "Land": "Frankreich",
@@ -14965,11 +14914,11 @@
       "Link": "https://www.yorck.de/de/filme/the-holdovers"
     },
     {
-      "Titel": "Heilige Previewnacht",
+      "Titel": "Sneak Preview",
       "Kino": "Filmtheater am Friedrichshain",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
       "Datum": "2026-12-24",
       "Link": "https://www.yorck.de/de/filme/heilige-previewnacht"
     },
@@ -16599,6 +16548,51 @@
       "Datum": "2026-12-27"
     },
     {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Spandau",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Spandau",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Titania",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Titania",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CineStar Cubix am Alexanderplatz",
       "Land": "USA",
@@ -16653,6 +16647,123 @@
       "Datum": "2026-12-28",
       "Reihe": "Mongay",
       "Link": "https://www.yorck.de/de/filme/coward"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Thalia Movie Magic",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
+      "Kino": "Thalia Movie Magic",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Thalia Movie Magic",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Thalia Movie Magic",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "King",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/ka-ga"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -16997,21 +17108,21 @@
       "Datum": "2027-01-05"
     },
     {
-      "Titel": "Kino & Kaffee im Kiez",
+      "Titel": "Sneak Preview",
       "Kino": "Blauer Stern Pankow",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
       "Datum": "2027-01-06",
       "Reihe": "Kino & Kaffee im Kiez",
       "Link": "https://www.yorck.de/de/filme/kino-and-kaffee-im-kiez"
     },
     {
-      "Titel": "Kino & Kaffee im Kiez",
+      "Titel": "Sneak Preview",
       "Kino": "Capitol Dahlem",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
       "Datum": "2027-01-06",
       "Reihe": "Kino & Kaffee im Kiez",
       "Link": "https://www.yorck.de/de/filme/kino-and-kaffee-im-kiez"
@@ -17027,11 +17138,11 @@
       "Link": "https://www.yorck.de/de/filme/fjord"
     },
     {
-      "Titel": "Kino & Kaffee im Kiez",
+      "Titel": "Sneak Preview",
       "Kino": "Filmtheater am Friedrichshain",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
       "Datum": "2027-01-06",
       "Reihe": "Kino & Kaffee im Kiez",
       "Link": "https://www.yorck.de/de/filme/kino-and-kaffee-im-kiez"

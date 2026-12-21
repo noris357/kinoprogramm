@@ -38,7 +38,7 @@
       "von": "2026-12-21",
       "bis": "2027-06-24",
       "bestaetigt": 305,
-      "neu": 31,
+      "neu": 35,
       "entfernt": 0
     },
     {
@@ -88,7 +88,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-18",
       "bestaetigt": 55,
-      "neu": 6,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -96,9 +96,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2027-01-09",
+      "bis": "2027-01-10",
       "bestaetigt": 27,
-      "neu": 3,
+      "neu": 2,
       "entfernt": 0
     },
     {

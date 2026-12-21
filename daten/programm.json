@@ -83945,14 +83945,6 @@
       "Datum": "2026-12-05"
     },
     {
-      "Titel": "The Metropolitan Opera: Samson et Dalila",
-      "Kino": "Cineplex Fürth",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": "2026",
-      "Datum": "2026-12-05"
-    },
-    {
       "Titel": "The Perfect Holiday",
       "Kino": "Cineplex Fürth",
       "Land": null,
@@ -99625,6 +99617,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/453356/2026-12-20/15-00"
     },
     {
+      "Titel": "Heimsuchung - Eine Jahrhundertgeschichte",
+      "Kino": "Lamm-Lichtspiele Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Volker Schlöndorff",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-21",
+      "Link": "https://www.lamm-lichtspiele.de/filme/heimsuchung/"
+    },
+    {
       "Titel": "Helene Weigel - Revolutionärin im Rampenlicht",
       "Kino": "Lamm-Lichtspiele Erlangen",
       "Land": "Deutschland, Österreich",
@@ -102244,6 +102245,15 @@
       "Link": "https://www.cinecitta.de/filme/der-perfekte-urlaub/"
     },
     {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/der-regenbogenfisch/"
+    },
+    {
       "Titel": "Die Odyssee",
       "Kino": "Cinecitta Nürnberg",
       "Land": "USA",
@@ -102769,6 +102779,15 @@
       "Produktionsjahr": 2025,
       "Datum": "2026-12-26",
       "Link": "https://www.cinecitta.de/filme/der-perfekte-urlaub/"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/der-regenbogenfisch/"
     },
     {
       "Titel": "Die Odyssee",
@@ -103349,6 +103368,15 @@
       "Produktionsjahr": 2025,
       "Datum": "2026-12-27",
       "Link": "https://www.cinecitta.de/filme/der-perfekte-urlaub/"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/der-regenbogenfisch/"
     },
     {
       "Titel": "Die Odyssee",
@@ -103951,6 +103979,15 @@
       "Link": "https://www.cinecitta.de/filme/der-perfekte-urlaub/"
     },
     {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/der-regenbogenfisch/"
+    },
+    {
       "Titel": "Die Odyssee",
       "Kino": "Cinecitta Nürnberg",
       "Land": "USA",
@@ -104413,6 +104450,15 @@
       "Produktionsjahr": 2025,
       "Datum": "2026-12-29",
       "Link": "https://www.cinecitta.de/filme/der-perfekte-urlaub/"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/der-regenbogenfisch/"
     },
     {
       "Titel": "Die Odyssee",
@@ -104886,6 +104932,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-30",
       "Link": "https://www.cinecitta.de/filme/cat-in-the-hat-the/"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/der-regenbogenfisch/"
     },
     {
       "Titel": "Die Odyssee",

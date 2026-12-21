@@ -54,11 +54,11 @@
     {
       "kino": "Babylon Kreuzberg",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 12,
+      "bis": "2027-01-25",
+      "bestaetigt": 12,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -84,11 +84,11 @@
     {
       "kino": "Blauer Stern Pankow",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 8,
+      "bis": "2027-01-06",
+      "bestaetigt": 7,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -114,11 +114,11 @@
     {
       "kino": "Capitol Dahlem",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 5,
+      "bis": "2027-01-06",
+      "bestaetigt": 6,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -144,11 +144,11 @@
     {
       "kino": "Cinema Paris",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 6,
+      "bis": "2027-02-25",
+      "bestaetigt": 12,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -156,9 +156,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 41,
-      "neu": 14,
+      "neu": 13,
       "entfernt": 0
     },
     {
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-27",
-      "bestaetigt": 37,
-      "neu": 9,
+      "bestaetigt": 38,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -187,8 +187,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-27",
-      "bestaetigt": 32,
-      "neu": 10,
+      "bestaetigt": 33,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -196,9 +196,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
-      "bestaetigt": 32,
-      "neu": 11,
+      "bis": "2026-12-28",
+      "bestaetigt": 33,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -206,9 +206,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
-      "bestaetigt": 36,
-      "neu": 11,
+      "bis": "2026-12-28",
+      "bestaetigt": 37,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -227,8 +227,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-06-01",
-      "bestaetigt": 48,
-      "neu": 11,
+      "bestaetigt": 49,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -274,21 +274,21 @@
     {
       "kino": "Delphi Filmpalast",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
+      "bis": "2027-01-27",
+      "bestaetigt": 10,
       "neu": 4,
       "entfernt": 0
     },
     {
       "kino": "Delphi Lux",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 36,
+      "bis": "2027-02-10",
+      "bestaetigt": 34,
+      "neu": 47,
       "entfernt": 0
     },
     {
@@ -314,11 +314,11 @@
     {
       "kino": "Filmtheater am Friedrichshain",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 26,
+      "bis": "2027-01-20",
+      "bestaetigt": 23,
+      "neu": 35,
       "entfernt": 0
     },
     {
@@ -354,11 +354,11 @@
     {
       "kino": "Kant Kino",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 25,
+      "bis": "2027-06-01",
+      "bestaetigt": 25,
+      "neu": 34,
       "entfernt": 0
     },
     {
@@ -378,17 +378,17 @@
       "von": "2026-12-21",
       "bis": "2027-05-04",
       "bestaetigt": 69,
-      "neu": 13,
+      "neu": 14,
       "entfernt": 0
     },
     {
       "kino": "Kino International",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 4,
+      "bis": "2027-02-08",
+      "bestaetigt": 8,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -464,41 +464,41 @@
     {
       "kino": "Neues Off",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 3,
+      "bis": "2027-02-09",
+      "bestaetigt": 9,
+      "neu": 4,
       "entfernt": 0
     },
     {
       "kino": "Odeon Berlin",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 3,
+      "bis": "2027-06-02",
+      "bestaetigt": 21,
+      "neu": 4,
       "entfernt": 0
     },
     {
       "kino": "Passage Berlin",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 22,
+      "bis": "2027-01-27",
+      "bestaetigt": 18,
+      "neu": 29,
       "entfernt": 0
     },
     {
       "kino": "Rollberg Kinos",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 21,
+      "bis": "2027-01-30",
+      "bestaetigt": 20,
+      "neu": 28,
       "entfernt": 0
     },
     {
@@ -526,9 +526,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
-      "bestaetigt": 56,
-      "neu": 10,
+      "bis": "2026-12-28",
+      "bestaetigt": 57,
+      "neu": 13,
       "entfernt": 0
     },
     {
@@ -556,9 +556,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 39,
-      "neu": 12,
+      "neu": 15,
       "entfernt": 0
     },
     {
@@ -566,9 +566,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 25,
-      "neu": 9,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -576,9 +576,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 63,
-      "neu": 17,
+      "neu": 22,
       "entfernt": 0
     },
     {
@@ -614,11 +614,11 @@
     {
       "kino": "Yorck Kino",
       "ok": true,
-      "fehler": "Keine Vorstellungen gefunden",
+      "fehler": "",
       "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "bestaetigt": 0,
-      "neu": 13,
+      "bis": "2027-02-25",
+      "bestaetigt": 14,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -652,7 +652,9 @@
       "entfernt": 0
     }
   ],
-  "neueFilme": [],
+  "neueFilme": [
+    "National Lampoon's X-Mas Vacation"
+  ],
   "ausgeschlossen": [
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Berliner Philharmoniker: Silvesterkonzert 2026",
@@ -663,6 +665,8 @@
     "Live aus der MET: Puccini: La Fanciulla del West",
     "Live aus der MET: Verdi: Otello",
     "Live aus der MET: Wagner: Parsifal",
+    "National Theatre Live: Fleabag",
+    "National Theatre London: Fleabag (2019)",
     "RBO 2026/27: Der Nussknacker (The Royal Ballet)"
   ]
 }
