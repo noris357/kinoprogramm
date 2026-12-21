@@ -27,9 +27,12 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
 - `daten/filminfos.json` (TMDB), `daten/wertungen.json` (MDBList), `daten/preise.json` (Wikidata): Zwischenspeicher der Abrufe
 - `daten/score-gewichte.json`, `daten/titel-korrekturen.json`, `daten/ausschluss.txt`, `daten/preise-manuell.json`, `daten/luecke.json`: von Hand gepflegte Einstellungen
   (`luecke.json`: Erfassungslücke 20.08. bis 18.10.2026 und einzeln geprüfte Filme, deren „Wochen am Stück“ darüber weiterzählen)
-- `daten/festivals.json`: Festivalkalender, von Hand und von der Routine „Festivalseiten prüfen“ (1. und 15. im Monat, Pull Request) gepflegt.
+- `daten/festivals.json` (je Region): Festivalkalender, von Hand gepflegt.
   Die Website lädt die Datei direkt, nach Änderungen daran ist kein Neubau von `data.js` nötig.
   Felder und Zuordnungsregeln stehen im Feld `hinweis` der Datei.
+- `tools/festivals-pruefen.ps1` (Workflow `festivals.yml`, 1. und 15. im Monat): sucht auf den Festivalseiten aller Regionen Zeiträume, die nicht im Kalender stehen,
+  und schreibt sie nach `daten/festival-pruefliste.json`. Ändert den Kalender nie. Übersichtsseiten und erledigte Funde stehen in `daten/festival-quellen.json`,
+  dazu kommen alle Links aus den `festivals.json`. Vor dem Eintragen auf der Seite prüfen. Test: `tests/festivals.test.ps1`
 - `daten/festivals-erkannt.json`: von `build-data.ps1` aus den Filmhaus-Reihen erkannte Festivals (Feld `Reihe` in `programm.json`), nicht von Hand bearbeiten.
 - `tools/aktualisieren.ps1`: liest die Kinoseiten aus (`tools/quellen/*.ps1`) und gleicht mit dem Bestand ab
 - `tools/tmdb.ps1`, `tools/mdblist.ps1`, `tools/preise.ps1`: Zusatzdaten
