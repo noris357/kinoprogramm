@@ -8,7 +8,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-23",
       "bestaetigt": 16,
-      "neu": 3,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -57,8 +57,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 31,
-      "neu": 11,
+      "bestaetigt": 32,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 27,
-      "neu": 6,
+      "bestaetigt": 28,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -108,7 +108,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-06",
       "bestaetigt": 84,
-      "neu": 6,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -129,16 +129,16 @@
       "bis": "2026-12-27",
       "bestaetigt": 99,
       "neu": 19,
-      "entfernt": 1
+      "entfernt": 0
     },
     {
       "kino": "Koralle-Kino Hamburg",
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-31",
+      "bis": "2027-01-06",
       "bestaetigt": 64,
-      "neu": 7,
+      "neu": 49,
       "entfernt": 0
     },
     {
@@ -177,9 +177,9 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-27",
-      "bestaetigt": 5,
-      "neu": 10,
-      "entfernt": 2
+      "bestaetigt": 13,
+      "neu": 2,
+      "entfernt": 0
     },
     {
       "kino": "Passage Kino Hamburg",
@@ -196,7 +196,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2027-02-28",
+      "bis": "2027-03-22",
       "bestaetigt": 32,
       "neu": 2,
       "entfernt": 0
@@ -207,8 +207,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-01-17",
-      "bestaetigt": 40,
-      "neu": 4,
+      "bestaetigt": 41,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -218,18 +218,18 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 69,
-      "neu": 11,
-      "entfernt": 6
+      "neu": 12,
+      "entfernt": 0
     },
     {
       "kino": "UCI Hamburg-Wandsbek",
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
-      "bestaetigt": 76,
+      "bis": "2026-12-28",
+      "bestaetigt": 77,
       "neu": 10,
-      "entfernt": 0
+      "entfernt": 10
     },
     {
       "kino": "Zeise Kinos",
@@ -237,16 +237,23 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-03-28",
-      "bestaetigt": 89,
-      "neu": 13,
-      "entfernt": 7
+      "bestaetigt": 90,
+      "neu": 58,
+      "entfernt": 0
     }
   ],
-  "neueFilme": [],
+  "neueFilme": [
+    "Bärenjagen",
+    "Eine Schule für Jane Cumming",
+    "Frag nicht, ob ich getötet habe",
+    "Krimizeit",
+    "Oase"
+  ],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Cosi fan tutte - Mozart (Royal Ballet & Opera 2026/27)",
+    "Es war einmal ein Quiz: Disney Edition No.3 by Monkey-Quiz (Savoy)",
     "Film Quiz #5 by Monkey-Quiz (Savoy)",
     "George Michael - The Faith Tour",
     "Götterdämmerung - Wagner (Royal Ballet & Opera 2026/27)",

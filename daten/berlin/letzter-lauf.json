@@ -36,9 +36,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-23",
+      "bis": "2026-12-28",
       "bestaetigt": 20,
-      "neu": 9,
+      "neu": 53,
       "entfernt": 0
     },
     {
@@ -147,9 +147,9 @@
       "fehler": "",
       "von": "2026-12-21",
       "bis": "2027-02-25",
-      "bestaetigt": 12,
+      "bestaetigt": 11,
       "neu": 8,
-      "entfernt": 0
+      "entfernt": 1
     },
     {
       "kino": "CinemaxX Potsdamer Platz",
@@ -157,8 +157,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 41,
-      "neu": 13,
+      "bestaetigt": 42,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -176,9 +176,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 38,
-      "neu": 8,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -197,8 +197,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 33,
-      "neu": 8,
+      "bestaetigt": 35,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -207,8 +207,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 37,
-      "neu": 8,
+      "bestaetigt": 39,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -218,7 +218,7 @@
       "von": "2026-12-21",
       "bis": "2027-06-05",
       "bestaetigt": 63,
-      "neu": 11,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -238,7 +238,7 @@
       "von": "2026-12-21",
       "bis": "2027-06-05",
       "bestaetigt": 55,
-      "neu": 15,
+      "neu": 13,
       "entfernt": 0
     },
     {
@@ -258,7 +258,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-24",
       "bestaetigt": 11,
-      "neu": 5,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -378,7 +378,7 @@
       "von": "2026-12-21",
       "bis": "2027-05-04",
       "bestaetigt": 69,
-      "neu": 14,
+      "neu": 13,
       "entfernt": 0
     },
     {
@@ -408,7 +408,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-23",
       "bestaetigt": 19,
-      "neu": 11,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -527,8 +527,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 57,
-      "neu": 13,
+      "bestaetigt": 61,
+      "neu": 12,
       "entfernt": 0
     },
     {
@@ -557,8 +557,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 39,
-      "neu": 15,
+      "bestaetigt": 42,
+      "neu": 12,
       "entfernt": 0
     },
     {
@@ -567,8 +567,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 25,
-      "neu": 10,
+      "bestaetigt": 26,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -577,8 +577,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 63,
-      "neu": 22,
+      "bestaetigt": 68,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -652,9 +652,7 @@
       "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "National Lampoon's X-Mas Vacation"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Berliner Philharmoniker: Silvesterkonzert 2026",

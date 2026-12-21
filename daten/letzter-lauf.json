@@ -23,12 +23,12 @@
     },
     {
       "kino": "Casablanca Nürnberg",
-      "ok": true,
-      "fehler": "",
-      "von": "2026-12-17",
-      "bis": "2026-12-23",
-      "bestaetigt": 14,
-      "neu": 76,
+      "ok": false,
+      "fehler": "Keine Vorstellungen gefunden (Seite: 11986 Zeichen, Titel: 'One moment, please...'). Hat sich der Aufbau der Seite geaendert?; Kein aktueller Wochenflyer gefunden.",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-06-24",
-      "bestaetigt": 305,
-      "neu": 35,
+      "bestaetigt": 311,
+      "neu": 27,
       "entfernt": 0
     },
     {
@@ -159,7 +159,6 @@
     "Oper live aus der Met: Manon",
     "Oper live aus der Met: Otello",
     "Oper live aus der Met: Parsifal",
-    "Quizzzamerie - das Kneipenquiz",
     "RB&O Live: Alice im Wunderland (Ballett)",
     "RB&O Live: Cosí fan tutte (Oper)",
     "RB&O Live: Götterdämmerung (Oper)",
