@@ -15236,23 +15236,22 @@
     "jahr": "2024"
   },
   "Tabaluga & Leo - Der Weihnachtsfilm|": {
-    "tmdb": 421920,
-    "titel": "Tabaluga",
+    "tmdb": 68030,
+    "titel": "Tabaluga und Leo: Der Weihnachtsfilm",
     "geprueft": "2026-12-21",
-    "stimmen": 18,
-    "poster": "plakate/421920.jpg",
-    "plakatQuelle": "/6fqmmTz8ywmZQxCWWfM8xPDtNIW.jpg",
-    "bewertung": "6,0",
-    "imdb": "tt5817548",
-    "land": "Deutschland",
-    "regie": "Sven Unterwaldt",
-    "kinostart": "2018-12-06",
-    "laufzeit": 90,
+    "stimmen": 1,
+    "poster": "plakate/68030.jpg",
+    "plakatQuelle": "/qkTnrbOJu1o9cQ0bADhQ4tGHt7C.jpg",
+    "land": "Deutschland, Australien",
+    "regie": "David Evans",
+    "kinostart": "",
+    "laufzeit": 70,
     "genres": [
-      "Familie",
-      "Animation"
+      "Animation",
+      "TV-Film",
+      "Fantasy"
     ],
-    "jahr": "2018"
+    "jahr": "2005"
   },
   "Tabaluga und Leo: Der Weihnachtsfilm|2005": {
     "tmdb": 68030,

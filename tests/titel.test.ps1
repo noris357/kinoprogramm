@@ -20,7 +20,7 @@ $faelle = [ordered]@{
   'Sneak Preview' = 'Sneak Preview'
   # Weihnachtsfilme unter dem Titel, den TMDB kennt
   "National Lampoon's X-Mas Vacation" = 'Schöne Bescherung'
-  'Tabaluga & Leo - Der Weihnachtsfilm' = 'Tabaluga - Der Weihnachtsfilm'
+  'Tabaluga & Leo - Der Weihnachtsfilm' = 'Tabaluga und Leo: Der Weihnachtsfilm'
   # Tippfehler, Sprachangaben und Reihennamen der Kinos
   'Mein Frau, unsere Schwiegertochter und ich' = 'Meine Frau, unsere Schwiegertochter und ich'
   '2 Aile Arasinda (türk.)' = '2 Aile Arasında'
