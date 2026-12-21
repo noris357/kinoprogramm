@@ -4,38 +4,6 @@
     {
       "Kino": "Cinecitta Nürnberg",
       "Titel": "Dune: Part Three",
-      "Datum": "2026-12-21",
-      "Zeit": "18:00",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=C81CA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Meisengeige Nürnberg",
-      "Titel": "You Can See Everything",
-      "Datum": "2026-12-21",
-      "Zeit": "19:00",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=40000000014CPICFBA&page=seatingplan&performance=2A0EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
-      "Datum": "2026-12-21",
-      "Zeit": "19:30",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=5CFDA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Avengers: Doomsday",
-      "Datum": "2026-12-21",
-      "Zeit": "21:20",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=E36BA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Dune: Part Three",
       "Datum": "2026-12-22",
       "Zeit": "18:00",
       "Stufe": "hoch",
@@ -75,6 +43,14 @@
     },
     {
       "Kino": "Cinecitta Nürnberg",
+      "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-23",
+      "Zeit": "21:20",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=046BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
       "Titel": "Dune: Part Three",
       "Datum": "2026-12-25",
       "Zeit": "18:30",
@@ -96,6 +72,14 @@
       "Zeit": "14:30",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=386BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-27",
+      "Zeit": "18:20",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=3A2EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",

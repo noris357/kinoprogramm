@@ -8,7 +8,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-23",
       "bestaetigt": 16,
-      "neu": 5,
+      "neu": 40,
       "entfernt": 0
     },
     {
@@ -16,9 +16,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-30",
       "bestaetigt": 47,
-      "neu": 13,
+      "neu": 57,
       "entfernt": 0
     },
     {
@@ -28,7 +28,7 @@
       "von": "2026-12-21",
       "bis": "2027-06-22",
       "bestaetigt": 38,
-      "neu": 6,
+      "neu": 19,
       "entfernt": 0
     },
     {
@@ -37,7 +37,7 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-24",
-      "bestaetigt": 3,
+      "bestaetigt": 2,
       "neu": 0,
       "entfernt": 0
     },
@@ -57,8 +57,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 32,
-      "neu": 10,
+      "bestaetigt": 33,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 29,
-      "neu": 9,
+      "bestaetigt": 30,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -78,7 +78,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 28,
-      "neu": 5,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -96,9 +96,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-25",
+      "bis": "2026-12-28",
       "bestaetigt": 7,
-      "neu": 2,
+      "neu": 12,
       "entfernt": 0
     },
     {
@@ -108,7 +108,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-06",
       "bestaetigt": 84,
-      "neu": 5,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -128,7 +128,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-27",
       "bestaetigt": 99,
-      "neu": 19,
+      "neu": 18,
       "entfernt": 0
     },
     {
@@ -137,8 +137,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-01-06",
-      "bestaetigt": 64,
-      "neu": 49,
+      "bestaetigt": 106,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -157,7 +157,7 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-10-30",
-      "bestaetigt": 82,
+      "bestaetigt": 81,
       "neu": 3,
       "entfernt": 0
     },
@@ -167,7 +167,7 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-01-31",
-      "bestaetigt": 97,
+      "bestaetigt": 96,
       "neu": 3,
       "entfernt": 0
     },
@@ -188,7 +188,7 @@
       "von": "2026-12-21",
       "bis": "2027-02-10",
       "bestaetigt": 18,
-      "neu": 8,
+      "neu": 50,
       "entfernt": 0
     },
     {
@@ -198,7 +198,7 @@
       "von": "2026-12-21",
       "bis": "2027-03-22",
       "bestaetigt": 32,
-      "neu": 2,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -217,9 +217,9 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 69,
-      "neu": 12,
-      "entfernt": 0
+      "bestaetigt": 68,
+      "neu": 18,
+      "entfernt": 2
     },
     {
       "kino": "UCI Hamburg-Wandsbek",
@@ -228,8 +228,8 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 77,
-      "neu": 10,
-      "entfernt": 10
+      "neu": 19,
+      "entfernt": 0
     },
     {
       "kino": "Zeise Kinos",
@@ -237,32 +237,31 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-03-28",
-      "bestaetigt": 90,
-      "neu": 58,
-      "entfernt": 0
+      "bestaetigt": 126,
+      "neu": 12,
+      "entfernt": 9
     }
   ],
-  "neueFilme": [
-    "Bärenjagen",
-    "Eine Schule für Jane Cumming",
-    "Frag nicht, ob ich getötet habe",
-    "Krimizeit",
-    "Oase"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Cosi fan tutte - Mozart (Royal Ballet & Opera 2026/27)",
     "Es war einmal ein Quiz: Disney Edition No.3 by Monkey-Quiz (Savoy)",
     "Film Quiz #5 by Monkey-Quiz (Savoy)",
+    "Geh zum Kuckuck! Abschiedslesung für Anke Feuchtenberger",
     "George Michael - The Faith Tour",
     "Götterdämmerung - Wagner (Royal Ballet & Opera 2026/27)",
+    "Hamburg soll gesund bleiben",
+    "Heiligabend ist zu! - Aber...",
     "La fanciulla del west - Puccini (MET 2026/27)",
     "Manon - Massenet (MET 2026/27)",
     "Otello - Verdi (MET 2026/27)",
     "Parsifal - Wagner (MET 2026/27)",
     "Romeo und Julia - Prokofjew (Royal Ballet & Opera 2026/27) (Recording from 20.03.2025)",
     "Schwanensee - Tschaikowsky (Royal Ballet & Opera 2026/27)",
+    "Silvester ist zu!",
+    "Special: Heiligabend zusammen - Ein offener Kinoabend auf St. Pauli",
     "Tosca - Puccini (Royal Ballet & Opera 2026/27)"
   ]
 }

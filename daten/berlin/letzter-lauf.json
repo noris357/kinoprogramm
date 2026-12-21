@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 20,
-      "neu": 53,
+      "bestaetigt": 64,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -58,7 +58,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-25",
       "bestaetigt": 12,
-      "neu": 16,
+      "neu": 30,
       "entfernt": 0
     },
     {
@@ -88,7 +88,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-06",
       "bestaetigt": 7,
-      "neu": 10,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -118,7 +118,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-06",
       "bestaetigt": 6,
-      "neu": 6,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -148,8 +148,8 @@
       "von": "2026-12-21",
       "bis": "2027-02-25",
       "bestaetigt": 11,
-      "neu": 8,
-      "entfernt": 1
+      "neu": 19,
+      "entfernt": 0
     },
     {
       "kino": "CinemaxX Potsdamer Platz",
@@ -157,8 +157,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 42,
-      "neu": 14,
+      "bestaetigt": 44,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -166,9 +166,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 27,
-      "neu": 12,
+      "neu": 64,
       "entfernt": 0
     },
     {
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 38,
-      "neu": 10,
+      "bestaetigt": 40,
+      "neu": 27,
       "entfernt": 0
     },
     {
@@ -186,9 +186,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 33,
-      "neu": 9,
+      "neu": 38,
       "entfernt": 0
     },
     {
@@ -198,7 +198,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 35,
-      "neu": 3,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -208,7 +208,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 39,
-      "neu": 5,
+      "neu": 20,
       "entfernt": 0
     },
     {
@@ -217,8 +217,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-06-05",
-      "bestaetigt": 63,
-      "neu": 9,
+      "bestaetigt": 61,
+      "neu": 62,
       "entfernt": 0
     },
     {
@@ -227,8 +227,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-06-01",
-      "bestaetigt": 49,
-      "neu": 10,
+      "bestaetigt": 46,
+      "neu": 94,
       "entfernt": 0
     },
     {
@@ -237,8 +237,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-06-05",
-      "bestaetigt": 55,
-      "neu": 13,
+      "bestaetigt": 53,
+      "neu": 98,
       "entfernt": 0
     },
     {
@@ -256,9 +256,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-24",
+      "bis": "2026-12-28",
       "bestaetigt": 11,
-      "neu": 4,
+      "neu": 24,
       "entfernt": 0
     },
     {
@@ -278,7 +278,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-27",
       "bestaetigt": 10,
-      "neu": 4,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -288,7 +288,7 @@
       "von": "2026-12-21",
       "bis": "2027-02-10",
       "bestaetigt": 34,
-      "neu": 47,
+      "neu": 36,
       "entfernt": 0
     },
     {
@@ -317,9 +317,9 @@
       "fehler": "",
       "von": "2026-12-21",
       "bis": "2027-01-20",
-      "bestaetigt": 23,
-      "neu": 35,
-      "entfernt": 0
+      "bestaetigt": 22,
+      "neu": 36,
+      "entfernt": 1
     },
     {
       "kino": "fsk Kino",
@@ -358,7 +358,7 @@
       "von": "2026-12-21",
       "bis": "2027-06-01",
       "bestaetigt": 25,
-      "neu": 34,
+      "neu": 25,
       "entfernt": 0
     },
     {
@@ -377,8 +377,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-05-04",
-      "bestaetigt": 69,
-      "neu": 13,
+      "bestaetigt": 67,
+      "neu": 95,
       "entfernt": 0
     },
     {
@@ -388,7 +388,7 @@
       "von": "2026-12-21",
       "bis": "2027-02-08",
       "bestaetigt": 8,
-      "neu": 6,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -406,9 +406,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-23",
+      "bis": "2026-12-28",
       "bestaetigt": 19,
-      "neu": 10,
+      "neu": 41,
       "entfernt": 0
     },
     {
@@ -468,7 +468,7 @@
       "von": "2026-12-21",
       "bis": "2027-02-09",
       "bestaetigt": 9,
-      "neu": 4,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -478,7 +478,7 @@
       "von": "2026-12-21",
       "bis": "2027-06-02",
       "bestaetigt": 21,
-      "neu": 4,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -488,7 +488,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-27",
       "bestaetigt": 18,
-      "neu": 29,
+      "neu": 56,
       "entfernt": 0
     },
     {
@@ -498,7 +498,7 @@
       "von": "2026-12-21",
       "bis": "2027-01-30",
       "bestaetigt": 20,
-      "neu": 28,
+      "neu": 21,
       "entfernt": 0
     },
     {
@@ -527,9 +527,9 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2026-12-28",
-      "bestaetigt": 61,
-      "neu": 12,
-      "entfernt": 0
+      "bestaetigt": 63,
+      "neu": 4,
+      "entfernt": 1
     },
     {
       "kino": "Tilsiter-Lichtspiele",
@@ -558,7 +558,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 42,
-      "neu": 12,
+      "neu": 50,
       "entfernt": 0
     },
     {
@@ -568,7 +568,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 26,
-      "neu": 7,
+      "neu": 47,
       "entfernt": 0
     },
     {
@@ -578,7 +578,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 68,
-      "neu": 16,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -618,7 +618,7 @@
       "von": "2026-12-21",
       "bis": "2027-02-25",
       "bestaetigt": 14,
-      "neu": 14,
+      "neu": 11,
       "entfernt": 0
     },
     {
@@ -647,16 +647,24 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-06-27",
-      "bestaetigt": 77,
-      "neu": 10,
+      "bestaetigt": 74,
+      "neu": 55,
       "entfernt": 0
     }
   ],
-  "neueFilme": [],
+  "neueFilme": [
+    "Cookery School Schwarz",
+    "Die Jahre mit dir",
+    "Disney Junior Mitmachkino 2027",
+    "Ich war neunzehn",
+    "Tabaluga und Leo: Der Weihnachtsfilm"
+  ],
   "ausgeschlossen": [
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Berliner Philharmoniker: Silvesterkonzert 2026",
     "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+    "Der Sparfuchs und der gestohlene Preis",
+    "Disney Junior Mitmach-Kino 2027",
     "Es war einmal ein Quiz: Disney Edition No.3 by Monkey-Quiz (Zoo Palast)",
     "Harry Potter Quiz: Harry Potter und die Kammer der Fragen by Monkey-Quiz (Zoo Palast)",
     "Live aus der MET: Massenet: Manon",
@@ -665,6 +673,7 @@
     "Live aus der MET: Wagner: Parsifal",
     "National Theatre Live: Fleabag",
     "National Theatre London: Fleabag (2019)",
+    "Raye presents This Music May Contain Hope",
     "RBO 2026/27: Der Nussknacker (The Royal Ballet)"
   ]
 }

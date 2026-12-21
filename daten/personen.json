@@ -454,6 +454,12 @@
         "name": "David Lynch"
       }
     ],
+    "821": [
+      {
+        "id": 4081,
+        "name": "Stanley Kramer"
+      }
+    ],
     "832": [
       {
         "id": 68,
@@ -464,6 +470,12 @@
       {
         "id": 12453,
         "name": "Wong Kar-wai"
+      }
+    ],
+    "845": [
+      {
+        "id": 2636,
+        "name": "Alfred Hitchcock"
       }
     ],
     "872": [
@@ -1016,6 +1028,12 @@
         "name": "陈凯歌"
       }
     ],
+    "11114": [
+      {
+        "id": 25558,
+        "name": "Don Chaffey"
+      }
+    ],
     "11295": [
       {
         "id": 26436,
@@ -1494,6 +1512,12 @@
         "name": "Clarence Brown"
       }
     ],
+    "38768": [
+      {
+        "id": 19865,
+        "name": "Konrad Wolf"
+      }
+    ],
     "39702": [
       {
         "id": 123248,
@@ -1750,6 +1774,12 @@
         "name": "Wilfred Jackson"
       }
     ],
+    "68030": [
+      {
+        "id": 6732713,
+        "name": "David Evans"
+      }
+    ],
     "69152": [
       {
         "id": 50739,
@@ -1870,6 +1900,12 @@
       {
         "id": 1193299,
         "name": "Eduard von Borsody"
+      }
+    ],
+    "97149": [
+      {
+        "id": 97205,
+        "name": "Kon Ichikawa"
       }
     ],
     "97989": [
@@ -2112,6 +2148,12 @@
       {
         "id": 1198790,
         "name": "Stephen Brown"
+      }
+    ],
+    "204445": [
+      {
+        "id": 1298788,
+        "name": "Safi Faye"
       }
     ],
     "209112": [
@@ -2438,6 +2480,12 @@
         "name": "Peter Braatz"
       }
     ],
+    "421920": [
+      {
+        "id": 59338,
+        "name": "Sven Unterwaldt"
+      }
+    ],
     "422791": [
       {
         "id": 554810,
@@ -2490,6 +2538,12 @@
       {
         "id": 137427,
         "name": "Denis Villeneuve"
+      }
+    ],
+    "439246": [
+      {
+        "id": 47242,
+        "name": "Hans Deppe"
       }
     ],
     "463257": [
@@ -2588,6 +2642,44 @@
       {
         "id": 1639867,
         "name": "Dietrich Schubert"
+      }
+    ],
+    "533962": [
+      {
+        "id": 1900434,
+        "name": "Mark Dalio"
+      },
+      {
+        "id": 1675072,
+        "name": "Will Ridgeon"
+      },
+      {
+        "id": 2098833,
+        "name": "John Ruthven"
+      },
+      {
+        "id": 1580280,
+        "name": "Kathryn Jeffs"
+      },
+      {
+        "id": 1821528,
+        "name": "Jonathan Smith"
+      },
+      {
+        "id": 1189240,
+        "name": "Miles Barton"
+      },
+      {
+        "id": 2045317,
+        "name": "Orla Doherty"
+      },
+      {
+        "id": 2078652,
+        "name": "Rachel Butler"
+      },
+      {
+        "id": 1472468,
+        "name": "Mark Brownlow"
       }
     ],
     "539016": [
@@ -4459,6 +4551,12 @@
         "name": "Zach Cregger"
       }
     ],
+    "1425487": [
+      {
+        "id": 2580340,
+        "name": "Eivind Landsvik"
+      }
+    ],
     "1426805": [
       {
         "id": 583517,
@@ -4801,6 +4899,12 @@
         "name": "Rémi Bezançon"
       }
     ],
+    "1472472": [
+      {
+        "id": 2081874,
+        "name": "Alireza Golafshan"
+      }
+    ],
     "1473148": [
       {
         "id": 65062,
@@ -4962,6 +5066,12 @@
       {
         "id": 1674275,
         "name": "Georgia Oakley"
+      }
+    ],
+    "1504729": [
+      {
+        "id": 2961903,
+        "name": "Tharun Moorthy"
       }
     ],
     "1507275": [
@@ -5290,6 +5400,12 @@
       {
         "id": 21981,
         "name": "Harald Zwart"
+      }
+    ],
+    "1571904": [
+      {
+        "id": 4522,
+        "name": "Caroline Link"
       }
     ],
     "1572116": [
@@ -6634,6 +6750,16 @@
       "regiearbeiten": 22,
       "letterboxd": "tage-danielsson"
     },
+    "4081": {
+      "name": "Stanley Kramer",
+      "geprueft": "2026-12-21",
+      "geboren": 1913,
+      "gestorben": 2001,
+      "ort": "Brooklyn, New York, United States",
+      "foto": "fotos/4081.jpg",
+      "regiearbeiten": 18,
+      "letterboxd": "stanley-kramer"
+    },
     "4109": {
       "name": "Michael Curtiz",
       "geprueft": "2026-11-18",
@@ -7861,6 +7987,16 @@
       "regiearbeiten": 67,
       "letterboxd": ""
     },
+    "19865": {
+      "name": "Konrad Wolf",
+      "geprueft": "2026-12-21",
+      "geboren": 1925,
+      "gestorben": 1982,
+      "ort": "Hechingen, Germany",
+      "foto": "fotos/19865.jpg",
+      "regiearbeiten": 16,
+      "letterboxd": "konrad-wolf"
+    },
     "20025": {
       "name": "Shōhei Imamura",
       "geprueft": "2026-11-18",
@@ -8102,6 +8238,16 @@
       "foto": "fotos/25317.jpg",
       "regiearbeiten": 25,
       "letterboxd": "franco-rossi"
+    },
+    "25558": {
+      "name": "Don Chaffey",
+      "geprueft": "2026-12-21",
+      "geboren": 1917,
+      "gestorben": 1990,
+      "ort": "Hastings, Sussex, England",
+      "foto": "fotos/25558.jpg",
+      "regiearbeiten": 40,
+      "letterboxd": "don-chaffey"
     },
     "25598": {
       "name": "Paul Greengrass",
@@ -9734,6 +9880,16 @@
       "regiearbeiten": 45,
       "letterboxd": ""
     },
+    "97205": {
+      "name": "Kon Ichikawa",
+      "geprueft": "2026-12-21",
+      "geboren": 1915,
+      "gestorben": 2008,
+      "ort": "Mie, Japan",
+      "foto": "fotos/97205.jpg",
+      "regiearbeiten": 86,
+      "letterboxd": "kon-ichikawa"
+    },
     "100593": {
       "name": "Joe May",
       "geprueft": "2026-11-14",
@@ -11174,6 +11330,15 @@
       "regiearbeiten": 2,
       "letterboxd": "frauke-finsterwalder"
     },
+    "1189240": {
+      "name": "Miles Barton",
+      "geprueft": "2026-12-21",
+      "geboren": 1959,
+      "gestorben": 2020,
+      "ort": "London, England, UK",
+      "regiearbeiten": 2,
+      "letterboxd": "miles-barton"
+    },
     "1189539": {
       "name": "Viesturs Kairišs",
       "geprueft": "2026-11-24",
@@ -11500,6 +11665,16 @@
       "foto": "fotos/1297488.jpg",
       "regiearbeiten": 4,
       "letterboxd": "allan-ungar"
+    },
+    "1298788": {
+      "name": "Safi Faye",
+      "geprueft": "2026-12-21",
+      "geboren": 1943,
+      "gestorben": 2023,
+      "ort": "Dakar, Senegal",
+      "foto": "fotos/1298788.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "safi-faye"
     },
     "1303917": {
       "name": "Faraz Shariat",
@@ -11828,6 +12003,12 @@
       "regiearbeiten": 2,
       "letterboxd": "lena-stahl"
     },
+    "1472468": {
+      "name": "Mark Brownlow",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 5,
+      "letterboxd": "mark-brownlow"
+    },
     "1479226": {
       "name": "Itonje Søimer Guttormsen",
       "geprueft": "2026-11-18",
@@ -12039,6 +12220,12 @@
       "regiearbeiten": 1,
       "letterboxd": "luke-gilford"
     },
+    "1580280": {
+      "name": "Kathryn Jeffs",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 1,
+      "letterboxd": "kathryn-jeffs"
+    },
     "1584382": {
       "name": "İlker Çatak",
       "geprueft": "2026-12-14",
@@ -12165,6 +12352,12 @@
       "foto": "fotos/1674275.jpg",
       "regiearbeiten": 2,
       "letterboxd": "georgia-oakley"
+    },
+    "1675072": {
+      "name": "Will Ridgeon",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 0,
+      "letterboxd": "will-ridgeon"
     },
     "1686838": {
       "name": "Georgi M. Unkovski",
@@ -12351,6 +12544,12 @@
       "regiearbeiten": 1,
       "letterboxd": "caroline-kox"
     },
+    "1821528": {
+      "name": "Jonathan Smith",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 0,
+      "letterboxd": "jonathan-smith"
+    },
     "1822337": {
       "name": "Ina Borrmann",
       "geprueft": "2026-12-07",
@@ -12427,6 +12626,12 @@
       "foto": "fotos/1894891.jpg",
       "regiearbeiten": 2,
       "letterboxd": "natascha-beller"
+    },
+    "1900434": {
+      "name": "Mark Dalio",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 0,
+      "letterboxd": "mark-dalio"
     },
     "1913812": {
       "name": "Randa Chahoud",
@@ -12597,6 +12802,12 @@
       "regiearbeiten": 3,
       "letterboxd": "lauris-abele"
     },
+    "2045317": {
+      "name": "Orla Doherty",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 0,
+      "letterboxd": "orla-doherty"
+    },
     "2060816": {
       "name": "Bruno Du Bois",
       "geprueft": "2026-12-20",
@@ -12613,6 +12824,21 @@
       "regiearbeiten": 0,
       "letterboxd": "vicky-jones"
     },
+    "2078652": {
+      "name": "Rachel Butler",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 0,
+      "letterboxd": "rachel-butler"
+    },
+    "2081874": {
+      "name": "Alireza Golafshan",
+      "geprueft": "2026-12-21",
+      "geboren": 1986,
+      "ort": "Tehran, Iran",
+      "foto": "fotos/2081874.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": "alireza-golafshan"
+    },
     "2085029": {
       "name": "Eva Müller",
       "geprueft": "2026-11-14",
@@ -12627,6 +12853,12 @@
       "foto": "fotos/2092674.jpg",
       "regiearbeiten": 1,
       "letterboxd": ""
+    },
+    "2098833": {
+      "name": "John Ruthven",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 1,
+      "letterboxd": "john-ruthven"
     },
     "2122835": {
       "name": "Tyree Dillihay",
@@ -12919,6 +13151,13 @@
       "regiearbeiten": 1,
       "letterboxd": ""
     },
+    "2580340": {
+      "name": "Eivind Landsvik",
+      "geprueft": "2026-12-21",
+      "foto": "fotos/2580340.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "eivind-landsvik"
+    },
     "2628882": {
       "name": "Ian de la Rosa",
       "geprueft": "2026-11-14",
@@ -13062,6 +13301,14 @@
       "foto": "fotos/2907782.jpg",
       "regiearbeiten": 1,
       "letterboxd": "haruna-kishi"
+    },
+    "2961903": {
+      "name": "Tharun Moorthy",
+      "geprueft": "2026-12-21",
+      "ort": "Vaikom, Kerala, India",
+      "foto": "fotos/2961903.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "tharun-moorthy"
     },
     "2977178": {
       "name": "Tina Romero",
@@ -13760,6 +14007,12 @@
       "geprueft": "2026-12-10",
       "regiearbeiten": 0,
       "letterboxd": "ty-mcduffey"
+    },
+    "6732713": {
+      "name": "David Evans",
+      "geprueft": "2026-12-21",
+      "regiearbeiten": 1,
+      "letterboxd": "david-evans"
     }
   }
 }

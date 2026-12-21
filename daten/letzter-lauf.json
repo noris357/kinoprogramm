@@ -8,7 +8,7 @@
       "von": "2026-12-21",
       "bis": "2026-12-28",
       "bestaetigt": 49,
-      "neu": 6,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -18,17 +18,17 @@
       "von": "2026-12-21",
       "bis": "2026-12-31",
       "bestaetigt": 22,
-      "neu": 5,
+      "neu": 22,
       "entfernt": 0
     },
     {
       "kino": "Casablanca Nürnberg",
-      "ok": false,
-      "fehler": "Keine Vorstellungen gefunden (Seite: 11986 Zeichen, Titel: 'One moment, please...'). Hat sich der Aufbau der Seite geaendert?; Kein aktueller Wochenflyer gefunden.",
-      "von": null,
-      "bis": null,
-      "bestaetigt": 0,
-      "neu": 0,
+      "ok": true,
+      "fehler": "",
+      "von": "2026-12-17",
+      "bis": "2026-12-23",
+      "bestaetigt": 14,
+      "neu": 75,
       "entfernt": 0
     },
     {
@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-06-24",
-      "bestaetigt": 311,
-      "neu": 27,
+      "bestaetigt": 310,
+      "neu": 15,
       "entfernt": 0
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 36,
-      "neu": 9,
+      "neu": 51,
       "entfernt": 0
     },
     {
@@ -56,9 +56,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-21",
-      "bis": "2027-06-05",
-      "bestaetigt": 52,
-      "neu": 14,
+      "bis": "2027-08-29",
+      "bestaetigt": 50,
+      "neu": 116,
       "entfernt": 0
     },
     {
@@ -67,7 +67,7 @@
       "fehler": null,
       "von": "2026-12-21",
       "bis": "2027-03-21",
-      "bestaetigt": 202,
+      "bestaetigt": 201,
       "neu": 5,
       "entfernt": 0
     },
@@ -95,20 +95,20 @@
       "kino": "Manhatten Deluxe Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
+      "von": "2026-12-22",
       "bis": "2027-01-10",
       "bestaetigt": 27,
-      "neu": 2,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Meisengeige Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
-      "bis": "2027-01-10",
+      "von": "2026-12-22",
+      "bis": "2027-01-14",
       "bestaetigt": 6,
-      "neu": 3,
+      "neu": 30,
       "entfernt": 0
     },
     {
@@ -125,10 +125,10 @@
       "kino": "Metropolis Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
-      "bis": "2027-01-10",
+      "von": "2026-12-22",
+      "bis": "2027-01-15",
       "bestaetigt": 10,
-      "neu": 4,
+      "neu": 32,
       "entfernt": 0
     },
     {
@@ -142,15 +142,23 @@
       "entfernt": 0
     }
   ],
-  "neueFilme": [],
+  "neueFilme": [
+    "Familienweihnachten",
+    "Low Expectations",
+    "Zoma"
+  ],
   "ausgeschlossen": [
+    "André Rieu's Sommerkonzert 2027",
     "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
     "Berliner Philharmoniker: Silvesterkonzert 2026",
     "Bildzauber - Projektionskunst aus Nürnberg",
     "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
     "BTS World Tour Arirang Jakarta: Live Viewing",
+    "Das große Geschenke-Tausch-Spektakel",
+    "Disney Junior Mitmach-Kino 2027",
     "Fürther Zauberkeller - Die Zauber(Zw)Ei",
     "Kinderzaubershow",
+    "Kombiführung",
     "Live aus der MET: Massenet: Manon",
     "Live aus der MET: Puccini: La Fanciulla del West",
     "Live aus der MET: Verdi: Otello",
@@ -159,11 +167,14 @@
     "Oper live aus der Met: Manon",
     "Oper live aus der Met: Otello",
     "Oper live aus der Met: Parsifal",
+    "Quizzzamerie - das Kneipenquiz",
     "RB&O Live: Alice im Wunderland (Ballett)",
     "RB&O Live: Cosí fan tutte (Oper)",
     "RB&O Live: Götterdämmerung (Oper)",
     "RB&O Live: Romeo und Julia (Ballett)",
     "RB&O Live: Schwanensee (Ballett)",
-    "RB&O Live: Tosca (Oper)"
+    "RB&O Live: Tosca (Oper)",
+    "Silvesterparty 26/27",
+    "The Royal Ballet: SCHWANENSEE (2027)"
   ]
 }

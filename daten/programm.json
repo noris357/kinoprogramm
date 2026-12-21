@@ -98968,6 +98968,15 @@
       "Link": "https://www.cineplex.de/nuernberg/film/wie-verhext-B1041000012FWBXJYB"
     },
     {
+      "Titel": "Best of: Tanzfilme!",
+      "Kino": "Babylon Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/974/kurzfilmtour-2026-der-deutsche-kurzfilmpreis-bewegung"
+    },
+    {
       "Titel": "Der Festländer",
       "Kino": "Babylon Fürth",
       "Land": "Großbritannien, IE",
@@ -99014,6 +99023,15 @@
     },
     {
       "Titel": "Alter, was geht? – Filme aus dem Deutschen Generationenfilmpreis",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.casablanca-nuernberg.de/event/alter"
+    },
+    {
+      "Titel": "Best of: Tanzfilme!",
       "Kino": "Casablanca Nürnberg",
       "Land": null,
       "Regisseur:in": null,
@@ -99606,6 +99624,15 @@
       "Datum": "2026-12-21",
       "Reihe": "Sternenkino",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/453356/2026-12-20/15-00"
+    },
+    {
+      "Titel": "Best of: Tanzfilme!",
+      "Kino": "Lamm-Lichtspiele Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-21",
+      "Link": "https://www.lamm-lichtspiele.de/filme/weihnachten-auf-dunnem-eis/"
     },
     {
       "Titel": "Heimsuchung - Eine Jahrhundertgeschichte",
@@ -101094,6 +101121,15 @@
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
     },
     {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Cineplex Fürth",
       "Land": "Frankreich",
@@ -101162,15 +101198,6 @@
       "Land": "USA",
       "Regisseur:in": "John Hamburg",
       "Produktionsjahr": 2026,
-      "Datum": "2026-12-23",
-      "Link": "https://www.cineplex.de/fuerth/"
-    },
-    {
-      "Titel": "The Angry Birds Movie 3",
-      "Kino": "Cineplex Fürth",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
       "Datum": "2026-12-23",
       "Link": "https://www.cineplex.de/fuerth/"
     },
@@ -101595,11 +101622,11 @@
       "Link": "https://babylon-kino-fuerth.de/de/movie/374/augsburger-puppenkiste-die-weihnachtsgeschichte"
     },
     {
-      "Titel": "Comedie Française",
+      "Titel": "Comédie-Française",
       "Kino": "Babylon Fürth",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
       "Datum": "2026-12-24",
       "Link": "https://babylon-kino-fuerth.de/de/movie/938/comedie-francaise"
     },
@@ -101692,6 +101719,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-24",
       "Link": "https://www.cinecitta.de/filme/asterix-und-das-koenigreich-nubien/"
+    },
+    {
+      "Titel": "Athimanoharam (Malayalam)",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinecitta.de/filme/athimanoharam/"
     },
     {
       "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
@@ -101874,6 +101910,15 @@
       "Link": "https://www.cinecitta.de/filme/wildwood/"
     },
     {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Cineplex Fürth",
       "Land": "Frankreich",
@@ -101973,15 +102018,6 @@
       "Link": "https://www.cineplex.de/fuerth/"
     },
     {
-      "Titel": "The Angry Birds Movie 3",
-      "Kino": "Cineplex Fürth",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-24",
-      "Link": "https://www.cineplex.de/fuerth/"
-    },
-    {
       "Titel": "Wie verhext",
       "Kino": "Cineplex Fürth",
       "Land": null,
@@ -101989,6 +102025,123 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-24",
       "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/angry-birds-3-der-film"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CineStar Erlangen",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/asterix-und-das-konigreich-nubien"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-kater-mit-hut"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/die-tribute-von-panem-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/ebenezer-eine-weihnachtsgeschichte"
+    },
+    {
+      "Titel": "Emil und die Detektive",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "David Dietl",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/emil-und-die-detektive"
+    },
+    {
+      "Titel": "Familienweihnachten",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CineStar Erlangen",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-festtagsspass-mit-peppa-das-kinoerlebnis"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/jumanji-open-world"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/wie-verhext"
     },
     {
       "Titel": "Der grosse Bluff",
@@ -102118,6 +102271,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-25",
       "Link": "https://www.casablanca-nuernberg.de/event/familienkino_werkstatt"
+    },
+    {
+      "Titel": "Best of: Tanzfilme!",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.casablanca-nuernberg.de/event/shorts_tanz"
     },
     {
       "Titel": "Liebe, Tanz & Leidenschaft",
@@ -102344,6 +102506,15 @@
       "Link": "https://www.cinecitta.de/filme/la-bola-negra/"
     },
     {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/lebewohl-meine-konkubine-wa-2026/"
+    },
+    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Cinecitta Nürnberg",
       "Land": "Deutschland",
@@ -102468,6 +102639,267 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-25",
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
+    },
+    {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Violent Night - Eine tödliche Bescherung",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/angry-birds-3-der-film"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CineStar Erlangen",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/asterix-und-das-konigreich-nubien"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-kater-mit-hut"
+    },
+    {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-perfekte-urlaub"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/die-tribute-von-panem-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/ebenezer-eine-weihnachtsgeschichte"
+    },
+    {
+      "Titel": "Emil und die Detektive",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "David Dietl",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/emil-und-die-detektive"
+    },
+    {
+      "Titel": "Familienweihnachten",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CineStar Erlangen",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-festtagsspass-mit-peppa-das-kinoerlebnis"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/jumanji-open-world"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/lieblingsmenschen"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/meine-frau-unsere-schwiegertochter-und-ich"
+    },
+    {
+      "Titel": "Other Mommy",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Rob Savage",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/other-mommy"
+    },
+    {
+      "Titel": "Violent Night - Eine tödliche Bescherung",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/violent-night-2"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/wie-verhext"
     },
     {
       "Titel": "Der Regenbogenfisch",
@@ -102599,6 +103031,105 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-25",
       "Link": "https://www.cinecitta.de/filme/untitled-disney-animation-24112026/"
+    },
+    {
+      "Titel": "Die Heilung - Eine Geschichte vom Weitermachen",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/heilung-eine-geschichte-vom-weitermachen-die/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/untitled-wb-family-event-film-12-18-26/"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/only-living-pickpocket-in-new-york-the/"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/wild-horse-nine/"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/wildwood/"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/you-can-see-everything/"
+    },
+    {
+      "Titel": "Frau Winkler verlässt das Haus",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Doris Dörrie",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/frau-winkler-verlaesst-das-haus/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/kochschule-schwarz/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-und-amir/"
+    },
+    {
+      "Titel": "The Miracle Club",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/the-miracle-club/"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cinecitta.de/filme/vaterland/"
     },
     {
       "Titel": "Angry Birds 3 - Der Film",
@@ -103006,6 +103537,33 @@
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
     },
     {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Cineplex Fürth",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Augsburger Puppenkiste - Die Weihnachtsgeschichte",
       "Kino": "Cineplex Fürth",
       "Land": null,
@@ -103013,6 +103571,276 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-26",
       "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Violent Night - Eine tödliche Bescherung",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/angry-birds-3-der-film"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CineStar Erlangen",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/asterix-und-das-konigreich-nubien"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-kater-mit-hut"
+    },
+    {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-perfekte-urlaub"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/die-tribute-von-panem-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/ebenezer-eine-weihnachtsgeschichte"
+    },
+    {
+      "Titel": "Emil und die Detektive",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "David Dietl",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/emil-und-die-detektive"
+    },
+    {
+      "Titel": "Familienweihnachten",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CineStar Erlangen",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-festtagsspass-mit-peppa-das-kinoerlebnis"
+    },
+    {
+      "Titel": "Hadoota",
+      "Kino": "CineStar Erlangen",
+      "Land": "Ägypten",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-hadoota-arab-omeu"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/jumanji-open-world"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/meine-frau-unsere-schwiegertochter-und-ich"
+    },
+    {
+      "Titel": "Other Mommy",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Rob Savage",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/other-mommy"
+    },
+    {
+      "Titel": "Unholy Night",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/unholy-night"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/wie-verhext"
     },
     {
       "Titel": "Der Regenbogenfisch",
@@ -103146,6 +103974,114 @@
       "Link": "https://www.cinecitta.de/filme/untitled-disney-animation-24112026/"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/untitled-wb-family-event-film-12-18-26/"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/i-play-rocky/"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/only-living-pickpocket-in-new-york-the/"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/wild-horse-nine/"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/wildwood/"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/you-can-see-everything/"
+    },
+    {
+      "Titel": "Alte Liebe",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Andreas Dresen",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/alte-liebe/"
+    },
+    {
+      "Titel": "Frau Winkler verlässt das Haus",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Doris Dörrie",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/frau-winkler-verlaesst-das-haus/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/kochschule-schwarz/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-und-amir/"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/vaterland/"
+    },
+    {
+      "Titel": "Wir, das Orchester",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Philippe Béziat",
+      "Produktionsjahr": "2025",
+      "Datum": "2026-12-26",
+      "Link": "https://www.cinecitta.de/filme/wir-das-orchester/"
+    },
+    {
       "Titel": "Die Handschrift von Saragossa",
       "Kino": "Uferpalast Fürth",
       "Land": "Polen",
@@ -103225,6 +104161,96 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-27",
       "Link": "https://www.cineplex.de/nuernberg/film/wie-verhext-B1041000012FWBXJYB"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Babylon Fürth",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/938/comedie-francaise"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "Babylon Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/967/der-kater-mit-hut"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "Babylon Fürth",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/937/inside-out-die-architektur-von-peter-zumthor"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Babylon Fürth",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/920/la-bola-negra"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Babylon Fürth",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/924/lieblingsmenschen"
+    },
+    {
+      "Titel": "Mo & Friese Unterwegs: Flugversuche",
+      "Kino": "Babylon Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/975/mo-friese-unterwegs-flugversuche"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Babylon Fürth",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/916/nur-getraeumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Babylon Fürth",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/917/wild-horse-nine"
+    },
+    {
+      "Titel": "Wir, das Orchester",
+      "Kino": "Babylon Fürth",
+      "Land": null,
+      "Regisseur:in": "Philippe Béziat",
+      "Produktionsjahr": "2025",
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/960/wir-das-orchester"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Babylon Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/956/you-can-see-everything"
     },
     {
       "Titel": "Es war",
@@ -103397,6 +104423,15 @@
       "Link": "https://www.cinecitta.de/filme/untitled-wb-family-event-film-12-18-26/"
     },
     {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/ebenezer-eine-weihnachtsgeschichte/"
+    },
+    {
       "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
       "Kino": "Cinecitta Nürnberg",
       "Land": "Großbritannien",
@@ -103550,6 +104585,15 @@
       "Link": "https://www.cinecitta.de/filme/violent-night-eine-toedliche-bescherung/"
     },
     {
+      "Titel": "Wie verhext",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/untitled-disney-animation-24112026/"
+    },
+    {
       "Titel": "Wild Horse Nine",
       "Kino": "Cinecitta Nürnberg",
       "Land": "Großbritannien, USA",
@@ -103586,6 +104630,33 @@
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
     },
     {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Cineplex Fürth",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Augsburger Puppenkiste - Die Weihnachtsgeschichte",
       "Kino": "Cineplex Fürth",
       "Land": null,
@@ -103595,6 +104666,15 @@
       "Link": "https://www.cineplex.de/fuerth/"
     },
     {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Das Neinhorn",
       "Kino": "Cineplex Fürth",
       "Land": null,
@@ -103604,6 +104684,132 @@
       "Link": "https://www.cineplex.de/fuerth/"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "King",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/angry-birds-3-der-film"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CineStar Erlangen",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/asterix-und-das-konigreich-nubien"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/avengers-doomsday"
+    },
+    {
       "Titel": "Das Neinhorn",
       "Kino": "CineStar Erlangen",
       "Land": null,
@@ -103611,6 +104817,105 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-27",
       "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-happy-family-preview-das-neinhorn"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-kater-mit-hut"
+    },
+    {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-perfekte-urlaub"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/die-tribute-von-panem-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/dune-part-three"
+    },
+    {
+      "Titel": "Familienweihnachten",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu"
+    },
+    {
+      "Titel": "Hadoota",
+      "Kino": "CineStar Erlangen",
+      "Land": "Ägypten",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-hadoota-arab-omeu"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/jumanji-open-world"
+    },
+    {
+      "Titel": "King",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-king-hindi-omu"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/meine-frau-unsere-schwiegertochter-und-ich"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/wie-verhext"
     },
     {
       "Titel": "Der Regenbogenfisch",
@@ -103764,6 +105069,114 @@
       "Link": "https://www.cinecitta.de/filme/untitled-disney-animation-24112026/"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/untitled-wb-family-event-film-12-18-26/"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/i-play-rocky/"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/only-living-pickpocket-in-new-york-the/"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/wild-horse-nine/"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/wildwood/"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/you-can-see-everything/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/kochschule-schwarz/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-und-amir/"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/meine-frau-unsere-schwiegertochter-und-ich/"
+    },
+    {
+      "Titel": "The Miracle Club",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/the-miracle-club/"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/vaterland/"
+    },
+    {
+      "Titel": "Wir, das Orchester",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Philippe Béziat",
+      "Produktionsjahr": "2025",
+      "Datum": "2026-12-27",
+      "Link": "https://www.cinecitta.de/filme/wir-das-orchester/"
+    },
+    {
       "Titel": "The Weight - Im Goldrausch",
       "Kino": "Uferpalast Fürth",
       "Land": "Deutschland, USA",
@@ -103836,6 +105249,33 @@
       "Link": "https://www.cineplex.de/nuernberg/film/wie-verhext-B1041000012FWBXJYB"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Babylon Fürth",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/938/comedie-francaise"
+    },
+    {
+      "Titel": "Der Festländer",
+      "Kino": "Babylon Fürth",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/955/der-festlaender"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Babylon Fürth",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/920/la-bola-negra"
+    },
+    {
       "Titel": "Nur geträumt",
       "Kino": "Babylon Fürth",
       "Land": "Frankreich",
@@ -103843,6 +105283,42 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
       "Link": "https://babylon-kino-fuerth.de/de/movie/916/nur-getraeumt"
+    },
+    {
+      "Titel": "Papayas große Reise",
+      "Kino": "Babylon Fürth",
+      "Land": "Brasilien",
+      "Regisseur:in": "Priscilla Kellen",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-28",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/968/papayas-grosse-reise"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Babylon Fürth",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/917/wild-horse-nine"
+    },
+    {
+      "Titel": "Wir, das Orchester",
+      "Kino": "Babylon Fürth",
+      "Land": null,
+      "Regisseur:in": "Philippe Béziat",
+      "Produktionsjahr": "2025",
+      "Datum": "2026-12-28",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/960/wir-das-orchester"
+    },
+    {
+      "Titel": "Zwischen den Welten",
+      "Kino": "Babylon Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/976/zwischen-den-welten"
     },
     {
       "Titel": "Pippi geht von Bord",
@@ -104078,6 +105554,15 @@
       "Link": "https://www.cinecitta.de/filme/la-bola-negra/"
     },
     {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/lebewohl-meine-konkubine-wa-2026/"
+    },
+    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Cinecitta Nürnberg",
       "Land": "Deutschland",
@@ -104193,6 +105678,276 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-28",
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
+    },
+    {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Cineplex Fürth",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/angry-birds-3-der-film"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CineStar Erlangen",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/asterix-und-das-konigreich-nubien"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-kater-mit-hut"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/die-tribute-von-panem-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/ebenezer-eine-weihnachtsgeschichte"
+    },
+    {
+      "Titel": "Emil und die Detektive",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "David Dietl",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/emil-und-die-detektive"
+    },
+    {
+      "Titel": "Familienweihnachten",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CineStar Erlangen",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-festtagsspass-mit-peppa-das-kinoerlebnis"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/jumanji-open-world"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/lieblingsmenschen"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/meine-frau-unsere-schwiegertochter-und-ich"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/wie-verhext"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/you-can-see-everything"
     },
     {
       "Titel": "Der Regenbogenfisch",
@@ -104324,6 +106079,87 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-28",
       "Link": "https://www.cinecitta.de/filme/untitled-disney-animation-24112026/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/untitled-wb-family-event-film-12-18-26/"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/only-living-pickpocket-in-new-york-the/"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/wild-horse-nine/"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/you-can-see-everything/"
+    },
+    {
+      "Titel": "Alte Liebe",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Andreas Dresen",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/alte-liebe/"
+    },
+    {
+      "Titel": "Frau Winkler verlässt das Haus",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Doris Dörrie",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/frau-winkler-verlaesst-das-haus/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/kochschule-schwarz/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-und-amir/"
+    },
+    {
+      "Titel": "Wir, das Orchester",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Philippe Béziat",
+      "Produktionsjahr": "2025",
+      "Datum": "2026-12-28",
+      "Link": "https://www.cinecitta.de/filme/wir-das-orchester/"
     },
     {
       "Titel": "The Weight - Im Goldrausch",
@@ -104551,6 +106387,15 @@
       "Link": "https://www.cinecitta.de/filme/la-bola-negra/"
     },
     {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/lebewohl-meine-konkubine-wa-2026/"
+    },
+    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Cinecitta Nürnberg",
       "Land": "Deutschland",
@@ -104632,6 +106477,15 @@
       "Link": "https://www.cinecitta.de/filme/violent-night-eine-toedliche-bescherung/"
     },
     {
+      "Titel": "Wie verhext",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/untitled-disney-animation-24112026/"
+    },
+    {
       "Titel": "Wild Horse Nine",
       "Kino": "Cinecitta Nürnberg",
       "Land": "Großbritannien, USA",
@@ -104666,6 +106520,150 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
+    },
+    {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/angry-birds-3-der-film"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CineStar Erlangen",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/asterix-und-das-konigreich-nubien"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-kater-mit-hut"
+    },
+    {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-perfekte-urlaub"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/die-tribute-von-panem-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/ebenezer-eine-weihnachtsgeschichte"
+    },
+    {
+      "Titel": "Familienweihnachten",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CineStar Erlangen",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-festtagsspass-mit-peppa-das-kinoerlebnis"
+    },
+    {
+      "Titel": "Hadoota",
+      "Kino": "CineStar Erlangen",
+      "Land": "Ägypten",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-hadoota-arab-omeu"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/jumanji-open-world"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/meine-frau-unsere-schwiegertochter-und-ich"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/wie-verhext"
     },
     {
       "Titel": "Das Urteil von Nürnberg",
@@ -104797,6 +106795,87 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-29",
       "Link": "https://www.cinecitta.de/filme/untitled-disney-animation-24112026/"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/i-play-rocky/"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/only-living-pickpocket-in-new-york-the/"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/wild-horse-nine/"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/wildwood/"
+    },
+    {
+      "Titel": "Frau Winkler verlässt das Haus",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Doris Dörrie",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/frau-winkler-verlaesst-das-haus/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/kochschule-schwarz/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-und-amir/"
+    },
+    {
+      "Titel": "The Miracle Club",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/the-miracle-club/"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cinecitta.de/filme/vaterland/"
     },
     {
       "Titel": "The Weight - Im Goldrausch",
@@ -105159,6 +107238,159 @@
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
     },
     {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/angry-birds-3-der-film"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CineStar Erlangen",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/asterix-und-das-konigreich-nubien"
+    },
+    {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-kater-mit-hut"
+    },
+    {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-perfekte-urlaub"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/die-tribute-von-panem-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/ebenezer-eine-weihnachtsgeschichte"
+    },
+    {
+      "Titel": "Emil und die Detektive",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "David Dietl",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/emil-und-die-detektive"
+    },
+    {
+      "Titel": "Familienweihnachten",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "CineStar Erlangen",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-festtagsspass-mit-peppa-das-kinoerlebnis"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/jumanji-open-world"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "CineStar Erlangen",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/lieblingsmenschen"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "CineStar Erlangen",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/meine-frau-unsere-schwiegertochter-und-ich"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CineStar Erlangen",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinestar.de/kino-erlangen/film/wie-verhext"
+    },
+    {
       "Titel": "Der Regenbogenfisch",
       "Kino": "Filmhaus Nürnberg",
       "Land": "Deutschland, Schweiz",
@@ -105290,6 +107522,87 @@
       "Link": "https://www.cinecitta.de/filme/untitled-disney-animation-24112026/"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/untitled-wb-family-event-film-12-18-26/"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/only-living-pickpocket-in-new-york-the/"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/wild-horse-nine/"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Meisengeige Nürnberg",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/wildwood/"
+    },
+    {
+      "Titel": "Frau Winkler verlässt das Haus",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Doris Dörrie",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/frau-winkler-verlaesst-das-haus/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/kochschule-schwarz/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-und-amir/"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Metropolis Nürnberg",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/vaterland/"
+    },
+    {
+      "Titel": "Wir, das Orchester",
+      "Kino": "Metropolis Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Philippe Béziat",
+      "Produktionsjahr": "2025",
+      "Datum": "2026-12-30",
+      "Link": "https://www.cinecitta.de/filme/wir-das-orchester/"
+    },
+    {
       "Titel": "The Weight - Im Goldrausch",
       "Kino": "Uferpalast Fürth",
       "Land": "Deutschland, USA",
@@ -105299,6 +107612,15 @@
       "Link": "https://www.uferpalast.de/index.php?view=article&id=785:the-weight-im-goldrausch&catid=140"
     },
     {
+      "Titel": "Best of: Tanzfilme!",
+      "Kino": "Babylon Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-31",
+      "Link": "https://babylon-kino-fuerth.de/de/movie/971/shorts-attack-dezember-liebe-tanz-leidenschaft"
+    },
+    {
       "Titel": "Eurotrash",
       "Kino": "Babylon Fürth",
       "Land": "Österreich, Schweiz, Deutschland",
@@ -105306,15 +107628,6 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-31",
       "Link": "https://babylon-kino-fuerth.de/de/movie/970/eurotrash"
-    },
-    {
-      "Titel": "Kurzfilmnacht mit Egersdörfer und Schleindl",
-      "Kino": "Babylon Fürth",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-31",
-      "Link": "https://babylon-kino-fuerth.de/de/movie/971/shorts-attack-dezember-liebe-tanz-leidenschaft"
     },
     {
       "Titel": "Coward",
@@ -106133,6 +108446,16 @@
       "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-cinespecial-metropolis"
     },
     {
+      "Titel": "Best of: Tanzfilme!",
+      "Kino": "Filmhaus Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-10",
+      "Reihe": "Die komische Kunst im Kurzfilm",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484917/2027-01-10/19-00"
+    },
+    {
       "Titel": "Broken English",
       "Kino": "Filmhaus Nürnberg",
       "Land": null,
@@ -106161,16 +108484,6 @@
       "Datum": "2027-01-10",
       "Reihe": "Kinderkino",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485097/2027-01-07/15-00"
-    },
-    {
-      "Titel": "Kurzfilmnacht mit Egersdörfer und Schleindl",
-      "Kino": "Filmhaus Nürnberg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-10",
-      "Reihe": "Die komische Kunst im Kurzfilm",
-      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484917/2027-01-10/19-00"
     },
     {
       "Titel": "Romanze in Moll",
@@ -106600,6 +108913,15 @@
       "Produktionsjahr": null,
       "Datum": "2027-01-17",
       "Link": "https://www.casablanca-nuernberg.de/event/preview_clubkid"
+    },
+    {
+      "Titel": "Rehearsals for a Revolution - Fragmente der Freiheit",
+      "Kino": "Casablanca Nürnberg",
+      "Land": "Tschechien, Spanien",
+      "Regisseur:in": "Pegah Ahangarani",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-17",
+      "Link": "https://www.casablanca-nuernberg.de/event/agenda_revolution"
     },
     {
       "Titel": "Rehersals For a Revoltion",
@@ -107233,7 +109555,7 @@
       "Link": "https://www.casablanca-nuernberg.de/event/euphoria"
     },
     {
-      "Titel": "Ice Age 6: Am Siedepunkt",
+      "Titel": "Ice Age: Am Siedepunkt",
       "Kino": "Cinecitta Nürnberg",
       "Land": null,
       "Regisseur:in": null,
@@ -107543,6 +109865,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485122/2027-02-11/15-00"
     },
     {
+      "Titel": "Zoma",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Alireza Golafshan",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-02-18",
+      "Link": "https://www.casablanca-nuernberg.de/event/zoma"
+    },
+    {
       "Titel": "Emil und die Detektive",
       "Kino": "Filmhaus Nürnberg",
       "Land": "Deutschland",
@@ -107609,6 +109940,15 @@
       "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-alte-liebe-seniorenkino"
     },
     {
+      "Titel": "Low Expectations",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Eivind Landsvik",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-02-25",
+      "Link": "https://www.casablanca-nuernberg.de/event/low"
+    },
+    {
       "Titel": "Put Your Soul on Your Hand and Walk",
       "Kino": "Casablanca Nürnberg",
       "Land": null,
@@ -107616,6 +109956,15 @@
       "Produktionsjahr": "2025",
       "Datum": "2027-02-25",
       "Link": "https://www.casablanca-nuernberg.de/event/filmbruecken_soul"
+    },
+    {
+      "Titel": "Selten wache ich träumend auf",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-02-25",
+      "Link": "https://www.casablanca-nuernberg.de/event/selten"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -107703,6 +110052,15 @@
       "Datum": "2027-03-07",
       "Reihe": "Kinderkino",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485137/2027-03-05/15-00"
+    },
+    {
+      "Titel": "Tangles - Durcheinander",
+      "Kino": "Casablanca Nürnberg",
+      "Land": "USA, Kanada",
+      "Regisseur:in": "Leah Nelson mit den Stimmen von: Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston, Samira Wiley, Seth Rogan",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-03-11",
+      "Link": "https://www.casablanca-nuernberg.de/event/tangles"
     },
     {
       "Titel": "Mumbo Jumbo",
