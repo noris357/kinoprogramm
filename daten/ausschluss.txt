@@ -50,3 +50,27 @@
 (?i)^NT( Live)?:
 (?i)\bMetropolitan Opera\b
 (?i)\bMET live im Kino\b
+# Keine Filme: Literaturreihe CLit im Casablanca (Buchgespraeche, neue Termine filtert casablanca.ps1 ueber den Link)
+(?i)^All das zu verlieren von Leila Slimani$
+(?i)^Archiv der Träume von Carmen Maria Machado$
+(?i)^Schwindel von Hengameh Yaghoobifarah$
+(?i)^Want von Gillian Anderson$
+# Keine Filme: Lesungen, Diskussionen, Fuehrungen und Quiz
+(?i)^Lesung\s*:
+(?i)\bAbschieds-?\s*lesung\b
+(?i)^Podiumsdiskussion$
+(?i)^Kombiführung$
+(?i)^QuizKino\b
+# Keine Filme: Partys, Mitmachshows, Werbung und Hinweise auf Schliesstage
+(?i)^Silvesterparty\b
+(?i)\bGeschenke-Tausch-Spektakel\b
+(?i)^Disney Junior Mitmach-Kino\b
+(?i)^Der Sparfuchs und der gestohlene Preis$
+(?i)^(Heiligabend|Silvester) ist zu!
+# Offener Abend im B-Movie: die Filme des Abends stehen einzeln im Programm
+(?i)^Special: Heiligabend zusammen\b
+# Moderierte Veranstaltungen, bei denen das Kino keinen Film nennt
+(?i)^Krimizeit$
+(?i)^Hamburg soll gesund bleiben\b
+# Konzertfilm, der nicht ins Programm soll
+(?i)^Raye presents\b

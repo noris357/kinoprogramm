@@ -9847,14 +9847,6 @@
       "Datum": "2026-12-01"
     },
     {
-      "Titel": "QuizKino Live",
-      "Kino": "UCI Hamburg-Wandsbek",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-01"
-    },
-    {
       "Titel": "The Further Mis-Adventures of Cliff Booth",
       "Kino": "UCI Hamburg-Wandsbek",
       "Land": null,
@@ -10814,14 +10806,6 @@
       "Land": "USA",
       "Regisseur:in": "John Hamburg",
       "Produktionsjahr": 2026,
-      "Datum": "2026-12-02"
-    },
-    {
-      "Titel": "QuizKino Live",
-      "Kino": "UCI Hamburg-Mundsburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
       "Datum": "2026-12-02"
     },
     {
@@ -20028,14 +20012,6 @@
       "Datum": "2026-12-10"
     },
     {
-      "Titel": "Lesung: Ich gebe niemanden auf",
-      "Kino": "Abaton Hamburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-10"
-    },
-    {
       "Titel": "No Good Men",
       "Kino": "Abaton Hamburg",
       "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
@@ -24626,15 +24602,6 @@
       "Land": null,
       "Regisseur:in": "Natali Braun",
       "Produktionsjahr": "2025",
-      "Datum": "2026-12-13",
-      "Reihe": "Hamburger Kinoforum Kinohafen"
-    },
-    {
-      "Titel": "Podiumsdiskussion",
-      "Kino": "Metropolis Hamburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
       "Datum": "2026-12-13",
       "Reihe": "Hamburger Kinoforum Kinohafen"
     },
@@ -36233,14 +36200,6 @@
       "Datum": "2026-12-23"
     },
     {
-      "Titel": "Heiligabend ist zu! - Aber...",
-      "Kino": "3001 Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-24"
-    },
-    {
       "Titel": "Comédie-Française",
       "Kino": "Abaton Hamburg",
       "Land": "Frankreich",
@@ -36298,14 +36257,6 @@
     },
     {
       "Titel": "Fargo",
-      "Kino": "B-Movie",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-24"
-    },
-    {
-      "Titel": "Special: Heiligabend zusammen - Ein offener Kinoabend auf St. Pauli",
       "Kino": "B-Movie",
       "Land": null,
       "Regisseur:in": null,
@@ -40824,14 +40775,6 @@
       "Datum": "2026-12-30"
     },
     {
-      "Titel": "Silvester ist zu!",
-      "Kino": "3001 Kino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-31"
-    },
-    {
       "Titel": "Ach, diese Lücke, diese entsetzliche Lücke",
       "Kino": "Blankeneser Kino",
       "Land": "Deutschland",
@@ -42953,14 +42896,6 @@
       "Datum": "2027-01-16"
     },
     {
-      "Titel": "Disney Junior Mitmach-Kino 2027",
-      "Kino": "UCI Hamburg-Wandsbek",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-16"
-    },
-    {
       "Titel": "Frag nicht, ob ich getötet habe",
       "Kino": "Zeise Kinos",
       "Land": null,
@@ -42999,16 +42934,6 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2027-01-17",
-      "Link": "https://www.magazinfilmkunst.de/programmvorschau/#tag-2027-01-17"
-    },
-    {
-      "Titel": "Hamburg soll gesund bleiben",
-      "Kino": "Magazin Filmkunsttheater",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-17",
-      "Reihe": "MAGAZIN Filmkunst&Kultur in Winterhude",
       "Link": "https://www.magazinfilmkunst.de/programmvorschau/#tag-2027-01-17"
     },
     {
@@ -43059,14 +42984,6 @@
     {
       "Titel": "Fargo",
       "Kino": "Studio-Kino Hamburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-17"
-    },
-    {
-      "Titel": "Disney Junior Mitmach-Kino 2027",
-      "Kino": "UCI Hamburg-Wandsbek",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
@@ -43442,14 +43359,6 @@
       "Datum": "2027-01-24"
     },
     {
-      "Titel": "Krimizeit",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-24"
-    },
-    {
       "Titel": "Musk",
       "Kino": "Zeise Kinos",
       "Land": null,
@@ -43516,15 +43425,6 @@
       "Land": "Deutschland",
       "Regisseur:in": "Lars Kraume",
       "Produktionsjahr": 2015,
-      "Datum": "2027-01-27",
-      "Reihe": "Specials & Premieren"
-    },
-    {
-      "Titel": "Geh zum Kuckuck! Abschieds- lesung für Anke Feuchtenberger",
-      "Kino": "Metropolis Hamburg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
       "Datum": "2027-01-27",
       "Reihe": "Specials & Premieren"
     },

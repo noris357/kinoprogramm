@@ -18,6 +18,18 @@ $faelle = [ordered]@{
   'Buster Keaton Shorts' = 'Buster Keaton Shorts'
   'Preview: We Are All Strangers' = 'We Are All Strangers'
   'Sneak Preview' = 'Sneak Preview'
+  # Weihnachtsfilme unter dem Titel, den TMDB kennt
+  "National Lampoon's X-Mas Vacation" = 'Schöne Bescherung'
+  'Tabaluga & Leo - Der Weihnachtsfilm' = 'Tabaluga - Der Weihnachtsfilm'
+  # Tippfehler, Sprachangaben und Reihennamen der Kinos
+  'Mein Frau, unsere Schwiegertochter und ich' = 'Meine Frau, unsere Schwiegertochter und ich'
+  '2 Aile Arasinda (türk.)' = '2 Aile Arasında'
+  'Der Schöne Mittwoch präsentiert von radioeins: Eine Schule für Jane Cumming' = 'Eine Schule für Jane Cumming'
+  'The Angry Birds Movie 3' = 'Angry Birds 3 - Der Film'
+  # Doppelvorstellung und Kurzfilmabende ohne "Kurzfilm" im Titel
+  'The Devil Wears Drag' = 'Double Feature: Der Teufel trägt Prada 1 + 2'
+  'Best of: Tanzfilme!' = 'Kurzfilmprogramm'
+  'PaderPorn: Moving In / Moving Out' = 'Kurzfilmprogramm'
 }
 $fehler = 0
 foreach ($f in $faelle.GetEnumerator()) {
