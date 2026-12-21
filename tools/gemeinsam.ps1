@@ -80,7 +80,8 @@ function Get-BereinigterTitelOhneKorrektur([string]$Titel) {
   }
   # Kurzfilm-Vorstellungen einheitlich "Kurzfilmprogramm", ausser Programme einzelner Regisseur:innen (kurzfilmAusnahmen)
   # "Shorts" als ganzes Wort oder am Wortende ("OHMshorts"), nicht das einzelne Wort "Short"
-  if ($t -match '(?i)kurz\.?\s?film|shorts\s+attack|shorts\b') {
+  # "Open Screen": offener Kurzfilmabend, z. B. "Open Screen - Ein kurzes Jahr"
+  if ($t -match '(?i)kurz\.?\s?film|shorts\s+attack|shorts\b|\bopen[\s-]screen\b') {
     if ($script:KurzfilmAusnahmen -notcontains $t.ToLowerInvariant()) { return 'Kurzfilmprogramm' }
   }
   # Fassungen am Ende, z. B. "(OV)", " - OmU", "(jap.OmU)", "(Hindi OmU/OmeU)", "(Extended)"

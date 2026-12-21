@@ -435,25 +435,16 @@
     const film = neu[0] || null;
     if (film) belegt.add(film.f.id);
     const hatPreis = (h) => preisGruppen(h.f).length > 0;
-    // Previews: Vorstellungen vor dem deutschen Kinostart laut TMDB (Feld kinostart).
-    // Der Vorabend zählt nicht: Viele Kinos zeigen Mittwochabend schon den Donnerstagsstart.
-    // Ersatzregel ohne Kinostart: neuer Film (Produktionsjahr dieses oder letztes Jahr oder unbekannt),
-    // der bei uns noch nie gelaufen ist (erster Termin überhaupt heute oder später). Dann zählen alle Termine der Woche.
-    const previewBis = (h) => (h.f.info.kinostart ? plusTage(String(h.f.info.kinostart), -1) : null);   // Termine vor diesem Tag sind Previews
-    const ersatzPreview = (h) => {
-      if (h.f.info.kinostart) return false;
-      const j = parseInt(h.f.jahr, 10);
-      return (!j || j >= jetzt - 1) && fk.get(h.f.id).erster >= HEUTE;
-    };
-    const previewTag = (h, d) => (previewBis(h) ? d < previewBis(h) : ersatzPreview(h));
+    // Previews: Vorstellungen vor dem bekannten deutschen Kinostart (Regel in regeln.js).
+    // Filme ohne Kinostart sind normale Filme und kommen für die übrigen Rubriken infrage.
+    const previewTag = (h, d) => KinoRegeln.istPreviewTag(h.f.info.kinostart, d);
     const previews = alle.filter((h) => [...h.kinos.values()].some((ds) => [...ds].some((d) => previewTag(h, d))))
       .map((h) => {
         // Je Kino die Preview-Tage, z. B. "So 22.11.26, Mo 23.11.26 im Uferpalast Fürth"
         const wann = [...h.kinos].map(([k, ds]) => ({ k, tage: [...ds].filter((d) => previewTag(h, d)).sort() })).filter((e) => e.tage.length)
           .sort((a, b) => a.tage[0].localeCompare(b.tage[0]))
           .map((e) => `${e.tage.map(wochentagDatum).join(', ')} ${imOrt([kinos[e.k].name])}`).join(' · ');
-        const start = h.f.info.kinostart ? `Kinostart ${datumKurz(h.f.info.kinostart)}` : 'Kinostart unbekannt';
-        return { ...h, preview: true, hinweis: `Preview ${wann} · ${start}` };
+        return { ...h, preview: true, hinweis: `Preview ${wann} · Kinostart ${datumKurz(String(h.f.info.kinostart))}` };
       });
     // Festival diese Woche: läuft gerade oder beginnt in den nächsten sieben Tagen (nur sichere Termine).
     // Bei mehreren das, das zuerst beginnt. Die besten Filme des Festivals in dieser Woche, je Karte mit den Festivaltagen.
