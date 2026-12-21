@@ -64,7 +64,7 @@
 # Keine Filme: Partys, Mitmachshows, Werbung und Hinweise auf Schliesstage
 (?i)^Silvesterparty\b
 (?i)\bGeschenke-Tausch-Spektakel\b
-(?i)^Disney Junior Mitmach-Kino\b
+(?i)^Disney Junior Mitmach-?Kino\b
 (?i)^Der Sparfuchs und der gestohlene Preis$
 (?i)^(Heiligabend|Silvester) ist zu!
 # Offener Abend im B-Movie: die Filme des Abends stehen einzeln im Programm
