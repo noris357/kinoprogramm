@@ -32,6 +32,21 @@ $script:CineamoKinos = @(
   @{ Kino = 'Astra Filmpalast'; Kennung = 'astra-filmpalast-berlin'; Region = 'berlin' }
   @{ Kino = 'Kino Spreehöfe'; Kennung = 'kino-spreehoefe'; Region = 'berlin' }
   @{ Kino = 'Thalia Movie Magic'; Kennung = 'thalia-kino-berlin'; Region = 'berlin' }
+  # Muenchen: Kinos ohne eigenen Ausleser (tools/quellen/muenchen)
+  @{ Kino = 'CinemaxX München'; Kennung = 'cinemaxx-muenchen'; Region = 'muenchen' }
+  @{ Kino = 'Astor Film Lounge im Arri'; Kennung = 'astor-film-lounge-im-arri'; Region = 'muenchen' }
+  @{ Kino = 'Astor Cinema Lounge im Bayerischen Hof'; Kennung = 'astor-cinema-lounge-im-bayerischen-hof'; Region = 'muenchen' }
+  @{ Kino = 'Theatiner Filmkunst'; Kennung = 'theatiner-film'; Region = 'muenchen' }
+  @{ Kino = 'Museum-Lichtspiele'; Kennung = 'museum-lichtspiele'; Region = 'muenchen' }
+  @{ Kino = 'Studio Isabella'; Kennung = 'studio-isabella'; Region = 'muenchen' }
+  @{ Kino = 'Cadillac & Veranda'; Kennung = 'cadillac-veranda-kino'; Region = 'muenchen' }
+  # NEO Kinos und Leopold: eigene Seiten laden das Programm erst ueber kinoheld nach
+  @{ Kino = 'Arena Filmtheater'; Kennung = 'arena-filmtheater'; Region = 'muenchen' }
+  @{ Kino = 'Monopol München'; Kennung = 'monopol'; Region = 'muenchen' }
+  @{ Kino = 'Neues Maxim'; Kennung = 'neues-maxim'; Region = 'muenchen' }
+  @{ Kino = 'Leopold'; Kennung = 'leopold'; Region = 'muenchen' }
+  @{ Kino = 'Neues Rex'; Kennung = 'neues-rex-filmtheater'; Region = 'muenchen' }
+  @{ Kino = 'Kino Solln'; Kennung = 'kino-solln'; Region = 'muenchen' }
 )
 $script:CineamoTitel = @{}   # Filmseite -> deutscher Titel und Jahr, einmal je Lauf abrufen
 

@@ -81,6 +81,13 @@ jobs:
         shell: pwsh
         run: ./tools/aktualisieren.ps1 -Region berlin
 
+      - name: Kinoseiten in Muenchen auslesen
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Faellt Muenchen aus, laufen die anderen Regionen trotzdem weiter
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/aktualisieren.ps1 -Region muenchen
+
       - name: Plakate, Filmangaben und Wertungen ergaenzen, Score berechnen
         if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
         shell: pwsh
@@ -96,6 +103,7 @@ jobs:
           ./tools/build-data.ps1
           ./tools/build-data.ps1 -Region hamburg
           ./tools/build-data.ps1 -Region berlin
+          ./tools/build-data.ps1 -Region muenchen
 
       - name: Score-Verlauf fortschreiben
         if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
@@ -129,6 +137,7 @@ jobs:
           git add daten/meistersingerhalle.json 2>/dev/null || true
           git add data-hamburg.js daten/hamburg 2>/dev/null || true
           git add data-berlin.js daten/berlin 2>/dev/null || true
+          git add data-muenchen.js daten/muenchen 2>/dev/null || true
           git add daten/filminfos.json daten/wertungen.json daten/preise.json daten/preise-geprueft.json plakate 2>/dev/null || true
           git add daten/personen.json fotos 2>/dev/null || true
           git add daten/pruefliste.json 2>/dev/null || true

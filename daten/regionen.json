@@ -109,6 +109,40 @@
         "Kino in der KulturBrauerei": "Pankow",
         "Zoo Palast": "Charlottenburg-Wilmersdorf"
       }
+    },
+    {
+      "id": "muenchen", "name": "München", "kurz": "München",
+      "orte": ["Ludwigsvorstadt-Isarvorstadt", "Altstadt-Lehel", "Maxvorstadt", "Schwabing", "Neuhausen-Nymphenburg", "Laim", "Au-Haidhausen", "Bogenhausen", "Obergiesing-Fasangarten", "Sendling", "Solln", "Milbertshofen-Am Hart"], "ortName": "Bezirk",
+      "start": "2026-12-22", "ordner": "daten/muenchen", "datei": "data-muenchen.js", "ausleser": "Get-MuenchenProgramme",
+      "kinoOrte": {
+        "Mathäser Filmpalast": "Ludwigsvorstadt-Isarvorstadt",
+        "Gloria Palast": "Altstadt-Lehel",
+        "CinemaxX München": "Altstadt-Lehel",
+        "Royal Filmpalast": "Ludwigsvorstadt-Isarvorstadt",
+        "City Kinos München": "Ludwigsvorstadt-Isarvorstadt",
+        "Arena Filmtheater": "Ludwigsvorstadt-Isarvorstadt",
+        "Werkstattkino": "Ludwigsvorstadt-Isarvorstadt",
+        "Filmmuseum München": "Altstadt-Lehel",
+        "Theatiner Filmkunst": "Altstadt-Lehel",
+        "Astor Cinema Lounge im Bayerischen Hof": "Altstadt-Lehel",
+        "Astor Film Lounge im Arri": "Maxvorstadt",
+        "Cinema München": "Maxvorstadt",
+        "Neues Rottmann": "Maxvorstadt",
+        "Studio Isabella": "Maxvorstadt",
+        "tu film": "Maxvorstadt",
+        "Monopol München": "Schwabing",
+        "Leopold": "Schwabing",
+        "ABC Kino München": "Schwabing",
+        "Neues Maxim": "Neuhausen-Nymphenburg",
+        "Neues Rex": "Laim",
+        "Museum-Lichtspiele": "Au-Haidhausen",
+        "Rio Filmpalast": "Au-Haidhausen",
+        "Cadillac & Veranda": "Bogenhausen",
+        "Cincinnati München": "Obergiesing-Fasangarten",
+        "Projektor im Gasteig HP8": "Sendling",
+        "Kino Solln": "Solln",
+        "Forum 2 im Olympiadorf": "Milbertshofen-Am Hart"
+      }
     }
   ]
 }

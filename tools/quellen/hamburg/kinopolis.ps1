@@ -1,10 +1,19 @@
-﻿# Ausleser fuer das Kinopolis HafenCity Hamburg.
-# Die Seite /hh/programm zeigt je Film einen Block mit Titel (h2 "hl--1 hidden-max-xs"), Angaben wie
+﻿# Ausleser fuer die Haeuser der Kinopolis-Gruppe: HafenCity Hamburg, Mathaeser und Gloria Palast in Muenchen.
+# Die Seite /<kuerzel>/programm zeigt je Film einen Block mit Titel (h2 "hl--1 hidden-max-xs"), Angaben wie
 # "Produktionsjahr: 2026" und darunter die Spieltage als "prog-nav__day" ("So.  29.11."). robots.txt erlaubt alles.
 
-function Get-KinopolisProgramm {
-  $url = 'https://www.kinopolis.de/hh/programm'
-  $erg = New-KinoErgebnis 'Kinopolis HafenCity' $url
+$script:KinopolisKinos = @(
+  @{ Kino = 'Kinopolis HafenCity'; Seite = 'https://www.kinopolis.de/hh/programm'; Region = 'hamburg' }
+  @{ Kino = 'Mathäser Filmpalast'; Seite = 'https://www.mathaeser.de/mm/programm'; Region = 'muenchen' }
+  @{ Kino = 'Gloria Palast'; Seite = 'https://www.gloria-palast.de/gp/programm'; Region = 'muenchen' }
+)
+
+function Get-KinopolisProgramme([string]$Region) {
+  foreach ($k in $script:KinopolisKinos | Where-Object { $_.Region -eq $Region }) { Get-KinopolisProgramm $k.Kino $k.Seite }
+}
+
+function Get-KinopolisProgramm([string]$Kino, [string]$Url) {
+  $erg = New-KinoErgebnis $Kino $Url
   try {
     $html = Get-Seite $url
     $bloecke = $html -split '<h2 class="hl--1 hidden-max-xs">'

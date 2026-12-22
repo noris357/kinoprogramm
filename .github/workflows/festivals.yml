@@ -1,4 +1,4 @@
-# Prueft am 1. und 15. jedes Monats die Festivalseiten in Franken, Hamburg und Berlin auf neue oder geaenderte Termine.
+# Prueft am 1. und 15. jedes Monats die Festivalseiten in Franken, Hamburg, Berlin und Muenchen auf neue oder geaenderte Termine.
 # Ergebnis in daten/festival-pruefliste.json. Festivalkalender und Website bleiben unveraendert.
 # Manuell starten: im Repository unter "Actions" > "Festivalseiten pruefen" > "Run workflow".
 # In Pull Requests, die die Pruefung selbst aendern, laeuft sie zur Probe und speichert nichts.
