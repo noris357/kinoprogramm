@@ -3,13 +3,13 @@
 # Kino im Einstein (keine Quelle), Autokino Aschheim und Filmeck Graefelfing (Umland).
 
 function Get-MuenchenProgramme {
-  Get-CineamoProgramme muenchen      # CinemaxX, Astor (2), Theatiner, Museum-Lichtspiele, Isabella, Cadillac, Rex, Solln
+  Get-CineamoProgramme muenchen      # CinemaxX, Astor (2), Theatiner, Museum-Lichtspiele, Isabella, Cadillac, Rex, Solln,
+                                     # Arena, Monopol, Neues Maxim, Leopold
   Get-KinopolisProgramme muenchen    # Mathaeser und Gloria Palast
-  Get-NeoProgramme                   # Rio, Arena, Monopol, Neues Maxim, Leopold, ABC
   Get-CineamoWebsites                # Neues Rottmann, Cincinnati
   Get-CinemaMuenchenProgramm
   Get-CityKinosProgramm
-  Get-CriticProgramme muenchen       # Royal ueber critic.de
+  Get-CriticProgramme muenchen       # Royal, Rio und ABC ueber critic.de
   Get-WerkstattkinoProgramm
   Get-Forum2Programm
   Get-TuFilmProgramm

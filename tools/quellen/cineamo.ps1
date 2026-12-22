@@ -40,6 +40,11 @@ $script:CineamoKinos = @(
   @{ Kino = 'Museum-Lichtspiele'; Kennung = 'museum-lichtspiele'; Region = 'muenchen' }
   @{ Kino = 'Studio Isabella'; Kennung = 'studio-isabella'; Region = 'muenchen' }
   @{ Kino = 'Cadillac & Veranda'; Kennung = 'cadillac-veranda-kino'; Region = 'muenchen' }
+  # NEO Kinos und Leopold: eigene Seiten laden das Programm erst ueber kinoheld nach
+  @{ Kino = 'Arena Filmtheater'; Kennung = 'arena-filmtheater'; Region = 'muenchen' }
+  @{ Kino = 'Monopol München'; Kennung = 'monopol'; Region = 'muenchen' }
+  @{ Kino = 'Neues Maxim'; Kennung = 'neues-maxim'; Region = 'muenchen' }
+  @{ Kino = 'Leopold'; Kennung = 'leopold'; Region = 'muenchen' }
   @{ Kino = 'Neues Rex'; Kennung = 'neues-rex-filmtheater'; Region = 'muenchen' }
   @{ Kino = 'Kino Solln'; Kennung = 'kino-solln'; Region = 'muenchen' }
 )

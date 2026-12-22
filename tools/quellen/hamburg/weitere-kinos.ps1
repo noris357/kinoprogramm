@@ -77,8 +77,10 @@ $script:CriticKinos = @(
   # Holi: Bei critic.de fehlten am 19.12.2026 8 von 23 Terminen der CinemaxX-Seite. critic.de ergaenzt deshalb nur
   # und entfernt nichts. Vollstaendig liest das Holi weiter der lokale Lauf (cinemaxx.ps1), der auch Ausfaelle entfernt.
   @{ Kino = 'Holi Hamburg'; Seite = 'https://holi-hamburg.critic.de/kinoprogramm/'; Link = 'https://www.cinemaxx.de/kinoprogramm/holi-hamburg/jetzt-im-kino'; NurErgaenzen = $true; Region = 'hamburg' }
-  # Royal Muenchen: eigene Seite nur mit kinoheld
+  # Muenchen: bei Cineamo ohne Programm, Rio und ABC laden es auf der eigenen Seite erst ueber kinoheld nach
   @{ Kino = 'Royal Filmpalast'; Seite = 'https://royal-filmpalast-muenchen.critic.de/kinoprogramm/'; Link = 'https://royal-muenchen.de/'; Region = 'muenchen' }
+  @{ Kino = 'Rio Filmpalast'; Seite = 'https://rio-filmpalast-muenchen.critic.de/kinoprogramm/'; Link = 'https://neokinos.de/rio'; Region = 'muenchen' }
+  @{ Kino = 'ABC Kino München'; Seite = 'https://abc-kino-muenchen.critic.de/kinoprogramm/'; Link = 'https://leopold-abckinos.de/programm/programm'; Region = 'muenchen' }
 )
 function Get-CriticProgramme([string]$Region) {
   foreach ($k in $script:CriticKinos | Where-Object { $_.Region -eq $Region }) { Get-CriticProgramm $k.Kino $k.Seite $k.Link ([bool]$k.NurErgaenzen) }

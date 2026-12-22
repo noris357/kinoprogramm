@@ -7,6 +7,12 @@
 $script:ArtechockKinos = [ordered]@{ 'filmmuseum' = 'Filmmuseum München'; 'gasteig_hp' = 'Projektor im Gasteig HP8' }
 $script:ArtechockFilme = @{}   # Filmseite -> Jahr, Regie, Land, einmal je Lauf abrufen
 
+# Seite in Windows-1252 mit weichen Trennzeichen (Silbentrennung), beides hier aufgeloest
+function Get-ArtechockSeite([string]$Url) {
+  $bytes = [Text.Encoding]::GetEncoding(28591).GetBytes((Get-SeiteLatin1 $Url))
+  return [Text.Encoding]::GetEncoding(1252).GetString($bytes).Replace([string][char]0xAD, '') -replace '&shy;', ''
+}
+
 # Wochentage eines Spielzeitentextes als Liste, z. B. "tgl. außer Do." -> Mo, Di, Mi, Fr, Sa, So
 function ConvertFrom-Spieltage([string]$Text) {
   $alle = 'Do', 'Fr', 'Sa', 'So', 'Mo', 'Di', 'Mi'   # Reihenfolge der Kinowoche
@@ -40,7 +46,7 @@ function Get-ArtechockFilm([string]$Url) {
   if (-not $script:ArtechockFilme.ContainsKey($Url)) {
     $info = @{ Jahr = $null; Regie = $null; Land = $null }
     try {
-      $html = Get-Seite $Url
+      $html = Get-ArtechockSeite $Url
       $k = [regex]::Match($html, '(?s)<b class="LandJahr">\s*([^<]*?)\s*<span[^>]*itemprop="dateCreated"[^>]*>(\d{4})')
       if ($k.Success) { $info.Land = [System.Net.WebUtility]::HtmlDecode($k.Groups[1].Value); $info.Jahr = $k.Groups[2].Value }
       $regie = @([regex]::Matches($html, '(?s)itemprop="director".*?<span itemprop="name">([^<]+)</span>') | ForEach-Object { [System.Net.WebUtility]::HtmlDecode($_.Groups[1].Value) })
@@ -57,8 +63,7 @@ function Get-ArtechockProgramme {
     $erg = New-KinoErgebnis $script:ArtechockKinos[$name] $url
     $einmal = @{}
     try {
-      # Weiche Trennzeichen (Silbentrennung) entfernen
-      $html = (Get-Seite $url).Replace([string][char]0xAD, '') -replace '&shy;', ''
+      $html = Get-ArtechockSeite $url
       $w = [regex]::Match((ConvertFrom-Html $html), 'Kinoprogramm München:\s*Do\.\s*(\d\d)\.(\d\d)\.(\d{4})')
       if (-not $w.Success) { throw 'Keine Kinowoche gefunden' }
       $donnerstag = New-Object DateTime ([int]$w.Groups[3].Value), ([int]$w.Groups[2].Value), ([int]$w.Groups[1].Value)
