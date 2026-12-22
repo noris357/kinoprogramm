@@ -142,6 +142,12 @@
         "name": "Alfred Hitchcock"
       }
     ],
+    "228": [
+      {
+        "id": 2891,
+        "name": "Josef von Sternberg"
+      }
+    ],
     "252": [
       {
         "id": 3451,
@@ -910,6 +916,12 @@
         "name": "Peter Weir"
       }
     ],
+    "9479": [
+      {
+        "id": 57646,
+        "name": "Henry Selick"
+      }
+    ],
     "9603": [
       {
         "id": 57434,
@@ -990,6 +1002,12 @@
       {
         "id": 28615,
         "name": "Eric Rohmer"
+      }
+    ],
+    "10415": [
+      {
+        "id": 14614,
+        "name": "Joseph Vilsmaier"
       }
     ],
     "10437": [
@@ -1254,6 +1272,12 @@
         "name": "Stan Lathan"
       }
     ],
+    "19136": [
+      {
+        "id": 83399,
+        "name": "H. C. Potter"
+      }
+    ],
     "19140": [
       {
         "id": 10790,
@@ -1510,6 +1534,18 @@
       {
         "id": 56739,
         "name": "Peter Chan"
+      }
+    ],
+    "37257": [
+      {
+        "id": 3146,
+        "name": "Billy Wilder"
+      }
+    ],
+    "37679": [
+      {
+        "id": 8626,
+        "name": "Gerd Oswald"
       }
     ],
     "38687": [
@@ -2050,6 +2086,12 @@
         "name": "Irina Probost"
       }
     ],
+    "140165": [
+      {
+        "id": 1298777,
+        "name": "Lindsay Denniberg"
+      }
+    ],
     "141476": [
       {
         "id": 587202,
@@ -2336,6 +2378,12 @@
         "name": "Michael Dougherty"
       }
     ],
+    "292515": [
+      {
+        "id": 232444,
+        "name": "Daniel Raskov"
+      }
+    ],
     "294560": [
       {
         "id": 46518,
@@ -2354,6 +2402,12 @@
         "name": "Matti Geschonneck"
       }
     ],
+    "311059": [
+      {
+        "id": 18957,
+        "name": "Harald Philipp"
+      }
+    ],
     "313108": [
       {
         "id": 84852,
@@ -2364,6 +2418,20 @@
       {
         "id": 136495,
         "name": "Damien Chazelle"
+      }
+    ],
+    "318042": [
+      {
+        "id": 1413616,
+        "name": "Jörg A. Hoppe"
+      },
+      {
+        "id": 34189,
+        "name": "Klaus Maeck"
+      },
+      {
+        "id": 2299130,
+        "name": "Heiko Lange"
       }
     ],
     "324849": [
@@ -2758,6 +2826,24 @@
       {
         "id": 1194699,
         "name": "Joe Begos"
+      }
+    ],
+    "586954": [
+      {
+        "id": 2260588,
+        "name": "Andrea Deppert"
+      },
+      {
+        "id": 3306992,
+        "name": "Mimi Maynard"
+      },
+      {
+        "id": 1083248,
+        "name": "Regina Welker"
+      },
+      {
+        "id": 1206119,
+        "name": "Nina Wels"
       }
     ],
     "611078": [
@@ -3491,6 +3577,12 @@
         "name": "Michel Franco"
       }
     ],
+    "1135582": [
+      {
+        "id": 235932,
+        "name": "Alain Gomis"
+      }
+    ],
     "1140521": [
       {
         "id": 1172495,
@@ -3903,6 +3995,12 @@
         "name": "Michael Tiddes"
       }
     ],
+    "1275779": [
+      {
+        "id": 488,
+        "name": "Steven Spielberg"
+      }
+    ],
     "1278853": [
       {
         "id": 59338,
@@ -3965,6 +4063,12 @@
       {
         "id": 7396,
         "name": "Peter Farrelly"
+      }
+    ],
+    "1287141": [
+      {
+        "id": 1941982,
+        "name": "Harry Lighton"
       }
     ],
     "1287322": [
@@ -6208,6 +6312,12 @@
       }
     ],
     "1807930": [],
+    "1820088": [
+      {
+        "id": 4124423,
+        "name": "Ha Jung-jae"
+      }
+    ],
     "1825589": [
       {
         "id": 2501284,
@@ -7273,6 +7383,16 @@
       "regiearbeiten": 12,
       "letterboxd": ""
     },
+    "8626": {
+      "name": "Gerd Oswald",
+      "geprueft": "2026-12-22",
+      "geboren": 1919,
+      "gestorben": 1989,
+      "ort": "Berlin, Germany",
+      "foto": "fotos/8626.jpg",
+      "regiearbeiten": 15,
+      "letterboxd": ""
+    },
     "8635": {
       "name": "Buster Keaton",
       "geprueft": "2026-12-03",
@@ -7694,6 +7814,16 @@
       "regiearbeiten": 2,
       "letterboxd": "john-ireland"
     },
+    "14614": {
+      "name": "Joseph Vilsmaier",
+      "geprueft": "2026-12-22",
+      "geboren": 1939,
+      "gestorben": 2020,
+      "ort": "Munich, Bavaria, Germany",
+      "foto": "fotos/14614.jpg",
+      "regiearbeiten": 21,
+      "letterboxd": "joseph-vilsmaier"
+    },
     "14639": {
       "name": "Mel Brooks",
       "geprueft": "2026-12-09",
@@ -7932,6 +8062,15 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 5,
       "letterboxd": "jens-meurer"
+    },
+    "18957": {
+      "name": "Harald Philipp",
+      "geprueft": "2026-12-22",
+      "geboren": 1921,
+      "gestorben": 1999,
+      "ort": "Hamburg, Germany",
+      "regiearbeiten": 21,
+      "letterboxd": "harald-philipp"
     },
     "18969": {
       "name": "Doris Dörrie",
@@ -8499,6 +8638,13 @@
       "foto": "fotos/34017.jpg",
       "regiearbeiten": 8,
       "letterboxd": "daniel-sanchez-arevalo"
+    },
+    "34189": {
+      "name": "Klaus Maeck",
+      "geprueft": "2026-12-22",
+      "geboren": 1954,
+      "regiearbeiten": 4,
+      "letterboxd": "klaus-maeck"
     },
     "34295": {
       "name": "Kristian Kiehling",
@@ -9238,6 +9384,15 @@
       "regiearbeiten": 58,
       "letterboxd": ""
     },
+    "57646": {
+      "name": "Henry Selick",
+      "geprueft": "2026-12-22",
+      "geboren": 1952,
+      "ort": "Glen Ridge, New Jersey, USA",
+      "foto": "fotos/57646.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "henry-selick"
+    },
     "57691": {
       "name": "Tamra Davis",
       "geprueft": "2026-11-24",
@@ -9763,6 +9918,16 @@
       "foto": "fotos/82511.jpg",
       "regiearbeiten": 8,
       "letterboxd": "will-gluck"
+    },
+    "83399": {
+      "name": "H. C. Potter",
+      "geprueft": "2026-12-22",
+      "geboren": 1904,
+      "gestorben": 1977,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/83399.jpg",
+      "regiearbeiten": 20,
+      "letterboxd": "h-c-potter"
     },
     "84034": {
       "name": "Clarence Brown",
@@ -10451,6 +10616,12 @@
       "regiearbeiten": 4,
       "letterboxd": "wolfgang-urchs"
     },
+    "232444": {
+      "name": "Daniel Raskov",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 3,
+      "letterboxd": "daniel-raskov"
+    },
     "233134": {
       "name": "Γιάννης Σμαραγδής",
       "geprueft": "2026-11-14",
@@ -10465,6 +10636,15 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 3,
       "letterboxd": "verena-fels"
+    },
+    "235932": {
+      "name": "Alain Gomis",
+      "geprueft": "2026-12-22",
+      "geboren": 1972,
+      "ort": "Paris, France",
+      "foto": "fotos/235932.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": "alain-gomis"
     },
     "236331": {
       "name": "Lana Cooper",
@@ -11069,6 +11249,12 @@
       "foto": "fotos/1082434.jpg",
       "regiearbeiten": 10,
       "letterboxd": "michel-franco"
+    },
+    "1083248": {
+      "name": "Regina Welker",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 1,
+      "letterboxd": "regina-welker"
     },
     "1083333": {
       "name": "Norbert Lechner",
@@ -11732,6 +11918,13 @@
       "regiearbeiten": 4,
       "letterboxd": "allan-ungar"
     },
+    "1298777": {
+      "name": "Lindsay Denniberg",
+      "geprueft": "2026-12-22",
+      "ort": "Florida",
+      "regiearbeiten": 1,
+      "letterboxd": "lindsay-denniberg"
+    },
     "1298788": {
       "name": "Safi Faye",
       "geprueft": "2026-12-21",
@@ -11972,6 +12165,14 @@
       "foto": "fotos/1405665.jpg",
       "regiearbeiten": 4,
       "letterboxd": "lance-oppenheim"
+    },
+    "1413616": {
+      "name": "Jörg A. Hoppe",
+      "geprueft": "2026-12-22",
+      "geboren": 1952,
+      "ort": "Meyenburg, Germany",
+      "regiearbeiten": 2,
+      "letterboxd": "jorg-a-hoppe"
     },
     "1422955": {
       "name": "Karim Moussaoui",
@@ -12729,6 +12930,15 @@
       "regiearbeiten": 0,
       "letterboxd": "julian-koberer"
     },
+    "1941982": {
+      "name": "Harry Lighton",
+      "geprueft": "2026-12-22",
+      "geboren": 1992,
+      "ort": "Portsmouth, England, UK",
+      "foto": "fotos/1941982.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "harry-lighton"
+    },
     "1961098": {
       "name": "Maximilian Ahrens",
       "geprueft": "2026-11-14",
@@ -13031,6 +13241,12 @@
       "regiearbeiten": 1,
       "letterboxd": "peter-meister"
     },
+    "2260588": {
+      "name": "Andrea Deppert",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 1,
+      "letterboxd": "andrea-deppert"
+    },
     "2260678": {
       "name": "Darko Tresnjak",
       "geprueft": "2026-12-05",
@@ -13062,6 +13278,13 @@
       "foto": "fotos/2297944.jpg",
       "regiearbeiten": 4,
       "letterboxd": "milena-aboyan"
+    },
+    "2299130": {
+      "name": "Heiko Lange",
+      "geprueft": "2026-12-22",
+      "geboren": 1976,
+      "regiearbeiten": 3,
+      "letterboxd": "heiko-lange"
     },
     "2333723": {
       "name": "Luca Salmaso",
@@ -13586,6 +13809,12 @@
       "regiearbeiten": 1,
       "letterboxd": "roy-ambriz"
     },
+    "3306992": {
+      "name": "Mimi Maynard",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 1,
+      "letterboxd": "mimi-maynard"
+    },
     "3417986": {
       "name": "George Jaques",
       "geprueft": "2026-11-14",
@@ -13722,6 +13951,12 @@
       "geprueft": "2026-11-24",
       "regiearbeiten": 1,
       "letterboxd": "ben-digiacomo"
+    },
+    "4124423": {
+      "name": "Ha Jung-jae",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 2,
+      "letterboxd": "ha-jung-jae"
     },
     "4216868": {
       "name": "Lukas Reiter",

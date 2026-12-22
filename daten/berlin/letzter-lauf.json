@@ -6,9 +6,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 5,
-      "neu": 5,
+      "neu": 48,
       "entfernt": 0
     },
     {
@@ -16,19 +16,19 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 1,
       "neu": 1,
       "entfernt": 0
     },
     {
       "kino": "Arsenal Kino",
-      "ok": true,
-      "fehler": null,
+      "ok": false,
+      "fehler": "Keine Vorstellungen gefunden",
       "von": "2026-12-22",
-      "bis": "2026-12-23",
-      "bestaetigt": 1,
-      "neu": 1,
+      "bis": "2026-12-30",
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -36,9 +36,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
-      "bestaetigt": 59,
-      "neu": 10,
+      "bis": "2026-12-29",
+      "bestaetigt": 60,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -46,9 +46,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 15,
-      "neu": 15,
+      "neu": 135,
       "entfernt": 0
     },
     {
@@ -66,7 +66,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 8,
       "neu": 8,
       "entfernt": 0
@@ -76,9 +76,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 3,
-      "neu": 2,
+      "neu": 18,
       "entfernt": 0
     },
     {
@@ -96,9 +96,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 3,
-      "neu": 3,
+      "neu": 24,
       "entfernt": 0
     },
     {
@@ -106,9 +106,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 4,
-      "neu": 4,
+      "neu": 31,
       "entfernt": 0
     },
     {
@@ -126,7 +126,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 4,
       "neu": 4,
       "entfernt": 0
@@ -136,7 +136,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 4,
       "neu": 4,
       "entfernt": 0
@@ -156,9 +156,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 31,
-      "neu": 13,
+      "neu": 92,
       "entfernt": 0
     },
     {
@@ -166,9 +166,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 78,
-      "neu": 13,
+      "neu": 20,
       "entfernt": 0
     },
     {
@@ -176,9 +176,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 58,
-      "neu": 9,
+      "neu": 17,
       "entfernt": 0
     },
     {
@@ -186,9 +186,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 62,
-      "neu": 9,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -196,7 +196,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 40,
       "neu": 9,
       "entfernt": 0
@@ -206,9 +206,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 48,
-      "neu": 11,
+      "neu": 15,
       "entfernt": 0
     },
     {
@@ -238,7 +238,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-05",
       "bestaetigt": 129,
-      "neu": 16,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -246,9 +246,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 4,
-      "neu": 2,
+      "neu": 30,
       "entfernt": 0
     },
     {
@@ -256,9 +256,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 30,
-      "neu": 5,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -266,7 +266,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 3,
       "neu": 3,
       "entfernt": 0
@@ -296,9 +296,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 3,
-      "neu": 3,
+      "neu": 23,
       "entfernt": 0
     },
     {
@@ -306,9 +306,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 2,
-      "neu": 2,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -326,9 +326,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 4,
-      "neu": 4,
+      "neu": 38,
       "entfernt": 0
     },
     {
@@ -336,19 +336,19 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 11,
-      "neu": 12,
+      "neu": 102,
       "entfernt": 0
     },
     {
       "kino": "Il Kino",
-      "ok": false,
-      "fehler": "Keine Vorstellungen gefunden",
+      "ok": true,
+      "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 0,
-      "neu": 0,
+      "neu": 26,
       "entfernt": 0
     },
     {
@@ -366,7 +366,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 4,
       "neu": 4,
       "entfernt": 0
@@ -376,7 +376,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2027-05-04",
+      "bis": "2027-06-01",
       "bestaetigt": 146,
       "neu": 16,
       "entfernt": 0
@@ -396,9 +396,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 5,
-      "neu": 4,
+      "neu": 56,
       "entfernt": 0
     },
     {
@@ -406,9 +406,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 50,
-      "neu": 10,
+      "neu": 17,
       "entfernt": 0
     },
     {
@@ -416,9 +416,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 3,
-      "neu": 3,
+      "neu": 12,
       "entfernt": 0
     },
     {
@@ -426,9 +426,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 2,
-      "neu": 2,
+      "neu": 19,
       "entfernt": 0
     },
     {
@@ -436,7 +436,7 @@
       "ok": false,
       "fehler": "Keine Vorstellungen gefunden",
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 0,
       "neu": 0,
       "entfernt": 0
@@ -446,7 +446,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 0,
       "neu": 4,
       "entfernt": 0
@@ -456,7 +456,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 7,
       "neu": 5,
       "entfernt": 0
@@ -506,7 +506,7 @@
       "ok": false,
       "fehler": "Keine Vorstellungen gefunden",
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 0,
       "neu": 0,
       "entfernt": 0
@@ -516,9 +516,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 7,
-      "neu": 6,
+      "neu": 65,
       "entfernt": 0
     },
     {
@@ -526,9 +526,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 59,
-      "neu": 8,
+      "neu": 15,
       "entfernt": 0
     },
     {
@@ -536,9 +536,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 7,
-      "neu": 7,
+      "neu": 55,
       "entfernt": 0
     },
     {
@@ -546,7 +546,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 7,
       "neu": 4,
       "entfernt": 0
@@ -556,9 +556,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 80,
-      "neu": 12,
+      "neu": 21,
       "entfernt": 0
     },
     {
@@ -566,9 +566,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 64,
-      "neu": 9,
+      "neu": 15,
       "entfernt": 0
     },
     {
@@ -576,9 +576,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
-      "bestaetigt": 53,
-      "neu": 60,
+      "bis": "2026-12-29",
+      "bestaetigt": 96,
+      "neu": 45,
       "entfernt": 0
     },
     {
@@ -586,9 +586,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 11,
-      "neu": 7,
+      "neu": 73,
       "entfernt": 0
     },
     {
@@ -596,9 +596,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 7,
-      "neu": 6,
+      "neu": 47,
       "entfernt": 0
     },
     {
@@ -606,9 +606,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 2,
-      "neu": 2,
+      "neu": 12,
       "entfernt": 0
     },
     {
@@ -626,7 +626,7 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 6,
       "neu": 6,
       "entfernt": 0
@@ -636,7 +636,7 @@
       "ok": false,
       "fehler": "Keine Vorstellungen gefunden",
       "von": "2026-12-22",
-      "bis": "2026-12-23",
+      "bis": "2026-12-30",
       "bestaetigt": 0,
       "neu": 0,
       "entfernt": 0
@@ -652,7 +652,10 @@
       "entfernt": 0
     }
   ],
-  "neueFilme": [],
+  "neueFilme": [
+    "Berlin. Friedrichstadtpalast",
+    "Video Diary of a Lost Girl"
+  ],
   "ausgeschlossen": [
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Berliner Philharmoniker: Silvesterkonzert 2026",
@@ -669,6 +672,7 @@
     "National Theatre Live: Fleabag",
     "National Theatre London: Fleabag (2019)",
     "Raye presents This Music May Contain Hope",
-    "RBO 2026/27: Der Nussknacker (The Royal Ballet)"
+    "RBO 2026/27: Der Nussknacker (The Royal Ballet)",
+    "Royal Ballet and Opera in Cinemas: Carmen (2026)"
   ]
 }

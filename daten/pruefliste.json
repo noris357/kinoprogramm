@@ -12,6 +12,26 @@
       "seit": "2026-12-21"
     },
     {
+      "schluessel": "Berlin. Friedrichstadtpalast|",
+      "titel": "Berlin. Friedrichstadtpalast",
+      "jahr": null,
+      "regie": null,
+      "kino": "Klick Kino",
+      "ersterTermin": "2026-12-25",
+      "link": "http://www.klickkino.de/tickets/",
+      "seit": "2026-12-22"
+    },
+    {
+      "schluessel": "Dune: Part II|2023",
+      "titel": "Dune: Part II",
+      "jahr": "2023",
+      "regie": "Denis Villeneuve",
+      "kino": "b-ware! Ladenkino",
+      "ersterTermin": "2026-12-25",
+      "link": "https://www.indiekino.de/film/de/dune_teil_ii",
+      "seit": "2026-12-22"
+    },
+    {
       "schluessel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965|",
       "titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
       "jahr": null,
@@ -22,6 +42,26 @@
       "seit": "2026-12-21"
     },
     {
+      "schluessel": "Rumänien - Das Land, in dem ich geboren bin|2001",
+      "titel": "Rumänien - Das Land, in dem ich geboren bin",
+      "jahr": "2001",
+      "regie": "Hansi Breier",
+      "kino": "Brotfabrik Kino",
+      "ersterTermin": "2026-12-25",
+      "link": "https://www.brotfabrik-berlin.de/kino-programm-aktueller-monat/",
+      "seit": "2026-12-22"
+    },
+    {
+      "schluessel": "Berlin – Sinfonie der Großstadt|1927",
+      "titel": "Berlin – Sinfonie der Großstadt",
+      "jahr": "1927",
+      "regie": "Walter Ruttmann",
+      "kino": "Bali-Kino",
+      "ersterTermin": "2026-12-27",
+      "link": "https://www.balikino-berlin.de/tickets/",
+      "seit": "2026-12-22"
+    },
+    {
       "schluessel": "Kingdom of the Evening + We the Surfers|",
       "titel": "Kingdom of the Evening + We the Surfers",
       "jahr": null,
@@ -30,6 +70,16 @@
       "ersterTermin": "2027-01-08",
       "link": "https://www.yorck.de/de/filme/kingdom-of-the-evening-we-the-surfers",
       "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Whisky-Tasting mit Chris Bellaj|",
+      "titel": "Whisky-Tasting mit Chris Bellaj",
+      "jahr": null,
+      "regie": null,
+      "kino": "Casablanca Nürnberg",
+      "ersterTermin": "2027-01-17",
+      "link": "https://www.casablanca-nuernberg.de/event/whiskytasting",
+      "seit": "2026-12-22"
     },
     {
       "schluessel": "Tatort – Zwei minus Eins gleich Null|",
@@ -60,6 +110,16 @@
       "ersterTermin": "2027-02-13",
       "link": "https://www.yorck.de/de/filme/susskirschen-ein-punkrock-roadmovie",
       "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Erich Kästner – Double Feature|",
+      "titel": "Erich Kästner – Double Feature",
+      "jahr": null,
+      "regie": null,
+      "kino": "Casablanca Nürnberg",
+      "ersterTermin": "2027-02-14",
+      "link": "https://www.casablanca-nuernberg.de/event/faserblanca_erich",
+      "seit": "2026-12-22"
     },
     {
       "schluessel": "Dirigenten des Bodens|2025",

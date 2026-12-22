@@ -100629,15 +100629,6 @@
       "Link": "https://www.cineplex.de/nuernberg/film/jumanji-open-world-91041000012FWBXJYB"
     },
     {
-      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
-      "Kino": "Babylon Fürth",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-23",
-      "Link": "https://babylon-kino-fuerth.de/de/movie/954/auf-der-suche-nach-der-weihnachtswerkstatt"
-    },
-    {
       "Titel": "Der Festländer",
       "Kino": "Babylon Fürth",
       "Land": "Großbritannien, IE",
@@ -101652,6 +101643,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-24",
       "Link": "https://www.cinecitta.de/filme/avengers-doomsday/"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Cinecitta Nürnberg",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cinecitta.de/filme/comedie-francaise/"
     },
     {
       "Titel": "Coyote vs. Acme",
@@ -106779,6 +106779,60 @@
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
     },
     {
+      "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Angry Birds 3 - Der Film",
       "Kino": "CineStar Erlangen",
       "Land": null,
@@ -109280,6 +109334,15 @@
       "Link": "https://www.casablanca-nuernberg.de/event/agenda_revolution"
     },
     {
+      "Titel": "Whisky-Tasting mit Chris Bellaj",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-17",
+      "Link": "https://www.casablanca-nuernberg.de/event/whiskytasting"
+    },
+    {
       "Titel": "Die Rote",
       "Kino": "Filmhaus Nürnberg",
       "Land": "BR Deutschland, Italien",
@@ -110200,6 +110263,15 @@
       "Datum": "2027-02-13",
       "Reihe": "Kinderkino",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485122/2027-02-11/15-00"
+    },
+    {
+      "Titel": "Erich Kästner – Double Feature",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-02-14",
+      "Link": "https://www.casablanca-nuernberg.de/event/faserblanca_erich"
     },
     {
       "Titel": "The Magic City: Birmingham according to Sun Ra",

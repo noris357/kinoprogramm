@@ -57,8 +57,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 24,
-      "neu": 11,
+      "bestaetigt": 27,
+      "neu": 42,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 23,
-      "neu": 9,
+      "bestaetigt": 25,
+      "neu": 45,
       "entfernt": 0
     },
     {
@@ -76,9 +76,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 22,
-      "neu": 6,
+      "neu": 28,
       "entfernt": 0
     },
     {
@@ -108,7 +108,7 @@
       "von": "2026-12-22",
       "bis": "2027-01-06",
       "bestaetigt": 78,
-      "neu": 6,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -127,8 +127,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-28",
-      "bestaetigt": 80,
-      "neu": 36,
+      "bestaetigt": 97,
+      "neu": 18,
       "entfernt": 0
     },
     {
@@ -176,9 +176,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-27",
+      "bis": "2026-12-28",
       "bestaetigt": 9,
-      "neu": 4,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -187,8 +187,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-02-10",
-      "bestaetigt": 60,
-      "neu": 13,
+      "bestaetigt": 65,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -207,8 +207,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-01-19",
-      "bestaetigt": 39,
-      "neu": 3,
+      "bestaetigt": 40,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -216,20 +216,20 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
-      "bestaetigt": 74,
-      "neu": 12,
-      "entfernt": 0
+      "bis": "2026-12-29",
+      "bestaetigt": 80,
+      "neu": 14,
+      "entfernt": 5
     },
     {
       "kino": "UCI Hamburg-Wandsbek",
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 83,
-      "neu": 13,
-      "entfernt": 0
+      "neu": 14,
+      "entfernt": 11
     },
     {
       "kino": "Zeise Kinos",
@@ -237,14 +237,14 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-03-28",
-      "bestaetigt": 113,
-      "neu": 21,
-      "entfernt": 6
+      "bestaetigt": 120,
+      "neu": 10,
+      "entfernt": 4
     }
   ],
   "neueFilme": [
-    "Bärenjagen",
-    "Oase"
+    "BTS WORLD TOUR [ARIRANG] in Jakarta",
+    "Latte and the Magic Waterstone"
   ],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
