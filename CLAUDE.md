@@ -22,7 +22,7 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
 `eingang/` (lokal) und ein per Link freigegebener Google-Drive-Ordner (Secret `CINEPLEX_DRIVE_ORDNER`, täglich geprüft).
 
 - `index.html`, `style.css`, `app.js`: die Website, reines HTML/CSS/JavaScript ohne Build-Schritt
-- `regeln.js`: Regeln ohne Seitenbezug (Preview), getestet in `tests/`. Tests: `node --test "tests/*.test.js"` und `tests/titel.test.ps1`, `tests/score.test.ps1`
+- `regeln.js`: Regeln ohne Seitenbezug (Preview), getestet in `tests/`. Tests: `node --test "tests/*.test.js"` und `tests/titel.test.ps1`, `tests/score.test.ps1`, `tests/cineplex.test.ps1`
 - `data.js`: erzeugt von `tools/build-data.ps1`, nie von Hand bearbeiten
 - `daten/programm.json`: Bestand, eine Zeile je Film, Kino und Tag
 - `daten/filminfos.json` (TMDB), `daten/wertungen.json` (MDBList), `daten/preise.json` (Wikidata): Zwischenspeicher der Abrufe
