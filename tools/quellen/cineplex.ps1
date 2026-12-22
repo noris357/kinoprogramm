@@ -14,20 +14,30 @@
 # Dateien: gespeicherte Seiten (.htm, .html) und Safari-Webarchive (.webarchive, die Seite steht darin
 # unverschluesselt). Nur Dateien der letzten 14 Tage, aeltere Staende koennten abgesagte Vorstellungen enthalten.
 
+# Aenderungsdatum in der Drive-Ordneransicht: Uhrzeit ("11:14 pm") fuer heute, "Nov 21" in diesem Jahr, "11/21/25" frueher.
+function ConvertFrom-DriveDatum([string]$Stand, [datetime]$Jetzt) {
+  if ($Stand -match '^\d{1,2}:\d{2}\s*[ap]m$') { return $Jetzt.Date }
+  $kultur = [Globalization.CultureInfo]::InvariantCulture; $stil = [Globalization.DateTimeStyles]::None
+  # Muss als datetime angelegt sein: Mit $null findet PowerShell keine passende Variante von TryParseExact
+  [datetime]$datum = [datetime]::MinValue
+  # Jahr ausdruecklich ergaenzen, Tage in der Zukunft gehoeren ins Vorjahr
+  if ([datetime]::TryParseExact("$Stand $($Jetzt.Year)", 'MMM d yyyy', $kultur, $stil, [ref]$datum)) {
+    if ($datum -gt $Jetzt) { $datum = $datum.AddYears(-1) }
+    return $datum
+  }
+  if ([datetime]::TryParseExact($Stand, 'M/d/yy', $kultur, $stil, [ref]$datum)) { return $datum }
+  return $null
+}
+
 # Liste des freigegebenen Drive-Ordners ueber die oeffentliche Ordneransicht, Download ohne Anmeldung.
-# Aenderungsdatum dort: Uhrzeit ("11:14 pm") fuer heute, "Nov 21" in diesem Jahr, "11/21/25" frueher.
 function Get-CineplexDriveDateien([string]$Ordner, [datetime]$Grenze) {
   $liste = Get-Seite "https://drive.google.com/embeddedfolderview?id=$Ordner"
   $ziel = Join-Path ([IO.Path]::GetTempPath()) 'kinoprogramm-drive'
   if (-not (Test-Path $ziel)) { New-Item -ItemType Directory $ziel | Out-Null }
-  $kultur = [Globalization.CultureInfo]::InvariantCulture
   foreach ($m in [regex]::Matches($liste, '(?s)id="entry-([A-Za-z0-9_-]+)".*?flip-entry-title">([^<]+)<.*?flip-entry-last-modified"><div>([^<]+)<')) {
     $id = $m.Groups[1].Value; $name = [System.Net.WebUtility]::HtmlDecode($m.Groups[2].Value); $stand = $m.Groups[3].Value.Trim()
     if ($name -notmatch '\.(html?|webarchive)$') { continue }
-    $datum = $null
-    if ($stand -match '^\d{1,2}:\d{2}\s*[ap]m$') { $datum = (Get-Date).Date }
-    elseif ([datetime]::TryParseExact($stand, 'MMM d', $kultur, 'None', [ref]$datum)) { $datum = $datum.AddYears((Get-Date).Year - $datum.Year); if ($datum -gt (Get-Date)) { $datum = $datum.AddYears(-1) } }
-    elseif (-not [datetime]::TryParseExact($stand, 'M/d/yy', $kultur, 'None', [ref]$datum)) { $datum = $null }
+    $datum = ConvertFrom-DriveDatum $stand (Get-Date)
     if (-not $datum -or $datum -lt $Grenze.Date) { continue }
     $datei = Join-Path $ziel ($id + [IO.Path]::GetExtension($name))
     Invoke-WebRequest -Uri "https://drive.usercontent.google.com/download?id=$id&export=download" -OutFile $datei -UseBasicParsing -TimeoutSec 120 -UserAgent $script:UserAgent
