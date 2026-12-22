@@ -15,12 +15,13 @@ Platzhalter: `<id>` ist die Kennung in Kleinbuchstaben ohne Umlaute, z. B. `muen
 
 Zuerst die vollständige Kinoliste, dann je Kino die beste Quelle. In dieser Reihenfolge prüfen, weil die ersten Punkte kaum neuen Code brauchen:
 
-1. **Vorhandene Ausleser:** Cineamo (Cineplex, CinemaxX, UCI und viele kleinere), CineStar, premiumkino, Kinopolis, critic.de
+1. **Vorhandene Ausleser:** Cineamo (Cineplex, CinemaxX, UCI und viele kleinere), von Cineamo betriebene Kinowebsites, CineStar, premiumkino, Kinopolis, Yorck, critic.de
 2. **Sammelseite der Stadt:** eine Seite für viele Programmkinos (Berlin: indiekino.de mit 47 Kinos)
 3. **Eigene Website des Kinos:** neuer Ausleser, nur wenn 1 und 2 nichts liefern
 
 Je Quelle festhalten: Erlaubt `robots.txt` den Abruf? Wie weit reicht das Programm? Fehlen Sondervorstellungen? Sind Jahr, Regie und Land dabei?
 Reicht eine Quelle nur wenige Tage, eine zweite ergänzen (Berlin: yorck.de zusätzlich zu indiekino.de).
+Lädt eine Kinoseite ihr Programm erst im Browser nach (oft über kinoheld), fehlt es im Quelltext. Dann critic.de oder Cineamo nehmen (München: NEO Kinos, Leopold, ABC).
 Bot-Schutz nie umgehen. Kinos ohne brauchbare Quelle weglassen und mit Grund notieren.
 
 **Ergebnis:** Tabelle mit Kino, Ort oder Bezirk, Quelle, Reichweite und Aufwand, dazu die Liste der fehlenden Kinos. Erst nach der Freigabe weiter.

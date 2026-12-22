@@ -31,12 +31,6 @@ jobs:
           REGION: ${{ inputs.region }}
         run: ./tools/aktualisieren.ps1 -Region $env:REGION
 
-      - name: VORUEBERGEHEND Startdaten ins Protokoll
-        run: |
-          echo ANFANG
-          tar czf - daten/muenchen | base64 -w 4000
-          echo ENDE
-
       - name: Erzeugte Daten als Paket anhaengen
         uses: actions/upload-artifact@v4
         with:

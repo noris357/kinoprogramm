@@ -11,8 +11,13 @@ Berlin (seit 20.12.2026, Daten in `daten/berlin/`, Website-Daten `data-berlin.js
 47 Programmkinos samt Yorck über indiekino.de (eine Seite, reicht nur bis zum nächsten Mittwoch), die 14 Yorck-Kinos
 zusätzlich über yorck.de (`__NEXT_DATA__` der Kinoseiten, Sondervorstellungen Wochen im Voraus, ohne Jahr, Regie und Land), Ketten und einige kleinere Kinos
 über cineamo.com, CineStar über die CineStar-API, Zoo Palast über premiumkino. Filmkunst 66 und Königstadt fehlen.
-`aktualisieren.ps1` und `build-data.ps1` nehmen `-Region hamburg` oder `-Region berlin`, Standard ist Nürnberg. Filmangaben
+`aktualisieren.ps1` und `build-data.ps1` nehmen `-Region hamburg`, `-Region berlin` oder `-Region muenchen`, Standard ist Nürnberg. Filmangaben
 (filminfos, wertungen, preise, personen, titel-korrekturen, ausschluss) sind für alle Regionen gemeinsam.
+München (seit 22.12.2026, Daten in `daten/muenchen/`, Website-Daten `data-muenchen.js`, Ausleser in `tools/quellen/muenchen/`):
+13 Kinos über cineamo.com, Mathäser und Gloria über Kinopolis, City Kinos über den Yorck-Ausleser (city-kinos.de), Royal, Rio und ABC über critic.de
+(neue Kinowoche erst, wenn sie dort steht), Neues Rottmann und Cincinnati über ihre von Cineamo betriebenen Websites, Cinema, Werkstattkino, Forum 2 und tu film
+(nur München, nicht Garching) über die eigene Seite. Filmmuseum und Projektor im Gasteig HP8 über artechock.de, nur die laufende Kinowoche bis Mittwoch, Seite in Windows-1252.
+neokinos.de und leopold-abckinos.de laden das Programm erst über kinoheld nach und werden deshalb nicht gelesen. Umland und Open Airs fehlen.
 Neue Stadt oder Region: immer nach `docs/neue-region.md` vorgehen. `tests/regionen.test.js` prüft, ob eine Region überall eingetragen ist.
 Die Website wählt die Region über `?region=` oder die zuletzt gewählte (index.html).
 CinemaxX und UCI (Hamburg) sperren Abrufe aus der Cloud. Sie laufen nur lokal über `tools/lokal.ps1`

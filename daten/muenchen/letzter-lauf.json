@@ -1,0 +1,297 @@
+{
+  "abfragetag": "2026-12-22",
+  "kinos": [
+    {
+      "kino": "ABC Kino München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-23",
+      "bestaetigt": 0,
+      "neu": 8,
+      "entfernt": 0
+    },
+    {
+      "kino": "Arena Filmtheater",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-28",
+      "bestaetigt": 0,
+      "neu": 44,
+      "entfernt": 0
+    },
+    {
+      "kino": "Astor Cinema Lounge im Bayerischen Hof",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-28",
+      "bestaetigt": 0,
+      "neu": 6,
+      "entfernt": 0
+    },
+    {
+      "kino": "Astor Film Lounge im Arri",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-29",
+      "bestaetigt": 0,
+      "neu": 44,
+      "entfernt": 0
+    },
+    {
+      "kino": "Cadillac & Veranda",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-29",
+      "bestaetigt": 0,
+      "neu": 28,
+      "entfernt": 0
+    },
+    {
+      "kino": "Cincinnati München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-30",
+      "bestaetigt": 0,
+      "neu": 14,
+      "entfernt": 0
+    },
+    {
+      "kino": "Cinema München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2027-01-18",
+      "bestaetigt": 0,
+      "neu": 31,
+      "entfernt": 0
+    },
+    {
+      "kino": "CinemaxX München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-29",
+      "bestaetigt": 0,
+      "neu": 30,
+      "entfernt": 0
+    },
+    {
+      "kino": "City Kinos München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2027-02-16",
+      "bestaetigt": 0,
+      "neu": 82,
+      "entfernt": 0
+    },
+    {
+      "kino": "Filmmuseum München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-23",
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Forum 2 im Olympiadorf",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2027-01-22",
+      "bestaetigt": 0,
+      "neu": 3,
+      "entfernt": 0
+    },
+    {
+      "kino": "Gloria Palast",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-28",
+      "bestaetigt": 0,
+      "neu": 12,
+      "entfernt": 0
+    },
+    {
+      "kino": "Kino Solln",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-28",
+      "bestaetigt": 0,
+      "neu": 56,
+      "entfernt": 0
+    },
+    {
+      "kino": "Leopold",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-29",
+      "bestaetigt": 0,
+      "neu": 50,
+      "entfernt": 0
+    },
+    {
+      "kino": "Mathäser Filmpalast",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-28",
+      "bestaetigt": 0,
+      "neu": 122,
+      "entfernt": 0
+    },
+    {
+      "kino": "Monopol München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-29",
+      "bestaetigt": 0,
+      "neu": 66,
+      "entfernt": 0
+    },
+    {
+      "kino": "Museum-Lichtspiele",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-29",
+      "bestaetigt": 0,
+      "neu": 78,
+      "entfernt": 0
+    },
+    {
+      "kino": "Neues Maxim",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-28",
+      "bestaetigt": 0,
+      "neu": 38,
+      "entfernt": 0
+    },
+    {
+      "kino": "Neues Rex",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-29",
+      "bestaetigt": 0,
+      "neu": 37,
+      "entfernt": 0
+    },
+    {
+      "kino": "Neues Rottmann",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2027-01-05",
+      "bestaetigt": 0,
+      "neu": 24,
+      "entfernt": 0
+    },
+    {
+      "kino": "Projektor im Gasteig HP8",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-23",
+      "bestaetigt": 0,
+      "neu": 1,
+      "entfernt": 0
+    },
+    {
+      "kino": "Rio Filmpalast",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-23",
+      "bestaetigt": 0,
+      "neu": 9,
+      "entfernt": 0
+    },
+    {
+      "kino": "Royal Filmpalast",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-25",
+      "bestaetigt": 0,
+      "neu": 19,
+      "entfernt": 0
+    },
+    {
+      "kino": "Studio Isabella",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-28",
+      "bestaetigt": 0,
+      "neu": 20,
+      "entfernt": 0
+    },
+    {
+      "kino": "Theatiner Filmkunst",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-28",
+      "bestaetigt": 0,
+      "neu": 17,
+      "entfernt": 0
+    },
+    {
+      "kino": "tu film",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2027-01-26",
+      "bestaetigt": 0,
+      "neu": 3,
+      "entfernt": 0
+    },
+    {
+      "kino": "Werkstattkino",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-22",
+      "bis": "2026-12-30",
+      "bestaetigt": 0,
+      "neu": 17,
+      "entfernt": 0
+    }
+  ],
+  "neueFilme": [
+    "Arrival",
+    "Arsa",
+    "Broken English: Marianne Faithful",
+    "Comic Café",
+    "Das Drama – Noch mal auf Anfang",
+    "Das letzte Geschenk",
+    "Dirty Munich – Bilder (Aus) Einer Schmutzigen Stadt",
+    "Eine fantastische Frau",
+    "Manni",
+    "Marty Supreme",
+    "Minions + Monster",
+    "No Other Choice",
+    "Pulp Fiction",
+    "Pusher 3",
+    "San Domingo",
+    "Second Round",
+    "The Squirrel",
+    "Weihnachten im wilden Westen",
+    "Zwischen Welten"
+  ],
+  "ausgeschlossen": []
+}

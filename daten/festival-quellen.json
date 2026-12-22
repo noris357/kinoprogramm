@@ -19,6 +19,9 @@
       "https://www.berlin.de/kino/filmfestivals/?atpg=3",
       "https://www.berlin.de/kino/filmfestivals/?atpg=4",
       "https://www.berlin.de/kino/filmfestivals/?atpg=5"
+    ],
+    "muenchen": [
+      "https://www.filmstadt-muenchen.de/veranstaltungen/"
     ]
   },
   "festivalseiten": {
