@@ -25,7 +25,7 @@
   // Region der geladenen Datendatei (daten/regionen.json). Ältere Datendateien ohne Angabe gelten als Nürnberg.
   const REGION = D.region || { id: 'nuernberg', name: 'Nürnberg · Fürth · Erlangen', kurz: 'Nürnberg', orte: ['Nürnberg', 'Fürth', 'Erlangen'], ortName: 'Stadt', start: '2026-11-04', ordner: 'daten', kinoOrte: {} };
   // Ortsangaben am Ende von Kinonamen, die in der Anzeige wegfallen (Monogramm, kurze Namen)
-  const ORT_ENDE = /\s*(Nürnberg|Fürth|Erlangen|Hamburg|Berlin)$/;
+  const ORT_ENDE = /\s*(Nürnberg|Fürth|Erlangen|Hamburg|Berlin|München)$/;
   const $ = (sel) => document.querySelector(sel);
   // Ausgeblendete Diagramme (DIAGRAMME_AUS) aus der Seite nehmen und nicht zeichnen
   const entferneAusgeblendete = () => DIAGRAMME_AUS.forEach((id) => { const e = document.getElementById(id); if (e) e.remove(); });
@@ -2164,7 +2164,7 @@
         <p>${p('Vorname Nachname')}<br>${p('Straße Hausnummer')}<br>${p('PLZ Ort')}</p>
         <p>E-Mail: ${p('name@example.de')}</p>
         <h3>Über dieses Projekt</h3>
-        <p>Ein privates, nicht kommerzielles Hobbyprojekt. Die Seite sammelt, welche Filme an welchen Tagen in Kinos in Nürnberg, Fürth, Erlangen, Hamburg und Berlin laufen. Grundlage sind die öffentlich veröffentlichten Programme der Kinos. Uhrzeiten, Säle und Fassungen werden nicht erfasst.</p>
+        <p>Ein privates, nicht kommerzielles Hobbyprojekt. Die Seite sammelt, welche Filme an welchen Tagen in Kinos in Nürnberg, Fürth, Erlangen, Hamburg, Berlin und München laufen. Grundlage sind die öffentlich veröffentlichten Programme der Kinos. Uhrzeiten, Säle und Fassungen werden nicht erfasst.</p>
         <p>Ausnahme ist die Rubrik „Schnell vergriffen“: Cinecitta, Meisengeige, Metropolis und Manhattan zeigen auf ihrer Programmseite zu jeder Vorstellung eine Auslastungsstufe. Diese Stufen werden einmal täglich übernommen, für gut gebuchte Vorstellungen mit Uhrzeit. Eigene Berechnungen gibt es dazu nicht.</p>
         <h3>Ohne Gewähr</h3>
         <p>Die Daten werden mit Sorgfalt gepflegt, können aber unvollständig oder veraltet sein. Verbindlich sind allein die Programme und Ticketseiten der Kinos. Für Inhalte verlinkter Seiten sind ausschließlich deren Betreiber verantwortlich.</p>
@@ -3010,7 +3010,7 @@
     // Wer selbst einen Reiter wählt, verlässt den Sprung aus der Auswertung: Zurück-Knopf verschwindet
     if (b) { auswertungZurueck = null; wechsleAnsicht(b.dataset.ansicht); }
   });
-  // Ortsfilter der Region: Städte (Nürnberg) oder Bezirke (Hamburg, Berlin), nur Orte mit Kinos in den Daten
+  // Ortsfilter der Region: Städte (Nürnberg) oder Bezirke (Hamburg, Berlin, München), nur Orte mit Kinos in den Daten
   {
     const orte = [...new Set(kinos.map((k) => k.stadt))];
     // Nur die festen Orte der Region, "Diverse Orte" (z. B. Open-Air-Festival) ist nicht wählbar

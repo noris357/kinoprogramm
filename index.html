@@ -23,6 +23,7 @@
             <option value="nuernberg">Nürnberg · Fürth · Erlangen</option>
             <option value="hamburg">Hamburg</option>
             <option value="berlin">Berlin</option>
+            <option value="muenchen">München</option>
           </select>
         </label>
         <button type="button" class="profil-knopf" id="profil-knopf" aria-haspopup="dialog">Mein Kino</button>
@@ -106,7 +107,7 @@
   <!-- Region wählen: ?region=… in der Adresse, sonst die zuletzt gewählte, sonst Nürnberg. Je Region eine eigene Datendatei. -->
   <script>
     (function () {
-      var DATEIEN = { nuernberg: 'data.js', hamburg: 'data-hamburg.js', berlin: 'data-berlin.js' };
+      var DATEIEN = { nuernberg: 'data.js', hamburg: 'data-hamburg.js', berlin: 'data-berlin.js', muenchen: 'data-muenchen.js' };
       var r = null;
       try { r = new URLSearchParams(location.search).get('region'); } catch (e) { /* alte Browser */ }
       if (!DATEIEN[r]) { try { r = localStorage.getItem('kinoRegion'); } catch (e) { r = null; } }
