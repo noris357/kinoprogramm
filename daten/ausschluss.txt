@@ -61,6 +61,7 @@
 (?i)^Podiumsdiskussion$
 (?i)^Kombiführung$
 (?i)^QuizKino\b
+(?i)\bWhiske?y-?\s*Tasting\b
 # Keine Filme: Partys, Mitmachshows, Werbung und Hinweise auf Schliesstage
 (?i)^Silvesterparty\b
 (?i)\bGeschenke-Tausch-Spektakel\b
