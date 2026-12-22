@@ -2,16 +2,6 @@
   "hinweis": "Kommende Filme ohne TMDB-Treffer, erzeugt von tools/pruefliste.ps1, nicht von Hand bearbeiten.",
   "filme": [
     {
-      "schluessel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965|",
-      "titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
-      "jahr": null,
-      "regie": null,
-      "kino": "Zeise Kinos",
-      "ersterTermin": "2026-12-21",
-      "link": null,
-      "seit": "2026-12-21"
-    },
-    {
       "schluessel": "Familienweihnachten|",
       "titel": "Familienweihnachten",
       "jahr": null,
@@ -19,6 +9,16 @@
       "kino": "CineStar Erlangen",
       "ersterTermin": "2026-12-24",
       "link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu",
+      "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965|",
+      "titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
+      "jahr": null,
+      "regie": null,
+      "kino": "Zeise Kinos",
+      "ersterTermin": "2026-12-25",
+      "link": null,
       "seit": "2026-12-21"
     },
     {

@@ -1,24 +1,24 @@
 {
-  "abfragetag": "2026-12-21",
+  "abfragetag": "2026-12-22",
   "kinos": [
     {
       "kino": "Admiral Kino Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
-      "bis": "2026-12-28",
-      "bestaetigt": 49,
-      "neu": 0,
+      "von": "2026-12-22",
+      "bis": "2026-12-29",
+      "bestaetigt": 44,
+      "neu": 12,
       "entfernt": 0
     },
     {
       "kino": "Babylon Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
-      "bis": "2026-12-31",
-      "bestaetigt": 22,
-      "neu": 22,
+      "von": "2026-12-22",
+      "bis": "2027-01-01",
+      "bestaetigt": 33,
+      "neu": 47,
       "entfernt": 0
     },
     {
@@ -27,7 +27,7 @@
       "fehler": "",
       "von": "2026-12-17",
       "bis": "2026-12-23",
-      "bestaetigt": 14,
+      "bestaetigt": 7,
       "neu": 75,
       "entfernt": 0
     },
@@ -35,39 +35,39 @@
       "kino": "Cinecitta Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
+      "von": "2026-12-22",
       "bis": "2027-06-24",
-      "bestaetigt": 310,
-      "neu": 15,
+      "bestaetigt": 286,
+      "neu": 31,
       "entfernt": 0
     },
     {
       "kino": "Cineplex Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
+      "von": "2026-12-22",
       "bis": "2026-12-28",
-      "bestaetigt": 36,
-      "neu": 51,
+      "bestaetigt": 77,
+      "neu": 10,
       "entfernt": 0
     },
     {
       "kino": "CineStar Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
+      "von": "2026-12-22",
       "bis": "2027-08-29",
-      "bestaetigt": 50,
-      "neu": 116,
+      "bestaetigt": 152,
+      "neu": 14,
       "entfernt": 0
     },
     {
       "kino": "Filmhaus Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
+      "von": "2026-12-22",
       "bis": "2027-03-21",
-      "bestaetigt": 201,
+      "bestaetigt": 196,
       "neu": 5,
       "entfernt": 0
     },
@@ -75,8 +75,8 @@
       "kino": "KommKino Nürnberg",
       "ok": true,
       "fehler": "Keine Termine gefunden",
-      "von": "2026-12-21",
-      "bis": "2026-12-21",
+      "von": "2026-12-22",
+      "bis": "2026-12-22",
       "bestaetigt": 0,
       "neu": 0,
       "entfernt": 0
@@ -85,10 +85,10 @@
       "kino": "Lamm-Lichtspiele Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
-      "bis": "2027-01-18",
-      "bestaetigt": 55,
-      "neu": 7,
+      "von": "2026-12-22",
+      "bis": "2027-01-19",
+      "bestaetigt": 49,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-01-10",
-      "bestaetigt": 27,
-      "neu": 0,
+      "bestaetigt": 24,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -107,15 +107,15 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-01-14",
-      "bestaetigt": 6,
-      "neu": 30,
+      "bestaetigt": 33,
+      "neu": 3,
       "entfernt": 0
     },
     {
       "kino": "Meistersingerhalle Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
+      "von": "2026-12-22",
       "bis": "2027-12-19",
       "bestaetigt": 3,
       "neu": 1,
@@ -127,25 +127,23 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-01-15",
-      "bestaetigt": 10,
-      "neu": 32,
+      "bestaetigt": 37,
+      "neu": 5,
       "entfernt": 0
     },
     {
       "kino": "Uferpalast Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-21",
-      "bis": "2026-12-21",
+      "von": "2026-12-22",
+      "bis": "2026-12-22",
       "bestaetigt": 0,
-      "neu": 17,
+      "neu": 16,
       "entfernt": 0
     }
   ],
   "neueFilme": [
-    "Familienweihnachten",
-    "Low Expectations",
-    "Zoma"
+    "Blade Runner"
   ],
   "ausgeschlossen": [
     "André Rieu's Sommerkonzert 2027",

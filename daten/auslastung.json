@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21",
+  "stand": "2026-12-22",
   "vorstellungen": [
     {
       "Kino": "Cinecitta Nürnberg",
@@ -8,6 +8,14 @@
       "Zeit": "18:00",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=D81CA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
+      "Datum": "2026-12-22",
+      "Zeit": "19:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=6CFDA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",

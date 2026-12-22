@@ -30,6 +30,12 @@
         "name": "Terry Gilliam"
       }
     ],
+    "78": [
+      {
+        "id": 578,
+        "name": "Ridley Scott"
+      }
+    ],
     "88": [
       {
         "id": 716,
@@ -2480,6 +2486,12 @@
         "name": "Peter Braatz"
       }
     ],
+    "420566": [
+      {
+        "id": 1351446,
+        "name": "Aleksander Hertz"
+      }
+    ],
     "421920": [
       {
         "id": 59338,
@@ -2916,6 +2928,12 @@
       {
         "id": 2788765,
         "name": "Yusuf Yesilöz"
+      }
+    ],
+    "830704": [
+      {
+        "id": 2442403,
+        "name": "Fredi Devas"
       }
     ],
     "830721": [
@@ -3489,6 +3507,12 @@
       {
         "id": 1186076,
         "name": "Philippe Lacheau"
+      }
+    ],
+    "1147747": [
+      {
+        "id": 1756763,
+        "name": "Hugh Pearson"
       }
     ],
     "1152014": [
@@ -4249,6 +4273,12 @@
         "name": "Wim Wenders"
       }
     ],
+    "1356484": [
+      {
+        "id": 18161,
+        "name": "Simon Verhoeven"
+      }
+    ],
     "1358336": [
       {
         "id": 2845627,
@@ -4611,6 +4641,12 @@
       {
         "id": 1102882,
         "name": "Damian McCarthy"
+      }
+    ],
+    "1430820": [
+      {
+        "id": 19937,
+        "name": "Valérie Donzelli"
       }
     ],
     "1430841": [
@@ -5114,6 +5150,12 @@
       {
         "id": 1574488,
         "name": "Margherita Spampinato"
+      }
+    ],
+    "1511780": [
+      {
+        "id": 1290996,
+        "name": "May el-Toukhy"
       }
     ],
     "1512629": [
@@ -5908,6 +5950,12 @@
       {
         "id": 1791262,
         "name": "Reiner Holzemer"
+      }
+    ],
+    "1692701": [
+      {
+        "id": 2864429,
+        "name": "Helena Maksyom"
       }
     ],
     "1694097": [
@@ -7996,6 +8044,15 @@
       "foto": "fotos/19865.jpg",
       "regiearbeiten": 16,
       "letterboxd": "konrad-wolf"
+    },
+    "19937": {
+      "name": "Valérie Donzelli",
+      "geprueft": "2026-12-22",
+      "geboren": 1973,
+      "ort": "Épinal, Vosges, France",
+      "foto": "fotos/19937.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": "valerie-donzelli"
     },
     "20025": {
       "name": "Shōhei Imamura",
@@ -11629,6 +11686,15 @@
       "regiearbeiten": 5,
       "letterboxd": ""
     },
+    "1290996": {
+      "name": "May el-Toukhy",
+      "geprueft": "2026-12-22",
+      "geboren": 1977,
+      "ort": "Charlottenlund, Danmark",
+      "foto": "fotos/1290996.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "may-el-toukhy"
+    },
     "1291672": {
       "name": "Dieter Reifarth",
       "geprueft": "2026-11-14",
@@ -11778,6 +11844,15 @@
       "ort": "Waldsassen, Germany",
       "regiearbeiten": 2,
       "letterboxd": "florian-gaag"
+    },
+    "1351446": {
+      "name": "Aleksander Hertz",
+      "geprueft": "2026-12-22",
+      "geboren": 1879,
+      "gestorben": 1928,
+      "ort": "Warsaw, Poland, Russian Empire [now Warsaw, Mazowieckie, Poland]",
+      "regiearbeiten": 5,
+      "letterboxd": "aleksander-hertz"
     },
     "1354378": {
       "name": "Sepideh Farsi",
@@ -12475,6 +12550,12 @@
       "regiearbeiten": 3,
       "letterboxd": "andrej-schwartz"
     },
+    "1756763": {
+      "name": "Hugh Pearson",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 2,
+      "letterboxd": "hugh-pearson"
+    },
     "1760947": {
       "name": "Jordan Firstman",
       "geprueft": "2026-11-24",
@@ -13104,6 +13185,13 @@
       "regiearbeiten": 0,
       "letterboxd": "alexander-conrads"
     },
+    "2442403": {
+      "name": "Fredi Devas",
+      "geprueft": "2026-12-22",
+      "foto": "fotos/2442403.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "fredi-devas"
+    },
     "2472271": {
       "name": "Ion Bors",
       "geprueft": "2026-12-05",
@@ -13261,6 +13349,12 @@
       "foto": "fotos/2858959.jpg",
       "regiearbeiten": 1,
       "letterboxd": "lexie-bean"
+    },
+    "2864429": {
+      "name": "Helena Maksyom",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 2,
+      "letterboxd": "helena-maksyom"
     },
     "2884584": {
       "name": "Viv Li",

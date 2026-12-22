@@ -106,12 +106,37 @@
     "jahr": "2026"
   },
   "3D: Antarctica|2020": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-21"
+    "tmdb": 830704,
+    "titel": "Antarctica",
+    "geprueft": "2026-12-22",
+    "stimmen": 3,
+    "poster": "plakate/830704.jpg",
+    "plakatQuelle": "/9pvPa9j32F4J1uG9ijrjKmWbIyN.jpg",
+    "imdb": "tt15397862",
+    "land": "Vereinigtes Königreich",
+    "regie": "Fredi Devas",
+    "kinostart": "2022-01-23",
+    "laufzeit": 45,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2020"
   },
   "3D: Blauwale - Die Rückkehr der Giganten|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-21"
+    "tmdb": 1147747,
+    "titel": "Blue Whales: Return of the Giants",
+    "geprueft": "2026-12-22",
+    "stimmen": 2,
+    "poster": "plakate/1147747.jpg",
+    "plakatQuelle": "/hM8yRTvPy7JUqOU1t9OHaaYJBY4.jpg",
+    "imdb": "tt28656499",
+    "regie": "Hugh Pearson",
+    "kinostart": "",
+    "laufzeit": 45,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2023"
   },
   "3D:|2020": {
     "nichtGefunden": true,
@@ -318,8 +343,23 @@
     "jahr": "2026"
   },
   "Ach, diese Lücke, diese entsetzliche Lücke|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-06"
+    "tmdb": 1356484,
+    "titel": "Ach, diese Lücke, diese entsetzliche Lücke",
+    "geprueft": "2026-12-22",
+    "stimmen": 39,
+    "poster": "plakate/1356484.jpg",
+    "plakatQuelle": "/m569E5SNHJZQDF62RhGHSTboqbu.jpg",
+    "bewertung": "7,7",
+    "imdb": "tt33888334",
+    "land": "Deutschland",
+    "regie": "Simon Verhoeven",
+    "kinostart": "2026-01-29",
+    "laufzeit": 135,
+    "genres": [
+      "Komödie",
+      "Drama"
+    ],
+    "jahr": "2026"
   },
   "Achtung, fertig, Abflug!|": {
     "nichtGefunden": true,
@@ -1826,6 +1866,26 @@
       "Horror"
     ],
     "jahr": "1977"
+  },
+  "Blade Runner|": {
+    "tmdb": 78,
+    "titel": "Der Blade Runner",
+    "geprueft": "2026-12-22",
+    "stimmen": 15862,
+    "poster": "plakate/78.jpg",
+    "plakatQuelle": "/iD88HsailBEKNBoxj82CxtXesHX.jpg",
+    "bewertung": "7,9",
+    "imdb": "tt0083658",
+    "land": "Vereinigte Staaten, Hongkong, Vereinigtes Königreich",
+    "regie": "Ridley Scott",
+    "kinostart": "1982-10-13",
+    "laufzeit": 118,
+    "genres": [
+      "Science Fiction",
+      "Drama",
+      "Thriller"
+    ],
+    "jahr": "1982"
   },
   "Blaue Wüste|1992": {
     "tmdb": 516882,
@@ -6038,8 +6098,22 @@
     "jahr": "2026"
   },
   "Down and Out in Paris|2026": {
-    "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "tmdb": 1430820,
+    "titel": "Down and Out in Paris",
+    "geprueft": "2026-12-22",
+    "stimmen": 88,
+    "poster": "plakate/1430820.jpg",
+    "plakatQuelle": "/wv4pszJneJD9uGA3H5IuCy8p0tn.jpg",
+    "bewertung": "6,5",
+    "imdb": "tt37660587",
+    "land": "Frankreich",
+    "regie": "Valérie Donzelli",
+    "kinostart": "2026-12-03",
+    "laufzeit": 91,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2026"
   },
   "Dracula im Schloß des Schreckens|1971": {
     "tmdb": 49130,
@@ -6611,8 +6685,22 @@
     "jahr": "2026"
   },
   "Eine unbekannte Frau|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-21"
+    "tmdb": 1511780,
+    "titel": "Kvinde ukendt",
+    "geprueft": "2026-12-22",
+    "stimmen": 0,
+    "poster": "plakate/1511780.jpg",
+    "plakatQuelle": "/moWsebxgJjFB19CcZMvDjHEEbGp.jpg",
+    "imdb": "tt34888026",
+    "land": "Dänemark, Schweden, Lettland",
+    "regie": "May el-Toukhy",
+    "kinostart": "2027-03-04",
+    "laufzeit": 124,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "jahr": "2027"
   },
   "Eins, Zwei, Drei|1961": {
     "tmdb": 430,
@@ -7575,8 +7663,21 @@
     "jahr": "2026"
   },
   "Frag nicht, ob ich getötet habe|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-09"
+    "tmdb": 1692701,
+    "titel": "Don't Ask Me If I Killed",
+    "geprueft": "2026-12-22",
+    "stimmen": 0,
+    "poster": "plakate/1692701.jpg",
+    "plakatQuelle": "/wKAKTRw5vPtccC0VCynnFE0mGca.jpg",
+    "imdb": "tt42615623",
+    "land": "Rumänien, Niederlande, Deutschland, Ukraine",
+    "regie": "Helena Maksyom",
+    "kinostart": "",
+    "laufzeit": 104,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2026"
   },
   "Frau Holle|": {
     "tmdb": 1066132,
@@ -11370,8 +11471,22 @@
     "jahr": "2026"
   },
   "Menschen ohne morgen|1921": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-16"
+    "tmdb": 420566,
+    "titel": "Ludzie bez jutra",
+    "geprueft": "2026-12-22",
+    "stimmen": 2,
+    "poster": "plakate/420566.jpg",
+    "plakatQuelle": "/uTfDFNLjnPMD5PS6n1EdVkafGvP.jpg",
+    "imdb": "tt0875132",
+    "land": "Polen",
+    "regie": "Aleksander Hertz",
+    "kinostart": "",
+    "laufzeit": 84,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1921"
   },
   "Mes petites amoureuses - Meine kleinen Geliebten|1974": {
     "tmdb": 64296,
@@ -17853,7 +17968,7 @@
   },
   "Wer weiß schon, was ein Leben ist?|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-21"
+    "geprueft": "2026-12-22"
   },
   "Werwulf|": {
     "tmdb": 1421903,
