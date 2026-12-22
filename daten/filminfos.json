@@ -924,6 +924,26 @@
     ],
     "jahr": "2026"
   },
+  "Arrival|": {
+    "tmdb": 329865,
+    "titel": "Arrival",
+    "geprueft": "2026-12-22",
+    "stimmen": 20428,
+    "poster": "plakate/329865.jpg",
+    "plakatQuelle": "/4gUgPIhPBoamMdbvqHyjMmb2K60.jpg",
+    "bewertung": "7,6",
+    "imdb": "tt2543164",
+    "land": "Vereinigte Staaten",
+    "regie": "Denis Villeneuve",
+    "kinostart": "2016-11-24",
+    "laufzeit": 116,
+    "genres": [
+      "Drama",
+      "Science Fiction",
+      "Mystery"
+    ],
+    "jahr": "2016"
+  },
   "Árru|": {
     "tmdb": 1431677,
     "titel": "Árru",
@@ -941,6 +961,23 @@
       "Musik"
     ],
     "jahr": "2027"
+  },
+  "Arsa|": {
+    "tmdb": 1359206,
+    "titel": "Arsa",
+    "geprueft": "2026-12-22",
+    "stimmen": 0,
+    "poster": "plakate/1359206.jpg",
+    "plakatQuelle": "/aF3CW788Kt6mTAnPForGmdM0ZfG.jpg",
+    "imdb": "tt33484317",
+    "land": "Italien",
+    "regie": "Masbedo",
+    "kinostart": "2026-12-10",
+    "laufzeit": 93,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2026"
   },
   "Ask Tesadüfleri Sever 3|": {
     "nichtGefunden": true,
@@ -1694,8 +1731,22 @@
     "geprueft": "2026-11-24"
   },
   "Berlin – Sinfonie der Großstadt|1927": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-22"
+    "tmdb": 222,
+    "titel": "Berlin, Die Sinfonie der Großstadt",
+    "geprueft": "2026-12-22",
+    "stimmen": 134,
+    "poster": "plakate/222.jpg",
+    "plakatQuelle": "/jE92co3sb86ounZAocQ9SGKJQeZ.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt0017668",
+    "land": "Deutschland",
+    "regie": "Walter Ruttmann",
+    "kinostart": "",
+    "laufzeit": 69,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1927"
   },
   "Berlin. Friedrichstadtpalast|": {
     "nichtGefunden": true,
@@ -3237,6 +3288,26 @@
     ],
     "jahr": "2025"
   },
+  "Das Drama – Noch mal auf Anfang|": {
+    "tmdb": 1325734,
+    "titel": "Das Drama – Noch mal auf Anfang",
+    "geprueft": "2026-12-22",
+    "stimmen": 2257,
+    "poster": "plakate/1325734.jpg",
+    "plakatQuelle": "/yojMKtExmL8a8TOyrT1im8pJF6M.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt33071426",
+    "land": "Vereinigte Staaten",
+    "regie": "Kristoffer Borgli",
+    "kinostart": "2026-04-02",
+    "laufzeit": 106,
+    "genres": [
+      "Liebesfilm",
+      "Komödie",
+      "Drama"
+    ],
+    "jahr": "2026"
+  },
   "Das Eichhörnchen|2026": {
     "tmdb": 683367,
     "titel": "Das Eichhörnchen",
@@ -3556,6 +3627,24 @@
       "Abenteuer"
     ],
     "jahr": "1982"
+  },
+  "Das letzte Geschenk|2017": {
+    "tmdb": 466614,
+    "titel": "Das letzte Geschenk",
+    "geprueft": "2026-12-22",
+    "stimmen": 24,
+    "poster": "plakate/466614.jpg",
+    "plakatQuelle": "/mm5HXLphl830QYieKP3bUmCS793.jpg",
+    "bewertung": "6,1",
+    "imdb": "tt5991974",
+    "land": "Argentinien, Spanien, Polen",
+    "regie": "Pablo Solarz",
+    "kinostart": "",
+    "laufzeit": 91,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2017"
   },
   "Das Mädchen aus der Cherry-Bar|1966": {
     "tmdb": 28270,
@@ -6055,6 +6144,10 @@
     ],
     "jahr": "1987"
   },
+  "Dirty Munich – Bilder (aus) einer schmutzigen Stadt|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
+  },
   "Disclosure Day - Der Tag der Wahrheit|2026": {
     "tmdb": 1275779,
     "titel": "Disclosure Day – Der Tag der Wahrheit",
@@ -6408,8 +6501,23 @@
     "geprueft": "2026-12-12"
   },
   "Dune: Part II|2023": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-22"
+    "tmdb": 693134,
+    "titel": "Dune: Part Two",
+    "geprueft": "2026-12-22",
+    "stimmen": 9398,
+    "poster": "plakate/693134.jpg",
+    "plakatQuelle": "/zYLP7Uiqz6XqoiQLAu4XQ6DRUMz.jpg",
+    "bewertung": "8,1",
+    "imdb": "tt15239678",
+    "land": "Vereinigte Staaten",
+    "regie": "Denis Villeneuve",
+    "kinostart": "2024-02-29",
+    "laufzeit": 167,
+    "genres": [
+      "Science Fiction",
+      "Abenteuer"
+    ],
+    "jahr": "2024"
   },
   "Dune: Part Three 'Early Fan Preview'|2026": {
     "nichtGefunden": true,
@@ -6732,6 +6840,24 @@
       "Drama"
     ],
     "jahr": "1948"
+  },
+  "Eine fantastische Frau|": {
+    "tmdb": 429191,
+    "titel": "Eine fantastische Frau",
+    "geprueft": "2026-12-22",
+    "stimmen": 772,
+    "poster": "plakate/429191.jpg",
+    "plakatQuelle": "/zMWLAwpcEQpxUS7FV08vVudWTiB.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt5639354",
+    "land": "Chile, Deutschland, Spanien, Vereinigte Staaten",
+    "regie": "Sebastián Lelio",
+    "kinostart": "2017-09-07",
+    "laufzeit": 104,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2017"
   },
   "Eine königliche Affäre – Das riskante Leben des Leibarztes Johann Friedrich Struensee|": {
     "tmdb": 343419,
@@ -11397,6 +11523,21 @@
     ],
     "jahr": "1986"
   },
+  "Manni|": {
+    "tmdb": 276750,
+    "titel": "Manning, Brady and Favre: The Quarterbacks",
+    "geprueft": "2026-12-22",
+    "stimmen": 0,
+    "poster": "plakate/276750.jpg",
+    "plakatQuelle": "/lAR78YLVdeSjQe7jApONneHqzme.jpg",
+    "imdb": "tt3281806",
+    "kinostart": "",
+    "laufzeit": 90,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2008"
+  },
   "Manos Tsangaris – Music Is a Frame|2025": {
     "nichtGefunden": true,
     "geprueft": "2026-11-24"
@@ -11455,6 +11596,25 @@
       "Familie"
     ],
     "jahr": "2026"
+  },
+  "Marty Supreme|": {
+    "tmdb": 1317288,
+    "titel": "Marty Supreme",
+    "geprueft": "2026-12-22",
+    "stimmen": 2550,
+    "poster": "plakate/1317288.jpg",
+    "plakatQuelle": "/m3Sj2vnS9o1wcHG1fCpUIhz0Y7e.jpg",
+    "bewertung": "7,4",
+    "imdb": "tt32916440",
+    "land": "Vereinigte Staaten",
+    "regie": "Josh Safdie",
+    "kinostart": "2026-02-26",
+    "laufzeit": 149,
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "jahr": "2025"
   },
   "Mary Lou Williams – Zodiac Suite|2024": {
     "nichtGefunden": true,
@@ -12585,6 +12745,26 @@
     ],
     "jahr": "2026"
   },
+  "No Other Choice|": {
+    "tmdb": 639988,
+    "titel": "No Other Choice",
+    "geprueft": "2026-12-22",
+    "stimmen": 1475,
+    "poster": "plakate/639988.jpg",
+    "plakatQuelle": "/r9IBYBthwVhrLtepz07JJMnilTf.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt1527793",
+    "land": "Südkorea, Frankreich",
+    "regie": "Park Chan-wook",
+    "kinostart": "2026-02-05",
+    "laufzeit": 139,
+    "genres": [
+      "Komödie",
+      "Krimi",
+      "Thriller"
+    ],
+    "jahr": "2025"
+  },
   "Noga|": {
     "tmdb": 1674236,
     "titel": "NOGA",
@@ -12677,6 +12857,10 @@
   "NT: Fleabag|2019": {
     "nichtGefunden": true,
     "geprueft": "2026-11-23"
+  },
+  "NTRec: Fleabag|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
   },
   "Nur ein kleines bisschen Glück|2025": {
     "tmdb": 1255778,
@@ -13899,6 +14083,26 @@
     ],
     "jahr": "2026"
   },
+  "Pulp Fiction|": {
+    "tmdb": 680,
+    "titel": "Pulp Fiction",
+    "geprueft": "2026-12-22",
+    "stimmen": 31626,
+    "poster": "plakate/680.jpg",
+    "plakatQuelle": "/hOg9USqmQmglmr5kGvpyg1XkhqN.jpg",
+    "bewertung": "8,5",
+    "imdb": "tt0110912",
+    "land": "Vereinigte Staaten",
+    "regie": "Quentin Tarantino",
+    "kinostart": "1994-11-03",
+    "laufzeit": 154,
+    "genres": [
+      "Thriller",
+      "Krimi",
+      "Komödie"
+    ],
+    "jahr": "1994"
+  },
   "Pumuckl und das große Missverständnis|": {
     "tmdb": 1290937,
     "titel": "Pumuckl und das große Missverständnis",
@@ -13920,6 +14124,26 @@
   "Purzeltraumtheater: Fli Fla Flockenzauber|": {
     "nichtGefunden": true,
     "geprueft": "2026-11-12"
+  },
+  "Pusher 3|2005": {
+    "tmdb": 11330,
+    "titel": "Pusher 3",
+    "geprueft": "2026-12-22",
+    "stimmen": 474,
+    "poster": "plakate/11330.jpg",
+    "plakatQuelle": "/83RwVfeID1Ro0lFEZJqLfgk4xBz.jpg",
+    "bewertung": "7,2",
+    "imdb": "tt0425379",
+    "land": "Dänemark",
+    "regie": "Nicolas Winding Refn",
+    "kinostart": "2006-04-20",
+    "laufzeit": 104,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Krimi"
+    ],
+    "jahr": "2005"
   },
   "Put Your Soul on Your Hand and Walk|2025": {
     "tmdb": 1465560,
@@ -14478,6 +14702,23 @@
     ],
     "jahr": "1949"
   },
+  "San Domingo|": {
+    "tmdb": 356190,
+    "titel": "San Domingo",
+    "geprueft": "2026-12-22",
+    "stimmen": 4,
+    "poster": "plakate/356190.jpg",
+    "plakatQuelle": "/2OWnkgJaZVaNVqMJSMHFQZMqebe.jpg",
+    "imdb": "tt0066325",
+    "land": "Deutschland",
+    "regie": "Hans-Jürgen Syberberg",
+    "kinostart": "1970-11-10",
+    "laufzeit": 138,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1970"
+  },
   "Sansho Dayu – Ein Leben ohne Freiheit|1954": {
     "tmdb": 20532,
     "titel": "Sansho Dayu - Ein Leben ohne Freiheit",
@@ -14691,6 +14932,20 @@
   "Searching For Soul|": {
     "nichtGefunden": true,
     "geprueft": "2026-11-24"
+  },
+  "Second Round|": {
+    "tmdb": 1733530,
+    "titel": "Second Round Cup Spills and Thrills",
+    "geprueft": "2026-12-22",
+    "stimmen": 0,
+    "poster": "plakate/1733530.jpg",
+    "plakatQuelle": "/pytPw5pdlhXTsFpbSSjrYGn1RDX.jpg",
+    "kinostart": "",
+    "laufzeit": 2,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1924"
   },
   "Sein oder Nichtsein|": {
     "tmdb": 198,
@@ -18175,6 +18430,27 @@
       "Fantasy"
     ],
     "jahr": "2024"
+  },
+  "Weihnachten im wilden Westen|1998": {
+    "tmdb": 35385,
+    "titel": "Weihnachten im wilden Westen",
+    "geprueft": "2026-12-22",
+    "stimmen": 9,
+    "poster": "plakate/35385.jpg",
+    "plakatQuelle": "/xlm0SlkateLi0396bmD0WfS3g2X.jpg",
+    "bewertung": "3,6",
+    "imdb": "tt0133727",
+    "land": "Kanada",
+    "regie": "Ken Jubenvill",
+    "kinostart": "",
+    "laufzeit": 89,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Western",
+      "TV-Film"
+    ],
+    "jahr": "1998"
   },
   "Weihnachten im Zaubereulenwald|2022": {
     "tmdb": 560716,

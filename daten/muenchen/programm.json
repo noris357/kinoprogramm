@@ -6702,6 +6702,15 @@
       "Datum": "2026-12-28"
     },
     {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Arena Filmtheater",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "Astor Film Lounge im Arri",
       "Land": "USA",
@@ -6718,6 +6727,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Astor Film Lounge im Arri",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
     },
     {
       "Titel": "Meine Frau, unsere Schwiegertochter und ich",
@@ -6745,6 +6763,15 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cadillac & Veranda",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -6788,6 +6815,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/bts-world-tour-arirang-in-buenos-aires-2026-1451350"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX München",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Jumanji: Open World",
@@ -6862,6 +6898,24 @@
       "Link": "https://www.city-kinos.de/de/filme/you-can-see-everything"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Kino Solln",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Kino Solln",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
       "Titel": "Alte Liebe",
       "Kino": "Leopold",
       "Land": "Deutschland",
@@ -6869,6 +6923,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/alte-liebe"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Leopold",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "Leopold",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
     },
     {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
@@ -6950,6 +7022,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/emil-und-die-detektive"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Museum-Lichtspiele",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
     },
     {
       "Titel": "Meine Frau, unsere Schwiegertochter und ich",
@@ -7385,6 +7466,14 @@
     },
     {
       "Titel": "Arrival",
+      "Kino": "Cinema München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-18"
+    },
+    {
+      "Titel": "NTRec: Fleabag",
       "Kino": "Cinema München",
       "Land": null,
       "Regisseur:in": null,

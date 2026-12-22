@@ -14604,15 +14604,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CinemaxX Potsdamer Platz",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-24",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Der Kater mit Hut",
       "Kino": "CinemaxX Potsdamer Platz",
       "Land": null,
@@ -14649,15 +14640,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/ebenezer"
     },
     {
-      "Titel": "Edmund und Luzie - Winterabenteuer",
-      "Kino": "CinemaxX Potsdamer Platz",
-      "Land": "Frankreich",
-      "Regisseur:in": "François Narboux",
-      "Produktionsjahr": 2022,
-      "Datum": "2026-12-24",
-      "Link": "https://www.cineamo.com/de-DE/filme/l-hiver-d-edmond-et-lucy"
-    },
-    {
       "Titel": "Jumanji: Open World",
       "Kino": "CinemaxX Potsdamer Platz",
       "Land": null,
@@ -14674,6 +14656,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-24",
       "Link": "https://www.cineamo.com/de-DE/filme/ka-ga"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Latte and the Magic Waterstone",
@@ -15432,15 +15423,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Colosseum Berlin",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-24",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
       "Kino": "Colosseum Berlin",
       "Land": "USA",
@@ -15459,6 +15441,87 @@
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Colosseum Berlin",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Helene Weigel - Revolutionärin im Rampenlicht",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Österreich",
+      "Regisseur:in": "Maria Wischnewski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/helene-weigel-revolutionarin-im-rampenlicht"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Delphi Lux",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Delphi Lux",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "No Good Men",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
+      "Regisseur:in": "Shahrbanoo Sadat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/no-good-men"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
       "Titel": "The Holdovers",
       "Kino": "Delphi Lux",
       "Land": null,
@@ -15466,6 +15529,42 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-24",
       "Link": "https://www.yorck.de/de/filme/the-holdovers"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Delphi Lux",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-24",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Broken English",
@@ -16917,6 +17016,42 @@
       "Link": "https://www.balikino-berlin.de/tickets/"
     },
     {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/wie-verhext"
+    },
+    {
       "Titel": "Follies - Die Lust mit der Liebe",
       "Kino": "Brotfabrik Kino",
       "Land": "Kanada",
@@ -16971,6 +17106,33 @@
       "Link": "https://www.indiekino.de/film/de/wir_das_orchester"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Capitol Dahlem",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
       "Titel": "La bola negra",
       "Kino": "Cinema Paris",
       "Land": "Spanien, Frankreich",
@@ -17005,15 +17167,6 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-25",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
-    },
-    {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CinemaxX Potsdamer Platz",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-25",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Der Kater mit Hut",
@@ -17077,6 +17230,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-25",
       "Link": "https://www.cineamo.com/de-DE/filme/ka-ga"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Latte and the Magic Waterstone",
@@ -17178,15 +17340,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CineMotion Hohenschönhausen",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-25",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Der Kater mit Hut",
       "Kino": "CineMotion Hohenschönhausen",
       "Land": null,
@@ -17248,6 +17401,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-25",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Lieblingsmenschen",
@@ -17988,15 +18150,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Colosseum Berlin",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-25",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Dune: Part Three",
       "Kino": "Colosseum Berlin",
       "Land": "USA",
@@ -18004,6 +18157,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-25",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Colosseum Berlin",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Wir, das Orchester",
@@ -18022,6 +18184,123 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-25",
       "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Der Festländer",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/der-festlander"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/i-play-rocky"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Delphi Lux",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Delphi Lux",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "No Good Men",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
+      "Regisseur:in": "Shahrbanoo Sadat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/no-good-men"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Delphi Lux",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
     },
     {
       "Titel": "Der Regenbogenfisch",
@@ -18591,15 +18870,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Kino Spreehöfe",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-25",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Dune: Part Three",
       "Kino": "Kino Spreehöfe",
       "Land": "USA",
@@ -18616,6 +18886,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-25",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Lieblingsmenschen",
@@ -18724,6 +19003,60 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-25",
       "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Rollberg Kinos",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Rollberg Kinos",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Rollberg Kinos",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Barrio Triste",
@@ -19464,6 +19797,51 @@
       "Link": "https://www.indiekino.de/film/de/zwischen_den_welten_2026"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Yorck Kino",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Yorck Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Yorck Kino",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Zoo Palast",
       "Land": "Frankreich",
@@ -19912,6 +20290,51 @@
       "Link": "https://www.balikino-berlin.de/tickets/"
     },
     {
+      "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/wie-verhext"
+    },
+    {
       "Titel": "Follies - Die Lust mit der Liebe",
       "Kino": "Brotfabrik Kino",
       "Land": "Kanada",
@@ -20002,6 +20425,33 @@
       "Link": "https://www.indiekino.de/film/de/vaterland_2026"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Capitol Dahlem",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
       "Titel": "La bola negra",
       "Kino": "Cinema Paris",
       "Land": "Spanien, Frankreich",
@@ -20036,15 +20486,6 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
-    },
-    {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CinemaxX Potsdamer Platz",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Der Kater mit Hut",
@@ -20108,6 +20549,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-26",
       "Link": "https://www.cineamo.com/de-DE/filme/ka-ga"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Latte and the Magic Waterstone",
@@ -20191,15 +20641,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CineMotion Hohenschönhausen",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Der Kater mit Hut",
       "Kino": "CineMotion Hohenschönhausen",
       "Land": null,
@@ -20261,6 +20702,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-26",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Lieblingsmenschen",
@@ -21028,15 +21478,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Colosseum Berlin",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Dune: Part Three",
       "Kino": "Colosseum Berlin",
       "Land": "USA",
@@ -21044,6 +21485,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Colosseum Berlin",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Broken English",
@@ -21062,6 +21512,177 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
       "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Der Festländer",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/der-festlander"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/from-inside-out"
+    },
+    {
+      "Titel": "Helene Weigel - Revolutionärin im Rampenlicht",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Österreich",
+      "Regisseur:in": "Maria Wischnewski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/helene-weigel-revolutionarin-im-rampenlicht"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/i-play-rocky"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Delphi Lux",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Delphi Lux",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "Leica - Ein Jahrhundert in Bildern",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland",
+      "Regisseur:in": "Reiner Holzemer",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/leica-ein-jahrhundert-in-bildern"
+    },
+    {
+      "Titel": "Minotaurus",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/minotaurus"
+    },
+    {
+      "Titel": "No Good Men",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
+      "Regisseur:in": "Shahrbanoo Sadat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/no-good-men"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Schöne Seelen",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Österreich, Spanien",
+      "Regisseur:in": "Tom Schreiber",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/schone-seelen"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Delphi Lux",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Delphi Lux",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/wildwood"
     },
     {
       "Titel": "Der Regenbogenfisch",
@@ -21116,6 +21737,69 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
       "Link": "mailto:info@filmrausch.de "
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Broken English",
@@ -21631,15 +22315,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Kino Spreehöfe",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Der Regenbogenfisch",
       "Kino": "Kino Spreehöfe",
       "Land": "Deutschland, Schweiz",
@@ -21674,6 +22349,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-26",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -21800,6 +22484,78 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
       "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/i-play-rocky"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Rollberg Kinos",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Rollberg Kinos",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Rollberg Kinos",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Comédie-Française",
@@ -22576,6 +23332,51 @@
       "Link": "https://www.indiekino.de/film/de/you_can_see_everything_2026"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Yorck Kino",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Yorck Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Yorck Kino",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Zoo Palast",
       "Land": "Frankreich",
@@ -23033,6 +23834,60 @@
       "Link": "https://www.balikino-berlin.de/tickets/"
     },
     {
+      "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/auf-der-suche-nach-der-weihnachtswerkstatt"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Helene Weigel - Revolutionärin im Rampenlicht",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Deutschland, Österreich",
+      "Regisseur:in": "Maria Wischnewski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/helene-weigel-revolutionarin-im-rampenlicht"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
       "Titel": "Follies - Die Lust mit der Liebe",
       "Kino": "Brotfabrik Kino",
       "Land": "Kanada",
@@ -23123,6 +23978,33 @@
       "Link": "https://www.indiekino.de/film/de/wir_das_orchester"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Capitol Dahlem",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
       "Titel": "Armee im Schatten",
       "Kino": "Cinema Paris",
       "Land": "F",
@@ -23167,15 +24049,6 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
-    },
-    {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CinemaxX Potsdamer Platz",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Das Neinhorn",
@@ -23259,6 +24132,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/ka-ga"
     },
     {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
       "Titel": "Latte and the Magic Waterstone",
       "Kino": "CinemaxX Potsdamer Platz",
       "Land": null,
@@ -23331,15 +24213,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CineMotion Hohenschönhausen",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Das Neinhorn",
       "Kino": "CineMotion Hohenschönhausen",
       "Land": null,
@@ -23401,6 +24274,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-27",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Lieblingsmenschen",
@@ -24231,15 +25113,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Colosseum Berlin",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Der Preis des Widerstands",
       "Kino": "Colosseum Berlin",
       "Land": null,
@@ -24256,6 +25129,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Colosseum Berlin",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Nurejew",
@@ -24283,6 +25165,159 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
       "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Der Festländer",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/der-festlander"
+    },
+    {
+      "Titel": "Helene Weigel - Revolutionärin im Rampenlicht",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Österreich",
+      "Regisseur:in": "Maria Wischnewski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/helene-weigel-revolutionarin-im-rampenlicht"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/i-play-rocky"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Delphi Lux",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Delphi Lux",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "Leica - Ein Jahrhundert in Bildern",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland",
+      "Regisseur:in": "Reiner Holzemer",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/leica-ein-jahrhundert-in-bildern"
+    },
+    {
+      "Titel": "Minotaurus",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/minotaurus"
+    },
+    {
+      "Titel": "No Good Men",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
+      "Regisseur:in": "Shahrbanoo Sadat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/no-good-men"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Schöne Seelen",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Österreich, Spanien",
+      "Regisseur:in": "Tom Schreiber",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/schone-seelen"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Delphi Lux",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
     },
     {
       "Titel": "Der Regenbogenfisch",
@@ -24348,6 +25383,24 @@
       "Link": "mailto:info@filmrausch.de "
     },
     {
+      "Titel": "Broken English",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": null,
+      "Regisseur:in": "Iain Forsyth und Jane Pollard",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/broken-english"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
       "Titel": "Das Neinhorn",
       "Kino": "Filmtheater am Friedrichshain",
       "Land": null,
@@ -24355,6 +25408,78 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-27",
       "Link": "https://www.yorck.de/de/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/from-inside-out"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Broken English",
@@ -24870,15 +25995,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Kino Spreehöfe",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Das Neinhorn",
       "Kino": "Kino Spreehöfe",
       "Land": null,
@@ -24922,6 +26038,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-27",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -25075,6 +26200,78 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
       "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/i-play-rocky"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Rollberg Kinos",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Rollberg Kinos",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Rollberg Kinos",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Comédie-Française",
@@ -25923,6 +27120,78 @@
       "Link": "https://www.indiekino.de/film/de/zwischen_den_welten_2026"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Yorck Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Yorck Kino",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "Yorck Kino",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/from-inside-out"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Yorck Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Yorck Kino",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Yorck Kino",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Zoo Palast",
       "Land": "Frankreich",
@@ -26371,6 +27640,42 @@
       "Link": "https://www.balikino-berlin.de/tickets/"
     },
     {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/wie-verhext"
+    },
+    {
       "Titel": "Follies - Die Lust mit der Liebe",
       "Kino": "Brotfabrik Kino",
       "Land": "Kanada",
@@ -26434,6 +27739,24 @@
       "Link": "https://www.indiekino.de/film/de/juste_une_illusion-nur_getraeumt"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
       "Titel": "La bola negra",
       "Kino": "Cinema Paris",
       "Land": "Spanien, Frankreich",
@@ -26468,15 +27791,6 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
-    },
-    {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CinemaxX Potsdamer Platz",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-28",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Der Kater mit Hut",
@@ -26540,6 +27854,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-28",
       "Link": "https://www.cineamo.com/de-DE/filme/ka-ga"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Latte and the Magic Waterstone",
@@ -26632,15 +27955,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "CineMotion Hohenschönhausen",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-28",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Der Kater mit Hut",
       "Kino": "CineMotion Hohenschönhausen",
       "Land": null,
@@ -26702,6 +28016,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-28",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Lieblingsmenschen",
@@ -27424,15 +28747,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Colosseum Berlin",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-28",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
       "Kino": "Colosseum Berlin",
       "Land": "USA",
@@ -27451,6 +28765,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Colosseum Berlin",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
       "Titel": "Broken English",
       "Kino": "Delphi Filmpalast",
       "Land": null,
@@ -27467,6 +28790,123 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
       "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Der Festländer",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/der-festlander"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Delphi Lux",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Delphi Lux",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "No Good Men",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
+      "Regisseur:in": "Shahrbanoo Sadat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/no-good-men"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Delphi Lux",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Delphi Lux",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/wildwood"
     },
     {
       "Titel": "Kochschule Schwarz",
@@ -27503,6 +28943,79 @@
       "Produktionsjahr": "2025",
       "Datum": "2026-12-28",
       "Link": "mailto:info@filmrausch.de "
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Sneak Preview",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "?",
+      "Regisseur:in": "?",
+      "Produktionsjahr": 2038,
+      "Datum": "2026-12-28",
+      "Reihe": "Sneak Preview",
+      "Link": "https://www.yorck.de/de/filme/sneak-preview"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Broken English",
@@ -27939,15 +29452,6 @@
       "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
-      "Titel": "Cookery School Schwarz",
-      "Kino": "Kino Spreehöfe",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-28",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
-    },
-    {
       "Titel": "Der Kater mit Hut",
       "Kino": "Kino Spreehöfe",
       "Land": null,
@@ -28000,6 +29504,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-28",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -28117,6 +29630,60 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
       "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Rollberg Kinos",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Rollberg Kinos",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Rollberg Kinos",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Barrio Triste",
@@ -28875,6 +30442,51 @@
       "Link": "https://www.indiekino.de/film/de/zwischen_den_welten_2026"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Yorck Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Yorck Kino",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Yorck Kino",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Zoo Palast",
       "Land": "Frankreich",
@@ -29035,6 +30647,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Astra Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
       "Titel": "Der Kater mit Hut",
       "Kino": "Astra Filmpalast",
       "Land": null,
@@ -29051,6 +30672,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Astra Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -29260,6 +30890,42 @@
       "Link": "https://www.balikino-berlin.de/tickets/"
     },
     {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/wie-verhext"
+    },
+    {
       "Titel": "Follies - Die Lust mit der Liebe",
       "Kino": "Brotfabrik Kino",
       "Land": "Kanada",
@@ -29323,6 +30989,33 @@
       "Link": "https://www.indiekino.de/film/de/wir_das_orchester"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Capitol Dahlem",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
       "Titel": "La bola negra",
       "Kino": "Cinema Paris",
       "Land": "Spanien, Frankreich",
@@ -29366,6 +31059,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/bts-world-tour-arirang-in-buenos-aires-2026-1451350"
     },
     {
       "Titel": "Der Kater mit Hut",
@@ -29431,6 +31133,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/latte-igel-und-der-magische-wasserstein"
     },
     {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
       "Titel": "Rafadan Tayfa: Gordion",
       "Kino": "CinemaxX Potsdamer Platz",
       "Land": null,
@@ -29485,6 +31196,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
       "Titel": "Emil und die Detektive",
       "Kino": "CineMotion Hohenschönhausen",
       "Land": "Deutschland",
@@ -29519,6 +31248,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "2 Aile Arasında",
+      "Kino": "Cineplex Alhambra",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/2-aile-arasinda"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -29566,6 +31304,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Alhambra",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
       "Titel": "Jumanji: Open World",
       "Kino": "Cineplex Alhambra",
       "Land": null,
@@ -29593,6 +31340,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
     },
     {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Neukölln Arcaden",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
       "Titel": "BTS WORLD TOUR [ARIRANG] in Jakarta",
       "Kino": "Cineplex Neukölln Arcaden",
       "Land": null,
@@ -29600,6 +31356,51 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/bts-world-tour-arirang-in-buenos-aires-2026-1451350"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Cineplex Neukölln Arcaden",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Neukölln Arcaden",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Neukölln Arcaden",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Rafadan Tayfa: Gordion",
+      "Kino": "Cineplex Neukölln Arcaden",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/rafadan-tayfa-gordion"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Neukölln Arcaden",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -29627,6 +31428,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/bts-world-tour-arirang-in-buenos-aires-2026-1451350"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Spandau",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Jumanji: Open World",
@@ -29690,6 +31500,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Titania",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Jumanji: Open World",
@@ -30097,13 +31916,13 @@
       "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
-      "Titel": "Cookery School Schwarz",
+      "Titel": "Avengers: Doomsday",
       "Kino": "Colosseum Berlin",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
-      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
       "Titel": "Dune: Part Three",
@@ -30113,6 +31932,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Colosseum Berlin",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Wir, das Orchester",
@@ -30131,6 +31959,123 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Der Festländer",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/der-festlander"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/i-play-rocky"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Delphi Lux",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Delphi Lux",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "No Good Men",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
+      "Regisseur:in": "Shahrbanoo Sadat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/no-good-men"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Delphi Lux",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
     },
     {
       "Titel": "Kochschule Schwarz",
@@ -30176,6 +32121,69 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "mailto:info@filmrausch.de "
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Broken English",
@@ -30574,6 +32582,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Kino Spreehöfe",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
       "Titel": "Bibi Blocksberg - Die total verhexte Zeitreise",
       "Kino": "Kino Spreehöfe",
       "Land": "Deutschland",
@@ -30601,6 +32618,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
     },
     {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Kino Spreehöfe",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Emil und die Detektive",
       "Kino": "Kino Spreehöfe",
       "Land": "Deutschland",
@@ -30608,6 +32634,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/emil-und-die-detektive"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -30725,6 +32760,60 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Rollberg Kinos",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Rollberg Kinos",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Rollberg Kinos",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Barrio Triste",
@@ -30979,6 +33068,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/ebenezer"
+    },
+    {
       "Titel": "Jumanji: Open World",
       "Kino": "UCI Kinowelt am Eastgate",
       "Land": null,
@@ -30986,6 +33084,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/focker-in-law"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -31022,6 +33129,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Jumanji: Open World",
@@ -31123,6 +33248,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/ebenezer"
     },
     {
+      "Titel": "I Play Rocky",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/i-play-rocky"
+    },
+    {
       "Titel": "Jumanji: Open World",
       "Kino": "UCI Luxe Mercedes Platz",
       "Land": null,
@@ -31141,6 +33275,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/ka-ga"
     },
     {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
       "Titel": "The Angry Birds 3 - Der Film",
       "Kino": "UCI Luxe Mercedes Platz",
       "Land": null,
@@ -31157,6 +33300,15 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/wildwood-791523m"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -31310,6 +33462,51 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.indiekino.de/film/de/zwischen_den_welten_2026"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Yorck Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Yorck Kino",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Yorck Kino",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -31652,6 +33849,42 @@
       "Link": "https://www.balikino-berlin.de/tickets/"
     },
     {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Blauer Stern Pankow",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Blauer Stern Pankow",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/wie-verhext"
+    },
+    {
       "Titel": "Follies - Die Lust mit der Liebe",
       "Kino": "Brotfabrik Kino",
       "Land": "Kanada",
@@ -31722,6 +33955,24 @@
       "Produktionsjahr": "2025",
       "Datum": "2026-12-30",
       "Link": "https://www.indiekino.de/film/de/wir_das_orchester"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Capitol Dahlem",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
     },
     {
       "Titel": "La bola negra",
@@ -32138,6 +34389,123 @@
       "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
+      "Titel": "Behemoth! Stücke eines Lebens",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/behemoth-stucke-eines-lebens"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Der Festländer",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/der-festlander"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Delphi Lux",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Delphi Lux",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "No Good Men",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Frankreich, Dänemark, Norwegen, AF",
+      "Regisseur:in": "Shahrbanoo Sadat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/no-good-men"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Delphi Lux",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Delphi Lux",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "Delphi Lux",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/vaterland"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Delphi Lux",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Delphi Lux",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Delphi Lux",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/wildwood"
+    },
+    {
       "Titel": "Auf Wiedersehen",
       "Kino": "Eva-Lichtspiele",
       "Land": "BRD",
@@ -32181,6 +34549,69 @@
       "Produktionsjahr": "2025",
       "Datum": "2026-12-30",
       "Link": "mailto:info@filmrausch.de "
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Filmtheater am Friedrichshain",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
     },
     {
       "Titel": "Broken English",
@@ -32688,6 +35119,60 @@
       "Link": "https://www.yorck.de/de/filme/nur-getraumt"
     },
     {
+      "Titel": "La bola negra",
+      "Kino": "Rollberg Kinos",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/lebewohl-meine-konkubine"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Rollberg Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Rollberg Kinos",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Rollberg Kinos",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Rollberg Kinos",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/you-can-see-everything"
+    },
+    {
       "Titel": "B-Movie: Lust & Sound in West-Berlin",
       "Kino": "Sputnik Südstern",
       "Land": "Deutschland",
@@ -33001,6 +35486,51 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-30",
       "Link": "https://www.indiekino.de/film/de/zwischen_den_welten_2026"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/comedie-francaise"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Yorck Kino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Yorck Kino",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/lieblingsmenschen"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Yorck Kino",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/nur-getraumt"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Yorck Kino",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-30",
+      "Link": "https://www.yorck.de/de/filme/wild-horse-nine"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",

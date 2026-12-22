@@ -142,6 +142,12 @@
         "name": "Alfred Hitchcock"
       }
     ],
+    "222": [
+      {
+        "id": 2798,
+        "name": "Walter Ruttmann"
+      }
+    ],
     "228": [
       {
         "id": 2891,
@@ -428,6 +434,12 @@
       {
         "id": 10001,
         "name": "William Wyler"
+      }
+    ],
+    "680": [
+      {
+        "id": 138,
+        "name": "Quentin Tarantino"
       }
     ],
     "705": [
@@ -1064,6 +1076,12 @@
         "name": "Helmut Käutner"
       }
     ],
+    "11330": [
+      {
+        "id": 21183,
+        "name": "Nicolas Winding Refn"
+      }
+    ],
     "11356": [
       {
         "id": 69300,
@@ -1516,6 +1534,12 @@
       {
         "id": 5970,
         "name": "Pier Paolo Pasolini"
+      }
+    ],
+    "35385": [
+      {
+        "id": 173299,
+        "name": "Ken Jubenvill"
       }
     ],
     "36259": [
@@ -2354,6 +2378,7 @@
         "name": "Hou Cheng"
       }
     ],
+    "276750": [],
     "276907": [
       {
         "id": 4723,
@@ -2440,6 +2465,12 @@
         "name": "Chris McKay"
       }
     ],
+    "329865": [
+      {
+        "id": 137427,
+        "name": "Denis Villeneuve"
+      }
+    ],
     "331482": [
       {
         "id": 45400,
@@ -2469,6 +2500,12 @@
       {
         "id": 17361,
         "name": "Lars Kraume"
+      }
+    ],
+    "356190": [
+      {
+        "id": 227824,
+        "name": "Hans-Jürgen Syberberg"
       }
     ],
     "365555": [],
@@ -2608,6 +2645,12 @@
         "name": "Klaus Marschall"
       }
     ],
+    "429191": [
+      {
+        "id": 1142171,
+        "name": "Sebastián Lelio"
+      }
+    ],
     "433763": [
       {
         "id": 1276771,
@@ -2658,6 +2701,12 @@
       {
         "id": 116306,
         "name": "Richard Dale"
+      }
+    ],
+    "466614": [
+      {
+        "id": 934905,
+        "name": "Pablo Solarz"
       }
     ],
     "470044": [
@@ -2866,6 +2915,12 @@
       {
         "id": 930709,
         "name": "Ken Jacobs"
+      }
+    ],
+    "639988": [
+      {
+        "id": 10099,
+        "name": "Park Chan-wook"
       }
     ],
     "641373": [
@@ -4261,6 +4316,12 @@
         "name": "Kirk Jones"
       }
     ],
+    "1317288": [
+      {
+        "id": 129561,
+        "name": "Josh Safdie"
+      }
+    ],
     "1318435": [
       {
         "id": 2977178,
@@ -4313,6 +4374,12 @@
       {
         "id": 1196816,
         "name": "Jutta Brückner"
+      }
+    ],
+    "1325734": [
+      {
+        "id": 1280021,
+        "name": "Kristoffer Borgli"
       }
     ],
     "1327819": [
@@ -4387,6 +4454,12 @@
       {
         "id": 2845627,
         "name": "Jim Janicek"
+      }
+    ],
+    "1359206": [
+      {
+        "id": 1769654,
+        "name": "Masbedo"
       }
     ],
     "1365598": [
@@ -6167,6 +6240,7 @@
         "name": "Sam Levinson"
       }
     ],
+    "1733530": [],
     "1736478": [
       {
         "id": 1051381,
@@ -6817,6 +6891,16 @@
       "foto": "fotos/2746.jpg",
       "regiearbeiten": 19,
       "letterboxd": "elia-kazan"
+    },
+    "2798": {
+      "name": "Walter Ruttmann",
+      "geprueft": "2026-12-22",
+      "geboren": 1887,
+      "gestorben": 1941,
+      "ort": "Frankfurt-on-Main, Germany",
+      "foto": "fotos/2798.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "walter-ruttmann"
     },
     "2801": {
       "name": "Andrzej Wajda",
@@ -7509,6 +7593,15 @@
       "foto": "fotos/10076.jpg",
       "regiearbeiten": 37,
       "letterboxd": "lewis-gilbert"
+    },
+    "10099": {
+      "name": "Park Chan-wook",
+      "geprueft": "2026-12-22",
+      "geboren": 1963,
+      "ort": "Seoul, South Korea",
+      "foto": "fotos/10099.jpg",
+      "regiearbeiten": 16,
+      "letterboxd": "park-chan-wook"
     },
     "10249": {
       "name": "Volker Schlöndorff",
@@ -10369,6 +10462,15 @@
       "regiearbeiten": 7,
       "letterboxd": "dylan-southern"
     },
+    "129561": {
+      "name": "Josh Safdie",
+      "geprueft": "2026-12-22",
+      "geboren": 1984,
+      "ort": "New York City, New York, USA",
+      "foto": "fotos/129561.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": "josh-safdie"
+    },
     "130030": {
       "name": "Chantal Akerman",
       "geprueft": "2026-11-14",
@@ -10492,6 +10594,12 @@
       "regiearbeiten": 5,
       "letterboxd": ""
     },
+    "173299": {
+      "name": "Ken Jubenvill",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 3,
+      "letterboxd": "ken-jubenvill"
+    },
     "213051": {
       "name": "Hannu Salonen",
       "geprueft": "2026-11-14",
@@ -10564,6 +10672,15 @@
       "foto": "fotos/227525.jpg",
       "regiearbeiten": 7,
       "letterboxd": "shirley-clarke"
+    },
+    "227824": {
+      "name": "Hans-Jürgen Syberberg",
+      "geprueft": "2026-12-22",
+      "geboren": 1935,
+      "ort": "Nossendorf, Germany",
+      "foto": "fotos/227824.jpg",
+      "regiearbeiten": 26,
+      "letterboxd": "hans-jurgen-syberberg"
     },
     "228376": {
       "name": "Yael Hersonski",
@@ -11038,6 +11155,15 @@
       "regiearbeiten": 17,
       "letterboxd": "albert-serra"
     },
+    "934905": {
+      "name": "Pablo Solarz",
+      "geprueft": "2026-12-22",
+      "geboren": 1969,
+      "ort": "Buenos Aires, Argentina",
+      "foto": "fotos/934905.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "pablo-solarz"
+    },
     "939147": {
       "name": "Yeon Sang-ho",
       "geprueft": "2026-11-24",
@@ -11448,6 +11574,16 @@
       "regiearbeiten": 8,
       "letterboxd": "aron-lehmann"
     },
+    "1142171": {
+      "name": "Sebastián Lelio",
+      "geprueft": "2026-12-22",
+      "geboren": 1974,
+      "gestorben": 2026,
+      "ort": "Mendoza, Argentina",
+      "foto": "fotos/1142171.jpg",
+      "regiearbeiten": 10,
+      "letterboxd": "sebastian-lelio"
+    },
     "1144604": {
       "name": "Destin Daniel Cretton",
       "geprueft": "2026-11-14",
@@ -11813,6 +11949,15 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 2,
       "letterboxd": "jan-rahbek"
+    },
+    "1280021": {
+      "name": "Kristoffer Borgli",
+      "geprueft": "2026-12-22",
+      "geboren": 1985,
+      "ort": "Oslo, Norway",
+      "foto": "fotos/1280021.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": "kristoffer-borgli"
     },
     "1282042": {
       "name": "Arkın Aktaç",
@@ -12779,6 +12924,12 @@
       "geprueft": "2026-11-24",
       "regiearbeiten": 2,
       "letterboxd": "eti-tsicko"
+    },
+    "1769654": {
+      "name": "Masbedo",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 2,
+      "letterboxd": "masbedo"
     },
     "1774224": {
       "name": "Nicolas Athané",

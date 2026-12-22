@@ -2,6 +2,16 @@
   "hinweis": "Kommende Filme ohne TMDB-Treffer, erzeugt von tools/pruefliste.ps1, nicht von Hand bearbeiten.",
   "filme": [
     {
+      "schluessel": "Dirty Munich – Bilder (aus) einer schmutzigen Stadt|",
+      "titel": "Dirty Munich – Bilder (aus) einer schmutzigen Stadt",
+      "jahr": null,
+      "regie": null,
+      "kino": "Werkstattkino",
+      "ersterTermin": "2026-12-22",
+      "link": null,
+      "seit": "2026-12-22"
+    },
+    {
       "schluessel": "Familienweihnachten|",
       "titel": "Familienweihnachten",
       "jahr": null,
@@ -30,6 +40,16 @@
       "ersterTermin": "2027-01-08",
       "link": "https://www.yorck.de/de/filme/kingdom-of-the-evening-we-the-surfers",
       "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "NTRec: Fleabag|",
+      "titel": "NTRec: Fleabag",
+      "jahr": null,
+      "regie": null,
+      "kino": "Cinema München",
+      "ersterTermin": "2027-01-18",
+      "link": null,
+      "seit": "2026-12-22"
     },
     {
       "schluessel": "Tatort – Zwei minus Eins gleich Null|",

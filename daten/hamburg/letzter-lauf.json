@@ -28,7 +28,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-22",
       "bestaetigt": 51,
-      "neu": 6,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -57,8 +57,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 27,
-      "neu": 42,
+      "bestaetigt": 62,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 25,
-      "neu": 45,
+      "bestaetigt": 63,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 22,
-      "neu": 28,
+      "bestaetigt": 45,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -108,7 +108,7 @@
       "von": "2026-12-22",
       "bis": "2027-01-06",
       "bestaetigt": 78,
-      "neu": 5,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-28",
-      "bestaetigt": 9,
-      "neu": 7,
+      "bestaetigt": 12,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -188,7 +188,7 @@
       "von": "2026-12-22",
       "bis": "2027-02-10",
       "bestaetigt": 65,
-      "neu": 8,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -198,7 +198,7 @@
       "von": "2026-12-22",
       "bis": "2027-03-22",
       "bestaetigt": 30,
-      "neu": 2,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -217,9 +217,9 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 80,
-      "neu": 14,
-      "entfernt": 5
+      "bestaetigt": 82,
+      "neu": 10,
+      "entfernt": 0
     },
     {
       "kino": "UCI Hamburg-Wandsbek",
@@ -227,9 +227,9 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 83,
-      "neu": 14,
-      "entfernt": 11
+      "bestaetigt": 84,
+      "neu": 19,
+      "entfernt": 0
     },
     {
       "kino": "Zeise Kinos",
@@ -237,14 +237,13 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-03-28",
-      "bestaetigt": 120,
-      "neu": 10,
-      "entfernt": 4
+      "bestaetigt": 118,
+      "neu": 14,
+      "entfernt": 2
     }
   ],
   "neueFilme": [
-    "BTS WORLD TOUR [ARIRANG] in Jakarta",
-    "Latte and the Magic Waterstone"
+    "Musk"
   ],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",

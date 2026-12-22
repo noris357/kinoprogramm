@@ -42347,6 +42347,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "UCI Hamburg-Mundsburg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
       "Titel": "Der Perfekte Urlaub",
       "Kino": "UCI Hamburg-Mundsburg",
       "Land": "Deutschland",
@@ -42401,6 +42410,42 @@
       "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
     },
     {
+      "Titel": "Wie verhext",
+      "Kino": "UCI Hamburg-Mundsburg",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
       "Titel": "BTS WORLD TOUR [ARIRANG] in Jakarta",
       "Kino": "UCI Hamburg-Wandsbek",
       "Land": null,
@@ -42408,6 +42453,60 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/bts-world-tour-arirang-in-buenos-aires-2026-1451350"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Festtagsspaß mit Peppa - Das Kinoerlebnis",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": "Großbritannien",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/festive-fun-with-peppa"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
@@ -43438,6 +43537,14 @@
       "Land": "Frankreich",
       "Regisseur:in": "Alexandre Heboyan",
       "Produktionsjahr": 2026,
+      "Datum": "2026-12-31"
+    },
+    {
+      "Titel": "Club Kid",
+      "Kino": "Zeise Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
       "Datum": "2026-12-31"
     },
     {
@@ -45673,6 +45780,14 @@
       "Reihe": "BRIGITTE HELM"
     },
     {
+      "Titel": "Club Kid",
+      "Kino": "Zeise Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-18"
+    },
+    {
       "Titel": "Der Schöne Mittwoch präsentiert von radioeins: Eine Schule für Jane Cumming",
       "Kino": "Zeise Kinos",
       "Land": null,
@@ -45854,6 +45969,14 @@
       "Datum": "2027-01-21"
     },
     {
+      "Titel": "Musk",
+      "Kino": "Zeise Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-21"
+    },
+    {
       "Titel": "Days of Heaven",
       "Kino": "Metropolis Hamburg",
       "Land": null,
@@ -45967,6 +46090,14 @@
     },
     {
       "Titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
+      "Kino": "Zeise Kinos",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-24"
+    },
+    {
+      "Titel": "Musk",
       "Kino": "Zeise Kinos",
       "Land": null,
       "Regisseur:in": null,
@@ -46469,14 +46600,6 @@
       "Datum": "2027-02-21"
     },
     {
-      "Titel": "Jackpot - Bei Geld hört die Familie auf",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-02-21"
-    },
-    {
       "Titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
       "Kino": "Zeise Kinos",
       "Land": null,
@@ -46566,14 +46689,6 @@
     },
     {
       "Titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-03-21"
-    },
-    {
-      "Titel": "Wicker",
       "Kino": "Zeise Kinos",
       "Land": null,
       "Regisseur:in": null,

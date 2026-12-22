@@ -106779,6 +106779,24 @@
       "Link": "https://www.cinecitta.de/filme/zwischen-den-welten/"
     },
     {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Cineplex Fürth",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Auf Der Suche Nach Der Weihnachtswerkstatt",
       "Kino": "Cineplex Fürth",
       "Land": null,
@@ -106806,6 +106824,15 @@
       "Link": "https://www.cineplex.de/fuerth/"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
       "Kino": "Cineplex Fürth",
       "Land": null,
@@ -106829,6 +106856,15 @@
       "Land": "Deutschland",
       "Regisseur:in": "Helena Hufnagel",
       "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
       "Datum": "2026-12-29",
       "Link": "https://www.cineplex.de/fuerth/"
     },
