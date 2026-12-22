@@ -54,6 +54,12 @@
         "name": "Martin Scorsese"
       }
     ],
+    "105": [
+      {
+        "id": 24,
+        "name": "Robert Zemeckis"
+      }
+    ],
     "106": [
       {
         "id": 1090,
@@ -270,6 +276,12 @@
         "name": "Sergio Leone"
       }
     ],
+    "406": [
+      {
+        "id": 2406,
+        "name": "Mathieu Kassovitz"
+      }
+    ],
     "411": [
       {
         "id": 5524,
@@ -372,6 +384,12 @@
         "name": "Fernando Meirelles"
       }
     ],
+    "601": [
+      {
+        "id": 488,
+        "name": "Steven Spielberg"
+      }
+    ],
     "603": [
       {
         "id": 9340,
@@ -404,6 +422,12 @@
       {
         "id": 9049,
         "name": "Victor Fleming"
+      }
+    ],
+    "638": [
+      {
+        "id": 5602,
+        "name": "David Lynch"
       }
     ],
     "639": [
@@ -522,6 +546,12 @@
       {
         "id": 13563,
         "name": "Norman Jewison"
+      }
+    ],
+    "901": [
+      {
+        "id": 13848,
+        "name": "Charlie Chaplin"
       }
     ],
     "905": [
@@ -660,6 +690,12 @@
         "name": "Terry Gilliam"
       }
     ],
+    "1923": [
+      {
+        "id": 5602,
+        "name": "David Lynch"
+      }
+    ],
     "2005": [
       {
         "id": 716,
@@ -764,6 +800,12 @@
       {
         "id": 37861,
         "name": "Milton Rosmer"
+      }
+    ],
+    "4695": [
+      {
+        "id": 36992,
+        "name": "Loriot"
       }
     ],
     "4925": [
@@ -1646,6 +1688,12 @@
         "name": "Josef von Sternberg"
       }
     ],
+    "43379": [
+      {
+        "id": 12329,
+        "name": "Vittorio De Sica"
+      }
+    ],
     "43430": [
       {
         "id": 107669,
@@ -2140,6 +2188,12 @@
         "name": "Helmut Käutner"
       }
     ],
+    "149427": [
+      {
+        "id": 22558,
+        "name": "Nils Gaup"
+      }
+    ],
     "149871": [
       {
         "id": 628,
@@ -2495,6 +2549,12 @@
         "name": "Rosa von Praunheim"
       }
     ],
+    "346698": [
+      {
+        "id": 45400,
+        "name": "Greta Gerwig"
+      }
+    ],
     "351872": [],
     "355065": [
       {
@@ -2707,6 +2767,20 @@
       {
         "id": 934905,
         "name": "Pablo Solarz"
+      }
+    ],
+    "469310": [
+      {
+        "id": 587167,
+        "name": "Philip Einstein Lipski"
+      },
+      {
+        "id": 123248,
+        "name": "Jørgen Lerdam"
+      },
+      {
+        "id": 1870539,
+        "name": "Amalie Næsby Fick"
       }
     ],
     "470044": [
@@ -3141,6 +3215,12 @@
       {
         "id": 3296561,
         "name": "Noemi Schory"
+      }
+    ],
+    "896536": [
+      {
+        "id": 1627142,
+        "name": "Isaiah Saxon"
       }
     ],
     "901245": [],
@@ -3804,6 +3884,12 @@
       {
         "id": 1101410,
         "name": "Dave Green"
+      }
+    ],
+    "1205515": [
+      {
+        "id": 2425998,
+        "name": "Eva Victor"
       }
     ],
     "1205547": [
@@ -6824,6 +6910,15 @@
       "regiearbeiten": 45,
       "letterboxd": "harun-farocki"
     },
+    "2406": {
+      "name": "Mathieu Kassovitz",
+      "geprueft": "2026-12-22",
+      "geboren": 1967,
+      "ort": "Paris, Ile-de-France, France",
+      "foto": "fotos/2406.jpg",
+      "regiearbeiten": 7,
+      "letterboxd": "mathieu-kassovitz"
+    },
     "2428": {
       "name": "Ernst Lubitsch",
       "geprueft": "2026-11-14",
@@ -7745,6 +7840,16 @@
       "regiearbeiten": 56,
       "letterboxd": ""
     },
+    "12329": {
+      "name": "Vittorio De Sica",
+      "geprueft": "2026-12-22",
+      "geboren": 1901,
+      "gestorben": 1974,
+      "ort": "Sora, Frosinone, Lazio, Italy",
+      "foto": "fotos/12329.jpg",
+      "regiearbeiten": 32,
+      "letterboxd": ""
+    },
     "12361": {
       "name": "Karl Hartl",
       "geprueft": "2026-12-14",
@@ -8451,6 +8556,15 @@
       "regiearbeiten": 10,
       "letterboxd": "michael-showalter"
     },
+    "22558": {
+      "name": "Nils Gaup",
+      "geprueft": "2026-12-22",
+      "geboren": 1955,
+      "ort": "Kautokeino, Norway",
+      "foto": "fotos/22558.jpg",
+      "regiearbeiten": 12,
+      "letterboxd": "nils-gaup"
+    },
     "22676": {
       "name": "Ole Bornedal",
       "geprueft": "2026-11-24",
@@ -8828,6 +8942,16 @@
       "foto": "fotos/36842.jpg",
       "regiearbeiten": 44,
       "letterboxd": "rudolf-jugert"
+    },
+    "36992": {
+      "name": "Loriot",
+      "geprueft": "2026-12-22",
+      "geboren": 1923,
+      "gestorben": 2011,
+      "ort": "Brandenburg, Germany",
+      "foto": "fotos/36992.jpg",
+      "regiearbeiten": 8,
+      "letterboxd": ""
     },
     "37360": {
       "name": "Henry Hathaway",
@@ -11033,6 +11157,12 @@
       "regiearbeiten": 3,
       "letterboxd": "anna-koch"
     },
+    "587167": {
+      "name": "Philip Einstein Lipski",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 2,
+      "letterboxd": "philip-einstein-lipski"
+    },
     "587202": {
       "name": "Oliver Dieckmann",
       "geprueft": "2026-11-14",
@@ -12715,6 +12845,15 @@
       "regiearbeiten": 4,
       "letterboxd": "anu-aun"
     },
+    "1627142": {
+      "name": "Isaiah Saxon",
+      "geprueft": "2026-12-22",
+      "geboren": 1983,
+      "ort": "Aptos, California, USA",
+      "foto": "fotos/1627142.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "isaiah-saxon"
+    },
     "1628907": {
       "name": "Marc-Uwe Kling",
       "geprueft": "2026-11-24",
@@ -13050,6 +13189,12 @@
       "foto": "fotos/1864582.jpg",
       "regiearbeiten": 3,
       "letterboxd": "david-freyne"
+    },
+    "1870539": {
+      "name": "Amalie Næsby Fick",
+      "geprueft": "2026-12-22",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "1894891": {
       "name": "Natascha Beller",
@@ -13545,6 +13690,15 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 0,
       "letterboxd": "yuka-sato"
+    },
+    "2425998": {
+      "name": "Eva Victor",
+      "geprueft": "2026-12-22",
+      "geboren": 1994,
+      "ort": "Paris, France",
+      "foto": "fotos/2425998.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "eva-victor"
     },
     "2428134": {
       "name": "Valery Carnoy",

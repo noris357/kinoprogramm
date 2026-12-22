@@ -182,6 +182,18 @@
       "jahr": 1960
     }
   ],
+  "680": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes Originaldrehbuch",
+      "jahr": 1995
+    },
+    {
+      "preis": "palme",
+      "kategorie": "Goldene Palme",
+      "jahr": 1994
+    }
+  ],
   "705": [
     {
       "preis": "oscar",
@@ -385,6 +397,13 @@
       "preis": "oscar",
       "kategorie": "Bestes Originaldrehbuch",
       "jahr": 1969
+    }
+  ],
+  "43379": [
+    {
+      "preis": "palme",
+      "kategorie": "Goldene Palme",
+      "jahr": null
     }
   ],
   "44018": [

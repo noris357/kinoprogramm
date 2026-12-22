@@ -106824,6 +106824,24 @@
       "Link": "https://www.cineplex.de/fuerth/"
     },
     {
+      "Titel": "Der Perfekte Urlaub",
+      "Kino": "Cineplex Fürth",
+      "Land": "Deutschland",
+      "Regisseur:in": "Bora Dagtekin",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "Cineplex Fürth",
       "Land": "USA",
@@ -106855,6 +106873,15 @@
       "Kino": "Cineplex Fürth",
       "Land": "Deutschland",
       "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineplex.de/fuerth/"
@@ -110536,6 +110563,15 @@
       "Datum": "2027-03-13",
       "Reihe": "Kinderkino",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485142/2027-03-12/15-00"
+    },
+    {
+      "Titel": "Sorry, Baby",
+      "Kino": "Casablanca Nürnberg",
+      "Land": null,
+      "Regisseur:in": "Eva Victor",
+      "Produktionsjahr": "2025",
+      "Datum": "2027-03-14",
+      "Link": "https://www.casablanca-nuernberg.de/event/faserblanca_sorry"
     },
     {
       "Titel": "Wise Woman - Fünf Hebammen, Fünf Kulturen",

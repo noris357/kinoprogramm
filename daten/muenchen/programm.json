@@ -1167,6 +1167,15 @@
       "Datum": "2026-12-23"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-23",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX München",
       "Land": "USA",
@@ -2111,6 +2120,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/ka-ga"
     },
     {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-24",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Kino Solln",
       "Land": "Frankreich",
@@ -2323,7 +2350,7 @@
       "Regisseur:in": "Alexandre Heboyan",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-24",
-      "Link": "https://www.cineamo.com/de-DE/filme/778154"
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Der Kater mit Hut",
@@ -2332,7 +2359,7 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2026-12-24",
-      "Link": "https://www.cineamo.com/de-DE/filme/804288"
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
     },
     {
       "Titel": "The Miracle Club",
@@ -2350,7 +2377,7 @@
       "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
       "Produktionsjahr": null,
       "Datum": "2026-12-24",
-      "Link": "https://www.cineamo.com/de-DE/filme/1165827"
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
@@ -2372,12 +2399,39 @@
     },
     {
       "Titel": "Comédie-Française",
+      "Kino": "ABC Kino München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "ABC Kino München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "ABC Kino München",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Comédie-Française",
       "Kino": "Arena Filmtheater",
       "Land": "Frankreich",
       "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-25",
-      "Link": "https://www.cineamo.com/de-DE/filme/1130608"
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
@@ -2567,6 +2621,15 @@
       "Datum": "2026-12-25"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX München",
       "Land": "USA",
@@ -2574,6 +2637,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-25",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
     },
     {
       "Titel": "Dune: Part Three",
@@ -2592,6 +2664,24 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-25",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Comédie-Française",
@@ -3139,7 +3229,7 @@
       "Regisseur:in": "Alexandre Heboyan",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-25",
-      "Link": "https://www.cineamo.com/de-DE/filme/778154"
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Dune: Part Three",
@@ -3166,7 +3256,7 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2026-12-25",
-      "Link": "https://www.cineamo.com/de-DE/filme/1108147"
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "The Miracle Club",
@@ -3205,6 +3295,42 @@
       "Link": "https://www.neuesrottmann.de/de/programm/1692885"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Royal Filmpalast",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
       "Titel": "Liebe braucht keine Ferien",
       "Kino": "Royal Filmpalast",
       "Land": "USA",
@@ -3212,6 +3338,33 @@
       "Produktionsjahr": 2006,
       "Datum": "2026-12-25",
       "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-25",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Studio Isabella",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-25",
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
@@ -3276,12 +3429,39 @@
     },
     {
       "Titel": "Comédie-Française",
+      "Kino": "ABC Kino München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "ABC Kino München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Vaterland",
+      "Kino": "ABC Kino München",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Comédie-Française",
       "Kino": "Arena Filmtheater",
       "Land": "Frankreich",
       "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/1130608"
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
       "Titel": "Coward",
@@ -3489,6 +3669,15 @@
       "Datum": "2026-12-26"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX München",
       "Land": "USA",
@@ -3496,6 +3685,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX München",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
     },
     {
       "Titel": "Dune: Part Three",
@@ -3514,6 +3721,33 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-26",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Latte and the Magic Waterstone",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/412626"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Comédie-Française",
@@ -4195,7 +4429,7 @@
       "Regisseur:in": "Alexandre Heboyan",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/778154"
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Der Kater mit Hut",
@@ -4204,7 +4438,7 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/804288"
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
     },
     {
       "Titel": "Dune: Part Three",
@@ -4222,7 +4456,7 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/1108147"
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Lieblingsmenschen",
@@ -4231,7 +4465,7 @@
       "Regisseur:in": "Helena Hufnagel",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/861080"
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
     },
     {
       "Titel": "Wie verhext",
@@ -4240,7 +4474,7 @@
       "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
       "Produktionsjahr": null,
       "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/1165827"
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Wild Horse Nine",
@@ -4249,7 +4483,7 @@
       "Regisseur:in": "Martin McDonagh",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-26",
-      "Link": "https://www.cineamo.com/de-DE/filme/640640"
+      "Link": "https://www.cineamo.com/de-DE/filme/wild-horse-nine"
     },
     {
       "Titel": "Schöne Seelen",
@@ -4288,6 +4522,60 @@
       "Link": "https://www.neuesrottmann.de/de/programm/1649966"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Royal Filmpalast",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-26",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
       "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
       "Kino": "Studio Isabella",
       "Land": null,
@@ -4295,6 +4583,15 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-26",
       "Link": "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Studio Isabella",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-26",
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
       "Titel": "Fjord",
@@ -4376,12 +4673,48 @@
     },
     {
       "Titel": "Comédie-Française",
+      "Kino": "ABC Kino München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "ABC Kino München",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "ABC Kino München",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "ABC Kino München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Comédie-Française",
       "Kino": "Arena Filmtheater",
       "Land": "Frankreich",
       "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/1130608"
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
       "Titel": "Der Regenbogenfisch",
@@ -4634,6 +4967,15 @@
       "Datum": "2026-12-27"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX München",
       "Land": "USA",
@@ -4641,6 +4983,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/1243428"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
     },
     {
       "Titel": "Dune: Part Three",
@@ -4659,6 +5019,33 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-27",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Latte and the Magic Waterstone",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/412626"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Comédie-Française",
@@ -5483,7 +5870,7 @@
       "Regisseur:in": "Alexandre Heboyan",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/778154"
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
       "Titel": "Der Kater mit Hut",
@@ -5492,7 +5879,7 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/804288"
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
     },
     {
       "Titel": "Dune: Part Three",
@@ -5519,7 +5906,7 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/1108147"
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Kommissar Jennerwein - Hochsaison",
@@ -5528,7 +5915,7 @@
       "Regisseur:in": "Hannu Salonen",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/1213251"
+      "Link": "https://www.cineamo.com/de-DE/filme/kommissar-jennerwein-hochsaison"
     },
     {
       "Titel": "Lieblingsmenschen",
@@ -5537,7 +5924,7 @@
       "Regisseur:in": "Helena Hufnagel",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/861080"
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
     },
     {
       "Titel": "Wie verhext",
@@ -5546,7 +5933,7 @@
       "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
       "Produktionsjahr": null,
       "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/1165827"
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Wild Horse Nine",
@@ -5555,7 +5942,7 @@
       "Regisseur:in": "Martin McDonagh",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-27",
-      "Link": "https://www.cineamo.com/de-DE/filme/640640"
+      "Link": "https://www.cineamo.com/de-DE/filme/wild-horse-nine"
     },
     {
       "Titel": "Heimsuchung - Eine Jahrhundertgeschichte",
@@ -5594,6 +5981,60 @@
       "Link": "https://www.neuesrottmann.de/de/programm/1598110"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Royal Filmpalast",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-27",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
       "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
       "Kino": "Studio Isabella",
       "Land": null,
@@ -5601,6 +6042,15 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-27",
       "Link": "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Studio Isabella",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
@@ -5639,6 +6089,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
+      "Titel": "Leica - Ein Jahrhundert in Bildern",
+      "Kino": "Theatiner Filmkunst",
+      "Land": "Deutschland",
+      "Regisseur:in": "Reiner Holzemer",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-27",
+      "Link": "https://www.cineamo.com/de-DE/filme/leica-a-century-of-vision"
+    },
+    {
       "Titel": "Nur geträumt",
       "Kino": "Theatiner Filmkunst",
       "Land": "Frankreich",
@@ -5674,12 +6133,48 @@
     },
     {
       "Titel": "Comédie-Française",
+      "Kino": "ABC Kino München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "ABC Kino München",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "ABC Kino München",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "ABC Kino München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://leopold-abckinos.de/programm/programm"
+    },
+    {
+      "Titel": "Comédie-Française",
       "Kino": "Arena Filmtheater",
       "Land": "Frankreich",
       "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
-      "Link": "https://www.cineamo.com/de-DE/filme/1130608"
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
     },
     {
       "Titel": "Eternity",
@@ -5878,6 +6373,15 @@
       "Datum": "2026-12-28"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX München",
       "Land": "USA",
@@ -5885,6 +6389,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX München",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
     },
     {
       "Titel": "Dune: Part Three",
@@ -5903,6 +6425,33 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-28",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Latte and the Magic Waterstone",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/412626"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Comédie-Française",
@@ -6584,7 +7133,7 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2026-12-28",
-      "Link": "https://www.cineamo.com/de-DE/filme/1108147"
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Lieblingsmenschen",
@@ -6593,7 +7142,7 @@
       "Regisseur:in": "Helena Hufnagel",
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
-      "Link": "https://www.cineamo.com/de-DE/filme/861080"
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
     },
     {
       "Titel": "The Miracle Club",
@@ -6611,7 +7160,7 @@
       "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
       "Produktionsjahr": null,
       "Datum": "2026-12-28",
-      "Link": "https://www.cineamo.com/de-DE/filme/1165827"
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
@@ -6630,6 +7179,69 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-28",
       "Link": "https://www.neuesrottmann.de/de/programm/1880611"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Royal Filmpalast",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Dune",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2021,
+      "Datum": "2026-12-28",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Royal Filmpalast",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-28",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://royal-muenchen.de/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Royal Filmpalast",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-28",
+      "Link": "https://royal-muenchen.de/"
     },
     {
       "Titel": "Comédie-Française",
@@ -6702,6 +7314,15 @@
       "Datum": "2026-12-28"
     },
     {
+      "Titel": "Comédie-Française",
+      "Kino": "Arena Filmtheater",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
+    },
+    {
       "Titel": "Der Regenbogenfisch",
       "Kino": "Arena Filmtheater",
       "Land": "Deutschland, Schweiz",
@@ -6709,6 +7330,60 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "Arena Filmtheater",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/from-inside-out-die-architektur-von-peter-zumthor"
+    },
+    {
+      "Titel": "La bola negra",
+      "Kino": "Arena Filmtheater",
+      "Land": "Spanien, Frankreich",
+      "Regisseur:in": "Javier Ambrossi, Javier Calvo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/la-bola-negra"
+    },
+    {
+      "Titel": "Lebewohl, meine Konkubine",
+      "Kino": "Arena Filmtheater",
+      "Land": "Hongkong, China, Taiwan",
+      "Regisseur:in": "Chen Kaige",
+      "Produktionsjahr": "1993",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/farewell-my-concubine"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Arena Filmtheater",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Arena Filmtheater",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Astor Cinema Lounge im Bayerischen Hof",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Dune: Part Three",
@@ -6747,6 +7422,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/focker-in-law"
     },
     {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Astor Film Lounge im Arri",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/wild-horse-nine"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Cadillac & Veranda",
       "Land": "Frankreich",
@@ -6763,6 +7447,24 @@
       "Produktionsjahr": "2026",
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cadillac & Veranda",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cadillac & Veranda",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Wie verhext",
@@ -6799,6 +7501,15 @@
       "Datum": "2026-12-29"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX München",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Avengers: Doomsday",
       "Kino": "CinemaxX München",
       "Land": "USA",
@@ -6817,6 +7528,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/bts-world-tour-arirang-in-buenos-aires-2026-1451350"
     },
     {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX München",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "CinemaxX München",
       "Land": "USA",
@@ -6833,6 +7562,33 @@
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Latte and the Magic Waterstone",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/412626"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX München",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Comédie-Française",
@@ -6907,6 +7663,60 @@
       "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Kino Solln",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Kino Solln",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Kino Solln",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Kino Solln",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/juste-une-illusion"
+    },
+    {
+      "Titel": "Schöne Seelen",
+      "Kino": "Kino Solln",
+      "Land": "Deutschland, Österreich, Spanien",
+      "Regisseur:in": "Tom Schreiber",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/schoene-seelen"
+    },
+    {
+      "Titel": "The Miracle Club",
+      "Kino": "Kino Solln",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-miracle-club"
+    },
+    {
       "Titel": "Wie verhext",
       "Kino": "Kino Solln",
       "Land": null,
@@ -6943,6 +7753,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Leopold",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
       "Kino": "Leopold",
       "Land": "Deutschland, Schweiz",
@@ -6952,6 +7771,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/from-inside-out-die-architektur-von-peter-zumthor"
     },
     {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Leopold",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
       "Titel": "Vaterland",
       "Kino": "Leopold",
       "Land": "Deutschland, Polen, Frankreich",
@@ -6959,6 +7787,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/ojczyzna"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Leopold",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "Leopold",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/you-can-see-everything"
     },
     {
       "Titel": "Zwischen den Welten",
@@ -6979,6 +7825,42 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Der Festländer",
+      "Kino": "Monopol München",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-incomer"
+    },
+    {
+      "Titel": "Die Odyssee",
+      "Kino": "Monopol München",
+      "Land": "USA",
+      "Regisseur:in": "Christopher Nolan",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-odyssey-2026"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Monopol München",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Follies - Die Lust mit der Liebe",
+      "Kino": "Monopol München",
+      "Land": "Kanada",
+      "Regisseur:in": "Alexandre Auger + Eric K. Boulianne",
+      "Produktionsjahr": 2025,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/folichonneries"
+    },
+    {
       "Titel": "Leica - Ein Jahrhundert in Bildern",
       "Kino": "Monopol München",
       "Land": "Deutschland",
@@ -6986,6 +7868,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/leica-a-century-of-vision"
+    },
+    {
+      "Titel": "We Are All Strangers",
+      "Kino": "Monopol München",
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/we-are-all-strangers"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Monopol München",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/wild-horse-nine"
     },
     {
       "Titel": "Wildwood",
@@ -6997,6 +7897,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/wildwood-791523m"
     },
     {
+      "Titel": "You Can See Everything",
+      "Kino": "Monopol München",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/you-can-see-everything"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Museum-Lichtspiele",
       "Land": "Frankreich",
@@ -7004,6 +7913,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
       "Titel": "Checker Tobi 3",
@@ -7015,6 +7933,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/checker-tobi-3-die-heimliche-herrscherin-der-erde"
     },
     {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
       "Titel": "Emil und die Detektive",
       "Kino": "Museum-Lichtspiele",
       "Land": "Deutschland",
@@ -7022,6 +7958,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.cineamo.com/de-DE/filme/emil-und-die-detektive"
+    },
+    {
+      "Titel": "I Play Rocky",
+      "Kino": "Museum-Lichtspiele",
+      "Land": null,
+      "Regisseur:in": "Peter Farrelly",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/i-play-rocky"
     },
     {
       "Titel": "Jumanji: Open World",
@@ -7051,6 +7996,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/pumuckl-und-das-grosse-missverstaendnis"
     },
     {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Museum-Lichtspiele",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
       "Titel": "Weihnachten im wilden Westen",
       "Kino": "Museum-Lichtspiele",
       "Land": null,
@@ -7069,13 +8023,112 @@
       "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
+      "Titel": "You Can See Everything",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/you-can-see-everything"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Neues Maxim",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Neues Maxim",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "Neues Maxim",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/from-inside-out-die-architektur-von-peter-zumthor"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Neues Maxim",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Neues Maxim",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/juste-une-illusion"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Neues Maxim",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/wild-horse-nine"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Neues Rex",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "Neues Rex",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/from-inside-out-die-architektur-von-peter-zumthor"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Neues Rex",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "The Miracle Club",
+      "Kino": "Neues Rex",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-miracle-club"
+    },
+    {
       "Titel": "Wie verhext",
       "Kino": "Neues Rex",
       "Land": null,
       "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
       "Produktionsjahr": null,
       "Datum": "2026-12-29",
-      "Link": "https://www.cineamo.com/de-DE/filme/1165827"
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Kommissar Jennerwein - Hochsaison",
@@ -7094,6 +8147,60 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-29",
       "Link": "https://www.neuesrottmann.de/de/programm/1880611"
+    },
+    {
+      "Titel": "Broken English",
+      "Kino": "Studio Isabella",
+      "Land": null,
+      "Regisseur:in": "Iain Forsyth und Jane Pollard",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/broken-english"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Studio Isabella",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Studio Isabella",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/juste-une-illusion"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Theatiner Filmkunst",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
+    },
+    {
+      "Titel": "Helene Weigel - Revolutionärin im Rampenlicht",
+      "Kino": "Theatiner Filmkunst",
+      "Land": "Deutschland, Österreich",
+      "Regisseur:in": "Maria Wischnewski",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/helene-weigel-revolutionaerin-im-rampenlicht"
+    },
+    {
+      "Titel": "Nur geträumt",
+      "Kino": "Theatiner Filmkunst",
+      "Land": "Frankreich",
+      "Regisseur:in": "Éric Toledano, Olivier Nakache",
+      "Produktionsjahr": 2026,
+      "Datum": "2026-12-29",
+      "Link": "https://www.cineamo.com/de-DE/filme/juste-une-illusion"
     },
     {
       "Titel": "Bearcave",

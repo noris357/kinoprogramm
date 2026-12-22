@@ -28,7 +28,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-22",
       "bestaetigt": 51,
-      "neu": 5,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -67,9 +67,9 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 63,
-      "neu": 4,
-      "entfernt": 0
+      "bestaetigt": 62,
+      "neu": 2,
+      "entfernt": 1
     },
     {
       "kino": "CinemaxX Hamburg-Wandsbek",
@@ -96,9 +96,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-22",
-      "bis": "2026-12-28",
+      "bis": "2026-12-29",
       "bestaetigt": 16,
-      "neu": 3,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -108,7 +108,7 @@
       "von": "2026-12-22",
       "bis": "2027-01-06",
       "bestaetigt": 78,
-      "neu": 4,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -128,7 +128,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-28",
       "bestaetigt": 97,
-      "neu": 18,
+      "neu": 17,
       "entfernt": 0
     },
     {
@@ -187,9 +187,9 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-02-10",
-      "bestaetigt": 65,
-      "neu": 7,
-      "entfernt": 0
+      "bestaetigt": 59,
+      "neu": 0,
+      "entfernt": 6
     },
     {
       "kino": "Savoy Filmtheater Hamburg",
@@ -198,7 +198,7 @@
       "von": "2026-12-22",
       "bis": "2027-03-22",
       "bestaetigt": 30,
-      "neu": 1,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -217,8 +217,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 82,
-      "neu": 10,
+      "bestaetigt": 84,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -227,8 +227,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 84,
-      "neu": 19,
+      "bestaetigt": 93,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -237,14 +237,12 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2027-03-28",
-      "bestaetigt": 118,
-      "neu": 14,
-      "entfernt": 2
+      "bestaetigt": 122,
+      "neu": 10,
+      "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "Musk"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",

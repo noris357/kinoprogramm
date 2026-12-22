@@ -18,7 +18,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 1,
-      "neu": 1,
+      "neu": 15,
       "entfernt": 0
     },
     {
@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 65,
-      "neu": 9,
+      "bestaetigt": 67,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -58,7 +58,7 @@
       "von": "2026-12-22",
       "bis": "2027-01-25",
       "bestaetigt": 26,
-      "neu": 12,
+      "neu": 26,
       "entfernt": 0
     },
     {
@@ -68,7 +68,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 8,
-      "neu": 8,
+      "neu": 39,
       "entfernt": 0
     },
     {
@@ -87,8 +87,8 @@
       "fehler": "",
       "von": "2026-12-22",
       "bis": "2027-01-06",
-      "bestaetigt": 5,
-      "neu": 35,
+      "bestaetigt": 32,
+      "neu": 33,
       "entfernt": 0
     },
     {
@@ -117,8 +117,8 @@
       "fehler": "",
       "von": "2026-12-22",
       "bis": "2027-01-06",
-      "bestaetigt": 4,
-      "neu": 22,
+      "bestaetigt": 20,
+      "neu": 20,
       "entfernt": 0
     },
     {
@@ -128,7 +128,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 4,
-      "neu": 4,
+      "neu": 29,
       "entfernt": 0
     },
     {
@@ -138,7 +138,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 4,
-      "neu": 4,
+      "neu": 36,
       "entfernt": 0
     },
     {
@@ -148,7 +148,7 @@
       "von": "2026-12-22",
       "bis": "2027-02-25",
       "bestaetigt": 22,
-      "neu": 6,
+      "neu": 17,
       "entfernt": 0
     },
     {
@@ -157,8 +157,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 111,
-      "neu": 10,
+      "bestaetigt": 112,
+      "neu": 9,
       "entfernt": 1
     },
     {
@@ -167,8 +167,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 85,
-      "neu": 10,
+      "bestaetigt": 87,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 66,
-      "neu": 8,
+      "bestaetigt": 68,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -187,8 +187,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 63,
-      "neu": 14,
+      "bestaetigt": 69,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -197,8 +197,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 46,
-      "neu": 3,
+      "bestaetigt": 47,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -207,8 +207,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 55,
-      "neu": 7,
+      "bestaetigt": 56,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -218,7 +218,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-05",
       "bestaetigt": 111,
-      "neu": 6,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -228,7 +228,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-01",
       "bestaetigt": 129,
-      "neu": 9,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -238,7 +238,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-05",
       "bestaetigt": 129,
-      "neu": 12,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -257,8 +257,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 33,
-      "neu": 5,
+      "bestaetigt": 34,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -268,7 +268,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 3,
-      "neu": 3,
+      "neu": 28,
       "entfernt": 0
     },
     {
@@ -278,7 +278,7 @@
       "von": "2026-12-22",
       "bis": "2027-01-27",
       "bestaetigt": 20,
-      "neu": 5,
+      "neu": 17,
       "entfernt": 0
     },
     {
@@ -287,8 +287,8 @@
       "fehler": "",
       "von": "2026-12-22",
       "bis": "2027-02-10",
-      "bestaetigt": 21,
-      "neu": 135,
+      "bestaetigt": 121,
+      "neu": 122,
       "entfernt": 0
     },
     {
@@ -317,8 +317,8 @@
       "fehler": "",
       "von": "2026-12-22",
       "bis": "2027-01-20",
-      "bestaetigt": 23,
-      "neu": 62,
+      "bestaetigt": 62,
+      "neu": 65,
       "entfernt": 0
     },
     {
@@ -358,7 +358,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-01",
       "bestaetigt": 17,
-      "neu": 23,
+      "neu": 123,
       "entfernt": 0
     },
     {
@@ -368,7 +368,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 4,
-      "neu": 4,
+      "neu": 27,
       "entfernt": 0
     },
     {
@@ -378,7 +378,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-01",
       "bestaetigt": 147,
-      "neu": 12,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -388,7 +388,7 @@
       "von": "2026-12-22",
       "bis": "2027-02-08",
       "bestaetigt": 18,
-      "neu": 3,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -407,8 +407,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 57,
-      "neu": 9,
+      "bestaetigt": 60,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -448,7 +448,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 0,
-      "neu": 4,
+      "neu": 22,
       "entfernt": 0
     },
     {
@@ -458,7 +458,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 7,
-      "neu": 5,
+      "neu": 54,
       "entfernt": 0
     },
     {
@@ -468,7 +468,7 @@
       "von": "2026-12-22",
       "bis": "2027-02-09",
       "bestaetigt": 14,
-      "neu": 3,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -478,7 +478,7 @@
       "von": "2026-12-22",
       "bis": "2027-06-02",
       "bestaetigt": 26,
-      "neu": 3,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -488,7 +488,7 @@
       "von": "2026-12-22",
       "bis": "2027-01-27",
       "bestaetigt": 44,
-      "neu": 23,
+      "neu": 49,
       "entfernt": 0
     },
     {
@@ -497,8 +497,8 @@
       "fehler": "",
       "von": "2026-12-22",
       "bis": "2027-01-30",
-      "bestaetigt": 13,
-      "neu": 61,
+      "bestaetigt": 53,
+      "neu": 55,
       "entfernt": 0
     },
     {
@@ -528,7 +528,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-29",
       "bestaetigt": 66,
-      "neu": 6,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -548,7 +548,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 7,
-      "neu": 4,
+      "neu": 46,
       "entfernt": 0
     },
     {
@@ -557,8 +557,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 89,
-      "neu": 10,
+      "bestaetigt": 91,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -567,8 +567,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 70,
-      "neu": 7,
+      "bestaetigt": 72,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -577,8 +577,8 @@
       "fehler": null,
       "von": "2026-12-22",
       "bis": "2026-12-29",
-      "bestaetigt": 124,
-      "neu": 13,
+      "bestaetigt": 127,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -617,8 +617,8 @@
       "fehler": "",
       "von": "2026-12-22",
       "bis": "2027-02-25",
-      "bestaetigt": 10,
-      "neu": 44,
+      "bestaetigt": 43,
+      "neu": 41,
       "entfernt": 0
     },
     {
@@ -628,7 +628,7 @@
       "von": "2026-12-22",
       "bis": "2026-12-30",
       "bestaetigt": 6,
-      "neu": 6,
+      "neu": 36,
       "entfernt": 0
     },
     {
@@ -648,11 +648,16 @@
       "von": "2026-12-22",
       "bis": "2027-06-27",
       "bestaetigt": 117,
-      "neu": 7,
+      "neu": 0,
       "entfernt": 0
     }
   ],
-  "neueFilme": [],
+  "neueFilme": [
+    "26. Heilige-Preview-Nacht",
+    "Die unglaubliche Geschichte von der Riesenbirne",
+    "IIrandu Vaanam",
+    "L'amore Kasper"
+  ],
   "ausgeschlossen": [
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Berliner Philharmoniker: Silvesterkonzert 2026",
@@ -661,6 +666,7 @@
     "Disney Junior Mitmach-Kino 2027",
     "Disney Junior Mitmachkino 2027",
     "Es war einmal ein Quiz: Disney Edition No.3 by Monkey-Quiz (Zoo Palast)",
+    "George Michael: The Faith Tour",
     "Harry Potter Quiz: Harry Potter und die Kammer der Fragen by Monkey-Quiz (Zoo Palast)",
     "Live aus der MET: Massenet: Manon",
     "Live aus der MET: Puccini: La Fanciulla del West",

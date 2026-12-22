@@ -1,4 +1,12 @@
 {
+  "1900 - Teil 1: Gewalt, Macht, Leidenschaft|1975": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
+  },
+  "1900 - Teil 2: Kampf, Liebe, Hoffnung|1976": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
+  },
   "2 Aile Arasinda (türk.)|2026": {
     "tmdb": 1301248,
     "titel": "2 Aile Arasında",
@@ -88,6 +96,10 @@
     ],
     "jahr": "1968"
   },
+  "26. Heilige-Preview-Nacht|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
+  },
   "2m² - Wo ist dein Platz für die Ewigkeit|": {
     "tmdb": 1447887,
     "titel": "2m² - Wo ist dein Platz für die Ewigkeit",
@@ -137,6 +149,14 @@
       "Dokumentarfilm"
     ],
     "jahr": "2023"
+  },
+  "3D: Dinosaurier: Im Reich der Giganten|2013": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
+  },
+  "3D: Wonders of the Sea|2019": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
   },
   "3D:|2020": {
     "nichtGefunden": true,
@@ -1465,6 +1485,10 @@
     ],
     "jahr": "2026"
   },
+  "Ballett im Kino: Deutsche Oper: Nurejew|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
+  },
   "Banff Centre Mountain Film Festival World Tour 2027|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-13"
@@ -1519,6 +1543,26 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "Barbie|2023": {
+    "tmdb": 346698,
+    "titel": "Barbie",
+    "geprueft": "2026-12-22",
+    "stimmen": 12020,
+    "poster": "plakate/346698.jpg",
+    "plakatQuelle": "/6WP6FD932ce3H3Xi2UU5CVI7ilL.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt1517268",
+    "land": "Vereinigtes Königreich, Vereinigte Staaten",
+    "regie": "Greta Gerwig",
+    "kinostart": "2023-07-20",
+    "laufzeit": 114,
+    "genres": [
+      "Komödie",
+      "Abenteuer",
+      "Fantasy"
+    ],
+    "jahr": "2023"
   },
   "Bärenjagen|": {
     "tmdb": 1539642,
@@ -2762,6 +2806,10 @@
     "genres": [],
     "jahr": "1995"
   },
+  "Circus|1927": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
+  },
   "City of God|": {
     "tmdb": 598,
     "titel": "City of God",
@@ -3845,6 +3893,26 @@
     ],
     "jahr": "2025"
   },
+  "Das Wunder von Mailand|1950": {
+    "tmdb": 43379,
+    "titel": "Das Wunder von Mailand",
+    "geprueft": "2026-12-22",
+    "stimmen": 277,
+    "poster": "plakate/43379.jpg",
+    "plakatQuelle": "/mUzjlwrnN9dnoR5BHOACPDLPQqd.jpg",
+    "bewertung": "7,3",
+    "imdb": "tt0043809",
+    "land": "Italien",
+    "regie": "Vittorio De Sica",
+    "kinostart": "1952-06-13",
+    "laufzeit": 100,
+    "genres": [
+      "Komödie",
+      "Fantasy",
+      "Drama"
+    ],
+    "jahr": "1951"
+  },
   "Das Zeugenhaus|2014": {
     "tmdb": 305971,
     "titel": "Das Zeugenhaus",
@@ -4399,6 +4467,10 @@
       "Komödie"
     ],
     "jahr": "2025"
+  },
+  "Der kleine Maulwurf (1963-1975)|1975": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
   },
   "Der Lehrer, der uns das Meer versprach|": {
     "tmdb": 1024541,
@@ -4998,6 +5070,26 @@
     ],
     "jahr": "2025"
   },
+  "Der Zauberer von Oz|1939": {
+    "tmdb": 630,
+    "titel": "Der Zauberer von Oz",
+    "geprueft": "2026-12-22",
+    "stimmen": 6456,
+    "poster": "plakate/630.jpg",
+    "plakatQuelle": "/687dPKnfjHV1k3j14TiivWGDV92.jpg",
+    "bewertung": "7,6",
+    "imdb": "tt0032138",
+    "land": "Vereinigte Staaten",
+    "regie": "Victor Fleming",
+    "kinostart": "1951-04-19",
+    "laufzeit": 101,
+    "genres": [
+      "Abenteuer",
+      "Fantasy",
+      "Familie"
+    ],
+    "jahr": "1939"
+  },
   "Des Königs Admiral|1951": {
     "tmdb": 23928,
     "titel": "Des Königs Admiral",
@@ -5582,6 +5674,46 @@
     ],
     "jahr": "2026"
   },
+  "Die Legende vom Weihnachtsstern|2013": {
+    "tmdb": 149427,
+    "titel": "Die Legende vom Weihnachtsstern",
+    "geprueft": "2026-12-22",
+    "stimmen": 196,
+    "poster": "plakate/149427.jpg",
+    "plakatQuelle": "/yWioetut6aBuHJlJWlOqkPOtj5w.jpg",
+    "bewertung": "6,0",
+    "imdb": "tt2034761",
+    "land": "Norwegen",
+    "regie": "Nils Gaup",
+    "kinostart": "2013-11-14",
+    "laufzeit": 80,
+    "genres": [
+      "Fantasy",
+      "Abenteuer",
+      "Familie"
+    ],
+    "jahr": "2012"
+  },
+  "Die Legende von Ochi|2025": {
+    "tmdb": 896536,
+    "titel": "Die Legende von Ochi",
+    "geprueft": "2026-12-22",
+    "stimmen": 370,
+    "poster": "plakate/896536.jpg",
+    "plakatQuelle": "/loqUPsShyS5bqfHHFuedGS3xq8P.jpg",
+    "bewertung": "6,1",
+    "imdb": "tt8866456",
+    "land": "Vereinigte Staaten, Finnland",
+    "regie": "Isaiah Saxon",
+    "kinostart": "2025-05-01",
+    "laufzeit": 96,
+    "genres": [
+      "Familie",
+      "Fantasy",
+      "Abenteuer"
+    ],
+    "jahr": "2025"
+  },
   "Die letzte Vorstellung|": {
     "tmdb": 25188,
     "titel": "Die letzte Vorstellung",
@@ -5957,6 +6089,26 @@
       "Drama"
     ],
     "jahr": "2000"
+  },
+  "Die unglaubliche Geschichte von der Riesenbirne|2018": {
+    "tmdb": 469310,
+    "titel": "Die unglaubliche Geschichte von der Riesenbirne",
+    "geprueft": "2026-12-22",
+    "stimmen": 66,
+    "poster": "plakate/469310.jpg",
+    "plakatQuelle": "/fFgsorHN6qYuPHd3jLm5O1HWUk9.jpg",
+    "bewertung": "6,6",
+    "imdb": "tt7006206",
+    "land": "Dänemark",
+    "regie": "Philip Einstein Lipski, Jørgen Lerdam, Amalie Næsby Fick",
+    "kinostart": "2018-02-16",
+    "laufzeit": 79,
+    "genres": [
+      "Animation",
+      "Abenteuer",
+      "Familie"
+    ],
+    "jahr": "2017"
   },
   "Die Unwahrscheinliche Pilgerreise Des Harold Fry|": {
     "tmdb": 844409,
@@ -6592,6 +6744,26 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "E.T.: Der Außerirdische|1982": {
+    "tmdb": 601,
+    "titel": "E.T. – Der Außerirdische",
+    "geprueft": "2026-12-22",
+    "stimmen": 12548,
+    "poster": "plakate/601.jpg",
+    "plakatQuelle": "/mNbBxa6pNxr4tmOQTGzj9eBuivZ.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt0083866",
+    "land": "Vereinigte Staaten",
+    "regie": "Steven Spielberg",
+    "kinostart": "1982-12-09",
+    "laufzeit": 115,
+    "genres": [
+      "Abenteuer",
+      "Science Fiction",
+      "Familie"
+    ],
+    "jahr": "1982"
   },
   "Ebenezer - Eine Weihnachtsgeschichte|2026": {
     "tmdb": 1567605,
@@ -9012,6 +9184,24 @@
     ],
     "jahr": "1989"
   },
+  "Hass|1995": {
+    "tmdb": 406,
+    "titel": "Hass",
+    "geprueft": "2026-12-22",
+    "stimmen": 4882,
+    "poster": "plakate/406.jpg",
+    "plakatQuelle": "/fELddFByKiXwde9vdjb8mejj6xO.jpg",
+    "bewertung": "8,1",
+    "imdb": "tt0113247",
+    "land": "Frankreich",
+    "regie": "Mathieu Kassovitz",
+    "kinostart": "1995-10-26",
+    "laufzeit": 98,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1995"
+  },
   "Heart of Light - eleven songs for Fiji|2026": {
     "tmdb": 1600610,
     "titel": "Heart of Light: Eleven Songs for Fiji",
@@ -9659,6 +9849,10 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "IIrandu Vaanam|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
   },
   "Il Bene Comune | Gut für Alle|2025": {
     "tmdb": 1493024,
@@ -10801,6 +10995,10 @@
     ],
     "jahr": "2026"
   },
+  "L'amore Kasper|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
+  },
   "La bola negra|2026": {
     "tmdb": 1422041,
     "titel": "La bola negra",
@@ -11157,6 +11355,26 @@
     ],
     "jahr": "1956"
   },
+  "Lichter der Großstadt|1928": {
+    "tmdb": 901,
+    "titel": "Lichter der Großstadt",
+    "geprueft": "2026-12-22",
+    "stimmen": 2630,
+    "poster": "plakate/901.jpg",
+    "plakatQuelle": "/6QSxAMC2i9vQkDH94MKJlwIS2rG.jpg",
+    "bewertung": "8,2",
+    "imdb": "tt0021749",
+    "land": "Vereinigte Staaten",
+    "regie": "Charlie Chaplin",
+    "kinostart": "1951-02-01",
+    "laufzeit": 87,
+    "genres": [
+      "Komödie",
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1931"
+  },
   "Liebe braucht keine Ferien|2006": {
     "tmdb": 1581,
     "titel": "Liebe braucht keine Ferien",
@@ -11296,6 +11514,26 @@
       "Familie"
     ],
     "jahr": "2020"
+  },
+  "Lost Highway|1996": {
+    "tmdb": 638,
+    "titel": "Lost Highway",
+    "geprueft": "2026-12-22",
+    "stimmen": 3172,
+    "poster": "plakate/638.jpg",
+    "plakatQuelle": "/tJU274qzogcoXhZWTH4TcSFwBs5.jpg",
+    "bewertung": "7,6",
+    "imdb": "tt0116922",
+    "land": "Frankreich, Vereinigte Staaten",
+    "regie": "David Lynch",
+    "kinostart": "1997-04-10",
+    "laufzeit": 134,
+    "genres": [
+      "Drama",
+      "Thriller",
+      "Mystery"
+    ],
+    "jahr": "1997"
   },
   "Love Likes Coincidences 3|": {
     "tmdb": 1608012,
@@ -13469,6 +13707,24 @@
     ],
     "jahr": "2026"
   },
+  "Pappa ante portas|1990": {
+    "tmdb": 4695,
+    "titel": "Pappa ante Portas",
+    "geprueft": "2026-12-22",
+    "stimmen": 153,
+    "poster": "plakate/4695.jpg",
+    "plakatQuelle": "/vtJOj6mkZ8kKwDNjUgZmYwEforq.jpg",
+    "bewertung": "7,6",
+    "imdb": "tt0102629",
+    "land": "Deutschland",
+    "regie": "Loriot",
+    "kinostart": "1991-02-21",
+    "laufzeit": 91,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "1991"
+  },
   "Parallele Leben|": {
     "tmdb": 1157869,
     "titel": "Parallele Leben",
@@ -15483,6 +15739,25 @@
   "Sonnenaufgang - Ein Lied von zwei Menschen|1927": {
     "nichtGefunden": true,
     "geprueft": "2026-12-06"
+  },
+  "Sorry, Baby|2025": {
+    "tmdb": 1205515,
+    "titel": "Sorry, Baby",
+    "geprueft": "2026-12-22",
+    "stimmen": 404,
+    "poster": "plakate/1205515.jpg",
+    "plakatQuelle": "/iBjk8qLLDT0F2cerZwQfB4lckHC.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt32843349",
+    "land": "Vereinigte Staaten, Frankreich, Spanien",
+    "regie": "Eva Victor",
+    "kinostart": "2025-12-18",
+    "laufzeit": 104,
+    "genres": [
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "2025"
   },
   "Soy|2026": {
     "tmdb": 1119090,
@@ -17624,6 +17899,26 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-21"
   },
+  "Twin Peaks: Der Film|1992": {
+    "tmdb": 1923,
+    "titel": "Twin Peaks - Der Film",
+    "geprueft": "2026-12-22",
+    "stimmen": 2448,
+    "poster": "plakate/1923.jpg",
+    "plakatQuelle": "/sugVVOHFwoZ2aLlkPTzifgJy0Bv.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt0105665",
+    "land": "Vereinigte Staaten",
+    "regie": "David Lynch",
+    "kinostart": "1992-08-20",
+    "laufzeit": 135,
+    "genres": [
+      "Drama",
+      "Mystery",
+      "Horror"
+    ],
+    "jahr": "1992"
+  },
   "Two Ladies and a Gentleman|": {
     "nichtGefunden": true,
     "geprueft": "2026-11-24"
@@ -18155,6 +18450,10 @@
       "Drama"
     ],
     "jahr": "1985"
+  },
+  "Von Halbstarken bis Hippies: Der Traum von Lieschen Müller|1961": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-22"
   },
   "Von Scham und Geld|2026": {
     "tmdb": 1553591,
@@ -19396,6 +19695,26 @@
       "Dokumentarfilm"
     ],
     "jahr": "1979"
+  },
+  "Zurück in die Zukunft|1985": {
+    "tmdb": 105,
+    "titel": "Zurück in die Zukunft",
+    "geprueft": "2026-12-22",
+    "stimmen": 23019,
+    "poster": "plakate/105.jpg",
+    "plakatQuelle": "/i9cmMivQ8cgTYUjfrzznsFJ0GYg.jpg",
+    "bewertung": "8,3",
+    "imdb": "tt0088763",
+    "land": "Vereinigte Staaten",
+    "regie": "Robert Zemeckis",
+    "kinostart": "1985-10-03",
+    "laufzeit": 116,
+    "genres": [
+      "Abenteuer",
+      "Komödie",
+      "Science Fiction"
+    ],
+    "jahr": "1985"
   },
   "zusammen ist man weniger getrennt.|": {
     "tmdb": 1557399,
