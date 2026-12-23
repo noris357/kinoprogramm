@@ -33,6 +33,10 @@ $faelle = [ordered]@{
   'Twilight: Breaking Dawn Part 1 + Part 2' = 'Double Feature: Twilight: Breaking Dawn 1 + 2'
   'Erich Kästner – Double Feature' = 'Double Feature: Pünktchen und Anton + Das fliegende Klassenzimmer'
   'Dune: Part II' = 'Dune: Part Two'
+  '26. Heilige-Preview-Nacht' = 'Sneak Preview'
+  'Der kleine Maulwurf (1963-1975)' = 'Der kleine Maulwurf'
+  'Von Halbstarken bis Hippies: Der Traum von Lieschen Müller' = 'Der Traum von Lieschen Müller'
+  "L'amore Kasper" = "L'AmoreKasper"
   'Mo & Friese Unterwegs: Flugversuche' = 'Kurzfilmprogramm'
   'Anishort Festival - Special' = 'Kurzfilmprogramm'
 }
