@@ -22,56 +22,6 @@
       "seit": "2026-12-21"
     },
     {
-      "schluessel": "Ballett im Kino: Deutsche Oper: Nurejew|2026",
-      "titel": "Ballett im Kino: Deutsche Oper: Nurejew",
-      "jahr": "2026",
-      "regie": "diverse",
-      "kino": "Delphi Filmpalast",
-      "ersterTermin": "2026-12-27",
-      "link": "https://www.yorck.de/en/cinemas/delphi-filmpalast",
-      "seit": "2026-12-22"
-    },
-    {
-      "schluessel": "Der kleine Maulwurf (1963-1975)|1975",
-      "titel": "Der kleine Maulwurf (1963-1975)",
-      "jahr": "1975",
-      "regie": "Zdenek Miler",
-      "kino": "Moviemento",
-      "ersterTermin": "2026-12-27",
-      "link": "https://moviemento.de/",
-      "seit": "2026-12-22"
-    },
-    {
-      "schluessel": "IIrandu Vaanam|2026",
-      "titel": "IIrandu Vaanam",
-      "jahr": "2026",
-      "regie": null,
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2026-12-27",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-22"
-    },
-    {
-      "schluessel": "1900 - Teil 1: Gewalt, Macht, Leidenschaft|1975",
-      "titel": "1900 - Teil 1: Gewalt, Macht, Leidenschaft",
-      "jahr": "1975",
-      "regie": "Bernardo Bertolucci",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2026-12-28",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-22"
-    },
-    {
-      "schluessel": "1900 - Teil 2: Kampf, Liebe, Hoffnung|1976",
-      "titel": "1900 - Teil 2: Kampf, Liebe, Hoffnung",
-      "jahr": "1976",
-      "regie": "Bernardo Bertolucci",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2026-12-28",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-22"
-    },
-    {
       "schluessel": "L'amore Kasper|",
       "titel": "L'amore Kasper",
       "jahr": null,
@@ -79,46 +29,6 @@
       "kino": "Lichtblick-Kino",
       "ersterTermin": "2026-12-28",
       "link": "https://lichtblick-kino.org/programm/",
-      "seit": "2026-12-22"
-    },
-    {
-      "schluessel": "Von Halbstarken bis Hippies: Der Traum von Lieschen Müller|1961",
-      "titel": "Von Halbstarken bis Hippies: Der Traum von Lieschen Müller",
-      "jahr": "1961",
-      "regie": "Helmut Käutner",
-      "kino": "Cosima Filmtheater",
-      "ersterTermin": "2026-12-28",
-      "link": "https://www.indiekino.de/film/de/der_traum_von_lieschen_mueller",
-      "seit": "2026-12-22"
-    },
-    {
-      "schluessel": "3D: Dinosaurier: Im Reich der Giganten|2013",
-      "titel": "3D: Dinosaurier: Im Reich der Giganten",
-      "jahr": "2013",
-      "regie": "Barry Cook, Neil Nightingale",
-      "kino": "Zeiss-Großplanetarium",
-      "ersterTermin": "2026-12-29",
-      "link": "https://www.planetarium.berlin/termine-tickets#/?location=&types=Kino&languages=&date=",
-      "seit": "2026-12-22"
-    },
-    {
-      "schluessel": "3D: Wonders of the Sea|2019",
-      "titel": "3D: Wonders of the Sea",
-      "jahr": "2019",
-      "regie": "Jean-Michel Cousteau, Jean-Jacques Mantello",
-      "kino": "Zeiss-Großplanetarium",
-      "ersterTermin": "2026-12-30",
-      "link": "https://www.planetarium.berlin/termine-tickets#/?location=&types=Kino&languages=&date=",
-      "seit": "2026-12-22"
-    },
-    {
-      "schluessel": "Circus|1927",
-      "titel": "Circus",
-      "jahr": "1927",
-      "regie": "Charles Chaplin",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2026-12-30",
-      "link": "https://babylonberlin.eu/programm",
       "seit": "2026-12-22"
     },
     {
@@ -130,16 +40,6 @@
       "ersterTermin": "2027-01-08",
       "link": "https://www.yorck.de/de/filme/kingdom-of-the-evening-we-the-surfers",
       "seit": "2026-12-21"
-    },
-    {
-      "schluessel": "NTRec: Fleabag|",
-      "titel": "NTRec: Fleabag",
-      "jahr": null,
-      "regie": null,
-      "kino": "Cinema München",
-      "ersterTermin": "2027-01-18",
-      "link": null,
-      "seit": "2026-12-22"
     },
     {
       "schluessel": "Tatort – Zwei minus Eins gleich Null|",
