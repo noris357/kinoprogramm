@@ -5026,6 +5026,12 @@
         "name": "Katharina Rivilis"
       }
     ],
+    "1442669": [
+      {
+        "id": 51116,
+        "name": "Pierre Salvadori"
+      }
+    ],
     "1442761": [
       {
         "id": 74655,
@@ -9316,6 +9322,15 @@
       "foto": "fotos/50838.jpg",
       "regiearbeiten": 28,
       "letterboxd": ""
+    },
+    "51116": {
+      "name": "Pierre Salvadori",
+      "geprueft": "2026-12-23",
+      "geboren": 1964,
+      "ort": "Tunisia",
+      "foto": "fotos/51116.jpg",
+      "regiearbeiten": 12,
+      "letterboxd": "pierre-salvadori"
     },
     "51373": {
       "name": "Larry Peerce",
