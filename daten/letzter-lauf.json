@@ -7,8 +7,8 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2026-12-31",
-      "bestaetigt": 41,
-      "neu": 13,
+      "bestaetigt": 50,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -17,8 +17,8 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2027-01-03",
-      "bestaetigt": 62,
-      "neu": 7,
+      "bestaetigt": 63,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -28,27 +28,27 @@
       "von": "2026-12-24",
       "bis": "2026-12-24",
       "bestaetigt": 0,
-      "neu": 64,
+      "neu": 65,
       "entfernt": 0
     },
     {
       "kino": "Cinecitta Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-24",
+      "von": "2026-12-25",
       "bis": "2027-06-24",
       "bestaetigt": 246,
-      "neu": 16,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Cineplex Fürth",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-31",
-      "bestaetigt": 67,
-      "neu": 24,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -58,23 +58,23 @@
       "von": "2026-12-24",
       "bis": "2027-08-29",
       "bestaetigt": 124,
-      "neu": 6,
-      "entfernt": 3
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "Filmhaus Nürnberg",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2027-03-21",
-      "bestaetigt": 187,
-      "neu": 3,
+      "ok": false,
+      "fehler": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing.",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "KommKino Nürnberg",
       "ok": true,
-      "fehler": "Keine Termine gefunden",
+      "fehler": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing.",
       "von": "2026-12-24",
       "bis": "2026-12-24",
       "bestaetigt": 0,
@@ -95,10 +95,10 @@
       "kino": "Manhatten Deluxe Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2027-01-12",
+      "von": "2026-12-25",
+      "bis": "2027-01-13",
       "bestaetigt": 18,
-      "neu": 3,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -147,7 +147,6 @@
     "André Rieu's Sommerkonzert 2027",
     "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
     "Berliner Philharmoniker: Silvesterkonzert 2026",
-    "Bildzauber - Projektionskunst aus Nürnberg",
     "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
     "BTS World Tour Arirang Jakarta: Live Viewing",
     "Das große Geschenke-Tausch-Spektakel",
@@ -155,7 +154,6 @@
     "Fürther Zauberkeller - Die Zauber(Zw)Ei",
     "Glitzerbrunch mit Roxy Gen Love",
     "Kinderzaubershow",
-    "Kombiführung",
     "Live aus der MET: Massenet: Manon",
     "Live aus der MET: Puccini: La Fanciulla del West",
     "Live aus der MET: Verdi: Otello",

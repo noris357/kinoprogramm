@@ -27,8 +27,8 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2027-06-22",
-      "bestaetigt": 40,
-      "neu": 6,
+      "bestaetigt": 41,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -53,33 +53,33 @@
     },
     {
       "kino": "CinemaxX Hamburg-Dammtor",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 51,
-      "neu": 9,
-      "entfernt": 2
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "CinemaxX Hamburg-Harburg",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 56,
-      "neu": 9,
-      "entfernt": 2
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "CinemaxX Hamburg-Wandsbek",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 40,
-      "neu": 5,
-      "entfernt": 1
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "Elbe-Kino Hamburg",
@@ -93,12 +93,12 @@
     },
     {
       "kino": "FilmRaum Hamburg",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 15,
-      "neu": 1,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -127,8 +127,8 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2026-12-30",
-      "bestaetigt": 82,
-      "neu": 27,
+      "bestaetigt": 98,
+      "neu": 11,
       "entfernt": 0
     },
     {
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2026-12-30",
-      "bestaetigt": 12,
-      "neu": 4,
+      "bestaetigt": 16,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -187,9 +187,9 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2027-02-10",
-      "bestaetigt": 43,
-      "neu": 6,
-      "entfernt": 8
+      "bestaetigt": 49,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "Savoy Filmtheater Hamburg",
@@ -198,7 +198,7 @@
       "von": "2026-12-24",
       "bis": "2027-03-22",
       "bestaetigt": 26,
-      "neu": 1,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -213,22 +213,22 @@
     },
     {
       "kino": "UCI Hamburg-Mundsburg",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-31",
-      "bestaetigt": 72,
-      "neu": 18,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "UCI Hamburg-Wandsbek",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-31",
-      "bestaetigt": 83,
-      "neu": 24,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -237,15 +237,12 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2027-03-28",
-      "bestaetigt": 105,
-      "neu": 7,
-      "entfernt": 5
+      "bestaetigt": 112,
+      "neu": 0,
+      "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "Latte Igel und der magische Wasserstein",
-    "Wicker"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",

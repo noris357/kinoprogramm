@@ -33,12 +33,12 @@
     },
     {
       "kino": "Astra Filmpalast",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-31",
-      "bestaetigt": 56,
-      "neu": 13,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -153,62 +153,62 @@
     },
     {
       "kino": "CinemaxX Potsdamer Platz",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 92,
-      "neu": 22,
-      "entfernt": 8
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "CineMotion Hohenschönhausen",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 77,
-      "neu": 11,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Cineplex Alhambra",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 57,
-      "neu": 8,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Cineplex Neukölln Arcaden",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 50,
-      "neu": 17,
-      "entfernt": 1
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "Cineplex Spandau",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 39,
-      "neu": 5,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Cineplex Titania",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 48,
-      "neu": 7,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -217,8 +217,8 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2027-06-05",
-      "bestaetigt": 90,
-      "neu": 9,
+      "bestaetigt": 94,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -227,8 +227,8 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2027-06-01",
-      "bestaetigt": 106,
-      "neu": 6,
+      "bestaetigt": 108,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -237,8 +237,8 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2027-06-05",
-      "bestaetigt": 102,
-      "neu": 14,
+      "bestaetigt": 109,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -253,12 +253,12 @@
     },
     {
       "kino": "Colosseum Berlin",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 26,
-      "neu": 6,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -288,7 +288,7 @@
       "von": "2026-12-24",
       "bis": "2027-02-10",
       "bestaetigt": 96,
-      "neu": 110,
+      "neu": 97,
       "entfernt": 0
     },
     {
@@ -378,7 +378,7 @@
       "von": "2026-12-24",
       "bis": "2027-06-01",
       "bestaetigt": 126,
-      "neu": 7,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -403,12 +403,12 @@
     },
     {
       "kino": "Kino Spreehöfe",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-30",
-      "bestaetigt": 54,
-      "neu": 13,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -523,12 +523,12 @@
     },
     {
       "kino": "Thalia Movie Magic",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-31",
-      "bestaetigt": 53,
-      "neu": 12,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -553,33 +553,33 @@
     },
     {
       "kino": "UCI Kinowelt am Eastgate",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-31",
-      "bestaetigt": 75,
-      "neu": 19,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "UCI Kinowelt Gropius Passagen",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-31",
-      "bestaetigt": 57,
-      "neu": 11,
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "UCI Luxe Mercedes Platz",
-      "ok": true,
-      "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-31",
-      "bestaetigt": 107,
-      "neu": 27,
-      "entfernt": 2
+      "ok": false,
+      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
+      "von": null,
+      "bis": null,
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "Union Filmtheater Friedrichshagen",
@@ -647,15 +647,12 @@
       "fehler": null,
       "von": "2026-12-24",
       "bis": "2027-06-27",
-      "bestaetigt": 98,
-      "neu": 14,
+      "bestaetigt": 106,
+      "neu": 0,
       "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "Twice: This Is For... You",
-    "Скажене Різдво"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
     "Ballett im Kino: Deutsche Oper: Nurejew (2026)",
     "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
@@ -675,7 +672,6 @@
     "National Theatre London: Fleabag (2019)",
     "Nurejew",
     "Raye presents This Music May Contain Hope",
-    "RBO 2026/27: Der Nussknacker (The Royal Ballet)",
     "Royal Ballet and Opera in Cinemas: Carmen (2026)"
   ]
 }
