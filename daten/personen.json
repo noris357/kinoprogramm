@@ -1508,6 +1508,12 @@
         "name": "Joe D'Amato"
       }
     ],
+    "28978": [
+      {
+        "id": 13848,
+        "name": "Charlie Chaplin"
+      }
+    ],
     "29283": [
       {
         "id": 1287568,
@@ -1928,6 +1934,16 @@
       {
         "id": 22795,
         "name": "Kurt Maetzig"
+      }
+    ],
+    "77951": [
+      {
+        "id": 561061,
+        "name": "Neil Nightingale"
+      },
+      {
+        "id": 66191,
+        "name": "Barry Cook"
       }
     ],
     "82368": [
@@ -2396,6 +2412,12 @@
         "name": "Alexs Stadermann"
       }
     ],
+    "262193": [
+      {
+        "id": 26436,
+        "name": "Helmut Käutner"
+      }
+    ],
     "263630": [
       {
         "id": 26436,
@@ -2793,6 +2815,16 @@
       {
         "id": 33192,
         "name": "Joel Edgerton"
+      }
+    ],
+    "476070": [
+      {
+        "id": 1247993,
+        "name": "Jean-Michel Cousteau"
+      },
+      {
+        "id": 111085,
+        "name": "Jean-Jacques Mantello"
       }
     ],
     "477887": [
@@ -3444,6 +3476,12 @@
       {
         "id": 22676,
         "name": "Ole Bornedal"
+      }
+    ],
+    "1033786": [
+      {
+        "id": 2352829,
+        "name": "Зака Абдрахманова"
       }
     ],
     "1037264": [
@@ -4406,6 +4444,12 @@
       {
         "id": 129561,
         "name": "Josh Safdie"
+      }
+    ],
+    "1318314": [
+      {
+        "id": 1043909,
+        "name": "Ram Kumar"
       }
     ],
     "1318435": [
@@ -5609,6 +5653,12 @@
         "name": "Marc Rothemund"
       }
     ],
+    "1554138": [
+      {
+        "id": 1769838,
+        "name": "Valentyn Shpakov"
+      }
+    ],
     "1554956": [
       {
         "id": 1703687,
@@ -6484,6 +6534,16 @@
         "name": "Ha Jung-jae"
       }
     ],
+    "1821892": [
+      {
+        "id": 572551,
+        "name": "Paul Dugdale"
+      },
+      {
+        "id": 1907318,
+        "name": "Hannah Lux Davis"
+      }
+    ],
     "1825589": [
       {
         "id": 2501284,
@@ -6506,6 +6566,18 @@
       {
         "id": 2743251,
         "name": "Barbara Lubich"
+      }
+    ],
+    "1851791": [
+      {
+        "id": 4972455,
+        "name": "Elke Baur"
+      }
+    ],
+    "1860292": [
+      {
+        "id": 1834301,
+        "name": "Hermann Pölking-Eiken"
       }
     ]
   },
@@ -9848,6 +9920,15 @@
       "regiearbeiten": 8,
       "letterboxd": "george-tillman-jr"
     },
+    "66191": {
+      "name": "Barry Cook",
+      "geprueft": "2026-12-24",
+      "geboren": 1958,
+      "ort": "Nashville, Tennessee, USA",
+      "foto": "fotos/66191.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "barry-cook"
+    },
     "66777": {
       "name": "Bob Fosse",
       "geprueft": "2026-12-21",
@@ -10477,6 +10558,12 @@
       "regiearbeiten": 43,
       "letterboxd": ""
     },
+    "111085": {
+      "name": "Jean-Jacques Mantello",
+      "geprueft": "2026-12-24",
+      "regiearbeiten": 7,
+      "letterboxd": "jean-jacques-mantello"
+    },
     "112132": {
       "name": "Fernando Eimbcke",
       "geprueft": "2026-11-14",
@@ -11092,6 +11179,14 @@
       "regiearbeiten": 39,
       "letterboxd": ""
     },
+    "561061": {
+      "name": "Neil Nightingale",
+      "geprueft": "2026-12-24",
+      "geboren": 1960,
+      "foto": "fotos/561061.jpg",
+      "regiearbeiten": 6,
+      "letterboxd": "neil-nightingale"
+    },
     "564947": {
       "name": "Jean-Christophe Roger",
       "geprueft": "2026-12-21",
@@ -11123,6 +11218,13 @@
       "ort": "Cologne, Germany",
       "regiearbeiten": 6,
       "letterboxd": "thomas-sieben"
+    },
+    "572551": {
+      "name": "Paul Dugdale",
+      "geprueft": "2026-12-24",
+      "foto": "fotos/572551.jpg",
+      "regiearbeiten": 60,
+      "letterboxd": "paul-dugdale"
     },
     "581136": {
       "name": "Cheng Kei-Ying",
@@ -11419,6 +11521,14 @@
       "foto": "fotos/1042010.jpg",
       "regiearbeiten": 6,
       "letterboxd": "nitesh-tiwari"
+    },
+    "1043909": {
+      "name": "Ram Kumar",
+      "geprueft": "2026-12-24",
+      "ort": "Tirupur, Tamil Nadu, India",
+      "foto": "fotos/1043909.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "ram-kumar"
     },
     "1044255": {
       "name": "Alex Ross Perry",
@@ -11999,6 +12109,15 @@
       "foto": "fotos/1244217.jpg",
       "regiearbeiten": 8,
       "letterboxd": ""
+    },
+    "1247993": {
+      "name": "Jean-Michel Cousteau",
+      "geprueft": "2026-12-24",
+      "geboren": 1938,
+      "ort": "Toulon, Var, France",
+      "foto": "fotos/1247993.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "jean-michel-cousteau"
     },
     "1252934": {
       "name": "Emerald Fennell",
@@ -13085,6 +13204,13 @@
       "regiearbeiten": 2,
       "letterboxd": "masbedo"
     },
+    "1769838": {
+      "name": "Valentyn Shpakov",
+      "geprueft": "2026-12-24",
+      "foto": "fotos/1769838.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "valentyn-shpakov"
+    },
     "1774224": {
       "name": "Nicolas Athané",
       "geprueft": "2026-11-14",
@@ -13182,6 +13308,15 @@
       "regiearbeiten": 4,
       "letterboxd": "ann-oren"
     },
+    "1834301": {
+      "name": "Hermann Pölking-Eiken",
+      "geprueft": "2026-12-24",
+      "geboren": 1954,
+      "ort": "Bremen, Germany",
+      "foto": "fotos/1834301.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": "hermann-polking-eiken"
+    },
     "1837797": {
       "name": "Valentina Maurel",
       "geprueft": "2026-12-21",
@@ -13225,6 +13360,15 @@
       "geprueft": "2026-12-21",
       "regiearbeiten": 0,
       "letterboxd": "mark-dalio"
+    },
+    "1907318": {
+      "name": "Hannah Lux Davis",
+      "geprueft": "2026-12-24",
+      "geboren": 1986,
+      "ort": "Bellevue, Washington, U.S.",
+      "foto": "fotos/1907318.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "hannah-lux-davis"
     },
     "1913812": {
       "name": "Randa Chahoud",
@@ -13630,6 +13774,15 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 0,
       "letterboxd": "pierre-le-gall"
+    },
+    "2352829": {
+      "name": "Зака Абдрахманова",
+      "geprueft": "2026-12-24",
+      "geboren": 1989,
+      "ort": "Karaganda, USSR (Kazakhstan)",
+      "foto": "fotos/2352829.jpg",
+      "regiearbeiten": 3,
+      "letterboxd": ""
     },
     "2363703": {
       "name": "Markus Lehmusruusu",
@@ -14380,6 +14533,12 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 3,
       "letterboxd": ""
+    },
+    "4972455": {
+      "name": "Elke Baur",
+      "geprueft": "2026-12-24",
+      "regiearbeiten": 1,
+      "letterboxd": "elke-baur"
     },
     "5001622": {
       "name": "Lee Shulman",

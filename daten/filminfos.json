@@ -151,12 +151,42 @@
     "jahr": "2023"
   },
   "3D: Dinosaurier: Im Reich der Giganten|2013": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-22"
+    "tmdb": 77951,
+    "titel": "Dinosaurier 3D - Im Reich der Giganten",
+    "geprueft": "2026-12-24",
+    "stimmen": 544,
+    "poster": "plakate/77951.jpg",
+    "plakatQuelle": "/wDe2eI65wQ4abNoPEgmn6D6FBhO.jpg",
+    "bewertung": "6,2",
+    "imdb": "tt1762399",
+    "land": "Australien, Indien, Vereinigtes Königreich, Vereinigte Staaten",
+    "regie": "Neil Nightingale, Barry Cook",
+    "kinostart": "2013-12-18",
+    "laufzeit": 87,
+    "genres": [
+      "Animation",
+      "Familie",
+      "Abenteuer"
+    ],
+    "jahr": "2013"
   },
   "3D: Wonders of the Sea|2019": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-22"
+    "tmdb": 476070,
+    "titel": "Wonders of the Sea",
+    "geprueft": "2026-12-24",
+    "stimmen": 17,
+    "poster": "plakate/476070.jpg",
+    "plakatQuelle": "/wjFBCG2gs8so6OFQYVy9Y56yTfA.jpg",
+    "bewertung": "6,7",
+    "imdb": "tt5495792",
+    "land": "Frankreich, Vereinigtes Königreich",
+    "regie": "Jean-Michel Cousteau, Jean-Jacques Mantello",
+    "kinostart": "2021-10-07",
+    "laufzeit": 83,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2017"
   },
   "3D:|2020": {
     "nichtGefunden": true,
@@ -513,11 +543,11 @@
   },
   "All of a Sudden|2026": {
     "tmdb": 1476614,
-    "titel": "All of a Sudden",
-    "geprueft": "2026-12-17",
-    "stimmen": 105,
+    "titel": "All of a Sudden - Vom Glück der Begegnung",
+    "geprueft": "2026-12-24",
+    "stimmen": 111,
     "poster": "plakate/1476614.jpg",
-    "plakatQuelle": "/miiSSAn8STrbQZvd4i1TCPfZtU9.jpg",
+    "plakatQuelle": "/xz5DdDQauCrq3paOXDFREXQIWSl.jpg",
     "bewertung": "7,8",
     "imdb": "tt36834996",
     "land": "Japan, Frankreich, Belgien, Deutschland",
@@ -1001,7 +1031,7 @@
   },
   "Ask Tesadüfleri Sever 3|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Aşk Tesadüfleri Sever 3|2026": {
     "tmdb": 1608012,
@@ -1105,7 +1135,7 @@
   },
   "Astero | Vorprogramm: Die Abenteuer des Villar|1929": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Astrid Lindgren - Die Menschheit hat den Verstand verloren|": {
     "tmdb": 1494498,
@@ -1772,7 +1802,7 @@
   },
   "Bergmannsklavier – Bandoneon|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Berlin – Sinfonie der Großstadt|1927": {
     "tmdb": 222,
@@ -2807,8 +2837,24 @@
     "jahr": "1995"
   },
   "Circus|1927": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-22"
+    "tmdb": 28978,
+    "titel": "Der Zirkus",
+    "geprueft": "2026-12-24",
+    "stimmen": 943,
+    "poster": "plakate/28978.jpg",
+    "plakatQuelle": "/xxtXvE9i5EkN34IYZOr1F23hncP.jpg",
+    "bewertung": "7,9",
+    "imdb": "tt0018773",
+    "land": "Vereinigte Staaten",
+    "regie": "Charlie Chaplin",
+    "kinostart": "1997-06-12",
+    "laufzeit": 72,
+    "genres": [
+      "Komödie",
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1928"
   },
   "City of God|": {
     "tmdb": 598,
@@ -3069,7 +3115,7 @@
   },
   "Cosmic Samson (Malayalam)|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Cosmic Samson|": {
     "tmdb": 1179380,
@@ -3200,15 +3246,15 @@
   },
   "CREEPY CRYPT: Black Christmas|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "CREEPY CRYPT: Dead End|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "CREEPY CRYPT: Silent Night, Deadly Night|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Curly Burly|": {
     "tmdb": 1583409,
@@ -3953,8 +3999,8 @@
   "De Gaulle: Zeit des Widerstands|2026": {
     "tmdb": 1165366,
     "titel": "De Gaulle: Zeit des Widerstands",
-    "geprueft": "2026-12-17",
-    "stimmen": 316,
+    "geprueft": "2026-12-24",
+    "stimmen": 323,
     "poster": "plakate/1165366.jpg",
     "plakatQuelle": "/pNaHwxMkymhGky2VXl3ARd3hc7o.jpg",
     "bewertung": "7,8",
@@ -4089,7 +4135,7 @@
   },
   "Der atmo-Filmabend: YANUNI (The Amazon is a Woman)|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Der blaue Engel|1930": {
     "tmdb": 228,
@@ -5634,7 +5680,7 @@
   },
   "Die Kunst und das Leben von Margo Ovcharenko|2025": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Die Legende der Prinzessin Kaguya|2013": {
     "tmdb": 149871,
@@ -5824,7 +5870,7 @@
   },
   "Die Passion der Jeanne d’Arc|1928": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Die Passion nach G.H.B.|": {
     "tmdb": 1568085,
@@ -7236,8 +7282,8 @@
   "Elefanten im Nebel|2026": {
     "tmdb": 1661926,
     "titel": "Elefanten im Nebel",
-    "geprueft": "2026-12-17",
-    "stimmen": 12,
+    "geprueft": "2026-12-24",
+    "stimmen": 13,
     "poster": "plakate/1661926.jpg",
     "plakatQuelle": "/uusQ1AJdL3ZiwF5MB6Ie6pec2r3.jpg",
     "bewertung": "7,0",
@@ -7573,11 +7619,11 @@
   "Euphoria|2026": {
     "tmdb": 1732097,
     "titel": "Euphoria: Ein Rückblick",
-    "geprueft": "2026-12-17",
-    "stimmen": 11,
+    "geprueft": "2026-12-24",
+    "stimmen": 12,
     "poster": "plakate/1732097.jpg",
     "plakatQuelle": "/5NCgwvf1ZdlsVgJrFHQ2fTLsTtk.jpg",
-    "bewertung": "5,2",
+    "bewertung": "5,6",
     "imdb": "tt43683795",
     "land": "Vereinigte Staaten",
     "regie": "Sam Levinson",
@@ -8207,8 +8253,20 @@
     "geprueft": "2026-11-06"
   },
   "Fritz lebt – Geheimtäter und Viehlosoph|1994": {
-    "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "tmdb": 1851791,
+    "titel": "Fritz lebt - Geheimtäter und Viehlosoph",
+    "geprueft": "2026-12-24",
+    "stimmen": 0,
+    "poster": "plakate/1851791.jpg",
+    "plakatQuelle": "/jksBihJ4NjlJJ6OZ6HkuV1GhowJ.jpg",
+    "land": "Deutschland",
+    "regie": "Elke Baur",
+    "kinostart": "",
+    "laufzeit": 98,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1996"
   },
   "From Inside Out - Die Architektur von Peter Zumthor|2026": {
     "tmdb": 1355885,
@@ -8466,7 +8524,7 @@
   "Garten der Hoffnung|2026": {
     "tmdb": 1783749,
     "titel": "Garten der Hoffnung",
-    "geprueft": "2026-12-17",
+    "geprueft": "2026-12-24",
     "stimmen": 0,
     "land": "Deutschland",
     "regie": "Dieter Schumann",
@@ -8757,7 +8815,7 @@
   },
   "Gimpel|2023": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Gioia mia | Mein Sommer mit Nonna|2025": {
     "tmdb": 1510325,
@@ -9106,8 +9164,21 @@
     "geprueft": "2026-12-20"
   },
   "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "tmdb": 1860292,
+    "titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
+    "geprueft": "2026-12-24",
+    "stimmen": 0,
+    "poster": "plakate/1860292.jpg",
+    "plakatQuelle": "/dLsGu1xGDK2KhZkL3ytpDB6gk5P.jpg",
+    "imdb": "tt51156004",
+    "land": "Deutschland",
+    "regie": "Hermann Pölking-Eiken",
+    "kinostart": "2026-12-25",
+    "laufzeit": 98,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2026"
   },
   "Hamnet|2025": {
     "tmdb": 858024,
@@ -9739,14 +9810,14 @@
   "I'll Be Gone In June|2026": {
     "tmdb": 1441105,
     "titel": "I'll Be Gone in June",
-    "geprueft": "2026-12-17",
+    "geprueft": "2026-12-24",
     "stimmen": 0,
     "poster": "plakate/1441105.jpg",
     "plakatQuelle": "/fpukbhqnZFR7IDi9k5pk9j7gzaH.jpg",
     "imdb": "tt23143606",
     "land": "Schweiz, Deutschland, Vereinigte Staaten",
     "regie": "Katharina Rivilis",
-    "kinostart": "2027-05-27",
+    "kinostart": "2027-04-29",
     "laufzeit": 125,
     "genres": [
       "Drama"
@@ -9870,8 +9941,23 @@
     "jahr": "2026"
   },
   "IIrandu Vaanam|2026": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-22"
+    "tmdb": 1318314,
+    "titel": "Irandu Vaanam",
+    "geprueft": "2026-12-24",
+    "stimmen": 0,
+    "poster": "plakate/1318314.jpg",
+    "plakatQuelle": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
+    "imdb": "tt26439541",
+    "land": "Indien",
+    "regie": "Ram Kumar",
+    "kinostart": "2026-12-25",
+    "laufzeit": 140,
+    "genres": [
+      "Liebesfilm",
+      "Fantasy",
+      "Drama"
+    ],
+    "jahr": "2026"
   },
   "Il Bene Comune | Gut für Alle|2025": {
     "tmdb": 1493024,
@@ -10246,7 +10332,7 @@
   },
   "Irans Frauen|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Iron Boy|2026": {
     "tmdb": 947493,
@@ -10421,7 +10507,7 @@
   },
   "Jazz in Schwarz & Weiß|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Jede Frau braucht einen Engel|1947": {
     "tmdb": 19490,
@@ -10770,7 +10856,7 @@
   },
   "Kiki Kolympari | Twelve Stills Forward|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Kinderzaubershow|": {
     "nichtGefunden": true,
@@ -11053,8 +11139,8 @@
   "La Gradiva|2026": {
     "tmdb": 1154730,
     "titel": "La Gradiva",
-    "geprueft": "2026-12-17",
-    "stimmen": 78,
+    "geprueft": "2026-12-24",
+    "stimmen": 80,
     "poster": "plakate/1154730.jpg",
     "plakatQuelle": "/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg",
     "bewertung": "7,2",
@@ -11207,6 +11293,27 @@
     ],
     "jahr": "2019"
   },
+  "Latte Igel und der magische Wasserstein|": {
+    "tmdb": 586954,
+    "titel": "Latte Igel und der magische Wasserstein",
+    "geprueft": "2026-12-24",
+    "stimmen": 115,
+    "poster": "plakate/586954.jpg",
+    "plakatQuelle": "/ue7MuAUBVdNVbk5v7qWdjqsFAiT.jpg",
+    "bewertung": "6,6",
+    "imdb": "tt9038290",
+    "land": "Belgien, Deutschland",
+    "regie": "Andrea Deppert, Mimi Maynard, Regina Welker, Nina Wels",
+    "kinostart": "2019-12-25",
+    "laufzeit": 79,
+    "genres": [
+      "Animation",
+      "Abenteuer",
+      "Familie",
+      "Komödie"
+    ],
+    "jahr": "2019"
+  },
   "Laundry|2025": {
     "tmdb": 1466164,
     "titel": "Laundry",
@@ -11341,7 +11448,7 @@
   "Let Us Through, Dear Ancestors|2026": {
     "tmdb": 1736478,
     "titel": "Let Us Through, Dear Ancestors",
-    "geprueft": "2026-12-17",
+    "geprueft": "2026-12-24",
     "stimmen": 1,
     "poster": "plakate/1736478.jpg",
     "plakatQuelle": "/hwNCYExtvwC3SAWVSAoCq9yGvXt.jpg",
@@ -11506,7 +11613,7 @@
   "Look Back|2026": {
     "tmdb": 1825943,
     "titel": "Look Back",
-    "geprueft": "2026-12-17",
+    "geprueft": "2026-12-24",
     "stimmen": 0,
     "regie": "Ty McDuffey",
     "kinostart": "",
@@ -11797,7 +11904,7 @@
   },
   "Manos Tsangaris – Music Is a Frame|2025": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Marlene|1999": {
     "tmdb": 10415,
@@ -11875,7 +11982,7 @@
   },
   "Mary Lou Williams – Zodiac Suite|2024": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Mary Poppins|1964": {
     "tmdb": 433,
@@ -12664,7 +12771,7 @@
   },
   "Nachtwache|1994": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Nandauri|2025": {
     "tmdb": 1508797,
@@ -13669,8 +13776,21 @@
     "jahr": "2006"
   },
   "Papa ist am Samstag gestorben|2025": {
-    "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "tmdb": 1033786,
+    "titel": "Papa ist am Samstag gestorben",
+    "geprueft": "2026-12-24",
+    "stimmen": 4,
+    "poster": "plakate/1033786.jpg",
+    "plakatQuelle": "/2KpOXqHzq2Gg88soxx2Md6FKB15.jpg",
+    "imdb": "tt35012084",
+    "land": "Russland",
+    "regie": "Zaka Abdrakhmanova",
+    "kinostart": "",
+    "laufzeit": 92,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2025"
   },
   "Papaya|2026": {
     "tmdb": 1534205,
@@ -13709,15 +13829,15 @@
   "Paper Tiger|2026": {
     "tmdb": 1381273,
     "titel": "Paper Tiger",
-    "geprueft": "2026-12-17",
-    "stimmen": 126,
+    "geprueft": "2026-12-24",
+    "stimmen": 193,
     "poster": "plakate/1381273.jpg",
     "plakatQuelle": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-    "bewertung": "7,0",
+    "bewertung": "7,1",
     "imdb": "tt34385689",
     "land": "Vereinigte Staaten, Brasilien, Italien, Frankreich, Zypern, Vereinigtes Königreich, Katar",
     "regie": "James Gray",
-    "kinostart": "",
+    "kinostart": "2027-04-08",
     "laufzeit": 115,
     "genres": [
       "Krimi",
@@ -14092,7 +14212,7 @@
   "Plan F|2025": {
     "tmdb": 1559060,
     "titel": "Plan F",
-    "geprueft": "2026-12-17",
+    "geprueft": "2026-12-24",
     "stimmen": 0,
     "poster": "plakate/1559060.jpg",
     "plakatQuelle": "/j6GBdGyefYTJ7M0ZNxxLnkHPcYk.jpg",
@@ -14275,7 +14395,7 @@
   },
   "Programm 1: Uncredited – Filmende Bauhäuslerinnen|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Przepis na swieta - The Perfect Holiday Recipe|": {
     "tmdb": 1601776,
@@ -15206,7 +15326,7 @@
   },
   "Searching For Soul|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Second Round|": {
     "tmdb": 1733530,
@@ -16237,7 +16357,7 @@
   "Tangles - Durcheinander|2026": {
     "tmdb": 1316999,
     "titel": "Tangles – Durcheinander",
-    "geprueft": "2026-12-17",
+    "geprueft": "2026-12-24",
     "stimmen": 2,
     "poster": "plakate/1316999.jpg",
     "plakatQuelle": "/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
@@ -16495,8 +16615,8 @@
   "The Beloved - Mein liebster Mensch|2026": {
     "tmdb": 1074074,
     "titel": "The Beloved - Mein liebster Mensch",
-    "geprueft": "2026-12-17",
-    "stimmen": 150,
+    "geprueft": "2026-12-24",
+    "stimmen": 156,
     "poster": "plakate/1074074.jpg",
     "plakatQuelle": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
     "bewertung": "7,1",
@@ -17914,6 +18034,23 @@
     ],
     "jahr": "1986"
   },
+  "Twice: This Is For... You|": {
+    "tmdb": 1821892,
+    "titel": "TWICE: THIS IS FOR... YOU",
+    "geprueft": "2026-12-24",
+    "stimmen": 0,
+    "poster": "plakate/1821892.jpg",
+    "plakatQuelle": "/vMRuwg1kObhOtLEYbL99pttINiw.jpg",
+    "land": "Südkorea, Vereinigte Staaten, Vereinigtes Königreich",
+    "regie": "Paul Dugdale, Hannah Lux Davis",
+    "kinostart": "",
+    "laufzeit": 107,
+    "genres": [
+      "Musik",
+      "Dokumentarfilm"
+    ],
+    "jahr": "2027"
+  },
   "Twilight: Breaking Dawn Part 1 + Part 2|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-21"
@@ -18009,7 +18146,7 @@
   },
   "Überraschungspremiere|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Uļa|2026": {
     "tmdb": 1490241,
@@ -18471,8 +18608,22 @@
     "jahr": "1985"
   },
   "Von Halbstarken bis Hippies: Der Traum von Lieschen Müller|1961": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-22"
+    "tmdb": 262193,
+    "titel": "Der Traum von Lieschen Müller",
+    "geprueft": "2026-12-24",
+    "stimmen": 4,
+    "poster": "plakate/262193.jpg",
+    "plakatQuelle": "/z1VXBovgEzzjStddVNoaXGmciIE.jpg",
+    "imdb": "tt0055543",
+    "land": "Deutschland",
+    "regie": "Helmut Käutner",
+    "kinostart": "1961-12-19",
+    "laufzeit": 89,
+    "genres": [
+      "Musik",
+      "Komödie"
+    ],
+    "jahr": "1961"
   },
   "Von Scham und Geld|2026": {
     "tmdb": 1553591,
@@ -18845,7 +18996,7 @@
   },
   "Wer weiß schon, was ein Leben ist?|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-23"
+    "geprueft": "2026-12-24"
   },
   "Werwulf|": {
     "tmdb": 1421903,
@@ -19015,11 +19166,11 @@
   "Wicker|": {
     "tmdb": 1195803,
     "titel": "Wicker – Kein Mann von der Stange",
-    "geprueft": "2026-12-16",
-    "stimmen": 172,
+    "geprueft": "2026-12-24",
+    "stimmen": 191,
     "poster": "plakate/1195803.jpg",
     "plakatQuelle": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-    "bewertung": "7,5",
+    "bewertung": "7,4",
     "imdb": "tt29611136",
     "land": "Vereinigtes Königreich, Vereinigte Staaten",
     "regie": "Eleanor Wilson, Alex Huston Fischer",
@@ -19204,7 +19355,7 @@
   },
   "Willy Wonka und die Schokoladenfabrik|1971": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-24"
+    "geprueft": "2026-12-24"
   },
   "Winterabenteuer mit Pettersson und Findus|": {
     "tmdb": 901245,
@@ -19822,6 +19973,23 @@
       "Historie",
       "Thriller",
       "Abenteuer"
+    ],
+    "jahr": "2026"
+  },
+  "Скажене Різдво|2026": {
+    "tmdb": 1554138,
+    "titel": "Crazy Christmas",
+    "geprueft": "2026-12-24",
+    "stimmen": 0,
+    "poster": "plakate/1554138.jpg",
+    "plakatQuelle": "/piqW6T7bLhVQgSNCp4WHWc6sXZJ.jpg",
+    "imdb": "tt38518157",
+    "land": "Ukraine",
+    "regie": "Valentyn Shpakov",
+    "kinostart": "2026-12-24",
+    "laufzeit": 0,
+    "genres": [
+      "Komödie"
     ],
     "jahr": "2026"
   },
