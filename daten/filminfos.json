@@ -4800,8 +4800,8 @@
   "Der Schöne Mittwoch präsentiert von radioeins: Eine Schule für Jane Cumming|": {
     "tmdb": 1609274,
     "titel": "Eine Schule für Jane Cumming",
-    "geprueft": "2026-12-18",
-    "stimmen": 0,
+    "geprueft": "2026-12-25",
+    "stimmen": 1,
     "poster": "plakate/1609274.jpg",
     "plakatQuelle": "/WXvo64J78OGrqZko0t0DWWgavY.jpg",
     "imdb": "tt27811182",
@@ -10130,6 +10130,14 @@
     ],
     "jahr": "2024"
   },
+  "In Memoriam Clint Eastwood|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-25"
+  },
+  "In Memoriam Michael Caine|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-25"
+  },
   "In the Mood for Love|2000": {
     "tmdb": 843,
     "titel": "In The Mood For Love",
@@ -10891,6 +10899,10 @@
   "Kino & Kaffee im Kiez|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-21"
+  },
+  "Kinokränzchen|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-25"
   },
   "Kitty und die Weltkonferenz|1939": {
     "tmdb": 202945,
@@ -13689,6 +13701,24 @@
       "Horror"
     ],
     "jahr": "2026"
+  },
+  "Our Girls|": {
+    "tmdb": 1457705,
+    "titel": "Our Girls",
+    "geprueft": "2026-12-25",
+    "stimmen": 46,
+    "poster": "plakate/1457705.jpg",
+    "plakatQuelle": "/8ONj7FDH8nhFt4wgEAioBW9SzH1.jpg",
+    "bewertung": "7,3",
+    "imdb": "tt36474012",
+    "land": "Belgien, Dänemark, Niederlande",
+    "regie": "Mike van Diem",
+    "kinostart": "2026-10-22",
+    "laufzeit": 103,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2025"
   },
   "Our Wildest Days|2025": {
     "tmdb": 1103747,
@@ -17628,7 +17658,7 @@
   "The Woman Who Poked the Leopard|2025": {
     "tmdb": 883101,
     "titel": "The Woman Who Poked the Leopard",
-    "geprueft": "2026-12-18",
+    "geprueft": "2026-12-25",
     "stimmen": 0,
     "poster": "plakate/883101.jpg",
     "plakatQuelle": "/tF7dVc4md2w8RUzXlSpZP45tf5j.jpg",
@@ -18996,7 +19026,7 @@
   },
   "Wer weiß schon, was ein Leben ist?|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-24"
+    "geprueft": "2026-12-25"
   },
   "Werwulf|": {
     "tmdb": 1421903,

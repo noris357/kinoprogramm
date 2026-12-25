@@ -1,34 +1,34 @@
 {
-  "abfragetag": "2026-12-24",
+  "abfragetag": "2026-12-25",
   "kinos": [
     {
       "kino": "Admiral Kino Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-24",
+      "von": "2026-12-25",
       "bis": "2026-12-31",
-      "bestaetigt": 50,
-      "neu": 0,
+      "bestaetigt": 43,
+      "neu": 7,
       "entfernt": 0
     },
     {
       "kino": "Babylon Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2027-01-03",
-      "bestaetigt": 63,
-      "neu": 6,
+      "von": "2026-12-25",
+      "bis": "2027-01-04",
+      "bestaetigt": 52,
+      "neu": 12,
       "entfernt": 0
     },
     {
       "kino": "Casablanca Nürnberg",
       "ok": true,
       "fehler": "Keine Zeile mit Vorstellungen an allen Tagen gefunden, Spalten nicht bestimmbar.",
-      "von": "2026-12-24",
-      "bis": "2026-12-24",
+      "von": "2026-12-25",
+      "bis": "2026-12-25",
       "bestaetigt": 0,
-      "neu": 65,
+      "neu": 60,
       "entfernt": 0
     },
     {
@@ -37,28 +37,28 @@
       "fehler": null,
       "von": "2026-12-25",
       "bis": "2027-06-24",
-      "bestaetigt": 246,
-      "neu": 0,
+      "bestaetigt": 208,
+      "neu": 31,
       "entfernt": 0
     },
     {
       "kino": "Cineplex Fürth",
-      "ok": false,
-      "fehler": "Response status code does not indicate success: 403 (Forbidden).",
-      "von": null,
-      "bis": null,
-      "bestaetigt": 0,
-      "neu": 0,
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-25",
+      "bis": "2026-12-31",
+      "bestaetigt": 74,
+      "neu": 17,
       "entfernt": 0
     },
     {
       "kino": "CineStar Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-24",
+      "von": "2026-12-25",
       "bis": "2027-08-29",
-      "bestaetigt": 124,
-      "neu": 0,
+      "bestaetigt": 105,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -75,8 +75,8 @@
       "kino": "KommKino Nürnberg",
       "ok": true,
       "fehler": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing.",
-      "von": "2026-12-24",
-      "bis": "2026-12-24",
+      "von": "2026-12-25",
+      "bis": "2026-12-25",
       "bestaetigt": 0,
       "neu": 0,
       "entfernt": 0
@@ -87,8 +87,8 @@
       "fehler": null,
       "von": "2026-12-25",
       "bis": "2027-01-19",
-      "bestaetigt": 46,
-      "neu": 0,
+      "bestaetigt": 40,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -96,9 +96,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-25",
-      "bis": "2027-01-13",
-      "bestaetigt": 18,
-      "neu": 0,
+      "bis": "2027-01-14",
+      "bestaetigt": 15,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -107,15 +107,15 @@
       "fehler": null,
       "von": "2026-12-25",
       "bis": "2027-01-14",
-      "bestaetigt": 30,
-      "neu": 0,
+      "bestaetigt": 24,
+      "neu": 6,
       "entfernt": 0
     },
     {
       "kino": "Meistersingerhalle Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-24",
+      "von": "2026-12-25",
       "bis": "2027-12-19",
       "bestaetigt": 3,
       "neu": 1,
@@ -127,18 +127,18 @@
       "fehler": null,
       "von": "2026-12-25",
       "bis": "2027-01-15",
-      "bestaetigt": 32,
-      "neu": 0,
+      "bestaetigt": 27,
+      "neu": 5,
       "entfernt": 0
     },
     {
       "kino": "Uferpalast Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-24",
-      "bis": "2026-12-24",
+      "von": "2026-12-25",
+      "bis": "2026-12-25",
       "bestaetigt": 0,
-      "neu": 14,
+      "neu": 13,
       "entfernt": 0
     }
   ],
