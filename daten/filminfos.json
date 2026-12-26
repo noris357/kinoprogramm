@@ -1,4 +1,17 @@
 {
+  "16mm|": {
+    "tmdb": 968526,
+    "titel": "16mm",
+    "geprueft": "2026-12-26",
+    "stimmen": 0,
+    "poster": "plakate/968526.jpg",
+    "plakatQuelle": "/v2SyfboPagEgnyzumcmrR82G9NY.jpg",
+    "regie": "Daniel Steegmann Mangrané",
+    "kinostart": "",
+    "laufzeit": 5,
+    "genres": [],
+    "jahr": "2015"
+  },
   "1900 - Teil 1: Gewalt, Macht, Leidenschaft|1975": {
     "nichtGefunden": true,
     "geprueft": "2026-12-22"
@@ -2970,7 +2983,7 @@
   },
   "Coffee and Cinema - In Bewegung|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-26"
+    "geprueft": "2026-12-26"
   },
   "Come ti muovi, sbagli | Immer Verkehrt|2025": {
     "tmdb": 1520507,
@@ -3289,6 +3302,16 @@
       "Drama"
     ],
     "jahr": "2026"
+  },
+  "Dar-e-Nijaat: The Movie|": {
+    "tmdb": 1887706,
+    "titel": "Dar-e-Nijaat: The Movie",
+    "geprueft": "2026-12-26",
+    "stimmen": 0,
+    "kinostart": "2027-01-01",
+    "laufzeit": 150,
+    "genres": [],
+    "jahr": "2027"
   },
   "Das Auge des Bösen|1972": {
     "tmdb": 39910,
@@ -7754,7 +7777,7 @@
   },
   "Extended Version|": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-26"
+    "geprueft": "2026-12-26"
   },
   "Eyes Wide Shut|1999": {
     "tmdb": 345,
@@ -8930,6 +8953,25 @@
       "Science Fiction"
     ],
     "jahr": "1934"
+  },
+  "Golmaal 5|": {
+    "tmdb": 1214368,
+    "titel": "Golmaal 5",
+    "geprueft": "2026-12-26",
+    "stimmen": 0,
+    "poster": "plakate/1214368.jpg",
+    "plakatQuelle": "/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
+    "imdb": "tt9598520",
+    "land": "Indien",
+    "regie": "Rohit Shetty",
+    "kinostart": "2027-01-08",
+    "laufzeit": 150,
+    "genres": [
+      "Action",
+      "Komödie",
+      "Horror"
+    ],
+    "jahr": "2027"
   },
   "Gorgona|2025": {
     "tmdb": 1131573,
@@ -10690,6 +10732,24 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-01"
   },
+  "Kaaka|2027": {
+    "tmdb": 1533741,
+    "titel": "Kaaka",
+    "geprueft": "2026-12-26",
+    "stimmen": 0,
+    "poster": "plakate/1533741.jpg",
+    "plakatQuelle": "/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
+    "imdb": "tt37727259",
+    "land": "Indien",
+    "regie": "Bobby Kolli",
+    "kinostart": "2027-01-12",
+    "laufzeit": 0,
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "jahr": "2027"
+  },
   "Kanakerbraut|1983": {
     "tmdb": 258335,
     "titel": "Kanakerbraut",
@@ -10865,6 +10925,10 @@
   "Kiki Kolympari | Twelve Stills Forward|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-24"
+  },
+  "Kindertheater: Leinen Los, Bye Bye, Bis Bald|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-26"
   },
   "Kinderzaubershow|": {
     "nichtGefunden": true,
@@ -19026,7 +19090,7 @@
   },
   "Wer weiß schon, was ein Leben ist?|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-25"
+    "geprueft": "2026-12-26"
   },
   "Werwulf|": {
     "tmdb": 1421903,

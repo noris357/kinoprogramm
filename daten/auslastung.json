@@ -1,54 +1,6 @@
 {
-  "stand": "2026-12-25",
+  "stand": "2026-12-26",
   "vorstellungen": [
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Dune: Part Three",
-      "Datum": "2026-12-25",
-      "Zeit": "13:20",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=FC2EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "2 Aile Arasında",
-      "Datum": "2026-12-25",
-      "Zeit": "15:10",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=A22EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Meine Frau, unsere Schwiegertochter und Ich",
-      "Datum": "2026-12-25",
-      "Zeit": "18:20",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=B22EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Dune: Part Three",
-      "Datum": "2026-12-25",
-      "Zeit": "18:30",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=091CA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
-      "Datum": "2026-12-25",
-      "Zeit": "19:30",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=1F2EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Avengers: Doomsday",
-      "Datum": "2026-12-25",
-      "Zeit": "20:10",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=1D2EA000023CPICFBA&language=de"
-    },
     {
       "Kino": "Cinecitta Nürnberg",
       "Titel": "Die Odyssee",
@@ -59,11 +11,59 @@
     },
     {
       "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2026-12-26",
+      "Zeit": "13:20",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=8D2EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Datum": "2026-12-26",
+      "Zeit": "14:15",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=4B3EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-26",
+      "Zeit": "14:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=286BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "2 Aile Arasında",
+      "Datum": "2026-12-26",
+      "Zeit": "15:10",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=832EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2026-12-26",
+      "Zeit": "16:05",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=F73EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
       "Titel": "Avengers: Doomsday",
       "Datum": "2026-12-26",
       "Zeit": "18:20",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=2A2EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Meine Frau, unsere Schwiegertochter und Ich",
+      "Datum": "2026-12-26",
+      "Zeit": "18:20",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=D32EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -83,11 +83,43 @@
     },
     {
       "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2026-12-26",
+      "Zeit": "19:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=083EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Avengers: Doomsday",
+      "Datum": "2026-12-26",
+      "Zeit": "20:10",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=2E2EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Die Odyssee",
+      "Datum": "2026-12-27",
+      "Zeit": "12:50",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=9F2EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
       "Titel": "Avengers: Doomsday",
       "Datum": "2026-12-27",
       "Zeit": "14:30",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=386BA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "2 Aile Arasında",
+      "Datum": "2026-12-27",
+      "Zeit": "15:10",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=932EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -139,6 +171,14 @@
     },
     {
       "Kino": "Cinecitta Nürnberg",
+      "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
+      "Datum": "2026-12-28",
+      "Zeit": "19:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=403EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
       "Titel": "BTS World Tour Arirang Jakarta: Live Viewing",
       "Datum": "2026-12-29",
       "Zeit": "12:45",
@@ -166,7 +206,7 @@
       "Titel": "Silvesterparty 26/27",
       "Datum": "2026-12-31",
       "Zeit": "20:30",
-      "Stufe": "ausverkauft",
+      "Stufe": "wenige",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=F12DA000023CPICFBA&language=de"
     },
     {

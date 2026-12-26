@@ -3358,6 +3358,12 @@
         "name": "Jon M. Chu"
       }
     ],
+    "968526": [
+      {
+        "id": 3153269,
+        "name": "Daniel Steegmann Mangrané"
+      }
+    ],
     "969193": [
       {
         "id": 34295,
@@ -3958,6 +3964,12 @@
       {
         "id": 1078397,
         "name": "Mahdi Fleifel"
+      }
+    ],
+    "1214368": [
+      {
+        "id": 86783,
+        "name": "Rohit Shetty"
       }
     ],
     "1214931": [
@@ -5563,6 +5575,12 @@
         "name": "Danny Boyle"
       }
     ],
+    "1533741": [
+      {
+        "id": 1186625,
+        "name": "Bobby Kolli"
+      }
+    ],
     "1534205": [
       {
         "id": 5642726,
@@ -6585,7 +6603,8 @@
         "id": 1834301,
         "name": "Hermann Pölking-Eiken"
       }
-    ]
+    ],
+    "1887706": []
   },
   "personen": {
     "7": {
@@ -10325,6 +10344,15 @@
       "regiearbeiten": 1,
       "letterboxd": "edward-sampson"
     },
+    "86783": {
+      "name": "Rohit Shetty",
+      "geprueft": "2026-12-26",
+      "geboren": 1974,
+      "ort": "Mumbai, Maharashtra, India",
+      "foto": "fotos/86783.jpg",
+      "regiearbeiten": 16,
+      "letterboxd": "rohit-shetty"
+    },
     "91457": {
       "name": "Anders Sørensen",
       "geprueft": "2026-12-21",
@@ -11969,6 +11997,15 @@
       "foto": "fotos/1186076.jpg",
       "regiearbeiten": 7,
       "letterboxd": "philippe-lacheau"
+    },
+    "1186625": {
+      "name": "Bobby Kolli",
+      "geprueft": "2026-12-26",
+      "geboren": 1983,
+      "ort": "Guntur, Andhra Pradesh, India",
+      "foto": "fotos/1186625.jpg",
+      "regiearbeiten": 6,
+      "letterboxd": "bobby-kolli"
     },
     "1186770": {
       "name": "Frauke Finsterwalder",
@@ -14189,6 +14226,12 @@
       "foto": "fotos/3131424.jpg",
       "regiearbeiten": 5,
       "letterboxd": "tony-grech-smith"
+    },
+    "3153269": {
+      "name": "Daniel Steegmann Mangrané",
+      "geprueft": "2026-12-26",
+      "regiearbeiten": 0,
+      "letterboxd": "daniel-steegmann-mangrane"
     },
     "3162912": {
       "name": "Яна Сад",

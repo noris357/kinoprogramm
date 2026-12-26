@@ -305,11 +305,11 @@
     }
   },
   "105": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 85.0,
-        "stimmen": 1492836
+        "stimmen": 1493442
       },
       "metacritic": {
         "wert": 88.0,
@@ -329,7 +329,7 @@
       },
       "tmdb": {
         "wert": 83.0,
-        "stimmen": 23016
+        "stimmen": 23032
       },
       "letterboxd": {
         "wert": 84.0,
@@ -771,11 +771,11 @@
     }
   },
   "213": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 82.0,
-        "stimmen": 374306
+        "stimmen": 374335
       },
       "metacritic": {
         "wert": 98.0,
@@ -1262,11 +1262,11 @@
     }
   },
   "350": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
-        "stimmen": 579460
+        "stimmen": 579868
       },
       "metacritic": {
         "wert": 62.0,
@@ -1286,7 +1286,7 @@
       },
       "tmdb": {
         "wert": 74.0,
-        "stimmen": 14560
+        "stimmen": 14576
       },
       "letterboxd": {
         "wert": 76.0,
@@ -1559,19 +1559,19 @@
     }
   },
   "433": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 78.0,
-        "stimmen": 201975
+        "stimmen": 202071
       },
       "metacritic": {
         "wert": 88.0,
         "stimmen": 13
       },
       "trakt": {
-        "wert": 79.0,
-        "stimmen": 8571
+        "wert": 78.0,
+        "stimmen": 8591
       },
       "tomatoes": {
         "wert": 95.0,
@@ -1583,11 +1583,11 @@
       },
       "tmdb": {
         "wert": 75.0,
-        "stimmen": 5216
+        "stimmen": 5222
       },
       "letterboxd": {
         "wert": 80.0,
-        "stimmen": 482712
+        "stimmen": 484679
       }
     }
   },
@@ -2038,11 +2038,11 @@
     }
   },
   "601": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 79.0,
-        "stimmen": 481129
+        "stimmen": 481385
       },
       "metacritic": {
         "wert": 92.0,
@@ -2050,7 +2050,7 @@
       },
       "trakt": {
         "wert": 78.0,
-        "stimmen": 19403
+        "stimmen": 19468
       },
       "tomatoes": {
         "wert": 99.0,
@@ -2062,11 +2062,11 @@
       },
       "tmdb": {
         "wert": 75.0,
-        "stimmen": 12542
+        "stimmen": 12559
       },
       "letterboxd": {
         "wert": 78.0,
-        "stimmen": 1442869
+        "stimmen": 1449726
       }
     }
   },
@@ -2174,11 +2174,11 @@
     }
   },
   "621": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
-        "stimmen": 332726
+        "stimmen": 332873
       },
       "metacritic": {
         "wert": 70.0,
@@ -2186,7 +2186,7 @@
       },
       "trakt": {
         "wert": 74.0,
-        "stimmen": 13214
+        "stimmen": 13246
       },
       "tomatoes": {
         "wert": 65.0,
@@ -2198,11 +2198,11 @@
       },
       "tmdb": {
         "wert": 73.0,
-        "stimmen": 7979
+        "stimmen": 7989
       },
       "letterboxd": {
         "wert": 72.0,
-        "stimmen": 1282028
+        "stimmen": 1288956
       }
     }
   },
@@ -3073,11 +3073,11 @@
     }
   },
   "927": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 73.0,
-        "stimmen": 282602
+        "stimmen": 282746
       },
       "metacritic": {
         "wert": 70.0,
@@ -3096,8 +3096,8 @@
         "stimmen": 250000
       },
       "tmdb": {
-        "wert": 71.0,
-        "stimmen": 7361
+        "wert": 72.0,
+        "stimmen": 7363
       },
       "letterboxd": {
         "wert": 72.0,
@@ -3106,11 +3106,11 @@
     }
   },
   "936": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
-        "stimmen": 62961
+        "stimmen": 63029
       },
       "metacritic": {
         "wert": 55.0,
@@ -3341,11 +3341,11 @@
     }
   },
   "1417": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 82.0,
-        "stimmen": 759178
+        "stimmen": 759244
       },
       "metacritic": {
         "wert": 98.0,
@@ -3518,11 +3518,11 @@
     }
   },
   "1581": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
-        "stimmen": 379694
+        "stimmen": 380059
       },
       "metacritic": {
         "wert": 52.0,
@@ -3996,7 +3996,7 @@
     }
   },
   "2970": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 60.0,
@@ -4013,11 +4013,11 @@
     }
   },
   "3082": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 85.0,
-        "stimmen": 289813
+        "stimmen": 289929
       },
       "metacritic": {
         "wert": 96.0,
@@ -4025,7 +4025,7 @@
       },
       "trakt": {
         "wert": 82.0,
-        "stimmen": 4986
+        "stimmen": 5017
       },
       "tomatoes": {
         "wert": 98.0,
@@ -4037,11 +4037,11 @@
       },
       "tmdb": {
         "wert": 82.0,
-        "stimmen": 4316
+        "stimmen": 4328
       },
       "letterboxd": {
         "wert": 84.0,
-        "stimmen": 307072
+        "stimmen": 308337
       }
     }
   },
@@ -4079,7 +4079,7 @@
     }
   },
   "3474": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 60.0,
@@ -4930,11 +4930,11 @@
     }
   },
   "8785": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 77.0,
-        "stimmen": 6728
+        "stimmen": 6730
       },
       "trakt": {
         "wert": 74.0,
@@ -5414,11 +5414,11 @@
     }
   },
   "10002": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 73.0,
-        "stimmen": 20002
+        "stimmen": 20031
       },
       "metacritic": {
         "wert": 85.0,
@@ -5442,7 +5442,7 @@
       },
       "tmdb": {
         "wert": 68.0,
-        "stimmen": 323
+        "stimmen": 325
       },
       "letterboxd": {
         "wert": 76.0,
@@ -5484,11 +5484,11 @@
     }
   },
   "10150": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 73.0,
-        "stimmen": 34122
+        "stimmen": 34147
       },
       "metacritic": {
         "wert": 70.0,
@@ -5571,11 +5571,11 @@
     }
   },
   "10437": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 78.0,
-        "stimmen": 87036
+        "stimmen": 87248
       },
       "metacritic": {
         "wert": 64.0,
@@ -5595,7 +5595,7 @@
       },
       "tmdb": {
         "wert": 74.0,
-        "stimmen": 1287
+        "stimmen": 1295
       },
       "letterboxd": {
         "wert": 82.0,
@@ -5753,11 +5753,11 @@
     }
   },
   "10997": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 81.0,
-        "stimmen": 38217
+        "stimmen": 38218
       },
       "metacritic": {
         "wert": 84.0,
@@ -5823,7 +5823,7 @@
     }
   },
   "11295": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
@@ -6579,7 +6579,7 @@
     }
   },
   "14231": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
@@ -7231,11 +7231,11 @@
     }
   },
   "20532": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 83.0,
-        "stimmen": 20389
+        "stimmen": 20390
       },
       "metacritic": {
         "wert": 96.0,
@@ -7753,11 +7753,11 @@
     }
   },
   "28270": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 71.0,
-        "stimmen": 7728
+        "stimmen": 7745
       },
       "metacritic": {
         "wert": 62.0,
@@ -7765,7 +7765,7 @@
       },
       "trakt": {
         "wert": 71.0,
-        "stimmen": 174
+        "stimmen": 195
       },
       "tomatoes": {
         "wert": 100.0,
@@ -7773,15 +7773,15 @@
       },
       "popcorn": {
         "wert": 81.0,
-        "stimmen": 59
+        "stimmen": 500
       },
       "tmdb": {
         "wert": 69.0,
-        "stimmen": 183
+        "stimmen": 185
       },
       "letterboxd": {
         "wert": 70.0,
-        "stimmen": 6043
+        "stimmen": 6658
       }
     }
   },
@@ -8035,11 +8035,11 @@
     }
   },
   "31767": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 78.0,
-        "stimmen": 28385
+        "stimmen": 28424
       },
       "metacritic": {
         "wert": 69.0,
@@ -8134,7 +8134,7 @@
     }
   },
   "32319": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 66.0,
@@ -8217,11 +8217,11 @@
     }
   },
   "35385": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 56.0,
-        "stimmen": 366
+        "stimmen": 371
       },
       "trakt": {
         "wert": 50.0,
@@ -8263,11 +8263,11 @@
     }
   },
   "36685": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 74.0,
-        "stimmen": 191110
+        "stimmen": 191145
       },
       "metacritic": {
         "wert": 65.0,
@@ -8817,11 +8817,11 @@
     }
   },
   "44208": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
-        "stimmen": 3923
+        "stimmen": 3924
       },
       "trakt": {
         "wert": 71.0,
@@ -8933,11 +8933,11 @@
     }
   },
   "46069": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 77.0,
-        "stimmen": 5028
+        "stimmen": 5032
       },
       "trakt": {
         "wert": 74.0,
@@ -8953,7 +8953,7 @@
       },
       "tmdb": {
         "wert": 78.0,
-        "stimmen": 134
+        "stimmen": 135
       },
       "letterboxd": {
         "wert": 82.0,
@@ -10049,7 +10049,7 @@
     }
   },
   "96114": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 53.0,
@@ -10656,7 +10656,7 @@
     }
   },
   "141476": {
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 56.0,
@@ -10769,11 +10769,11 @@
     }
   },
   "149871": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 80.0,
-        "stimmen": 63938
+        "stimmen": 63979
       },
       "metacritic": {
         "wert": 89.0,
@@ -10793,7 +10793,7 @@
       },
       "tmdb": {
         "wert": 80.0,
-        "stimmen": 2109
+        "stimmen": 2116
       },
       "letterboxd": {
         "wert": 86.0,
@@ -10890,7 +10890,7 @@
     }
   },
   "170309": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 66.0,
@@ -11492,7 +11492,7 @@
     }
   },
   "266795": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 69.0,
@@ -12053,23 +12053,19 @@
     }
   },
   "355065": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 71.0,
-        "stimmen": 6507
+        "stimmen": 6511
       },
       "metacritic": {
         "wert": 61.0,
         "stimmen": 14
       },
-      "metacriticuser": {
-        "wert": 74.0,
-        "stimmen": 8
-      },
       "trakt": {
         "wert": 69.0,
-        "stimmen": 212
+        "stimmen": 213
       },
       "tomatoes": {
         "wert": 85.0,
@@ -12081,11 +12077,11 @@
       },
       "tmdb": {
         "wert": 68.0,
-        "stimmen": 221
+        "stimmen": 223
       },
       "letterboxd": {
         "wert": 70.0,
-        "stimmen": 4419
+        "stimmen": 4460
       }
     }
   },
@@ -12107,7 +12103,7 @@
     }
   },
   "365555": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {}
   },
   "366505": {
@@ -12628,7 +12624,7 @@
     }
   },
   "427865": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 71.0,
@@ -13010,7 +13006,7 @@
     }
   },
   "480914": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 75.0,
@@ -13129,7 +13125,7 @@
     }
   },
   "533962": {
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 75.0,
@@ -13432,7 +13428,7 @@
     }
   },
   "586954": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 56.0,
@@ -13461,11 +13457,11 @@
     }
   },
   "611078": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
-        "wert": 86.0,
-        "stimmen": 16
+        "wert": 84.0,
+        "stimmen": 17
       },
       "trakt": {
         "wert": 10.0,
@@ -13694,11 +13690,11 @@
     }
   },
   "687163": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 82.0,
-        "stimmen": 631480
+        "stimmen": 635719
       },
       "metacritic": {
         "wert": 77.0,
@@ -13706,7 +13702,7 @@
       },
       "trakt": {
         "wert": 87.0,
-        "stimmen": 58886
+        "stimmen": 59399
       },
       "tomatoes": {
         "wert": 95.0,
@@ -13718,11 +13714,11 @@
       },
       "tmdb": {
         "wert": 85.0,
-        "stimmen": 9381
+        "stimmen": 9444
       },
       "letterboxd": {
         "wert": 86.0,
-        "stimmen": 4971542
+        "stimmen": 5022149
       }
     }
   },
@@ -13947,11 +13943,11 @@
     }
   },
   "791523": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 84.0,
-        "stimmen": 48874
+        "stimmen": 49567
       },
       "metacritic": {
         "wert": 87.0,
@@ -13970,8 +13966,8 @@
         "stimmen": 5000
       },
       "tmdb": {
-        "wert": 82.0,
-        "stimmen": 579
+        "wert": 83.0,
+        "stimmen": 582
       },
       "letterboxd": {
         "wert": 88.0,
@@ -14059,23 +14055,23 @@
     }
   },
   "822653": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 74.0,
         "stimmen": 521
       },
       "trakt": {
-        "wert": 73.0,
-        "stimmen": 56
+        "wert": 72.0,
+        "stimmen": 57
       },
       "tmdb": {
         "wert": 77.0,
-        "stimmen": 13
+        "stimmen": 14
       },
       "letterboxd": {
         "wert": 76.0,
-        "stimmen": 8667
+        "stimmen": 8987
       }
     }
   },
@@ -14109,11 +14105,11 @@
     }
   },
   "830228": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {}
   },
   "830704": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 79.0,
@@ -14134,11 +14130,11 @@
     }
   },
   "830721": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 64.0,
-        "stimmen": 9325
+        "stimmen": 9326
       },
       "metacritic": {
         "wert": 49.0,
@@ -14167,11 +14163,11 @@
     }
   },
   "840430": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 79.0,
-        "stimmen": 280475
+        "stimmen": 280892
       },
       "metacritic": {
         "wert": 82.0,
@@ -14190,8 +14186,8 @@
         "stimmen": 1000
       },
       "tmdb": {
-        "wert": 76.0,
-        "stimmen": 2901
+        "wert": 77.0,
+        "stimmen": 2914
       },
       "letterboxd": {
         "wert": 86.0,
@@ -14229,27 +14225,27 @@
     }
   },
   "848700": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 76.0,
-        "stimmen": 5227
+        "stimmen": 5241
       },
       "metacritic": {
         "wert": 90.0,
         "stimmen": 28
       },
       "trakt": {
-        "wert": 75.0,
-        "stimmen": 120
+        "wert": 74.0,
+        "stimmen": 130
       },
       "tomatoes": {
         "wert": 95.0,
-        "stimmen": 113
+        "stimmen": 116
       },
       "popcorn": {
         "wert": 80.0,
-        "stimmen": 50
+        "stimmen": 100
       },
       "tmdb": {
         "wert": 73.0,
@@ -14257,7 +14253,7 @@
       },
       "letterboxd": {
         "wert": 74.0,
-        "stimmen": 52766
+        "stimmen": 55728
       }
     }
   },
@@ -14378,11 +14374,11 @@
     }
   },
   "884692": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
-        "wert": 69.0,
-        "stimmen": 276
+        "wert": 70.0,
+        "stimmen": 278
       },
       "trakt": {
         "wert": 76.0,
@@ -14403,11 +14399,11 @@
     }
   },
   "891621": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 81.0,
-        "stimmen": 38050
+        "stimmen": 38361
       },
       "metacritic": {
         "wert": 77.0,
@@ -14499,19 +14495,19 @@
     }
   },
   "920167": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 81.0,
-        "stimmen": 97
+        "stimmen": 101
       },
       "trakt": {
         "wert": 70.0,
         "stimmen": 5
       },
       "tmdb": {
-        "wert": 90.0,
-        "stimmen": 1
+        "wert": 75.0,
+        "stimmen": 2
       }
     }
   },
@@ -14864,6 +14860,10 @@
       }
     }
   },
+  "968526": {
+    "geprueft": "2026-12-26",
+    "quellen": {}
+  },
   "969193": {
     "geprueft": "2026-12-06",
     "quellen": {
@@ -15015,15 +15015,15 @@
     }
   },
   "989246": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
-        "stimmen": 122
+        "stimmen": 125
       },
       "trakt": {
-        "wert": 80.0,
-        "stimmen": 15
+        "wert": 79.0,
+        "stimmen": 17
       },
       "tmdb": {
         "wert": 60.0,
@@ -15031,7 +15031,7 @@
       },
       "letterboxd": {
         "wert": 72.0,
-        "stimmen": 1145
+        "stimmen": 1152
       }
     }
   },
@@ -15066,31 +15066,31 @@
     }
   },
   "1003596": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 67.0,
-        "stimmen": 209228
+        "stimmen": 225691
       },
       "trakt": {
         "wert": 72.0,
-        "stimmen": 11158
+        "stimmen": 12390
       },
       "tomatoes": {
         "wert": 39.0,
-        "stimmen": 372
+        "stimmen": 380
       },
       "popcorn": {
-        "wert": 81.0,
+        "wert": 80.0,
         "stimmen": 25000
       },
       "tmdb": {
         "wert": 66.0,
-        "stimmen": 1297
+        "stimmen": 1367
       },
       "letterboxd": {
-        "wert": 58.0,
-        "stimmen": 2019840
+        "wert": 56.0,
+        "stimmen": 2241802
       }
     }
   },
@@ -15623,19 +15623,19 @@
     }
   },
   "1075525": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {}
   },
   "1075981": {
-    "geprueft": "2026-11-26",
+    "geprueft": "2026-12-26",
     "quellen": {}
   },
   "1078446": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 64.0,
-        "stimmen": 5829
+        "stimmen": 5939
       },
       "metacritic": {
         "wert": 48.0,
@@ -15697,11 +15697,11 @@
     }
   },
   "1083381": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 67.0,
-        "stimmen": 265854
+        "stimmen": 268460
       },
       "metacritic": {
         "wert": 76.0,
@@ -15709,7 +15709,7 @@
       },
       "trakt": {
         "wert": 66.0,
-        "stimmen": 25243
+        "stimmen": 25484
       },
       "tomatoes": {
         "wert": 85.0,
@@ -15720,12 +15720,12 @@
         "stimmen": 10000
       },
       "tmdb": {
-        "wert": 70.0,
-        "stimmen": 4353
+        "wert": 69.0,
+        "stimmen": 4401
       },
       "letterboxd": {
         "wert": 66.0,
-        "stimmen": 3666072
+        "stimmen": 3700328
       }
     }
   },
@@ -15763,11 +15763,11 @@
     }
   },
   "1084409": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 62.0,
-        "stimmen": 4337
+        "stimmen": 4390
       },
       "metacritic": {
         "wert": 67.0,
@@ -15787,7 +15787,7 @@
       },
       "tmdb": {
         "wert": 71.0,
-        "stimmen": 73
+        "stimmen": 75
       },
       "letterboxd": {
         "wert": 62.0,
@@ -15796,15 +15796,15 @@
     }
   },
   "1084728": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 65.0,
-        "stimmen": 510
+        "stimmen": 547
       },
       "trakt": {
-        "wert": 73.0,
-        "stimmen": 108
+        "wert": 72.0,
+        "stimmen": 113
       },
       "tmdb": {
         "wert": 60.0,
@@ -15812,7 +15812,7 @@
       },
       "letterboxd": {
         "wert": 62.0,
-        "stimmen": 9347
+        "stimmen": 9899
       }
     }
   },
@@ -16110,11 +16110,11 @@
     }
   },
   "1117898": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 64.0,
-        "stimmen": 3664
+        "stimmen": 3707
       },
       "metacritic": {
         "wert": 45.0,
@@ -16375,7 +16375,7 @@
     }
   },
   "1145110": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "trakt": {
         "wert": 61.0,
@@ -16386,8 +16386,8 @@
         "stimmen": 50
       },
       "tmdb": {
-        "wert": 73.0,
-        "stimmen": 8
+        "wert": 70.0,
+        "stimmen": 13
       }
     }
   },
@@ -16521,15 +16521,15 @@
     }
   },
   "1157869": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 60.0,
-        "stimmen": 2072
+        "stimmen": 2097
       },
       "trakt": {
         "wert": 63.0,
-        "stimmen": 89
+        "stimmen": 91
       },
       "tomatoes": {
         "wert": 19.0,
@@ -16545,7 +16545,7 @@
       },
       "letterboxd": {
         "wert": 60.0,
-        "stimmen": 17703
+        "stimmen": 17913
       }
     }
   },
@@ -16657,11 +16657,11 @@
     }
   },
   "1170608": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 78.0,
-        "stimmen": 88665
+        "stimmen": 100222
       },
       "metacritic": {
         "wert": 65.0,
@@ -16681,7 +16681,7 @@
       },
       "tmdb": {
         "wert": 74.0,
-        "stimmen": 730
+        "stimmen": 760
       },
       "letterboxd": {
         "wert": 82.0,
@@ -16690,11 +16690,11 @@
     }
   },
   "1176962": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 74.0,
-        "stimmen": 4879
+        "stimmen": 4930
       },
       "trakt": {
         "wert": 76.0,
@@ -16715,7 +16715,7 @@
     }
   },
   "1176971": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 68.0,
@@ -16850,7 +16850,7 @@
     }
   },
   "1185542": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 78.0,
@@ -16974,7 +16974,7 @@
     }
   },
   "1202205": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "tmdb": {
         "wert": 50.0,
@@ -16983,11 +16983,11 @@
     }
   },
   "1204680": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
-        "stimmen": 59502
+        "stimmen": 59598
       },
       "metacritic": {
         "wert": 77.0,
@@ -17007,7 +17007,7 @@
       },
       "tmdb": {
         "wert": 80.0,
-        "stimmen": 1768
+        "stimmen": 1774
       },
       "letterboxd": {
         "wert": 76.0,
@@ -17164,6 +17164,10 @@
         "stimmen": 8241
       }
     }
+  },
+  "1214368": {
+    "geprueft": "2026-12-26",
+    "quellen": {}
   },
   "1214931": {
     "geprueft": "2026-12-24",
@@ -17406,11 +17410,11 @@
     }
   },
   "1228841": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 62.0,
-        "stimmen": 64
+        "stimmen": 65
       },
       "trakt": {
         "wert": 50.0,
@@ -17418,7 +17422,7 @@
       },
       "letterboxd": {
         "wert": 66.0,
-        "stimmen": 666
+        "stimmen": 694
       }
     }
   },
@@ -17460,7 +17464,7 @@
     }
   },
   "1234054": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "trakt": {
         "wert": 20.0,
@@ -17519,11 +17523,11 @@
     }
   },
   "1240889": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 64.0,
-        "stimmen": 30913
+        "stimmen": 31153
       },
       "metacritic": {
         "wert": 90.0,
@@ -17542,8 +17546,8 @@
         "stimmen": 500
       },
       "tmdb": {
-        "wert": 62.0,
-        "stimmen": 472
+        "wert": 61.0,
+        "stimmen": 477
       },
       "letterboxd": {
         "wert": 72.0,
@@ -17552,7 +17556,7 @@
     }
   },
   "1241574": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 74.0,
@@ -17560,19 +17564,19 @@
       },
       "trakt": {
         "wert": 71.0,
-        "stimmen": 22
+        "stimmen": 23
       },
       "tomatoes": {
         "wert": 64.0,
         "stimmen": 11
       },
       "tmdb": {
-        "wert": 66.0,
-        "stimmen": 9
+        "wert": 67.0,
+        "stimmen": 10
       },
       "letterboxd": {
         "wert": 72.0,
-        "stimmen": 6600
+        "stimmen": 6765
       }
     }
   },
@@ -17854,8 +17858,12 @@
     }
   },
   "1260649": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
+      "imdb": {
+        "wert": 62.0,
+        "stimmen": 348
+      },
       "metacritic": {
         "wert": 41.0,
         "stimmen": 16
@@ -17869,8 +17877,8 @@
         "stimmen": 64
       },
       "tmdb": {
-        "wert": 77.0,
-        "stimmen": 26
+        "wert": 74.0,
+        "stimmen": 41
       },
       "letterboxd": {
         "wert": 56.0,
@@ -17933,23 +17941,23 @@
     }
   },
   "1266800": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 64.0,
-        "stimmen": 466
+        "stimmen": 474
       },
       "trakt": {
         "wert": 72.0,
-        "stimmen": 64
+        "stimmen": 68
       },
       "tmdb": {
-        "wert": 74.0,
-        "stimmen": 37
+        "wert": 73.0,
+        "stimmen": 38
       },
       "letterboxd": {
         "wert": 56.0,
-        "stimmen": 1735
+        "stimmen": 1765
       }
     }
   },
@@ -18120,15 +18128,15 @@
     }
   },
   "1279865": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 61.0,
-        "stimmen": 448
+        "stimmen": 451
       },
       "trakt": {
         "wert": 66.0,
-        "stimmen": 58
+        "stimmen": 63
       },
       "tmdb": {
         "wert": 71.0,
@@ -18136,7 +18144,7 @@
       },
       "letterboxd": {
         "wert": 64.0,
-        "stimmen": 6232
+        "stimmen": 6316
       }
     }
   },
@@ -18356,11 +18364,11 @@
     }
   },
   "1286656": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 81.0,
-        "stimmen": 32083
+        "stimmen": 32855
       },
       "metacritic": {
         "wert": 68.0,
@@ -18379,8 +18387,8 @@
         "stimmen": 2500
       },
       "tmdb": {
-        "wert": 80.0,
-        "stimmen": 293
+        "wert": 81.0,
+        "stimmen": 296
       },
       "letterboxd": {
         "wert": 78.0,
@@ -18684,11 +18692,11 @@
     }
   },
   "1300926": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
-        "wert": 57.0,
-        "stimmen": 194
+        "wert": 56.0,
+        "stimmen": 231
       },
       "metacritic": {
         "wert": 43.0,
@@ -18707,8 +18715,8 @@
         "stimmen": 100
       },
       "tmdb": {
-        "wert": 70.0,
-        "stimmen": 6
+        "wert": 75.0,
+        "stimmen": 8
       },
       "letterboxd": {
         "wert": 50.0,
@@ -18717,11 +18725,11 @@
     }
   },
   "1300968": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 74.0,
-        "stimmen": 74432
+        "stimmen": 75001
       },
       "metacritic": {
         "wert": 55.0,
@@ -18740,8 +18748,8 @@
         "stimmen": 5000
       },
       "tmdb": {
-        "wert": 75.0,
-        "stimmen": 808
+        "wert": 76.0,
+        "stimmen": 813
       },
       "letterboxd": {
         "wert": 78.0,
@@ -18750,11 +18758,11 @@
     }
   },
   "1301248": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 62.0,
-        "stimmen": 2931
+        "stimmen": 2971
       },
       "trakt": {
         "wert": 74.0,
@@ -18900,11 +18908,11 @@
     }
   },
   "1309373": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 78.0,
-        "stimmen": 1649
+        "stimmen": 1651
       },
       "trakt": {
         "wert": 81.0,
@@ -18971,11 +18979,11 @@
     }
   },
   "1314122": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 47.0,
-        "stimmen": 766
+        "stimmen": 769
       },
       "trakt": {
         "wert": 53.0,
@@ -18996,35 +19004,35 @@
     }
   },
   "1314481": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 63.0,
-        "stimmen": 128492
+        "stimmen": 129292
       },
       "metacritic": {
         "wert": 63.0,
         "stimmen": 57
       },
       "trakt": {
-        "wert": 72.0,
-        "stimmen": 19283
+        "wert": 71.0,
+        "stimmen": 19386
       },
       "tomatoes": {
         "wert": 78.0,
-        "stimmen": 348
+        "stimmen": 350
       },
       "popcorn": {
         "wert": 84.0,
         "stimmen": 10000
       },
       "tmdb": {
-        "wert": 70.0,
-        "stimmen": 2664
+        "wert": 69.0,
+        "stimmen": 2676
       },
       "letterboxd": {
         "wert": 62.0,
-        "stimmen": 1763869
+        "stimmen": 1774591
       }
     }
   },
@@ -19050,36 +19058,36 @@
     }
   },
   "1315657": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
-        "stimmen": 3355
+        "stimmen": 3494
       },
       "trakt": {
         "wert": 72.0,
-        "stimmen": 80
+        "stimmen": 86
       },
       "tomatoes": {
-        "wert": 85.0,
-        "stimmen": 27
+        "wert": 86.0,
+        "stimmen": 28
       },
       "tmdb": {
         "wert": 70.0,
-        "stimmen": 59
+        "stimmen": 60
       },
       "letterboxd": {
         "wert": 70.0,
-        "stimmen": 19513
+        "stimmen": 20473
       }
     }
   },
   "1315772": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 63.0,
-        "stimmen": 40177
+        "stimmen": 40576
       },
       "metacritic": {
         "wert": 70.0,
@@ -19087,23 +19095,23 @@
       },
       "trakt": {
         "wert": 70.0,
-        "stimmen": 7256
+        "stimmen": 7325
       },
       "tomatoes": {
         "wert": 89.0,
-        "stimmen": 186
+        "stimmen": 187
       },
       "popcorn": {
         "wert": 74.0,
         "stimmen": 2500
       },
       "tmdb": {
-        "wert": 74.0,
-        "stimmen": 1473
+        "wert": 75.0,
+        "stimmen": 1492
       },
       "letterboxd": {
         "wert": 64.0,
-        "stimmen": 575467
+        "stimmen": 579942
       }
     }
   },
@@ -19652,15 +19660,15 @@
     }
   },
   "1355885": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 74.0,
         "stimmen": 172
       },
       "trakt": {
-        "wert": 80.0,
-        "stimmen": 2
+        "wert": 83.0,
+        "stimmen": 3
       },
       "tmdb": {
         "wert": 90.0,
@@ -19668,7 +19676,7 @@
       },
       "letterboxd": {
         "wert": 68.0,
-        "stimmen": 1528
+        "stimmen": 1558
       }
     }
   },
@@ -19707,7 +19715,7 @@
     }
   },
   "1359206": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 68.0,
@@ -19741,11 +19749,11 @@
     }
   },
   "1368337": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 83.0,
-        "stimmen": 638879
+        "stimmen": 639232
       },
       "metacritic": {
         "wert": 88.0,
@@ -19765,7 +19773,7 @@
       },
       "tmdb": {
         "wert": 80.0,
-        "stimmen": 6291
+        "stimmen": 6330
       },
       "letterboxd": {
         "wert": 86.0,
@@ -19774,11 +19782,11 @@
     }
   },
   "1371557": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
-        "stimmen": 336
+        "stimmen": 338
       },
       "trakt": {
         "wert": 69.0,
@@ -19816,11 +19824,11 @@
     }
   },
   "1375441": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 68.0,
-        "stimmen": 61851
+        "stimmen": 62215
       },
       "metacritic": {
         "wert": 68.0,
@@ -19840,7 +19848,7 @@
       },
       "tmdb": {
         "wert": 67.0,
-        "stimmen": 621
+        "stimmen": 627
       },
       "letterboxd": {
         "wert": 72.0,
@@ -20215,11 +20223,11 @@
     }
   },
   "1399459": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
-        "wert": 67.0,
-        "stimmen": 36
+        "wert": 58.0,
+        "stimmen": 47
       },
       "trakt": {
         "wert": 30.0,
@@ -20227,7 +20235,7 @@
       },
       "letterboxd": {
         "wert": 62.0,
-        "stimmen": 206
+        "stimmen": 278
       }
     }
   },
@@ -20249,11 +20257,11 @@
     }
   },
   "1400336": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 63.0,
-        "stimmen": 11728
+        "stimmen": 11763
       },
       "metacritic": {
         "wert": 40.0,
@@ -20272,8 +20280,8 @@
         "stimmen": 1000
       },
       "tmdb": {
-        "wert": 70.0,
-        "stimmen": 180
+        "wert": 69.0,
+        "stimmen": 181
       },
       "letterboxd": {
         "wert": 60.0,
@@ -20344,11 +20352,11 @@
     }
   },
   "1400837": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 53.0,
-        "stimmen": 34123
+        "stimmen": 34302
       },
       "metacritic": {
         "wert": 39.0,
@@ -20368,7 +20376,7 @@
       },
       "tmdb": {
         "wert": 66.0,
-        "stimmen": 829
+        "stimmen": 830
       },
       "letterboxd": {
         "wert": 44.0,
@@ -20410,11 +20418,11 @@
     }
   },
   "1401459": {
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 74.0,
-        "stimmen": 16211
+        "stimmen": 16558
       },
       "metacritic": {
         "wert": 78.0,
@@ -20433,8 +20441,8 @@
         "stimmen": 100
       },
       "tmdb": {
-        "wert": 73.0,
-        "stimmen": 265
+        "wert": 72.0,
+        "stimmen": 267
       },
       "letterboxd": {
         "wert": 74.0,
@@ -20522,11 +20530,11 @@
     }
   },
   "1404684": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
-        "stimmen": 2976
+        "stimmen": 2978
       },
       "trakt": {
         "wert": 79.0,
@@ -20605,19 +20613,19 @@
     }
   },
   "1408589": {
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-26",
     "quellen": {}
   },
   "1410202": {
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 68.0,
-        "stimmen": 171
+        "stimmen": 174
       },
       "trakt": {
-        "wert": 95.0,
-        "stimmen": 4
+        "wert": 90.0,
+        "stimmen": 5
       },
       "tmdb": {
         "wert": 79.0,
@@ -20625,7 +20633,7 @@
       },
       "letterboxd": {
         "wert": 64.0,
-        "stimmen": 1049
+        "stimmen": 1054
       }
     }
   },
@@ -20749,11 +20757,11 @@
     }
   },
   "1422041": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 80.0,
-        "stimmen": 25577
+        "stimmen": 25896
       },
       "metacritic": {
         "wert": 78.0,
@@ -20761,23 +20769,23 @@
       },
       "trakt": {
         "wert": 84.0,
-        "stimmen": 3130
+        "stimmen": 3267
       },
       "tomatoes": {
         "wert": 87.0,
-        "stimmen": 216
+        "stimmen": 217
       },
       "popcorn": {
         "wert": 97.0,
         "stimmen": 500
       },
       "tmdb": {
-        "wert": 78.0,
-        "stimmen": 423
+        "wert": 77.0,
+        "stimmen": 427
       },
       "letterboxd": {
-        "wert": 90.0,
-        "stimmen": 525425
+        "wert": 88.0,
+        "stimmen": 564204
       }
     }
   },
@@ -20816,11 +20824,11 @@
     }
   },
   "1423191": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 74.0,
-        "stimmen": 204716
+        "stimmen": 206074
       },
       "metacritic": {
         "wert": 79.0,
@@ -20870,7 +20878,7 @@
     }
   },
   "1426805": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
@@ -20886,7 +20894,7 @@
       },
       "letterboxd": {
         "wert": 64.0,
-        "stimmen": 439
+        "stimmen": 448
       }
     }
   },
@@ -20895,11 +20903,11 @@
     "quellen": {}
   },
   "1426957": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 73.0,
-        "stimmen": 283
+        "stimmen": 285
       },
       "trakt": {
         "wert": 77.0,
@@ -21012,11 +21020,11 @@
     }
   },
   "1430077": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 66.0,
-        "stimmen": 84635
+        "stimmen": 85002
       },
       "metacritic": {
         "wert": 76.0,
@@ -21024,7 +21032,7 @@
       },
       "trakt": {
         "wert": 67.0,
-        "stimmen": 7988
+        "stimmen": 8060
       },
       "tomatoes": {
         "wert": 90.0,
@@ -21036,16 +21044,16 @@
       },
       "tmdb": {
         "wert": 68.0,
-        "stimmen": 1165
+        "stimmen": 1174
       },
       "letterboxd": {
         "wert": 64.0,
-        "stimmen": 689404
+        "stimmen": 694690
       }
     }
   },
   "1430820": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 67.0,
@@ -21374,11 +21382,11 @@
     }
   },
   "1437696": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 73.0,
-        "stimmen": 7948
+        "stimmen": 8013
       },
       "metacritic": {
         "wert": 86.0,
@@ -21386,44 +21394,44 @@
       },
       "trakt": {
         "wert": 70.0,
-        "stimmen": 256
+        "stimmen": 267
       },
       "tomatoes": {
         "wert": 93.0,
         "stimmen": 163
       },
       "popcorn": {
-        "wert": 80.0,
+        "wert": 79.0,
         "stimmen": 100
       },
       "tmdb": {
         "wert": 70.0,
-        "stimmen": 130
+        "stimmen": 133
       },
       "letterboxd": {
         "wert": 72.0,
-        "stimmen": 89236
+        "stimmen": 91609
       }
     }
   },
   "1437703": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 73.0,
-        "stimmen": 1001
+        "stimmen": 1004
       },
       "trakt": {
-        "wert": 76.0,
-        "stimmen": 39
+        "wert": 75.0,
+        "stimmen": 42
       },
       "tmdb": {
         "wert": 76.0,
-        "stimmen": 31
+        "stimmen": 32
       },
       "letterboxd": {
         "wert": 78.0,
-        "stimmen": 18645
+        "stimmen": 18884
       }
     }
   },
@@ -21697,11 +21705,11 @@
     }
   },
   "1452168": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
-        "stimmen": 6285
+        "stimmen": 6392
       },
       "metacritic": {
         "wert": 71.0,
@@ -21709,11 +21717,11 @@
       },
       "trakt": {
         "wert": 72.0,
-        "stimmen": 235
+        "stimmen": 238
       },
       "tomatoes": {
         "wert": 79.0,
-        "stimmen": 236
+        "stimmen": 238
       },
       "popcorn": {
         "wert": 85.0,
@@ -21725,7 +21733,7 @@
       },
       "letterboxd": {
         "wert": 70.0,
-        "stimmen": 118477
+        "stimmen": 120442
       }
     }
   },
@@ -21863,11 +21871,11 @@
     }
   },
   "1458099": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
-        "stimmen": 10353
+        "stimmen": 10966
       },
       "metacritic": {
         "wert": 82.0,
@@ -21887,7 +21895,7 @@
       },
       "tmdb": {
         "wert": 71.0,
-        "stimmen": 125
+        "stimmen": 139
       },
       "letterboxd": {
         "wert": 70.0,
@@ -21921,7 +21929,7 @@
     }
   },
   "1459622": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
@@ -21937,7 +21945,7 @@
       },
       "letterboxd": {
         "wert": 70.0,
-        "stimmen": 1710
+        "stimmen": 1747
       }
     }
   },
@@ -22221,7 +22229,7 @@
     }
   },
   "1470039": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {}
   },
   "1471224": {
@@ -22250,11 +22258,11 @@
     "quellen": {}
   },
   "1473148": {
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 65.0,
-        "stimmen": 3010
+        "stimmen": 3156
       },
       "metacritic": {
         "wert": 70.0,
@@ -22262,14 +22270,14 @@
       },
       "trakt": {
         "wert": 65.0,
-        "stimmen": 121
+        "stimmen": 130
       },
       "tomatoes": {
         "wert": 71.0,
         "stimmen": 95
       },
       "popcorn": {
-        "wert": 65.0,
+        "wert": 64.0,
         "stimmen": 50
       },
       "tmdb": {
@@ -22278,7 +22286,7 @@
       },
       "letterboxd": {
         "wert": 66.0,
-        "stimmen": 22335
+        "stimmen": 23275
       }
     }
   },
@@ -22371,11 +22379,11 @@
     }
   },
   "1477104": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
-        "stimmen": 4851
+        "stimmen": 4915
       },
       "metacritic": {
         "wert": 80.0,
@@ -22404,7 +22412,7 @@
     }
   },
   "1477572": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 65.0,
@@ -22425,7 +22433,7 @@
     }
   },
   "1477576": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 75.0,
@@ -22437,7 +22445,7 @@
       },
       "letterboxd": {
         "wert": 70.0,
-        "stimmen": 397
+        "stimmen": 401
       }
     }
   },
@@ -22723,11 +22731,11 @@
     }
   },
   "1496491": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 68.0,
-        "stimmen": 1291
+        "stimmen": 1292
       },
       "trakt": {
         "wert": 73.0,
@@ -23003,7 +23011,7 @@
     }
   },
   "1512629": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 73.0,
@@ -23079,11 +23087,11 @@
     }
   },
   "1517161": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 73.0,
-        "stimmen": 465
+        "stimmen": 466
       },
       "trakt": {
         "wert": 65.0,
@@ -23104,15 +23112,15 @@
     }
   },
   "1518731": {
-    "geprueft": "2026-12-22",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 61.0,
-        "stimmen": 683
+        "stimmen": 689
       },
       "trakt": {
-        "wert": 66.0,
-        "stimmen": 16
+        "wert": 67.0,
+        "stimmen": 15
       },
       "tmdb": {
         "wert": 70.0,
@@ -23120,7 +23128,7 @@
       },
       "letterboxd": {
         "wert": 68.0,
-        "stimmen": 5210
+        "stimmen": 5253
       }
     }
   },
@@ -23163,11 +23171,11 @@
     }
   },
   "1525072": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 57.0,
-        "stimmen": 718
+        "stimmen": 720
       },
       "trakt": {
         "wert": 72.0,
@@ -23263,6 +23271,10 @@
       }
     }
   },
+  "1533741": {
+    "geprueft": "2026-12-26",
+    "quellen": {}
+  },
   "1534205": {
     "geprueft": "2026-12-25",
     "quellen": {
@@ -23310,11 +23322,11 @@
     }
   },
   "1538497": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 66.0,
-        "stimmen": 6818
+        "stimmen": 6932
       },
       "metacritic": {
         "wert": 57.0,
@@ -23322,7 +23334,7 @@
       },
       "trakt": {
         "wert": 75.0,
-        "stimmen": 674
+        "stimmen": 696
       },
       "tomatoes": {
         "wert": 68.0,
@@ -23333,12 +23345,12 @@
         "stimmen": 1000
       },
       "tmdb": {
-        "wert": 64.0,
-        "stimmen": 132
+        "wert": 65.0,
+        "stimmen": 135
       },
       "letterboxd": {
         "wert": 60.0,
-        "stimmen": 69598
+        "stimmen": 71228
       }
     }
   },
@@ -23347,7 +23359,7 @@
     "quellen": {}
   },
   "1539642": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
@@ -23495,7 +23507,7 @@
     }
   },
   "1554138": {
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 48.0,
@@ -23504,11 +23516,11 @@
     }
   },
   "1554956": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 70.0,
-        "stimmen": 4126
+        "stimmen": 4130
       },
       "metacritic": {
         "wert": 62.0,
@@ -23516,23 +23528,23 @@
       },
       "trakt": {
         "wert": 74.0,
-        "stimmen": 304
+        "stimmen": 313
       },
       "tomatoes": {
         "wert": 96.0,
-        "stimmen": 68
+        "stimmen": 69
       },
       "popcorn": {
-        "wert": 85.0,
+        "wert": 86.0,
         "stimmen": 100
       },
       "tmdb": {
-        "wert": 71.0,
-        "stimmen": 46
+        "wert": 72.0,
+        "stimmen": 50
       },
       "letterboxd": {
         "wert": 74.0,
-        "stimmen": 24019
+        "stimmen": 24651
       }
     }
   },
@@ -23659,11 +23671,11 @@
     "quellen": {}
   },
   "1567605": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
-        "stimmen": 26724
+        "stimmen": 27158
       },
       "metacritic": {
         "wert": 46.0,
@@ -23683,7 +23695,7 @@
       },
       "tmdb": {
         "wert": 75.0,
-        "stimmen": 392
+        "stimmen": 404
       },
       "letterboxd": {
         "wert": 64.0,
@@ -23760,11 +23772,11 @@
     }
   },
   "1578318": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 65.0,
-        "stimmen": 107
+        "stimmen": 109
       },
       "trakt": {
         "wert": 70.0,
@@ -23775,8 +23787,8 @@
         "stimmen": 2
       },
       "letterboxd": {
-        "wert": 66.0,
-        "stimmen": 200
+        "wert": 64.0,
+        "stimmen": 238
       }
     }
   },
@@ -23815,7 +23827,7 @@
     }
   },
   "1583409": {
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 62.0,
@@ -24358,7 +24370,7 @@
     "quellen": {}
   },
   "1625344": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 72.0,
@@ -24392,15 +24404,15 @@
     }
   },
   "1629109": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 51.0,
-        "stimmen": 915
+        "stimmen": 919
       },
       "trakt": {
-        "wert": 55.0,
-        "stimmen": 101
+        "wert": 56.0,
+        "stimmen": 108
       },
       "tomatoes": {
         "wert": 63.0,
@@ -24412,7 +24424,7 @@
       },
       "letterboxd": {
         "wert": 50.0,
-        "stimmen": 3916
+        "stimmen": 4222
       }
     }
   },
@@ -24560,11 +24572,11 @@
     }
   },
   "1655419": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 71.0,
-        "stimmen": 1424
+        "stimmen": 1453
       },
       "metacritic": {
         "wert": 92.0,
@@ -24572,7 +24584,7 @@
       },
       "trakt": {
         "wert": 73.0,
-        "stimmen": 48
+        "stimmen": 50
       },
       "tomatoes": {
         "wert": 97.0,
@@ -24584,7 +24596,7 @@
       },
       "letterboxd": {
         "wert": 78.0,
-        "stimmen": 18927
+        "stimmen": 19775
       }
     }
   },
@@ -24668,11 +24680,11 @@
     }
   },
   "1666864": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
-        "wert": 78.0,
-        "stimmen": 226
+        "wert": 77.0,
+        "stimmen": 248
       },
       "metacritic": {
         "wert": 87.0,
@@ -24686,9 +24698,13 @@
         "wert": 100.0,
         "stimmen": 16
       },
+      "tmdb": {
+        "wert": 78.0,
+        "stimmen": 2
+      },
       "letterboxd": {
         "wert": 78.0,
-        "stimmen": 2524
+        "stimmen": 2906
       }
     }
   },
@@ -24752,7 +24768,7 @@
     }
   },
   "1675935": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "tmdb": {
         "wert": 90.0,
@@ -24761,7 +24777,7 @@
     }
   },
   "1677441": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 64.0,
@@ -24808,7 +24824,7 @@
     }
   },
   "1689091": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {}
   },
   "1692701": {
@@ -24859,11 +24875,11 @@
     "quellen": {}
   },
   "1698323": {
-    "geprueft": "2026-12-20",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
-        "wert": 71.0,
-        "stimmen": 232
+        "wert": 72.0,
+        "stimmen": 244
       },
       "trakt": {
         "wert": 91.0,
@@ -24875,7 +24891,7 @@
       },
       "letterboxd": {
         "wert": 74.0,
-        "stimmen": 2680
+        "stimmen": 2712
       }
     }
   },
@@ -25101,11 +25117,11 @@
     "quellen": {}
   },
   "1755291": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 83.0,
-        "stimmen": 12259
+        "stimmen": 12544
       },
       "metacritic": {
         "wert": 94.0,
@@ -25113,7 +25129,7 @@
       },
       "trakt": {
         "wert": 86.0,
-        "stimmen": 565
+        "stimmen": 610
       },
       "tomatoes": {
         "wert": 100.0,
@@ -25125,11 +25141,11 @@
       },
       "tmdb": {
         "wert": 80.0,
-        "stimmen": 214
+        "stimmen": 222
       },
       "letterboxd": {
         "wert": 90.0,
-        "stimmen": 88249
+        "stimmen": 92588
       }
     }
   },
@@ -25155,7 +25171,7 @@
     }
   },
   "1760552": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 81.0,
@@ -25167,7 +25183,7 @@
       },
       "letterboxd": {
         "wert": 74.0,
-        "stimmen": 241
+        "stimmen": 243
       }
     }
   },
@@ -25176,11 +25192,11 @@
     "quellen": {}
   },
   "1765072": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 86.0,
-        "stimmen": 99907
+        "stimmen": 100595
       },
       "metacritic": {
         "wert": 97.0,
@@ -25199,8 +25215,8 @@
         "stimmen": 2500
       },
       "tmdb": {
-        "wert": 83.0,
-        "stimmen": 639
+        "wert": 82.0,
+        "stimmen": 643
       },
       "letterboxd": {
         "wert": 92.0,
@@ -25218,7 +25234,7 @@
     }
   },
   "1778515": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 45.0,
@@ -25323,7 +25339,7 @@
     "quellen": {}
   },
   "1842019": {
-    "geprueft": "2026-12-23",
+    "geprueft": "2026-12-26",
     "quellen": {
       "imdb": {
         "wert": 67.0,
@@ -25344,7 +25360,11 @@
     "quellen": {}
   },
   "1860292": {
-    "geprueft": "2026-12-25",
+    "geprueft": "2026-12-26",
+    "quellen": {}
+  },
+  "1887706": {
+    "geprueft": "2026-12-26",
     "quellen": {}
   }
 }
