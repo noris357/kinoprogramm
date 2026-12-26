@@ -32,6 +32,7 @@
 (?i)^KARACHO\b.*\bFestival\b
 (?i)\bPuppenbühne\b
 (?i)^Purzeltraumtheater\b
+(?i)^Kindertheater\s*:
 (?i)^Freeride Filmfestival\b
 (?i)^Karaoke[- ]?Abend\b
 # Hamburg: Opernübertragungen der MET und Quizabende sind keine Filme
