@@ -65,8 +65,8 @@
     },
     {
       "id": "around-the-world-2027", "name": "Around the World in 14 Films", "art": "Thema",
-      "von": "2027-01-01", "bis": "2027-01-10", "sicher": false, "zeitraumText": "voraussichtlich Anfang Januar 2027",
-      "kinos": ["Filmhaus Nürnberg"], "nurTitel": true,
+      "von": "2027-01-02", "bis": "2027-01-07", "sicher": true,
+      "kinos": ["Filmhaus Nürnberg"], "reihe": "Around The World In 14 Films", "nurTitel": true,
       "link": "https://www.kunstkulturquartier.de/programm/festivals",
       "beschreibung": "Festival der Festivals aus Berlin zu Gast im Filmhaus: herausragende Werke des jungen Weltkinos, jeder Film mit Patin oder Pate."
     },
