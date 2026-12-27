@@ -3506,6 +3506,12 @@
         "name": "Dieter Reifarth"
       }
     ],
+    "1046771": [
+      {
+        "id": 1513705,
+        "name": "Karolina Bielawska"
+      }
+    ],
     "1049439": [
       {
         "id": 3789305,
@@ -12835,6 +12841,12 @@
       "foto": "fotos/1491592.jpg",
       "regiearbeiten": 2,
       "letterboxd": "daniel-chong"
+    },
+    "1513705": {
+      "name": "Karolina Bielawska",
+      "geprueft": "2026-12-27",
+      "regiearbeiten": 3,
+      "letterboxd": "karolina-bielawska"
     },
     "1525718": {
       "name": "Helen Walsh",
