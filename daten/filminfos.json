@@ -335,6 +335,26 @@
     ],
     "jahr": "2026"
   },
+  "A Story About Fire|": {
+    "tmdb": 1418531,
+    "titel": "A Story About Fire",
+    "geprueft": "2026-12-28",
+    "stimmen": 2,
+    "poster": "plakate/1418531.jpg",
+    "plakatQuelle": "/345iQbrsk9GPUrk8toAuhxcacss.jpg",
+    "imdb": "tt35444105",
+    "land": "China",
+    "regie": "Li Wenyu",
+    "kinostart": "",
+    "laufzeit": 75,
+    "genres": [
+      "Animation",
+      "Familie",
+      "Abenteuer",
+      "Fantasy"
+    ],
+    "jahr": "2026"
+  },
   "A-Men to That|": {
     "tmdb": 1612287,
     "titel": "A-Men to That",
@@ -567,6 +587,23 @@
     "regie": "Ryusuke Hamaguchi",
     "kinostart": "2027-03-18",
     "laufzeit": 196,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2026"
+  },
+  "All Quiet At Sunrise|": {
+    "tmdb": 1314764,
+    "titel": "All Quiet at Sunrise",
+    "geprueft": "2026-12-28",
+    "stimmen": 0,
+    "poster": "plakate/1314764.jpg",
+    "plakatQuelle": "/wHwWSSO3zivt5Kztoh9sUiuOP9I.jpg",
+    "imdb": "tt36203706",
+    "land": "China",
+    "regie": "Zhu Xin",
+    "kinostart": "",
+    "laufzeit": 101,
     "genres": [
       "Drama"
     ],
@@ -1011,7 +1048,7 @@
   "Árru|": {
     "tmdb": 1431677,
     "titel": "Árru",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1431677.jpg",
     "plakatQuelle": "/UFAIK0f9qvQYndcUF6i2hrSqSb.jpg",
@@ -1188,8 +1225,8 @@
   "Athimanoharam (Malayalam)|2026": {
     "tmdb": 1504729,
     "titel": "Athimanoharam",
-    "geprueft": "2026-12-21",
-    "stimmen": 0,
+    "geprueft": "2026-12-28",
+    "stimmen": 2,
     "poster": "plakate/1504729.jpg",
     "plakatQuelle": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
     "imdb": "tt37539458",
@@ -1198,9 +1235,10 @@
     "kinostart": "2026-12-24",
     "laufzeit": 177,
     "genres": [
-      "Krimi",
       "Drama",
       "Thriller",
+      "Komödie",
+      "Krimi",
       "Action"
     ],
     "jahr": "2026"
@@ -3786,8 +3824,8 @@
   "Das Mädchen mit der Leica|": {
     "tmdb": 1544437,
     "titel": "Das Mädchen mit der Leica",
-    "geprueft": "2026-12-21",
-    "stimmen": 0,
+    "geprueft": "2026-12-28",
+    "stimmen": 1,
     "poster": "plakate/1544437.jpg",
     "plakatQuelle": "/AjHwznXnxpbTV3QoPj0F4k1ipCz.jpg",
     "imdb": "tt38024578",
@@ -5243,7 +5281,7 @@
   },
   "DF: OV - Dune Part I + II (engl.) - Vision|2024": {
     "nichtGefunden": true,
-    "geprueft": "2026-11-28"
+    "geprueft": "2026-12-28"
   },
   "Dick Tracy|": {
     "tmdb": 8592,
@@ -5632,7 +5670,7 @@
   "Die Jahre mit dir|2026": {
     "tmdb": 1571904,
     "titel": "Die Jahre mit dir",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1571904.jpg",
     "plakatQuelle": "/2DkqbUAdOGSd63WYvKgSRq1fo6H.jpg",
@@ -9120,7 +9158,7 @@
   "Guten Abend, du Schöne|2026": {
     "tmdb": 1759977,
     "titel": "Guten Abend, du Schöne",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1759977.jpg",
     "plakatQuelle": "/iWxgc3uS7uAjAjwV8QcPGiujNRh.jpg",
@@ -10543,7 +10581,7 @@
   "Jason‘s Box - Bäume für Grönland|2026": {
     "tmdb": 1640576,
     "titel": "Jason's Box",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1640576.jpg",
     "plakatQuelle": "/hztDo6r9wv0Jgi4UPVF1j1PisoP.jpg",
@@ -10619,11 +10657,11 @@
   "Jimpa|2025": {
     "tmdb": 1286491,
     "titel": "Jimpa",
-    "geprueft": "2026-12-21",
-    "stimmen": 16,
+    "geprueft": "2026-12-28",
+    "stimmen": 17,
     "poster": "plakate/1286491.jpg",
     "plakatQuelle": "/7OGKr5zVzSrHf3c2hlyOyUJP9ME.jpg",
-    "bewertung": "6,3",
+    "bewertung": "6,0",
     "imdb": "tt23745668",
     "land": "Australien, Niederlande, Vereinigte Staaten, Finnland, Belgien",
     "regie": "Sophie Hyde",
@@ -11050,7 +11088,7 @@
   "Komplizinnen - Vernunft ist keine Lösung|": {
     "tmdb": 1426809,
     "titel": "Komplizinnen - Vernunft ist keine Lösung",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1426809.jpg",
     "plakatQuelle": "/hCqVybBLggCjMChezcWcJEgMcuo.jpg",
@@ -11260,7 +11298,7 @@
   "La vita da grandi | Das Leben als Erwachsene|2025": {
     "tmdb": 1421309,
     "titel": "La vita da grandi",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 120,
     "poster": "plakate/1421309.jpg",
     "plakatQuelle": "/ttQBhfScEkM94KbQq1bEpGuuWk9.jpg",
@@ -11401,7 +11439,7 @@
   "Laundry|2025": {
     "tmdb": 1466164,
     "titel": "Laundry",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1466164.jpg",
     "plakatQuelle": "/8pwrrgd1IpPAOvrWlLC9JL71zT9.jpg",
@@ -11471,6 +11509,24 @@
       "Drama"
     ],
     "jahr": "1993"
+  },
+  "Legacy - Das Erbe der Menschheit|": {
+    "tmdb": 790547,
+    "titel": "Legacy - Das Erbe der Menschheit",
+    "geprueft": "2026-12-28",
+    "stimmen": 29,
+    "poster": "plakate/790547.jpg",
+    "plakatQuelle": "/giH3lUsMBCmcNDBinaC4K0uYVak.jpg",
+    "bewertung": "8,2",
+    "imdb": "tt13983714",
+    "land": "Frankreich",
+    "regie": "Yann Arthus-Bertrand",
+    "kinostart": "",
+    "laufzeit": 101,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2021"
   },
   "Legend|": {
     "tmdb": 276907,
@@ -11783,15 +11839,15 @@
   "Low Expectations|2026": {
     "tmdb": 1425487,
     "titel": "Lave forventninger",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 4,
     "poster": "plakate/1425487.jpg",
-    "plakatQuelle": "/6j2nhu1AAQi4HKvV0Wf7MEjNRS4.jpg",
+    "plakatQuelle": "/asVBgLVWqBsz67WpOn1qmGMnnok.jpg",
     "imdb": "tt35603011",
     "land": "Dänemark, Norwegen",
     "regie": "Eivind Landsvik",
     "kinostart": "2027-02-25",
-    "laufzeit": 105,
+    "laufzeit": 100,
     "genres": [
       "Drama"
     ],
@@ -11939,7 +11995,7 @@
   "Mamma Mia!|2026": {
     "tmdb": 1711881,
     "titel": "Mamma Mia: Que inesperado!",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1711881.jpg",
     "plakatQuelle": "/h3t3zBbwYpMmIVR8PhAOFu2Kai0.jpg",
@@ -11951,6 +12007,26 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "Manche mögens heiß|": {
+    "tmdb": 239,
+    "titel": "Manche mögen’s heiß",
+    "geprueft": "2026-12-28",
+    "stimmen": 4141,
+    "poster": "plakate/239.jpg",
+    "plakatQuelle": "/2gJNKwbvx0cPg3qJQa0YMJ2dg6o.jpg",
+    "bewertung": "8,1",
+    "imdb": "tt0053291",
+    "land": "Vereinigte Staaten",
+    "regie": "Billy Wilder",
+    "kinostart": "1959-09-17",
+    "laufzeit": 120,
+    "genres": [
+      "Komödie",
+      "Liebesfilm",
+      "Krimi"
+    ],
+    "jahr": "1959"
   },
   "Manhunter - Roter Drache|": {
     "tmdb": 11454,
@@ -15500,7 +15576,7 @@
   "Selten wache ich träumend auf|": {
     "tmdb": 1522183,
     "titel": "Selten Wache Ich Träumend Auf",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1522183.jpg",
     "plakatQuelle": "/q82cipZvRTNrSBigt1UvhZ1vo34.jpg",
@@ -15676,7 +15752,7 @@
   "Sieben Kreise der Hölle|2026": {
     "tmdb": 1807142,
     "titel": "Sieben Kreise der Hölle",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1807142.jpg",
     "plakatQuelle": "/rYquXLIoGlRlLqXnOAlF0TN2M5h.jpg",
@@ -15881,7 +15957,7 @@
   "Slayground|": {
     "tmdb": 1442761,
     "titel": "Slayground",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1442761.jpg",
     "plakatQuelle": "/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg",
@@ -15889,7 +15965,7 @@
     "land": "Vereinigte Staaten",
     "regie": "Jeremy Saulnier",
     "kinostart": "2027-02-25",
-    "laufzeit": 0,
+    "laufzeit": 130,
     "genres": [
       "Action",
       "Krimi",
@@ -16197,6 +16273,25 @@
       "Thriller"
     ],
     "jahr": "1988"
+  },
+  "Stolz & Vorurteil|": {
+    "tmdb": 4348,
+    "titel": "Stolz und Vorurteil",
+    "geprueft": "2026-12-28",
+    "stimmen": 9169,
+    "poster": "plakate/4348.jpg",
+    "plakatQuelle": "/pZU7iPU5IfkJjlG1KDkrBCOKoov.jpg",
+    "bewertung": "8,0",
+    "imdb": "tt0414387",
+    "land": "Frankreich, Vereinigtes Königreich, Vereinigte Staaten",
+    "regie": "Joe Wright",
+    "kinostart": "2005-10-20",
+    "laufzeit": 129,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "2005"
   },
   "Strange Harvest|": {
     "tmdb": 1330443,
@@ -16834,7 +16929,7 @@
   "The Cycle of Love|": {
     "tmdb": 1537518,
     "titel": "The Cycle of Love",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 4,
     "poster": "plakate/1537518.jpg",
     "plakatQuelle": "/3mUMZQ7mTBtCtnrWA7GhWNIHh7o.jpg",
@@ -17926,7 +18021,7 @@
   "Touch Me|": {
     "tmdb": 1400763,
     "titel": "Touch Me",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 29,
     "poster": "plakate/1400763.jpg",
     "plakatQuelle": "/drcloenCH7ZautM7hnd9r9WScNV.jpg",
@@ -18185,7 +18280,7 @@
   "Two Mountains Weighing Down My Chest|": {
     "tmdb": 1599790,
     "titel": "Two Mountains Weighing Down My Chest",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1599790.jpg",
     "plakatQuelle": "/3EkZxnl7nVcrN0vg9Su42rQZnlw.jpg",
@@ -18215,6 +18310,24 @@
       "Drama"
     ],
     "jahr": "1971"
+  },
+  "U2 Go Home: Live from Slane Castle|": {
+    "tmdb": 19537,
+    "titel": "U2: Go Home - Live From Slane Castle",
+    "geprueft": "2026-12-28",
+    "stimmen": 30,
+    "poster": "plakate/19537.jpg",
+    "plakatQuelle": "/3neC4tX2lcEEvMP2Mytb0jE5J44.jpg",
+    "bewertung": "8,5",
+    "imdb": "tt0339832",
+    "land": "Vereinigtes Königreich",
+    "regie": "Hamish Hamilton, Enda Hughes, Maurice Linnane",
+    "kinostart": "",
+    "laufzeit": 91,
+    "genres": [
+      "Musik"
+    ],
+    "jahr": "2003"
   },
   "Über Unterbiberger - Vom Woid in die Welt|2026": {
     "tmdb": 1559083,
@@ -18510,8 +18623,8 @@
   "Verdächtig nette Nachbarn|": {
     "tmdb": 1471224,
     "titel": "Verdächtig nette Nachbarn",
-    "geprueft": "2026-12-21",
-    "stimmen": 138,
+    "geprueft": "2026-12-28",
+    "stimmen": 139,
     "poster": "plakate/1471224.jpg",
     "plakatQuelle": "/5FHAlQPHFyJEIN1UOxsADog1KUy.jpg",
     "bewertung": "6,5",
@@ -19117,7 +19230,7 @@
   },
   "Wer weiß schon, was ein Leben ist?|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-27"
+    "geprueft": "2026-12-28"
   },
   "Werwulf|": {
     "tmdb": 1421903,
@@ -19893,7 +20006,7 @@
   "Zoma|2026": {
     "tmdb": 1472472,
     "titel": "ZOMA",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-28",
     "stimmen": 0,
     "poster": "plakate/1472472.jpg",
     "plakatQuelle": "/bgmaQb0imfDv45FBSpgAqgG5RHA.jpg",
@@ -20094,6 +20207,23 @@
       "Historie",
       "Thriller",
       "Abenteuer"
+    ],
+    "jahr": "2026"
+  },
+  "РОДИННЕ СВЯТО|": {
+    "tmdb": 1741037,
+    "titel": "Familienweihnachten",
+    "geprueft": "2026-12-28",
+    "stimmen": 0,
+    "poster": "plakate/1741037.jpg",
+    "plakatQuelle": "/56PXif3ZPvhngEEWEjp8DIJ7GTH.jpg",
+    "land": "Ukraine",
+    "regie": "Denis Tarasov",
+    "kinostart": "",
+    "laufzeit": 120,
+    "genres": [
+      "Komödie",
+      "Drama"
     ],
     "jahr": "2026"
   },

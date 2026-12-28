@@ -160,6 +160,12 @@
         "name": "Josef von Sternberg"
       }
     ],
+    "239": [
+      {
+        "id": 3146,
+        "name": "Billy Wilder"
+      }
+    ],
     "252": [
       {
         "id": 3451,
@@ -1364,6 +1370,20 @@
       {
         "id": 33064,
         "name": "Henry Koster"
+      }
+    ],
+    "19537": [
+      {
+        "id": 77853,
+        "name": "Hamish Hamilton"
+      },
+      {
+        "id": 558271,
+        "name": "Enda Hughes"
+      },
+      {
+        "id": 1031235,
+        "name": "Maurice Linnane"
       }
     ],
     "19997": [
@@ -3127,6 +3147,12 @@
         "name": "Paul King"
       }
     ],
+    "790547": [
+      {
+        "id": 66150,
+        "name": "Yann Arthus-Bertrand"
+      }
+    ],
     "791523": [
       {
         "id": 1033661,
@@ -4422,6 +4448,12 @@
         "name": "David Frankel"
       }
     ],
+    "1314764": [
+      {
+        "id": 1978741,
+        "name": "Zhu Xin"
+      }
+    ],
     "1315405": [
       {
         "id": 2539340,
@@ -4836,6 +4868,12 @@
       {
         "id": 586229,
         "name": "Anna Koch"
+      }
+    ],
+    "1418531": [
+      {
+        "id": 1854356,
+        "name": "Li Wenyu"
       }
     ],
     "1419383": [
@@ -6417,6 +6455,12 @@
       {
         "id": 1051381,
         "name": "Lav Diaz"
+      }
+    ],
+    "1741037": [
+      {
+        "id": 3057585,
+        "name": "Денис Тарасов"
       }
     ],
     "1741242": [
@@ -9951,6 +9995,15 @@
       "regiearbeiten": 8,
       "letterboxd": "george-tillman-jr"
     },
+    "66150": {
+      "name": "Yann Arthus-Bertrand",
+      "geprueft": "2026-12-28",
+      "geboren": 1946,
+      "ort": "Paris, France",
+      "foto": "fotos/66150.jpg",
+      "regiearbeiten": 15,
+      "letterboxd": "yann-arthus-bertrand"
+    },
     "66191": {
       "name": "Barry Cook",
       "geprueft": "2026-12-24",
@@ -10172,6 +10225,15 @@
       "foto": "fotos/77131.jpg",
       "regiearbeiten": 4,
       "letterboxd": "pascal-elbe"
+    },
+    "77853": {
+      "name": "Hamish Hamilton",
+      "geprueft": "2026-12-28",
+      "geboren": 1966,
+      "ort": "Blackpool, England, UK",
+      "foto": "fotos/77853.jpg",
+      "regiearbeiten": 61,
+      "letterboxd": ""
     },
     "78160": {
       "name": "Luca Guadagnino",
@@ -11210,6 +11272,12 @@
       "regiearbeiten": 30,
       "letterboxd": ""
     },
+    "558271": {
+      "name": "Enda Hughes",
+      "geprueft": "2026-12-28",
+      "regiearbeiten": 3,
+      "letterboxd": "enda-hughes"
+    },
     "558929": {
       "name": "David Robert Mitchell",
       "geprueft": "2026-11-14",
@@ -11528,6 +11596,12 @@
       "foto": "fotos/1030346.jpg",
       "regiearbeiten": 3,
       "letterboxd": "michael-schaerer"
+    },
+    "1031235": {
+      "name": "Maurice Linnane",
+      "geprueft": "2026-12-28",
+      "regiearbeiten": 11,
+      "letterboxd": "maurice-linnane"
     },
     "1033661": {
       "name": "Travis Knight",
@@ -13397,6 +13471,13 @@
       "regiearbeiten": 2,
       "letterboxd": "anna-roller"
     },
+    "1854356": {
+      "name": "Li Wenyu",
+      "geprueft": "2026-12-28",
+      "foto": "fotos/1854356.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "li-wenyu"
+    },
     "1864582": {
       "name": "David Freyne",
       "geprueft": "2026-11-14",
@@ -13498,6 +13579,14 @@
       "geprueft": "2026-12-16",
       "regiearbeiten": 2,
       "letterboxd": "gabriel-silverman"
+    },
+    "1978741": {
+      "name": "Zhu Xin",
+      "geprueft": "2026-12-28",
+      "ort": "Hangzhou, Zhejiang, China",
+      "foto": "fotos/1978741.jpg",
+      "regiearbeiten": 4,
+      "letterboxd": "zhu-xin"
     },
     "1983009": {
       "name": "Paul Riley",
@@ -14218,6 +14307,14 @@
       "name": "Matthias Kreter",
       "geprueft": "2026-12-07",
       "regiearbeiten": 0,
+      "letterboxd": ""
+    },
+    "3057585": {
+      "name": "Денис Тарасов",
+      "geprueft": "2026-12-28",
+      "geboren": 1984,
+      "foto": "fotos/3057585.jpg",
+      "regiearbeiten": 2,
       "letterboxd": ""
     },
     "3079391": {
