@@ -35,6 +35,7 @@ $faelle = [ordered]@{
   'Dune: Part II' = 'Dune: Part Two'
   '26. Heilige-Preview-Nacht' = 'Sneak Preview'
   'Kinokränzchen' = 'Sneak Preview'
+  'Finding Vivian Meier' = 'Finding Vivian Maier'
   'Der kleine Maulwurf (1963-1975)' = 'Der kleine Maulwurf'
   'Von Halbstarken bis Hippies: Der Traum von Lieschen Müller' = 'Der Traum von Lieschen Müller'
   "L'amore Kasper" = "L'AmoreKasper"

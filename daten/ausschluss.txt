@@ -79,5 +79,7 @@
 # Moderierte Veranstaltungen, bei denen das Kino keinen Film nennt
 (?i)^Krimizeit$
 (?i)^Hamburg soll gesund bleiben\b
+# Musikvideos mit Livegig, kein Film
+(?i)^Support Local Music Night\b
 # Konzertfilm, der nicht ins Programm soll
 (?i)^Raye presents\b
