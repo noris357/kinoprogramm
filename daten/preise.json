@@ -61,6 +61,28 @@
       "jahr": 1997
     }
   ],
+  "279": [
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 1985
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes adaptiertes Drehbuch",
+      "jahr": 1985
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Hauptdarsteller",
+      "jahr": 1985
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Film",
+      "jahr": 1985
+    }
+  ],
   "289": [
     {
       "preis": "oscar",
@@ -97,6 +119,33 @@
       "preis": "oscar",
       "kategorie": "Bester Hauptdarsteller",
       "jahr": 1952
+    }
+  ],
+  "510": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bestes adaptiertes Drehbuch",
+      "jahr": 1976
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Hauptdarsteller",
+      "jahr": 1976
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 1976
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Film",
+      "jahr": 1976
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Hauptdarstellerin",
+      "jahr": 1976
     }
   ],
   "581": [
@@ -268,6 +317,13 @@
       "jahr": 1992
     }
   ],
+  "1630": [
+    {
+      "preis": "baer",
+      "kategorie": "Goldener Bär",
+      "jahr": 1997
+    }
+  ],
   "1700": [
     {
       "preis": "oscar",
@@ -337,6 +393,13 @@
       "preis": "palme",
       "kategorie": "Goldene Palme",
       "jahr": 1993
+    }
+  ],
+  "12078": [
+    {
+      "preis": "baer",
+      "kategorie": "Goldener Bär",
+      "jahr": 1990
     }
   ],
   "16642": [

@@ -3,106 +3,10 @@
   "vorstellungen": [
     {
       "Kino": "Cinecitta Nürnberg",
-      "Titel": "Wie verhext",
-      "Datum": "2026-12-29",
-      "Zeit": "15:25",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=0A3EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Dune: Part Three",
-      "Datum": "2026-12-29",
-      "Zeit": "16:05",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=883EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Manhatten Deluxe Erlangen",
-      "Titel": "Avengers: Doomsday",
-      "Datum": "2026-12-29",
-      "Zeit": "16:30",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=70000000014CPICFBA&page=seatingplan&performance=C43EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
-      "Datum": "2026-12-29",
-      "Zeit": "16:35",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=003EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Jumanji: Open World",
-      "Datum": "2026-12-29",
-      "Zeit": "18:10",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=5A3EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Avengers: Doomsday",
-      "Datum": "2026-12-29",
-      "Zeit": "18:20",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=5A2EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Dune: Part Three",
-      "Datum": "2026-12-29",
-      "Zeit": "18:30",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=491CA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Manhatten Deluxe Erlangen",
-      "Titel": "Dune: Part Three",
-      "Datum": "2026-12-29",
-      "Zeit": "19:00",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=70000000014CPICFBA&page=seatingplan&performance=563EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
-      "Datum": "2026-12-29",
-      "Zeit": "19:30",
-      "Stufe": "wenige",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=503EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Dune: Part Three",
-      "Datum": "2026-12-29",
-      "Zeit": "19:30",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=C83EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Der Perfekte Urlaub",
-      "Datum": "2026-12-29",
-      "Zeit": "20:15",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=1D1EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "I Play Rocky",
-      "Datum": "2026-12-29",
-      "Zeit": "20:30",
-      "Stufe": "wenige",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=A62EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
       "Titel": "Die Odyssee",
       "Datum": "2026-12-30",
       "Zeit": "12:50",
-      "Stufe": "hoch",
+      "Stufe": "wenige",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=CF2EA000023CPICFBA&language=de"
     },
     {
@@ -112,6 +16,14 @@
       "Zeit": "13:20",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=CD2EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "2 Aile Arasında",
+      "Datum": "2026-12-30",
+      "Zeit": "15:10",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=C32EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -128,14 +40,6 @@
       "Zeit": "18:30",
       "Stufe": "hoch",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=591CA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Manhatten Deluxe Erlangen",
-      "Titel": "Dune: Part Three",
-      "Datum": "2026-12-30",
-      "Zeit": "19:00",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=70000000014CPICFBA&page=seatingplan&performance=863EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
@@ -163,6 +67,14 @@
     },
     {
       "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2026-12-31",
+      "Zeit": "16:00",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=194EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
       "Titel": "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
       "Datum": "2026-12-31",
       "Zeit": "17:00",
@@ -174,7 +86,7 @@
       "Titel": "Lieblingsmenschen",
       "Datum": "2026-12-31",
       "Zeit": "19:30",
-      "Stufe": "hoch",
+      "Stufe": "ausverkauft",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=294EA000023CPICFBA&language=de"
     },
     {

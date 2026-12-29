@@ -16,9 +16,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 8,
-      "neu": 43,
+      "bis": "2027-01-05",
+      "bestaetigt": 44,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -26,9 +26,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 6,
-      "neu": 2,
+      "bis": "2027-01-05",
+      "bestaetigt": 7,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 28,
-      "neu": 10,
+      "bestaetigt": 34,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -47,8 +47,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 17,
-      "neu": 8,
+      "bestaetigt": 21,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -56,9 +56,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-12",
-      "bestaetigt": 3,
-      "neu": 13,
+      "bis": "2027-11-24",
+      "bestaetigt": 15,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-18",
-      "bestaetigt": 18,
-      "neu": 7,
+      "bestaetigt": 23,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -77,9 +77,9 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 11,
-      "neu": 58,
-      "entfernt": 0
+      "bestaetigt": 58,
+      "neu": 10,
+      "entfernt": 5
     },
     {
       "kino": "City Kinos München",
@@ -87,8 +87,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-02-16",
-      "bestaetigt": 28,
-      "neu": 74,
+      "bestaetigt": 95,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -117,8 +117,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-04",
-      "bestaetigt": 9,
-      "neu": 4,
+      "bestaetigt": 11,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -126,9 +126,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 8,
-      "neu": 48,
+      "bis": "2027-01-05",
+      "bestaetigt": 48,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -137,9 +137,9 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 39,
-      "neu": 17,
-      "entfernt": 1
+      "bestaetigt": 49,
+      "neu": 6,
+      "entfernt": 0
     },
     {
       "kino": "Mathäser Filmpalast",
@@ -147,8 +147,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-04",
-      "bestaetigt": 86,
-      "neu": 38,
+      "bestaetigt": 105,
+      "neu": 17,
       "entfernt": 0
     },
     {
@@ -156,10 +156,10 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 12,
-      "neu": 71,
-      "entfernt": 0
+      "bis": "2027-01-05",
+      "bestaetigt": 65,
+      "neu": 20,
+      "entfernt": 8
     },
     {
       "kino": "Museum-Lichtspiele",
@@ -167,8 +167,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 17,
-      "neu": 75,
+      "bestaetigt": 82,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 8,
-      "neu": 42,
+      "bestaetigt": 44,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -186,9 +186,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 5,
-      "neu": 32,
+      "bis": "2027-01-05",
+      "bestaetigt": 32,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -197,8 +197,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 3,
-      "neu": 20,
+      "bestaetigt": 21,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -236,9 +236,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 2,
-      "neu": 20,
+      "bis": "2027-01-05",
+      "bestaetigt": 19,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -246,9 +246,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 7,
-      "neu": 14,
+      "bis": "2027-01-05",
+      "bestaetigt": 18,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -267,18 +267,18 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-02-02",
-      "bestaetigt": 21,
-      "neu": 9,
-      "entfernt": 0
+      "bestaetigt": 26,
+      "neu": 2,
+      "entfernt": 2
     }
   ],
   "neueFilme": [
-    "At Work",
-    "Das Ausgebrannte Kino (Cinema Bruciato)",
-    "Das Schreien Der Mönche (Die Vogelpredigt)",
-    "Das Schweigen Der Männer",
-    "Reisender Krieger",
-    "Wie der Wind sich hebt"
+    "Ein fast perfekter Antrag",
+    "Ein Münchner im Himmel - Der Tod ist erst der Anfang",
+    "Letzte Vorstellung!",
+    "Ooops! Die Arche ist weg...",
+    "The Piano Tuner",
+    "Vivaldi und ich"
   ],
   "ausgeschlossen": [
     "Berliner Philharmoniker: Silvesterkonzert 2026",

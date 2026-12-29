@@ -298,6 +298,10 @@
     ],
     "jahr": "2025"
   },
+  "A propos de Nice|1930": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
+  },
   "A Quiet House|2026": {
     "tmdb": 1103437,
     "titel": "A Quiet House",
@@ -724,6 +728,26 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-11"
   },
+  "Amadeus|1983": {
+    "tmdb": 279,
+    "titel": "Amadeus",
+    "geprueft": "2026-12-29",
+    "stimmen": 5114,
+    "poster": "plakate/279.jpg",
+    "plakatQuelle": "/rUGSw6Yw22pDoUAcLPWM53d1J6i.jpg",
+    "bewertung": "8,0",
+    "imdb": "tt0086879",
+    "land": "Vereinigte Staaten",
+    "regie": "Miloš Forman",
+    "kinostart": "1984-10-26",
+    "laufzeit": 160,
+    "genres": [
+      "Drama",
+      "Historie",
+      "Musik"
+    ],
+    "jahr": "1984"
+  },
   "Amadou & Mariam – The Blind Couple from Mali|2026": {
     "tmdb": 1622620,
     "titel": "The Blind Couple from Mali",
@@ -758,6 +782,26 @@
       "Abenteuer"
     ],
     "jahr": "2017"
+  },
+  "American Streetfighter|1987": {
+    "tmdb": 59558,
+    "titel": "American Streetfighter",
+    "geprueft": "2026-12-29",
+    "stimmen": 162,
+    "poster": "plakate/59558.jpg",
+    "plakatQuelle": "/pfysfJ8f1JcVVOeGQ5EZSxeSka8.jpg",
+    "bewertung": "5,1",
+    "imdb": "tt0092549",
+    "land": "Vereinigte Staaten, Hongkong",
+    "regie": "Richard Park Wu-sang, Y.K. Kim",
+    "kinostart": "1988-08-01",
+    "laufzeit": 83,
+    "genres": [
+      "Action",
+      "Krimi",
+      "Musik"
+    ],
+    "jahr": "1987"
   },
   "Amore und Basta|": {
     "tmdb": 1397055,
@@ -1905,6 +1949,25 @@
     ],
     "jahr": "1927"
   },
+  "Berlin, Prenzlauer Berg – Begegnungen zwischen dem 1. Mai und dem 1. Juli 1990|1990": {
+    "tmdb": 133177,
+    "titel": "Berlin - Prenzlauer Berg",
+    "geprueft": "2026-12-29",
+    "stimmen": 3,
+    "imdb": "tt0361363",
+    "land": "Deutschland",
+    "regie": "Petra Tschörtner",
+    "kinostart": "",
+    "laufzeit": 75,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1991"
+  },
+  "Berlin, wie es war|1941": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
+  },
   "Berlin. Friedrichstadtpalast|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-22"
@@ -2077,6 +2140,25 @@
       "Drama"
     ],
     "jahr": "2019"
+  },
+  "Bis dass der Tod euch scheidet|1978": {
+    "tmdb": 280665,
+    "titel": "Bis daß der Tod euch scheidet",
+    "geprueft": "2026-12-29",
+    "stimmen": 7,
+    "poster": "plakate/280665.jpg",
+    "plakatQuelle": "/sCQqdwqnmdxpdbiBo21ahzm4CiH.jpg",
+    "bewertung": "4,7",
+    "imdb": "tt0078866",
+    "land": "East Germany",
+    "regie": "Heiner Carow",
+    "kinostart": "",
+    "laufzeit": 96,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1979"
   },
   "Bitteres Fest|": {
     "tmdb": 1088548,
@@ -3127,6 +3209,26 @@
     ],
     "jahr": "1996"
   },
+  "Contaminator|1989": {
+    "tmdb": 66664,
+    "titel": "Contaminator",
+    "geprueft": "2026-12-29",
+    "stimmen": 83,
+    "poster": "plakate/66664.jpg",
+    "plakatQuelle": "/qMbxRIUEDtiI2HDmD76zE2lTuQp.jpg",
+    "bewertung": "4,5",
+    "imdb": "tt0098321",
+    "land": "Italien",
+    "regie": "Bruno Mattei",
+    "kinostart": "",
+    "laufzeit": 90,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Horror"
+    ],
+    "jahr": "1989"
+  },
   "Contra|": {
     "tmdb": 1780005,
     "titel": "Gegen den Hurrikan",
@@ -4055,6 +4157,25 @@
     ],
     "jahr": "2025"
   },
+  "Das Versteck|1977": {
+    "tmdb": 286391,
+    "titel": "Das Versteck",
+    "geprueft": "2026-12-29",
+    "stimmen": 2,
+    "poster": "plakate/286391.jpg",
+    "plakatQuelle": "/k2SB9YTfsIhWEKoUyok3BG8d97t.jpg",
+    "imdb": "tt0076876",
+    "land": "East Germany",
+    "regie": "Frank Beyer",
+    "kinostart": "1978-11-06",
+    "laufzeit": 98,
+    "genres": [
+      "Liebesfilm",
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "1978"
+  },
   "Das Wunder von Mailand|1950": {
     "tmdb": 43379,
     "titel": "Das Wunder von Mailand",
@@ -4271,6 +4392,10 @@
     ],
     "jahr": "1930"
   },
+  "Der Dicke in Mexiko|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
+  },
   "Der Donnerstag|1964": {
     "tmdb": 83217,
     "titel": "Der Donnerstag",
@@ -4288,6 +4413,25 @@
       "Drama"
     ],
     "jahr": "1964"
+  },
+  "Der Dritte|1971": {
+    "tmdb": 2219,
+    "titel": "Der Dritte",
+    "geprueft": "2026-12-29",
+    "stimmen": 6,
+    "poster": "plakate/2219.jpg",
+    "plakatQuelle": "/qGXCHlMAlnsPMm7qhGAtHNr3ght.jpg",
+    "bewertung": "6,6",
+    "imdb": "tt0068508",
+    "land": "East Germany",
+    "regie": "Egon Günther",
+    "kinostart": "1972-03-16",
+    "laufzeit": 111,
+    "genres": [
+      "Liebesfilm",
+      "Drama"
+    ],
+    "jahr": "1972"
   },
   "Der einzige Zeuge|1985": {
     "tmdb": 9281,
@@ -4344,6 +4488,24 @@
       "Drama"
     ],
     "jahr": "2026"
+  },
+  "Der Feuerwehrball|1967": {
+    "tmdb": 38442,
+    "titel": "Der Feuerwehrball",
+    "geprueft": "2026-12-29",
+    "stimmen": 279,
+    "poster": "plakate/38442.jpg",
+    "plakatQuelle": "/ifj1burfmxKtUOje22JIw7ihKxm.jpg",
+    "bewertung": "7,1",
+    "imdb": "tt0061781",
+    "land": "Czechoslovakia, Italien",
+    "regie": "Miloš Forman",
+    "kinostart": "",
+    "laufzeit": 73,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "1967"
   },
   "Der frechste Troll der Welt|2026": {
     "tmdb": 1583409,
@@ -4652,6 +4814,28 @@
     ],
     "jahr": "2023"
   },
+  "Der Leichenverbrenner|1968": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
+  },
+  "Der Mann mit der Kamera|1929": {
+    "tmdb": 26317,
+    "titel": "Der Mann mit der Kamera",
+    "geprueft": "2026-12-29",
+    "stimmen": 858,
+    "poster": "plakate/26317.jpg",
+    "plakatQuelle": "/k7d14GjtKZJ3qV17Prw9FagkgHv.jpg",
+    "bewertung": "7,9",
+    "imdb": "tt0019760",
+    "land": "Soviet Union",
+    "regie": "Dziga Vertov",
+    "kinostart": "",
+    "laufzeit": 68,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1929"
+  },
   "Der Mann, der König sein wollte|1975": {
     "tmdb": 983,
     "titel": "Der Mann, der König sein wollte",
@@ -4950,6 +5134,25 @@
     ],
     "jahr": "1976"
   },
+  "Der schwarze Peter|1963": {
+    "tmdb": 46982,
+    "titel": "Der schwarze Peter",
+    "geprueft": "2026-12-29",
+    "stimmen": 79,
+    "poster": "plakate/46982.jpg",
+    "plakatQuelle": "/vdHon8ezfeX4QWVieMQ6ZSBn10C.jpg",
+    "bewertung": "6,7",
+    "imdb": "tt0056919",
+    "land": "Czechoslovakia",
+    "regie": "Miloš Forman",
+    "kinostart": "",
+    "laufzeit": 89,
+    "genres": [
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "1964"
+  },
   "Der Sparfuchs und der gestohlene Preis|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-21"
@@ -4993,6 +5196,23 @@
       "Animation"
     ],
     "jahr": "2026"
+  },
+  "Der Tangospieler|1990": {
+    "tmdb": 177946,
+    "titel": "Der Tangospieler",
+    "geprueft": "2026-12-29",
+    "stimmen": 1,
+    "poster": "plakate/177946.jpg",
+    "plakatQuelle": "/uKEO4gLcKbRuM16W1iYf5DfQInt.jpg",
+    "imdb": "tt0100742",
+    "land": "East Germany",
+    "regie": "Roland Gräf",
+    "kinostart": "1991-02-18",
+    "laufzeit": 96,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1991"
   },
   "Der Tempel zur goldenen Halle | Mishima - Ein Leben in vier Kapiteln|1958": {
     "tmdb": 27064,
@@ -5314,6 +5534,10 @@
     ],
     "jahr": "1999"
   },
+  "Deutsche Oper: Nurejew|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
+  },
   "Dezember - Wunschfilm|": {
     "tmdb": 969193,
     "titel": "Dezember",
@@ -5336,6 +5560,25 @@
   "DF: OV - Dune Part I + II (engl.) - Vision|2024": {
     "nichtGefunden": true,
     "geprueft": "2026-12-28"
+  },
+  "Diamanten der Nacht|1964": {
+    "tmdb": 100589,
+    "titel": "Diamanten der Nacht",
+    "geprueft": "2026-12-29",
+    "stimmen": 79,
+    "poster": "plakate/100589.jpg",
+    "plakatQuelle": "/jk2nOx72reEo9vdrGRw15RW0qwL.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0058001",
+    "land": "Czechoslovakia",
+    "regie": "Jan Němec",
+    "kinostart": "",
+    "laufzeit": 67,
+    "genres": [
+      "Drama",
+      "Kriegsfilm"
+    ],
+    "jahr": "1964"
   },
   "Dick Tracy|": {
     "tmdb": 8592,
@@ -5538,6 +5781,10 @@
       "Liebesfilm"
     ],
     "jahr": "1954"
+  },
+  "Die Filmbüchse der Pandora – fünfte gottlose Öffnung|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
   },
   "Die Frau Des Nobelpreisträgers|": {
     "tmdb": 340613,
@@ -5876,6 +6123,24 @@
     ],
     "jahr": "2025"
   },
+  "Die Leiden des jungen Werthers|1975": {
+    "tmdb": 244003,
+    "titel": "Die Leiden des jungen Werthers",
+    "geprueft": "2026-12-29",
+    "stimmen": 6,
+    "poster": "plakate/244003.jpg",
+    "plakatQuelle": "/esUrOnYZUvSuWVUj1EN2aMH61Ej.jpg",
+    "bewertung": "5,9",
+    "imdb": "tt0074786",
+    "land": "East Germany, Deutschland",
+    "regie": "Egon Günther",
+    "kinostart": "1976-08-26",
+    "laufzeit": 105,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1976"
+  },
   "Die letzte Vorstellung|": {
     "tmdb": 25188,
     "titel": "Die letzte Vorstellung",
@@ -5910,6 +6175,26 @@
       "Drama"
     ],
     "jahr": "1927"
+  },
+  "Die Liebe einer Blondine|1965": {
+    "tmdb": 39387,
+    "titel": "Die Liebe einer Blondine",
+    "geprueft": "2026-12-29",
+    "stimmen": 208,
+    "poster": "plakate/39387.jpg",
+    "plakatQuelle": "/7TSD5lJTLJd74AsRZOunacED85y.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0059415",
+    "land": "Czechoslovakia",
+    "regie": "Miloš Forman",
+    "kinostart": "",
+    "laufzeit": 83,
+    "genres": [
+      "Komödie",
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1965"
   },
   "Die Liebe zum Leben|": {
     "tmdb": 1242429,
@@ -6075,6 +6360,23 @@
       "Komödie"
     ],
     "jahr": "1984"
+  },
+  "Die Schlüssel|1972": {
+    "tmdb": 284665,
+    "titel": "Die Schlüssel",
+    "geprueft": "2026-12-29",
+    "stimmen": 3,
+    "poster": "plakate/284665.jpg",
+    "plakatQuelle": "/l17w4lUEA5a6HLjZk6H5Y2mD8W6.jpg",
+    "imdb": "tt0069231",
+    "land": "East Germany",
+    "regie": "Egon Günther",
+    "kinostart": "1974-02-21",
+    "laufzeit": 97,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1974"
   },
   "Die Schule der magischen Tiere 2|2022": {
     "tmdb": 926946,
@@ -6377,6 +6679,10 @@
       "Thriller"
     ],
     "jahr": "1963"
+  },
+  "Die Weisheit des Glücks|2024": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
   },
   "Die Wikingerprinzessin: Volle Fahrt voraus!|": {
     "tmdb": 1571521,
@@ -6947,6 +7253,22 @@
     ],
     "jahr": "1982"
   },
+  "East End Babylon – The Story Of The Cockney Rejects|2012": {
+    "tmdb": 204485,
+    "titel": "East End Babylon",
+    "geprueft": "2026-12-29",
+    "stimmen": 3,
+    "poster": "plakate/204485.jpg",
+    "plakatQuelle": "/l6KWZRWr2fWkQtiJVo2QqqDew91.jpg",
+    "imdb": "tt2304617",
+    "regie": "Richard England",
+    "kinostart": "",
+    "laufzeit": 101,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2012"
+  },
   "Ebenezer - Eine Weihnachtsgeschichte|2026": {
     "tmdb": 1567605,
     "titel": "Ebenezer – Eine Weihnachtsgeschichte",
@@ -7072,6 +7394,25 @@
     ],
     "jahr": "2024"
   },
+  "Ein fast perfekter Antrag|2026": {
+    "tmdb": 1223747,
+    "titel": "Ein fast perfekter Antrag",
+    "geprueft": "2026-12-29",
+    "stimmen": 10,
+    "poster": "plakate/1223747.jpg",
+    "plakatQuelle": "/enPFyKfbcy3Lyrdsvc0FXay9HRb.jpg",
+    "bewertung": "5,6",
+    "imdb": "tt39291213",
+    "land": "Deutschland",
+    "regie": "Marc Rothemund",
+    "kinostart": "2026-02-26",
+    "laufzeit": 90,
+    "genres": [
+      "Komödie",
+      "Liebesfilm"
+    ],
+    "jahr": "2026"
+  },
   "Ein Käfig voller Narren|1978": {
     "tmdb": 4484,
     "titel": "Ein Käfig voller Narren",
@@ -7088,6 +7429,24 @@
       "Komödie"
     ],
     "jahr": "1978"
+  },
+  "Ein Münchner im Himmel - Der Tod ist erst der Anfang|2026": {
+    "tmdb": 1290945,
+    "titel": "Ein Münchner im Himmel - Der Tod ist erst der Anfang",
+    "geprueft": "2026-12-29",
+    "stimmen": 8,
+    "poster": "plakate/1290945.jpg",
+    "plakatQuelle": "/6Vsu2RQO2uRQpSuBwXnjgfhiui0.jpg",
+    "bewertung": "6,6",
+    "imdb": "tt35325482",
+    "land": "Deutschland, Österreich",
+    "regie": "David Dietl",
+    "kinostart": "2026-05-14",
+    "laufzeit": 94,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "2026"
   },
   "Ein seltsames Paar|1968": {
     "tmdb": 11356,
@@ -7319,6 +7678,24 @@
       "Thriller"
     ],
     "jahr": "2027"
+  },
+  "Einer flog über das Kuckucksnest|1975": {
+    "tmdb": 510,
+    "titel": "Einer flog über das Kuckucksnest",
+    "geprueft": "2026-12-29",
+    "stimmen": 12140,
+    "poster": "plakate/510.jpg",
+    "plakatQuelle": "/8ifFMKq21P0A2xV4q7K5VfuR4Cp.jpg",
+    "bewertung": "8,4",
+    "imdb": "tt0073486",
+    "land": "Vereinigte Staaten",
+    "regie": "Miloš Forman",
+    "kinostart": "1976-03-18",
+    "laufzeit": 133,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1975"
   },
   "Eins, Zwei, Drei|1961": {
     "tmdb": 430,
@@ -8519,6 +8896,25 @@
     ],
     "jahr": "1961"
   },
+  "Fruit of Paradise|1970": {
+    "tmdb": 80080,
+    "titel": "Ovoce stromů rajských jíme",
+    "geprueft": "2026-12-29",
+    "stimmen": 50,
+    "poster": "plakate/80080.jpg",
+    "plakatQuelle": "/gIHVHcX4AF8PQCcIYc0IJe9SQas.jpg",
+    "bewertung": "6,2",
+    "imdb": "tt0064781",
+    "land": "Belgien, Czechoslovakia",
+    "regie": "Věra Chytilová",
+    "kinostart": "",
+    "laufzeit": 99,
+    "genres": [
+      "Drama",
+      "Fantasy"
+    ],
+    "jahr": "1970"
+  },
   "Fucking Different Generations|": {
     "tmdb": 1658910,
     "titel": "Fucking Different Generations",
@@ -8603,6 +8999,26 @@
       "Western"
     ],
     "jahr": "1964"
+  },
+  "Furiosa: A Mad Max Saga|2024": {
+    "tmdb": 786892,
+    "titel": "Furiosa: A Mad Max Saga",
+    "geprueft": "2026-12-29",
+    "stimmen": 5541,
+    "poster": "plakate/786892.jpg",
+    "plakatQuelle": "/jhq0IGZLeWwJbj2gCAevaT8MlSS.jpg",
+    "bewertung": "7,4",
+    "imdb": "tt12037194",
+    "land": "Australien, Vereinigte Staaten",
+    "regie": "George Miller",
+    "kinostart": "2024-05-23",
+    "laufzeit": 149,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Abenteuer"
+    ],
+    "jahr": "2024"
   },
   "Fürther Zauberkeller - Zum Staunen In´ Keller|": {
     "nichtGefunden": true,
@@ -9095,6 +9511,26 @@
     ],
     "jahr": "1934"
   },
+  "Goldrausch|1925": {
+    "tmdb": 962,
+    "titel": "Goldrausch",
+    "geprueft": "2026-12-29",
+    "stimmen": 1967,
+    "poster": "plakate/962.jpg",
+    "plakatQuelle": "/3KDFGL68uEpDRIehjWpJ4cWMSvq.jpg",
+    "bewertung": "8,0",
+    "imdb": "tt0015864",
+    "land": "Vereinigte Staaten",
+    "regie": "Charlie Chaplin",
+    "kinostart": "1925-09-19",
+    "laufzeit": 82,
+    "genres": [
+      "Abenteuer",
+      "Komödie",
+      "Drama"
+    ],
+    "jahr": "1925"
+  },
   "Golmaal 5|": {
     "tmdb": 1214368,
     "titel": "Golmaal 5",
@@ -9323,6 +9759,26 @@
       "Komödie"
     ],
     "jahr": "2025"
+  },
+  "Hair|1979": {
+    "tmdb": 10654,
+    "titel": "Hair",
+    "geprueft": "2026-12-29",
+    "stimmen": 796,
+    "poster": "plakate/10654.jpg",
+    "plakatQuelle": "/sp6DpsAvvamgbgobf1VYguC3Ju2.jpg",
+    "bewertung": "7,3",
+    "imdb": "tt0079261",
+    "land": "Deutschland, Vereinigte Staaten",
+    "regie": "Miloš Forman",
+    "kinostart": "1979-07-12",
+    "laufzeit": 121,
+    "genres": [
+      "Musik",
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "1979"
   },
   "Halloween - Die Nacht des Grauens|1978": {
     "tmdb": 948,
@@ -9716,6 +10172,10 @@
     ],
     "jahr": "2026"
   },
+  "Hofbauer-Kongress|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
+  },
   "Hokum|": {
     "tmdb": 1430077,
     "titel": "Hokum",
@@ -9843,6 +10303,26 @@
       "Liebesfilm"
     ],
     "jahr": "1962"
+  },
+  "Hostess|1976": {
+    "tmdb": 2209,
+    "titel": "Hostess",
+    "geprueft": "2026-12-29",
+    "stimmen": 10,
+    "poster": "plakate/2209.jpg",
+    "plakatQuelle": "/ka8pc9GoWelsdsSElsYvMpKH8SJ.jpg",
+    "bewertung": "4,5",
+    "imdb": "tt0074645",
+    "land": "East Germany",
+    "regie": "Rolf Römer",
+    "kinostart": "1976-02-13",
+    "laufzeit": 98,
+    "genres": [
+      "Drama",
+      "Komödie",
+      "Liebesfilm"
+    ],
+    "jahr": "1976"
   },
   "How to Rob a Bank|": {
     "tmdb": 1437511,
@@ -10145,11 +10625,11 @@
   "Il Bene Comune | Gut für Alle|2025": {
     "tmdb": 1493024,
     "titel": "Il Bene Comune",
-    "geprueft": "2026-12-21",
-    "stimmen": 53,
+    "geprueft": "2026-12-29",
+    "stimmen": 55,
     "poster": "plakate/1493024.jpg",
     "plakatQuelle": "/nUMekW0Zs12SniJuo1L1V9OypUd.jpg",
-    "bewertung": "6,2",
+    "bewertung": "6,1",
     "imdb": "tt35994346",
     "land": "Italien",
     "regie": "Rocco Papaleo",
@@ -10602,6 +11082,24 @@
     ],
     "jahr": "2026"
   },
+  "Jack Johnson - Surfilmmusic|": {
+    "tmdb": 149319,
+    "titel": "Jack Johnson",
+    "geprueft": "2026-12-29",
+    "stimmen": 8,
+    "poster": "plakate/149319.jpg",
+    "plakatQuelle": "/aLc5mM0Js3uPcj3P3ktlFxKzm9S.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt0065906",
+    "land": "Vereinigte Staaten",
+    "regie": "Jim Jacobs",
+    "kinostart": "",
+    "laufzeit": 88,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1970"
+  },
   "Jackpot - Bei Geld hört die Familie auf|": {
     "tmdb": 1625205,
     "titel": "Jackpot - Bei Geld hört die Familie auf",
@@ -10936,6 +11434,24 @@
     "nichtGefunden": true,
     "geprueft": "2026-11-18"
   },
+  "Karla|1965": {
+    "tmdb": 276944,
+    "titel": "Karla",
+    "geprueft": "2026-12-29",
+    "stimmen": 8,
+    "poster": "plakate/276944.jpg",
+    "plakatQuelle": "/vmIYJTqoBftSObzCDDrzriagERH.jpg",
+    "bewertung": "6,7",
+    "imdb": "tt0059349",
+    "land": "East Germany",
+    "regie": "Herrmann Zschoche",
+    "kinostart": "1965-01-01",
+    "laufzeit": 128,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1965"
+  },
   "Karlchen - Das große Geburtstagsabenteuer|2021": {
     "tmdb": 676629,
     "titel": "Karlchen - Das große Geburtstagsabenteuer",
@@ -11090,6 +11606,23 @@
   "Kiki Kolympari | Twelve Stills Forward|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-24"
+  },
+  "Kind, ich freu mich auf Dein Kommen|1933": {
+    "tmdb": 386424,
+    "titel": "Kind, ich freu' mich auf Dein Kommen",
+    "geprueft": "2026-12-29",
+    "stimmen": 1,
+    "poster": "plakate/386424.jpg",
+    "plakatQuelle": "/oNPMmh5ChUzZgAL2miVUr30xGN0.jpg",
+    "imdb": "tt0024215",
+    "land": "Deutschland",
+    "regie": "Kurt Gerron",
+    "kinostart": "1933-06-25",
+    "laufzeit": 79,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1933"
   },
   "Kindertheater: Leinen Los, Bye Bye, Bis Bald|": {
     "nichtGefunden": true,
@@ -11491,6 +12024,24 @@
     ],
     "jahr": "1966"
   },
+  "Larry Flynt - Die nackte Wahrheit|1996": {
+    "tmdb": 1630,
+    "titel": "Larry Flynt - Die nackte Wahrheit",
+    "geprueft": "2026-12-29",
+    "stimmen": 1348,
+    "poster": "plakate/1630.jpg",
+    "plakatQuelle": "/rJ59a1XgS2hskGVGoyVICn1Swfg.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0117318",
+    "land": "Vereinigte Staaten",
+    "regie": "Miloš Forman",
+    "kinostart": "1997-07-20",
+    "laufzeit": 129,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1996"
+  },
   "Lars und die Frauen|2007": {
     "tmdb": 6615,
     "titel": "Lars und die Frauen",
@@ -11554,6 +12105,18 @@
       "Komödie"
     ],
     "jahr": "2019"
+  },
+  "Lauf! - Begegnungen zwischen zwei Grenzen|": {
+    "tmdb": 1764307,
+    "titel": "Lauf! - Begegnungen zwischen zwei Grenzen",
+    "geprueft": "2026-12-29",
+    "stimmen": 0,
+    "poster": "plakate/1764307.jpg",
+    "plakatQuelle": "/yAS99W1RLJG1pY8bauVh1ZZBDpv.jpg",
+    "imdb": "tt44637062",
+    "kinostart": "",
+    "laufzeit": 176,
+    "genres": []
   },
   "Laundry|2025": {
     "tmdb": 1466164,
@@ -11700,6 +12263,26 @@
     ],
     "jahr": "1994"
   },
+  "Lerchen am Faden|1969": {
+    "tmdb": 12078,
+    "titel": "Lerchen am Faden",
+    "geprueft": "2026-12-29",
+    "stimmen": 49,
+    "poster": "plakate/12078.jpg",
+    "plakatQuelle": "/bTsvbU8nDYKb2oPI1kN6uSZoTaq.jpg",
+    "bewertung": "7,1",
+    "imdb": "tt0064994",
+    "land": "Czechoslovakia",
+    "regie": "Jiří Menzel",
+    "kinostart": "1990-02-16",
+    "laufzeit": 91,
+    "genres": [
+      "Drama",
+      "Liebesfilm",
+      "Komödie"
+    ],
+    "jahr": "1990"
+  },
   "Lesung: Ich gebe niemanden auf|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-02"
@@ -11721,6 +12304,10 @@
       "Drama"
     ],
     "jahr": "2026"
+  },
+  "Letzte Vorstellung!|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
   },
   "Liane, das Mädchen aus dem Urwald|": {
     "tmdb": 96509,
@@ -11778,6 +12365,26 @@
     ],
     "jahr": "2006"
   },
+  "Liebe nach Fahrplan|1966": {
+    "tmdb": 789,
+    "titel": "Liebe nach Fahrplan",
+    "geprueft": "2026-12-29",
+    "stimmen": 292,
+    "poster": "plakate/789.jpg",
+    "plakatQuelle": "/26lAYYdGpqfbbp5fQnuruKHTU91.jpg",
+    "bewertung": "7,2",
+    "imdb": "tt0060802",
+    "land": "Czechoslovakia",
+    "regie": "Jiří Menzel",
+    "kinostart": "",
+    "laufzeit": 92,
+    "genres": [
+      "Komödie",
+      "Drama",
+      "Kriegsfilm"
+    ],
+    "jahr": "1966"
+  },
   "Liebe, Tanz & Leidenschaft|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-18"
@@ -11831,6 +12438,25 @@
       "Dokumentarfilm"
     ],
     "jahr": "2026"
+  },
+  "Lilly und die Kängurus|2025": {
+    "tmdb": 1214028,
+    "titel": "Lilly und die Kängurus",
+    "geprueft": "2026-12-29",
+    "stimmen": 62,
+    "poster": "plakate/1214028.jpg",
+    "plakatQuelle": "/dljamTLg1aRwcO8kTPWwJUgsrco.jpg",
+    "bewertung": "6,8",
+    "imdb": "tt20204886",
+    "land": "Australien",
+    "regie": "Kate Woods",
+    "kinostart": "2025-08-21",
+    "laufzeit": 107,
+    "genres": [
+      "Familie",
+      "Komödie"
+    ],
+    "jahr": "2025"
   },
   "Little Women|2019": {
     "tmdb": 331482,
@@ -11920,6 +12546,25 @@
     ],
     "jahr": "1997"
   },
+  "Lotte in Weimar|1974": {
+    "tmdb": 198527,
+    "titel": "Lotte in Weimar",
+    "geprueft": "2026-12-29",
+    "stimmen": 5,
+    "poster": "plakate/198527.jpg",
+    "plakatQuelle": "/qNZRcldoYREjhMNv6hCOHRhVaNI.jpg",
+    "bewertung": "5,8",
+    "imdb": "tt0071774",
+    "land": "East Germany",
+    "regie": "Egon Günther",
+    "kinostart": "1975-05-15",
+    "laufzeit": 119,
+    "genres": [
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "1975"
+  },
   "Love Likes Coincidences 3|": {
     "tmdb": 1608012,
     "titel": "Aşk Tesadüfleri Sever 3",
@@ -11936,6 +12581,24 @@
       "Liebesfilm"
     ],
     "jahr": "2026"
+  },
+  "Love Story|2006": {
+    "tmdb": 255446,
+    "titel": "Love Story",
+    "geprueft": "2026-12-29",
+    "stimmen": 0,
+    "poster": "plakate/255446.jpg",
+    "plakatQuelle": "/9TedB1j0tDo0yn4Lu3LNQCvy4Fu.jpg",
+    "imdb": "tt0814199",
+    "land": "Vereinigtes Königreich",
+    "regie": "Mike Kerry, Chris Hall",
+    "kinostart": "",
+    "laufzeit": 110,
+    "genres": [
+      "Dokumentarfilm",
+      "Musik"
+    ],
+    "jahr": "2006"
   },
   "Lovebox|2026": {
     "tmdb": 1760114,
@@ -12057,6 +12720,26 @@
       "Historie"
     ],
     "jahr": "2026"
+  },
+  "Mad Max II – Der Vollstrecker|1981": {
+    "tmdb": 8810,
+    "titel": "Mad Max II - Der Vollstrecker",
+    "geprueft": "2026-12-29",
+    "stimmen": 4479,
+    "poster": "plakate/8810.jpg",
+    "plakatQuelle": "/c0LcCMUcMMImdYYbfHchfTUF29j.jpg",
+    "bewertung": "7,4",
+    "imdb": "tt0082694",
+    "land": "Australien",
+    "regie": "George Miller",
+    "kinostart": "1982-08-27",
+    "laufzeit": 95,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "jahr": "1981"
   },
   "Mad Max: Fury Road|2015": {
     "tmdb": 76341,
@@ -12184,6 +12867,25 @@
   "Manos Tsangaris – Music Is a Frame|2025": {
     "nichtGefunden": true,
     "geprueft": "2026-12-24"
+  },
+  "Marketa Lazarová|1967": {
+    "tmdb": 25904,
+    "titel": "Markéta Lazarová",
+    "geprueft": "2026-12-29",
+    "stimmen": 171,
+    "poster": "plakate/25904.jpg",
+    "plakatQuelle": "/nmOdViotLR6vLqP4SwLSJSCiTbu.jpg",
+    "bewertung": "7,8",
+    "imdb": "tt0063278",
+    "land": "Czechoslovakia",
+    "regie": "František Vláčil",
+    "kinostart": "2016-12-01",
+    "laufzeit": 166,
+    "genres": [
+      "Drama",
+      "Historie"
+    ],
+    "jahr": "1967"
   },
   "Marlene|1999": {
     "tmdb": 10415,
@@ -12929,6 +13631,10 @@
       "Drama"
     ],
     "jahr": "2014"
+  },
+  "Mulholland Drive (WA)|2001": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
   },
   "Mumbo Jumbo|2026": {
     "tmdb": 1218067,
@@ -13804,6 +14510,22 @@
     ],
     "jahr": "2007"
   },
+  "On the Road|2025": {
+    "tmdb": 1693665,
+    "titel": "On The Road",
+    "geprueft": "2026-12-29",
+    "stimmen": 0,
+    "poster": "plakate/1693665.jpg",
+    "plakatQuelle": "/nwsYajRyu3BsExtfn7o3emT1iLS.jpg",
+    "regie": "Lindsey Policar",
+    "kinostart": "",
+    "laufzeit": 10,
+    "genres": [
+      "Drama",
+      "Komödie"
+    ],
+    "jahr": "2026"
+  },
   "On the Sea|2025": {
     "tmdb": 1507796,
     "titel": "On the Sea",
@@ -13877,6 +14599,48 @@
       "Komödie"
     ],
     "jahr": "2026"
+  },
+  "Ooops! Die Arche ist weg...|": {
+    "tmdb": 326215,
+    "titel": "Ooops! Die Arche ist weg...",
+    "geprueft": "2026-12-29",
+    "stimmen": 360,
+    "poster": "plakate/326215.jpg",
+    "plakatQuelle": "/jLZRjpMvQaz6wWHtR8b9bUc7WDf.jpg",
+    "bewertung": "6,4",
+    "imdb": "tt3411432",
+    "land": "Belgien, Deutschland, Irland, Luxemburg",
+    "regie": "Toby Genkel",
+    "kinostart": "2015-07-16",
+    "laufzeit": 83,
+    "genres": [
+      "Animation",
+      "Abenteuer",
+      "Komödie",
+      "Familie"
+    ],
+    "jahr": "2015"
+  },
+  "Ooops! Noah Is Gone...|": {
+    "tmdb": 326215,
+    "titel": "Ooops! Die Arche ist weg...",
+    "geprueft": "2026-12-29",
+    "stimmen": 360,
+    "poster": "plakate/326215.jpg",
+    "plakatQuelle": "/jLZRjpMvQaz6wWHtR8b9bUc7WDf.jpg",
+    "bewertung": "6,4",
+    "imdb": "tt3411432",
+    "land": "Belgien, Deutschland, Irland, Luxemburg",
+    "regie": "Toby Genkel",
+    "kinostart": "2015-07-16",
+    "laufzeit": 83,
+    "genres": [
+      "Animation",
+      "Abenteuer",
+      "Komödie",
+      "Familie"
+    ],
+    "jahr": "2015"
   },
   "Open Screen - Ein kurzes Jahr|": {
     "nichtGefunden": true,
@@ -16114,6 +16878,24 @@
     ],
     "jahr": "2027"
   },
+  "Slnko v sieti - Die Sonne im Netz|1962": {
+    "tmdb": 47903,
+    "titel": "Slnko v sieti",
+    "geprueft": "2026-12-29",
+    "stimmen": 38,
+    "poster": "plakate/47903.jpg",
+    "plakatQuelle": "/iYWhJLImHOvl301p9uw1sCisI3J.jpg",
+    "bewertung": "7,3",
+    "imdb": "tt0176155",
+    "land": "Czechoslovakia",
+    "regie": "Štefan Uher",
+    "kinostart": "",
+    "laufzeit": 90,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1963"
+  },
   "Sneak Preview FSK 18|": {
     "tmdb": 1358336,
     "titel": "The ABC Saturday Morning Sneak Preview",
@@ -16699,6 +17481,26 @@
     ],
     "jahr": "1993"
   },
+  "Taking Off - Ich bin durchgebrannt|1970": {
+    "tmdb": 59881,
+    "titel": "Taking Off",
+    "geprueft": "2026-12-29",
+    "stimmen": 116,
+    "poster": "plakate/59881.jpg",
+    "plakatQuelle": "/bdDaHyhf2uaWPPvjlR2Na9uYgK8.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0067820",
+    "land": "Vereinigte Staaten",
+    "regie": "Miloš Forman",
+    "kinostart": "",
+    "laufzeit": 93,
+    "genres": [
+      "Musik",
+      "Komödie",
+      "Drama"
+    ],
+    "jahr": "1971"
+  },
   "Tally Brown, New York|1977 bis 1979": {
     "tmdb": 344096,
     "titel": "Tally Brown, New York",
@@ -16774,6 +17576,25 @@
       "Drama"
     ],
     "jahr": "2003"
+  },
+  "Tausendschönchen|1966": {
+    "tmdb": 46919,
+    "titel": "Tausendschönchen",
+    "geprueft": "2026-12-29",
+    "stimmen": 484,
+    "poster": "plakate/46919.jpg",
+    "plakatQuelle": "/yhfVEs1rbl5hiLpMkRw3F1Rd8ZX.jpg",
+    "bewertung": "7,3",
+    "imdb": "tt0060959",
+    "land": "Czechoslovakia",
+    "regie": "Věra Chytilová",
+    "kinostart": "2023-05-30",
+    "laufzeit": 74,
+    "genres": [
+      "Komödie",
+      "Drama"
+    ],
+    "jahr": "1966"
   },
   "Taxi Driver|1976": {
     "tmdb": 103,
@@ -17747,6 +18568,26 @@
     ],
     "jahr": "2026"
   },
+  "The Piano Tuner|2026": {
+    "tmdb": 1340206,
+    "titel": "The Piano Tuner",
+    "geprueft": "2026-12-29",
+    "stimmen": 779,
+    "poster": "plakate/1340206.jpg",
+    "plakatQuelle": "/wzPofNj1P4TzjVHmRIC6pgv5utF.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt33296751",
+    "land": "Kanada, Vereinigte Staaten",
+    "regie": "Daniel Roher",
+    "kinostart": "2026-07-02",
+    "laufzeit": 108,
+    "genres": [
+      "Krimi",
+      "Liebesfilm",
+      "Musik"
+    ],
+    "jahr": "2026"
+  },
   "The Riffs II - Flucht aus der Bronx|1983": {
     "tmdb": 69152,
     "titel": "The Riffs II - Flucht aus der Bronx",
@@ -18345,7 +19186,7 @@
   "Tre Ciotole | Drei Abschiede|2025": {
     "tmdb": 1433339,
     "titel": "Tre ciotole",
-    "geprueft": "2026-12-21",
+    "geprueft": "2026-12-29",
     "stimmen": 129,
     "poster": "plakate/1433339.jpg",
     "plakatQuelle": "/dJVt8OJLIzwiOcpJJiwHg88xrdb.jpg",
@@ -18787,6 +19628,10 @@
     ],
     "jahr": "2026"
   },
+  "Valerie a tyden divu - Valerie und ihre Woche der Wunder|1970": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
+  },
   "Vaterland|2026": {
     "tmdb": 1437696,
     "titel": "Vaterland",
@@ -19026,6 +19871,30 @@
       "Horror"
     ],
     "jahr": "2027"
+  },
+  "Vivaldi und ich|2025": {
+    "tmdb": 1365683,
+    "titel": "Vivaldi und ich",
+    "geprueft": "2026-12-29",
+    "stimmen": 125,
+    "poster": "plakate/1365683.jpg",
+    "plakatQuelle": "/wbwuoLiib5UOUsRUA3eUi2LUm9d.jpg",
+    "bewertung": "7,1",
+    "imdb": "tt33586629",
+    "land": "Frankreich, Italien",
+    "regie": "Damiano Michieletto",
+    "kinostart": "2026-05-21",
+    "laufzeit": 111,
+    "genres": [
+      "Historie",
+      "Drama",
+      "Musik"
+    ],
+    "jahr": "2025"
+  },
+  "Vögel, Waisen, Narren|1996": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
   },
   "Vogelfrei|1985": {
     "tmdb": 44018,
@@ -19413,6 +20282,29 @@
     ],
     "jahr": "1954"
   },
+  "Wenn der Kater kommt|1963": {
+    "tmdb": 47852,
+    "titel": "Wenn der Kater kommt",
+    "geprueft": "2026-12-29",
+    "stimmen": 82,
+    "poster": "plakate/47852.jpg",
+    "plakatQuelle": "/5u2Z5pu8hLEP1PHFzswPRyl70qP.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0056844",
+    "land": "Czechoslovakia",
+    "regie": "Vojtěch Jasný",
+    "kinostart": "",
+    "laufzeit": 104,
+    "genres": [
+      "Komödie",
+      "Fantasy"
+    ],
+    "jahr": "1963"
+  },
+  "Wenn's keine Musikanten gäbe|1964": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-29"
+  },
   "Wer die Nachtigall stört|1962": {
     "tmdb": 595,
     "titel": "Wer die Nachtigall stört",
@@ -19452,6 +20344,25 @@
       "Horror"
     ],
     "jahr": "2026"
+  },
+  "Wettbewerb|1964": {
+    "tmdb": 366142,
+    "titel": "Wettbewerb",
+    "geprueft": "2026-12-29",
+    "stimmen": 121,
+    "poster": "plakate/366142.jpg",
+    "plakatQuelle": "/pvrbJmfe4op9WcRWB1x2XhyR6NK.jpg",
+    "bewertung": "6,1",
+    "imdb": "tt5223342",
+    "land": "Vereinigte Staaten",
+    "regie": "Kyle Balda, Julien Soret",
+    "kinostart": "2015-11-12",
+    "laufzeit": 4,
+    "genres": [
+      "Animation",
+      "Familie"
+    ],
+    "jahr": "2015"
   },
   "Whalefall|2026": {
     "tmdb": 1255833,
@@ -19814,6 +20725,24 @@
   "Willy Wonka und die Schokoladenfabrik|1971": {
     "nichtGefunden": true,
     "geprueft": "2026-12-24"
+  },
+  "Winter adé|1988": {
+    "tmdb": 245402,
+    "titel": "Winter adé",
+    "geprueft": "2026-12-29",
+    "stimmen": 6,
+    "poster": "plakate/245402.jpg",
+    "plakatQuelle": "/kx10uOrveGTXUpOJjAdfRrxbXju.jpg",
+    "bewertung": "7,7",
+    "imdb": "tt0094329",
+    "land": "East Germany",
+    "regie": "Helke Misselwitz",
+    "kinostart": "1989-02-03",
+    "laufzeit": 116,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1989"
   },
   "Winterabenteuer mit Pettersson und Findus|": {
     "tmdb": 901245,

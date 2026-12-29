@@ -7,8 +7,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 7,
-      "neu": 43,
+      "bestaetigt": 43,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -18,7 +18,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 2,
-      "neu": 2,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -36,9 +36,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 48,
-      "neu": 12,
+      "bis": "2027-01-05",
+      "bestaetigt": 53,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -47,8 +47,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 15,
-      "neu": 130,
+      "bestaetigt": 129,
+      "neu": 16,
       "entfernt": 0
     },
     {
@@ -57,8 +57,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-01-25",
-      "bestaetigt": 7,
-      "neu": 22,
+      "bestaetigt": 20,
+      "neu": 20,
       "entfernt": 0
     },
     {
@@ -68,7 +68,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 7,
-      "neu": 7,
+      "neu": 57,
       "entfernt": 0
     },
     {
@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 2,
-      "neu": 22,
+      "bestaetigt": 22,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -87,8 +87,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 5,
-      "neu": 39,
+      "bestaetigt": 32,
+      "neu": 36,
       "entfernt": 0
     },
     {
@@ -97,8 +97,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 3,
-      "neu": 24,
+      "bestaetigt": 24,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -107,8 +107,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 5,
-      "neu": 29,
+      "bestaetigt": 30,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -117,7 +117,7 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 5,
+      "bestaetigt": 24,
       "neu": 27,
       "entfernt": 0
     },
@@ -128,7 +128,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 4,
-      "neu": 4,
+      "neu": 26,
       "entfernt": 0
     },
     {
@@ -138,7 +138,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 5,
-      "neu": 3,
+      "neu": 26,
       "entfernt": 0
     },
     {
@@ -147,8 +147,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-02-25",
-      "bestaetigt": 9,
-      "neu": 19,
+      "bestaetigt": 22,
+      "neu": 18,
       "entfernt": 0
     },
     {
@@ -156,19 +156,19 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 19,
-      "neu": 94,
-      "entfernt": 0
+      "bis": "2027-01-05",
+      "bestaetigt": 90,
+      "neu": 24,
+      "entfernt": 10
     },
     {
       "kino": "CineMotion Hohenschönhausen",
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 14,
-      "neu": 72,
+      "bis": "2027-01-05",
+      "bestaetigt": 75,
+      "neu": 11,
       "entfernt": 0
     },
     {
@@ -176,9 +176,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 13,
-      "neu": 56,
+      "bis": "2027-01-05",
+      "bestaetigt": 61,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -187,8 +187,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 12,
-      "neu": 63,
+      "bestaetigt": 67,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -197,9 +197,9 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 6,
-      "neu": 40,
-      "entfernt": 0
+      "bestaetigt": 38,
+      "neu": 7,
+      "entfernt": 5
     },
     {
       "kino": "Cineplex Titania",
@@ -207,8 +207,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 8,
-      "neu": 50,
+      "bestaetigt": 53,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -217,8 +217,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-08-29",
-      "bestaetigt": 38,
-      "neu": 70,
+      "bestaetigt": 101,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -227,8 +227,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-06-01",
-      "bestaetigt": 96,
-      "neu": 19,
+      "bestaetigt": 106,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -237,8 +237,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-08-29",
-      "bestaetigt": 119,
-      "neu": 17,
+      "bestaetigt": 124,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -247,8 +247,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 3,
-      "neu": 27,
+      "bestaetigt": 26,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -256,9 +256,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 22,
-      "neu": 8,
+      "bis": "2027-01-05",
+      "bestaetigt": 27,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -268,7 +268,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 3,
-      "neu": 3,
+      "neu": 23,
       "entfernt": 0
     },
     {
@@ -277,7 +277,7 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-01-27",
-      "bestaetigt": 6,
+      "bestaetigt": 15,
       "neu": 14,
       "entfernt": 0
     },
@@ -287,8 +287,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-02-10",
-      "bestaetigt": 21,
-      "neu": 131,
+      "bestaetigt": 113,
+      "neu": 119,
       "entfernt": 0
     },
     {
@@ -297,8 +297,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 3,
-      "neu": 22,
+      "bestaetigt": 22,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -307,8 +307,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 2,
-      "neu": 14,
+      "bestaetigt": 14,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -317,8 +317,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-01-20",
-      "bestaetigt": 13,
-      "neu": 87,
+      "bestaetigt": 79,
+      "neu": 82,
       "entfernt": 0
     },
     {
@@ -327,8 +327,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 4,
-      "neu": 35,
+      "bestaetigt": 35,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -337,8 +337,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 11,
-      "neu": 110,
+      "bestaetigt": 111,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -347,8 +347,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 5,
-      "neu": 30,
+      "bestaetigt": 31,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -357,8 +357,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-06-01",
-      "bestaetigt": 17,
-      "neu": 27,
+      "bestaetigt": 20,
+      "neu": 145,
       "entfernt": 0
     },
     {
@@ -368,7 +368,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 4,
-      "neu": 4,
+      "neu": 29,
       "entfernt": 0
     },
     {
@@ -377,8 +377,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-06-01",
-      "bestaetigt": 135,
-      "neu": 16,
+      "bestaetigt": 138,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -387,8 +387,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-02-08",
-      "bestaetigt": 5,
-      "neu": 15,
+      "bestaetigt": 14,
+      "neu": 21,
       "entfernt": 0
     },
     {
@@ -397,8 +397,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 6,
-      "neu": 57,
+      "bestaetigt": 57,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -406,9 +406,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 51,
-      "neu": 13,
+      "bis": "2027-01-05",
+      "bestaetigt": 57,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -417,8 +417,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 2,
-      "neu": 14,
+      "bestaetigt": 14,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -427,8 +427,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 2,
-      "neu": 4,
+      "bestaetigt": 4,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -437,8 +437,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 0,
-      "neu": 13,
+      "bestaetigt": 13,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -448,7 +448,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 3,
-      "neu": 4,
+      "neu": 22,
       "entfernt": 0
     },
     {
@@ -458,7 +458,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 7,
-      "neu": 8,
+      "neu": 57,
       "entfernt": 0
     },
     {
@@ -467,7 +467,7 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-02-09",
-      "bestaetigt": 8,
+      "bestaetigt": 14,
       "neu": 9,
       "entfernt": 0
     },
@@ -477,7 +477,7 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-06-02",
-      "bestaetigt": 20,
+      "bestaetigt": 28,
       "neu": 11,
       "entfernt": 0
     },
@@ -487,8 +487,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-02-03",
-      "bestaetigt": 8,
-      "neu": 60,
+      "bestaetigt": 53,
+      "neu": 44,
       "entfernt": 0
     },
     {
@@ -497,9 +497,9 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-01-30",
-      "bestaetigt": 12,
-      "neu": 58,
-      "entfernt": 0
+      "bestaetigt": 51,
+      "neu": 53,
+      "entfernt": 1
     },
     {
       "kino": "Sinema Transtopia",
@@ -507,8 +507,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 0,
-      "neu": 1,
+      "bestaetigt": 1,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -517,8 +517,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 8,
-      "neu": 61,
+      "bestaetigt": 62,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -526,9 +526,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 34,
-      "neu": 13,
+      "bis": "2027-01-05",
+      "bestaetigt": 40,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -537,8 +537,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 7,
-      "neu": 54,
+      "bestaetigt": 53,
+      "neu": 8,
       "entfernt": 0
     },
     {
@@ -548,7 +548,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 6,
-      "neu": 5,
+      "neu": 46,
       "entfernt": 0
     },
     {
@@ -556,8 +556,8 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-29",
-      "bis": "2027-01-04",
-      "bestaetigt": 70,
+      "bis": "2027-01-05",
+      "bestaetigt": 75,
       "neu": 12,
       "entfernt": 0
     },
@@ -567,8 +567,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 16,
-      "neu": 49,
+      "bestaetigt": 60,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -577,8 +577,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-05",
-      "bestaetigt": 115,
-      "neu": 20,
+      "bestaetigt": 126,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -587,8 +587,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 11,
-      "neu": 66,
+      "bestaetigt": 68,
+      "neu": 9,
       "entfernt": 0
     },
     {
@@ -597,8 +597,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 7,
-      "neu": 44,
+      "bestaetigt": 45,
+      "neu": 6,
       "entfernt": 0
     },
     {
@@ -607,8 +607,8 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-01-06",
-      "bestaetigt": 2,
-      "neu": 14,
+      "bestaetigt": 14,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -617,8 +617,8 @@
       "fehler": "",
       "von": "2026-12-29",
       "bis": "2027-02-25",
-      "bestaetigt": 11,
-      "neu": 46,
+      "bestaetigt": 42,
+      "neu": 42,
       "entfernt": 0
     },
     {
@@ -628,7 +628,7 @@
       "von": "2026-12-29",
       "bis": "2027-01-06",
       "bestaetigt": 6,
-      "neu": 7,
+      "neu": 34,
       "entfernt": 0
     },
     {
@@ -647,18 +647,16 @@
       "fehler": null,
       "von": "2026-12-29",
       "bis": "2027-06-27",
-      "bestaetigt": 51,
-      "neu": 65,
+      "bestaetigt": 106,
+      "neu": 0,
       "entfernt": 0
     }
   ],
   "neueFilme": [
-    "Asareeri",
-    "Erbarmungslos",
-    "Exhibition on Screen: Frida Kahlo - Encore",
-    "Kazım: Yarım Kalan",
-    "Support Local Music Night",
-    "The Choral"
+    "Der Dicke in Mexiko",
+    "Fruit of Paradise",
+    "Jack Johnson - Surfilmmusic",
+    "Lauf! - Begegnungen zwischen zwei Grenzen"
   ],
   "ausgeschlossen": [
     "André Rieu's Sommerkonzert 2027",

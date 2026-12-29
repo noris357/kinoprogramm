@@ -107745,15 +107745,6 @@
       "Link": "https://www.cinecitta.de/filme/debuet-ihr-grosser-auftritt-das/"
     },
     {
-      "Titel": "Das Neinhorn",
-      "Kino": "Cinecitta Nürnberg",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2026-12-31",
-      "Link": "https://www.cinecitta.de/filme/das-neinhorn/"
-    },
-    {
       "Titel": "Der Kater mit Hut",
       "Kino": "Cinecitta Nürnberg",
       "Land": null,
@@ -108333,6 +108324,15 @@
       "Produktionsjahr": null,
       "Datum": "2027-01-01",
       "Link": "https://www.cineplex.de/nuernberg/film/das-neinhorn-der-film-BF141000012FWBXJYB"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Admiral Kino Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-01",
+      "Link": "https://www.cineplex.de/nuernberg/film/die-tribute-von-panem-sunrise-on-the-reaping-C1041000012FWBXJYB"
     },
     {
       "Titel": "Dune: Part Three",
@@ -110110,6 +110110,15 @@
       "Link": "https://www.cineplex.de/nuernberg/film/avengers-doomsday-51041000012FWBXJYB"
     },
     {
+      "Titel": "Das Neinhorn",
+      "Kino": "Admiral Kino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-03",
+      "Link": "https://www.cineplex.de/nuernberg/film/das-neinhorn-der-film-BF141000012FWBXJYB"
+    },
+    {
       "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
       "Kino": "Admiral Kino Nürnberg",
       "Land": "USA",
@@ -111068,6 +111077,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-04",
       "Link": "https://www.cineplex.de/nuernberg/film/avengers-doomsday-51041000012FWBXJYB"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Admiral Kino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-04",
+      "Link": "https://www.cineplex.de/nuernberg/film/das-neinhorn-der-film-BF141000012FWBXJYB"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Admiral Kino Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-04",
+      "Link": "https://www.cineplex.de/nuernberg/film/die-tribute-von-panem-sunrise-on-the-reaping-C1041000012FWBXJYB"
     },
     {
       "Titel": "Dune: Part Three",
@@ -112290,6 +112317,15 @@
       "Link": "https://www.cinecitta.de/filme/you-can-see-everything/"
     },
     {
+      "Titel": "Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-05",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Cineplex Fürth",
       "Land": "Frankreich",
@@ -112308,6 +112344,15 @@
       "Link": "https://www.cineplex.de/fuerth/"
     },
     {
+      "Titel": "Carrie – Des Satans jüngste Tochter",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-05",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "Das Neinhorn",
       "Kino": "Cineplex Fürth",
       "Land": null,
@@ -112322,6 +112367,33 @@
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
+      "Datum": "2027-01-05",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-05",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-05",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
       "Datum": "2027-01-05",
       "Link": "https://www.cineplex.de/fuerth/"
     },
@@ -113912,6 +113984,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/477102/2027-01-05/11-00"
     },
     {
+      "Titel": "American Streetfighter",
+      "Kino": "KommKino Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Richard Park, Y.K. Kim",
+      "Produktionsjahr": "1987",
+      "Datum": "2027-01-12",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488111/2027-01-12/21-15"
+    },
+    {
       "Titel": "Everest: The Other Side",
       "Kino": "Lamm-Lichtspiele Erlangen",
       "Land": null,
@@ -113995,6 +114076,15 @@
       "Datum": "2027-01-13",
       "Reihe": "Re-release",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/477102/2027-01-05/11-00"
+    },
+    {
+      "Titel": "Öffentliche Testsichtung",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-13",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488141/2027-01-13/21-15"
     },
     {
       "Titel": "The Only Living Pickpocket In New York",
@@ -114081,6 +114171,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484832/2027-01-14/19-00"
     },
     {
+      "Titel": "East End Babylon – The Story Of The Cockney Rejects",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Großbritannien",
+      "Regisseur:in": "Richard England",
+      "Produktionsjahr": "2012",
+      "Datum": "2027-01-14",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488146/2027-01-14/21-15"
+    },
+    {
       "Titel": "Best of: Tanzfilme!",
       "Kino": "Casablanca Nürnberg",
       "Land": null,
@@ -114128,6 +114227,15 @@
       "Datum": "2027-01-15",
       "Reihe": "Neustart",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484287/2027-01-13/11-00"
+    },
+    {
+      "Titel": "Die Filmbüchse der Pandora – fünfte gottlose Öffnung",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-15",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488156/2027-01-15/15-30"
     },
     {
       "Titel": "European Outdoor Film Tour",
@@ -114186,6 +114294,15 @@
       "Datum": "2027-01-16",
       "Reihe": "Neustart",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484287/2027-01-13/11-00"
+    },
+    {
+      "Titel": "Die Filmbüchse der Pandora – fünfte gottlose Öffnung",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-16",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488156/2027-01-15/15-30"
     },
     {
       "Titel": "Club Kid",
@@ -114272,6 +114389,15 @@
       "Datum": "2027-01-17",
       "Reihe": "Re-release",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/477102/2027-01-05/11-00"
+    },
+    {
+      "Titel": "Die Filmbüchse der Pandora – fünfte gottlose Öffnung",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-17",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488156/2027-01-15/15-30"
     },
     {
       "Titel": "Die Heilung - Eine Geschichte vom Weitermachen",
@@ -114362,6 +114488,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484287/2027-01-13/11-00"
     },
     {
+      "Titel": "Mad Max: Fury Road",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "2015",
+      "Datum": "2027-01-19",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488161/2027-01-19/21-15"
+    },
+    {
       "Titel": "Blade Runner",
       "Kino": "Lamm-Lichtspiele Erlangen",
       "Land": null,
@@ -114427,6 +114562,15 @@
       "Datum": "2027-01-20",
       "Reihe": "Afrikanische Kinowelten",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485047/2027-01-20/18-30"
+    },
+    {
+      "Titel": "Mad Max II – Der Vollstrecker",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Australien",
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "1981",
+      "Datum": "2027-01-20",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488171/2027-01-20/21-15"
     },
     {
       "Titel": "Das Debüt",
@@ -114495,6 +114639,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484287/2027-01-13/11-00"
     },
     {
+      "Titel": "Mad Max: Fury Road",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "2015",
+      "Datum": "2027-01-21",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488181/2027-01-21/21-15"
+    },
+    {
       "Titel": "Die Ideen",
       "Kino": "Filmhaus Nürnberg",
       "Land": null,
@@ -114543,6 +114696,15 @@
       "Datum": "2027-01-22",
       "Reihe": "Neustart",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484287/2027-01-13/11-00"
+    },
+    {
+      "Titel": "Mad Max: Fury Road",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "2015",
+      "Datum": "2027-01-22",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488161/2027-01-19/21-15"
     },
     {
       "Titel": "Winterabenteuer mit Pettersson und Findus",
@@ -114602,6 +114764,15 @@
       "Datum": "2027-01-23",
       "Reihe": "Helmut Käutner",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484877/2027-01-23/16-30"
+    },
+    {
+      "Titel": "Mad Max II – Der Vollstrecker",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Australien",
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "1981",
+      "Datum": "2027-01-23",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488171/2027-01-20/21-15"
     },
     {
       "Titel": "Jason‘s Box - Bäume für Grönland",
@@ -114806,6 +114977,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484322/2027-01-20/11-00"
     },
     {
+      "Titel": "Mad Max: Fury Road",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "2015",
+      "Datum": "2027-01-26",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488181/2027-01-21/21-15"
+    },
+    {
       "Titel": "Broken English",
       "Kino": "Lamm-Lichtspiele Erlangen",
       "Land": null,
@@ -114873,6 +115053,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484287/2027-01-13/11-00"
     },
     {
+      "Titel": "Mad Max: Fury Road",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "2015",
+      "Datum": "2027-01-27",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488186/2027-01-27/21-15"
+    },
+    {
       "Titel": "Club Kid",
       "Kino": "Casablanca Nürnberg",
       "Land": null,
@@ -114909,6 +115098,15 @@
       "Link": "https://www.cinestar.de/kino-erlangen/film/ice-age-am-siedepunkt"
     },
     {
+      "Titel": "Hofbauer-Kongress",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-28",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488221/2027-01-28/21-15"
+    },
+    {
       "Titel": "Ice Age: Am Siedepunkt",
       "Kino": "CineStar Erlangen",
       "Land": null,
@@ -114926,6 +115124,15 @@
       "Datum": "2027-01-29",
       "Reihe": "Kinderkino",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485112/2027-01-29/15-00"
+    },
+    {
+      "Titel": "Hofbauer-Kongress",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-29",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488221/2027-01-28/21-15"
     },
     {
       "Titel": "Mein Freund Barry",
@@ -114965,6 +115172,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485112/2027-01-29/15-00"
     },
     {
+      "Titel": "Hofbauer-Kongress",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-30",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488221/2027-01-28/21-15"
+    },
+    {
       "Titel": "Bonnie & Clyde",
       "Kino": "Casablanca Nürnberg",
       "Land": null,
@@ -114991,6 +115207,15 @@
       "Datum": "2027-01-31",
       "Reihe": "Kinderkino",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485112/2027-01-29/15-00"
+    },
+    {
+      "Titel": "Hofbauer-Kongress",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-31",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488221/2027-01-28/21-15"
     },
     {
       "Titel": "Ice Age: Am Siedepunkt",
@@ -115020,6 +115245,15 @@
       "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-manhunter-roter-drache-best-of-cinema"
     },
     {
+      "Titel": "Contaminator",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Italien",
+      "Regisseur:in": "Bruno Mattei",
+      "Produktionsjahr": "1989",
+      "Datum": "2027-02-02",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488206/2027-02-02/21-15"
+    },
+    {
       "Titel": "Ice Age: Am Siedepunkt",
       "Kino": "CineStar Erlangen",
       "Land": null,
@@ -115027,6 +115261,15 @@
       "Produktionsjahr": null,
       "Datum": "2027-02-03",
       "Link": "https://www.cinestar.de/kino-erlangen/film/ice-age-am-siedepunkt"
+    },
+    {
+      "Titel": "Furiosa: A Mad Max Saga",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Australien, USA",
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "2024",
+      "Datum": "2027-02-03",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488196/2027-02-03/21-15"
     },
     {
       "Titel": "De Gaulle: Zeit des Widerstands",
@@ -115065,6 +115308,15 @@
       "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-twice-this-is-for-you-kor-omu-cinespecial"
     },
     {
+      "Titel": "Love Story",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Großbritannien",
+      "Regisseur:in": "Chris Hall, Mike Kerry",
+      "Produktionsjahr": "2006",
+      "Datum": "2027-02-04",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488211/2027-02-04/21-15"
+    },
+    {
       "Titel": "Roland",
       "Kino": "Cinecitta Nürnberg",
       "Land": null,
@@ -115084,6 +115336,15 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485117/2027-02-05/15-00"
     },
     {
+      "Titel": "Mad Max: Fury Road",
+      "Kino": "KommKino Nürnberg",
+      "Land": null,
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "2015",
+      "Datum": "2027-02-05",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488186/2027-01-27/21-15"
+    },
+    {
       "Titel": "Semillas - Bis der Regen fällt",
       "Kino": "Filmhaus Nürnberg",
       "Land": "Kolumbien, Spanien",
@@ -115092,6 +115353,15 @@
       "Datum": "2027-02-06",
       "Reihe": "Kinderkino",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/485117/2027-02-05/15-00"
+    },
+    {
+      "Titel": "Furiosa: A Mad Max Saga",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Australien, USA",
+      "Regisseur:in": "George Miller",
+      "Produktionsjahr": "2024",
+      "Datum": "2027-02-06",
+      "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488196/2027-02-03/21-15"
     },
     {
       "Titel": "Twice: This Is For... You",
