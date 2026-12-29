@@ -7,19 +7,39 @@
       "jahr": null,
       "regie": null,
       "kino": "CineStar Erlangen",
-      "ersterTermin": "2026-12-28",
+      "ersterTermin": "2026-12-29",
       "link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu",
       "seit": "2026-12-21"
     },
     {
-      "schluessel": "L'amore Kasper|",
-      "titel": "L'amore Kasper",
-      "jahr": null,
+      "schluessel": "Satanstango|1993",
+      "titel": "Satanstango",
+      "jahr": "1993",
+      "regie": "Bela Tarr",
+      "kino": "Wolf Kino",
+      "ersterTermin": "2027-01-01",
+      "link": "https://www.indiekino.de/film/de/satanstango",
+      "seit": "2026-12-29"
+    },
+    {
+      "schluessel": "Exhibition on Screen: Frida Kahlo - Encore|2026",
+      "titel": "Exhibition on Screen: Frida Kahlo - Encore",
+      "jahr": "2026",
       "regie": null,
-      "kino": "Lichtblick-Kino",
-      "ersterTermin": "2026-12-28",
-      "link": "https://lichtblick-kino.org/programm/",
-      "seit": "2026-12-22"
+      "kino": "Bali-Kino",
+      "ersterTermin": "2027-01-02",
+      "link": "https://www.balikino-berlin.de/tickets/",
+      "seit": "2026-12-29"
+    },
+    {
+      "schluessel": "Finding Vivian Meier|2013",
+      "titel": "Finding Vivian Meier",
+      "jahr": "2013",
+      "regie": "Charlie Siskel, John Maloof",
+      "kino": "fsk Kino",
+      "ersterTermin": "2027-01-02",
+      "link": "https://booking.cinetixx.de/frontend/#/eventList/2278359999",
+      "seit": "2026-12-29"
     },
     {
       "schluessel": "Kazim: Yarim Kalan (türk.)|2026",
@@ -32,6 +52,16 @@
       "seit": "2026-12-27"
     },
     {
+      "schluessel": "Support Local Music Night|",
+      "titel": "Support Local Music Night",
+      "jahr": null,
+      "regie": null,
+      "kino": "Sputnik Südstern",
+      "ersterTermin": "2027-01-06",
+      "link": "https://www.indiekino.de/film/de/support_local_music_night",
+      "seit": "2026-12-29"
+    },
+    {
       "schluessel": "Kingdom of the Evening + We the Surfers|",
       "titel": "Kingdom of the Evening + We the Surfers",
       "jahr": null,
@@ -40,6 +70,26 @@
       "ersterTermin": "2027-01-08",
       "link": "https://www.yorck.de/de/filme/kingdom-of-the-evening-we-the-surfers",
       "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Das Schreien Der Mönche (Die Vogelpredigt)|",
+      "titel": "Das Schreien Der Mönche (Die Vogelpredigt)",
+      "jahr": null,
+      "regie": null,
+      "kino": "Werkstattkino",
+      "ersterTermin": "2027-01-14",
+      "link": null,
+      "seit": "2026-12-29"
+    },
+    {
+      "schluessel": "Das Ausgebrannte Kino (Cinema Bruciato)|",
+      "titel": "Das Ausgebrannte Kino (Cinema Bruciato)",
+      "jahr": null,
+      "regie": null,
+      "kino": "Werkstattkino",
+      "ersterTermin": "2027-01-15",
+      "link": null,
+      "seit": "2026-12-29"
     },
     {
       "schluessel": "Tatort – Zwei minus Eins gleich Null|",

@@ -1,4 +1,16 @@
 {
+  "33": [
+    {
+      "preis": "oscar",
+      "kategorie": "Bester Film",
+      "jahr": 1993
+    },
+    {
+      "preis": "oscar",
+      "kategorie": "Beste Regie",
+      "jahr": 1993
+    }
+  ],
   "103": [
     {
       "preis": "palme",
