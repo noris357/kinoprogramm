@@ -7,9 +7,9 @@
       "fehler": null,
       "von": "2026-12-30",
       "bis": "2027-01-06",
-      "bestaetigt": 36,
-      "neu": 12,
-      "entfernt": 3
+      "bestaetigt": 41,
+      "neu": 5,
+      "entfernt": 0
     },
     {
       "kino": "Babylon Fürth",
@@ -24,7 +24,7 @@
     {
       "kino": "Casablanca Nürnberg",
       "ok": false,
-      "fehler": "Keine Vorstellungen gefunden (Seite: 12267 Zeichen, Titel: 'One moment, please...'). Hat sich der Aufbau der Seite geaendert?; Kein aktueller Wochenflyer gefunden.",
+      "fehler": "Keine Vorstellungen gefunden (Seite: 12297 Zeichen, Titel: 'One moment, please...'). Hat sich der Aufbau der Seite geaendert?; Kein aktueller Wochenflyer gefunden.",
       "von": null,
       "bis": null,
       "bestaetigt": 0,
@@ -38,7 +38,7 @@
       "von": "2026-12-30",
       "bis": "2027-06-24",
       "bestaetigt": 218,
-      "neu": 29,
+      "neu": 18,
       "entfernt": 0
     },
     {
@@ -47,8 +47,8 @@
       "fehler": null,
       "von": "2026-12-30",
       "bis": "2027-01-06",
-      "bestaetigt": 70,
-      "neu": 16,
+      "bestaetigt": 77,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -57,9 +57,9 @@
       "fehler": null,
       "von": "2026-12-30",
       "bis": "2027-08-29",
-      "bestaetigt": 132,
-      "neu": 13,
-      "entfernt": 0
+      "bestaetigt": 131,
+      "neu": 6,
+      "entfernt": 2
     },
     {
       "kino": "Filmhaus Nürnberg",
@@ -77,8 +77,8 @@
       "fehler": "",
       "von": "2026-12-30",
       "bis": "2027-02-06",
-      "bestaetigt": 22,
-      "neu": 0,
+      "bestaetigt": 31,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -108,7 +108,7 @@
       "von": "2026-12-30",
       "bis": "2027-01-21",
       "bestaetigt": 29,
-      "neu": 4,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -126,9 +126,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-30",
-      "bis": "2027-01-20",
+      "bis": "2027-01-21",
       "bestaetigt": 32,
-      "neu": 5,
+      "neu": 3,
       "entfernt": 0
     },
     {
@@ -148,6 +148,7 @@
     "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
     "Berliner Philharmoniker: Silvesterkonzert 2026",
     "Bildzauber - Projektionskunst aus Nürnberg",
+    "Die Filmbüchse der Pandora – fünfte gottlose Öffnung",
     "Disney Junior Mitmach-Kino 2027",
     "Kombiführung",
     "Live aus der MET: Massenet: Manon",
@@ -164,6 +165,7 @@
     "RB&O Live: Romeo und Julia (Ballett)",
     "RB&O Live: Schwanensee (Ballett)",
     "RB&O Live: Tosca (Oper)",
+    "Silvesterparty 26/27",
     "The Royal Ballet: SCHWANENSEE (2027)"
   ]
 }

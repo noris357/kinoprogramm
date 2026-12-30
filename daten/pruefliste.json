@@ -12,6 +12,16 @@
       "seit": "2026-12-21"
     },
     {
+      "schluessel": "Fading Treasures|",
+      "titel": "Fading Treasures",
+      "jahr": null,
+      "regie": null,
+      "kino": "Werkstattkino",
+      "ersterTermin": "2027-01-02",
+      "link": null,
+      "seit": "2026-12-30"
+    },
+    {
       "schluessel": "Kazim: Yarim Kalan (türk.)|2026",
       "titel": "Kazim: Yarim Kalan (türk.)",
       "jahr": "2026",
@@ -20,6 +30,16 @@
       "ersterTermin": "2027-01-02",
       "link": null,
       "seit": "2026-12-27"
+    },
+    {
+      "schluessel": "Metropolis (1925/26)|1925",
+      "titel": "Metropolis (1925/26)",
+      "jahr": "1925",
+      "regie": "Fritz Lang",
+      "kino": "Babylon Mitte",
+      "ersterTermin": "2027-01-03",
+      "link": "https://babylonberlin.eu/programm",
+      "seit": "2026-12-30"
     },
     {
       "schluessel": "Kingdom of the Evening + We the Surfers|",
@@ -40,6 +60,16 @@
       "ersterTermin": "2027-01-19",
       "link": "https://www.yorck.de/de/filme/tatort-zwei-minus-eins-gleich-null",
       "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Der Schöne Mittwoch präsentiert von radioeins: „Garten der Hoffnung“|",
+      "titel": "Der Schöne Mittwoch präsentiert von radioeins: „Garten der Hoffnung“",
+      "jahr": null,
+      "regie": null,
+      "kino": "Kino in der KulturBrauerei",
+      "ersterTermin": "2027-02-03",
+      "link": "https://www.cinestar.de/berlin-kino-in-der-kulturbrauerei/veranstaltung-der-schone-mittwoch-prasentiert-von-radioeins-garten-der-hoffnung",
+      "seit": "2026-12-30"
     },
     {
       "schluessel": "Iconic Movie|",

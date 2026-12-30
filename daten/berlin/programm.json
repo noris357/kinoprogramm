@@ -37468,13 +37468,22 @@
       "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
     },
     {
-      "Titel": "Ooops! Noah Is Gone...",
+      "Titel": "Ooops! Die Arche ist weg...",
       "Kino": "CinemaxX Potsdamer Platz",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2026-12-31",
-      "Link": "https://www.cineamo.com/de-DE/filme/205272"
+      "Link": "https://www.cineamo.com/de-DE/filme/ooops-noah-is-gone"
+    },
+    {
+      "Titel": "Rafadan Tayfa: Gordion",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2026-12-31",
+      "Link": "https://www.cineamo.com/de-DE/filme/rafadan-tayfa-gordion"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -38528,6 +38537,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2026-12-31",
       "Link": "https://www.indiekino.de/film/de/dune_teil_iii"
+    },
+    {
+      "Titel": "Euphoria",
+      "Kino": "Hackesche Höfe Kino",
+      "Land": null,
+      "Regisseur:in": "Julian Rosefeldt",
+      "Produktionsjahr": "2026",
+      "Datum": "2026-12-31",
+      "Link": "https://www.indiekino.de/film/de/julian_rosefeldt_a_euphoria"
     },
     {
       "Titel": "Ink",
@@ -41590,6 +41608,15 @@
       "Link": "https://booking.cinetixx.de/frontend/#/eventList/2278359999"
     },
     {
+      "Titel": "Euphoria",
+      "Kino": "fsk Kino",
+      "Land": null,
+      "Regisseur:in": "Julian Rosefeldt",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-01",
+      "Link": "https://booking.cinetixx.de/frontend/#/eventList/2278359999"
+    },
+    {
       "Titel": "Lebewohl, meine Konkubine",
       "Kino": "fsk Kino",
       "Land": "Hongkong, China, Taiwan",
@@ -44074,13 +44101,13 @@
       "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
     },
     {
-      "Titel": "Ooops! Noah Is Gone...",
+      "Titel": "Ooops! Die Arche ist weg...",
       "Kino": "CinemaxX Potsdamer Platz",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2027-01-02",
-      "Link": "https://www.cineamo.com/de-DE/filme/205272"
+      "Link": "https://www.cineamo.com/de-DE/filme/ooops-noah-is-gone"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -47736,11 +47763,11 @@
       "Link": "https://babylonberlin.eu/programm"
     },
     {
-      "Titel": "Metropolis",
+      "Titel": "Metropolis (1925/26)",
       "Kino": "Babylon Mitte",
-      "Land": null,
+      "Land": "D",
       "Regisseur:in": "Fritz Lang",
-      "Produktionsjahr": "1927",
+      "Produktionsjahr": "1925",
       "Datum": "2027-01-03",
       "Link": "https://babylonberlin.eu/programm"
     },
@@ -48213,13 +48240,13 @@
       "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
     },
     {
-      "Titel": "Ooops! Noah Is Gone...",
+      "Titel": "Ooops! Die Arche ist weg...",
       "Kino": "CinemaxX Potsdamer Platz",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2027-01-03",
-      "Link": "https://www.cineamo.com/de-DE/filme/205272"
+      "Link": "https://www.cineamo.com/de-DE/filme/ooops-noah-is-gone"
     },
     {
       "Titel": "The Angry Birds 3 - Der Film",
@@ -58445,6 +58472,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Das Neinhorn",
+      "Kino": "Astra Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
       "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
       "Kino": "Astra Filmpalast",
       "Land": "USA",
@@ -58479,6 +58515,24 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Astra Filmpalast",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Astra Filmpalast",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Behemoth! Stücke eines Lebens",
@@ -58977,6 +59031,240 @@
     },
     {
       "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/ebenezer"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cineplex Alhambra",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Chopin - Eine Sonate in Paris",
+      "Kino": "Cineplex Alhambra",
+      "Land": "Polen",
+      "Regisseur:in": "Michał Kwieciński",
+      "Produktionsjahr": 2025,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/chopin-chopin"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Cineplex Alhambra",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Alhambra",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Alhambra",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Kazım: Yarım Kalan",
+      "Kino": "Cineplex Alhambra",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/kazim-yarim-kalan"
+    },
+    {
+      "Titel": "Rafadan Tayfa: Gordion",
+      "Kino": "Cineplex Alhambra",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/rafadan-tayfa-gordion"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Cineplex Alhambra",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
       "Kino": "Cineplex Spandau",
       "Land": "Frankreich",
       "Regisseur:in": "Alexandre Heboyan",
@@ -58994,6 +59282,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
+      "Titel": "Chopin - Eine Sonate in Paris",
+      "Kino": "Cineplex Spandau",
+      "Land": "Polen",
+      "Regisseur:in": "Michał Kwieciński",
+      "Produktionsjahr": 2025,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/chopin-chopin"
+    },
+    {
       "Titel": "Das Neinhorn",
       "Kino": "Cineplex Spandau",
       "Land": null,
@@ -59001,6 +59298,15 @@
       "Produktionsjahr": null,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Spandau",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Jumanji: Open World",
@@ -59352,6 +59658,51 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-06",
       "Link": "https://citykinowedding.de/programm/"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Colosseum Berlin",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Colosseum Berlin",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Colosseum Berlin",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Colosseum Berlin",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Colosseum Berlin",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
     },
     {
       "Titel": "Nur geträumt",
@@ -60146,6 +60497,69 @@
       "Link": "https://www.kino-intimes.de/tickets"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Kino Spreehöfe",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Kino Spreehöfe",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Kino Spreehöfe",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Kino Spreehöfe",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
       "Titel": "Eternity",
       "Kino": "Kino Zukunft",
       "Land": null,
@@ -60497,6 +60911,42 @@
       "Link": "https://www.indiekino.de/film/de/you_can_see_everything_2026"
     },
     {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Thalia Movie Magic",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Thalia Movie Magic",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Thalia Movie Magic",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Thalia Movie Magic",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
       "Titel": "Everytime",
       "Kino": "Tilsiter-Lichtspiele",
       "Land": "Deutschland",
@@ -60614,6 +61064,177 @@
       "Link": "https://www.kino-toni.de/sites/programm/"
     },
     {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/ebenezer"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "UCI Kinowelt am Eastgate",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "UCI Kinowelt Gropius Passagen",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Der Festländer",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "Großbritannien, IE",
+      "Regisseur:in": null,
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-incomer"
+    },
+    {
+      "Titel": "Der Kater mit Hut",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-cat-in-the-hat"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "UCI Luxe Mercedes Platz",
       "Land": "USA",
@@ -60621,6 +61242,78 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Ebenezer - Eine Weihnachtsgeschichte",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": "Ti West",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/ebenezer"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/focker-in-law"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/wildwood-791523m"
+    },
+    {
+      "Titel": "You Can See Everything",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "USA",
+      "Regisseur:in": "Nathan Fielder Lance Oppenheim",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/you-can-see-everything"
     },
     {
       "Titel": "Comédie-Française",
@@ -61001,6 +61694,15 @@
       "Datum": "2027-01-10",
       "Reihe": "Ciné Club",
       "Link": "https://www.yorck.de/de/filme/verdachtig-nette-nachbarn"
+    },
+    {
+      "Titel": "Die Wikingerprinzessin: Volle Fahrt voraus!",
+      "Kino": "CineStar Cubix am Alexanderplatz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-10",
+      "Link": "https://www.cinestar.de/kino-berlin-cubix-am-alexanderplatz/veranstaltung-happy-family-preview-die-wikingerprinzessin-volle-fahrt-voraus"
     },
     {
       "Titel": "Die Wikingerprinzessin: Volle Fahrt voraus!",
@@ -62019,6 +62721,15 @@
       "Produktionsjahr": null,
       "Datum": "2027-02-03",
       "Link": "https://www.cinestar.de/kino-berlin-tegel/film/ice-age-am-siedepunkt"
+    },
+    {
+      "Titel": "Der Schöne Mittwoch präsentiert von radioeins: „Garten der Hoffnung“",
+      "Kino": "Kino in der KulturBrauerei",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-02-03",
+      "Link": "https://www.cinestar.de/berlin-kino-in-der-kulturbrauerei/veranstaltung-der-schone-mittwoch-prasentiert-von-radioeins-garten-der-hoffnung"
     },
     {
       "Titel": "Ice Age: Am Siedepunkt",

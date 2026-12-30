@@ -11087,19 +11087,19 @@
       "Link": "https://www.cineamo.com/de-DE/filme/nous-l-orchestre"
     },
     {
-      "Titel": "Get Carter - Jack rechnet ab",
-      "Kino": "Werkstattkino",
-      "Land": "GB",
-      "Regisseur:in": "Mike Hodges",
-      "Produktionsjahr": "1970",
-      "Datum": "2027-01-01"
-    },
-    {
       "Titel": "Bearcave",
       "Kino": "Werkstattkino",
       "Land": "Griechenland, Vereinigtes Königreich",
       "Regisseur:in": "Krysianna B. Papadakis, Stergios Dinopoulos",
       "Produktionsjahr": 2025,
+      "Datum": "2027-01-01"
+    },
+    {
+      "Titel": "Get Carter - Jack rechnet ab",
+      "Kino": "Werkstattkino",
+      "Land": "GB",
+      "Regisseur:in": "Mike Hodges",
+      "Produktionsjahr": "1970",
       "Datum": "2027-01-01"
     },
     {
@@ -12269,7 +12269,7 @@
       "Link": "https://www.cineamo.com/de-DE/filme/histoires-paralleles"
     },
     {
-      "Titel": "Technicolor Dreams",
+      "Titel": "Fading Treasures",
       "Kino": "Werkstattkino",
       "Land": null,
       "Regisseur:in": null,
@@ -12285,7 +12285,7 @@
       "Datum": "2027-01-02"
     },
     {
-      "Titel": "Fading Treasures",
+      "Titel": "Technicolor Dreams",
       "Kino": "Werkstattkino",
       "Land": null,
       "Regisseur:in": null,
@@ -15764,6 +15764,24 @@
       "Datum": "2027-01-05"
     },
     {
+      "Titel": "Coward",
+      "Kino": "Arena Filmtheater",
+      "Land": null,
+      "Regisseur:in": "Lukas Dhonts",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/les-braves"
+    },
+    {
+      "Titel": "Der Regenbogenfisch",
+      "Kino": "Arena Filmtheater",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Florian Moch",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
+    },
+    {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
       "Kino": "Arena Filmtheater",
       "Land": "Deutschland, Schweiz",
@@ -15771,6 +15789,33 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/from-inside-out-die-architektur-von-peter-zumthor"
+    },
+    {
+      "Titel": "Jimpa",
+      "Kino": "Arena Filmtheater",
+      "Land": null,
+      "Regisseur:in": "Sophie Hyde",
+      "Produktionsjahr": "2025",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jimpa"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Arena Filmtheater",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "Nur für Verrückte",
+      "Kino": "Arena Filmtheater",
+      "Land": null,
+      "Regisseur:in": "Matthias Lehmann",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/nur-fuer-verrueckte"
     },
     {
       "Titel": "Wir, das Orchester",
@@ -15782,6 +15827,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/nous-l-orchestre"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Astor Cinema Lounge im Bayerischen Hof",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
       "Titel": "Das Neinhorn",
       "Kino": "Astor Film Lounge im Arri",
       "Land": null,
@@ -15791,6 +15845,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Astor Film Lounge im Arri",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Astor Film Lounge im Arri",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Astor Film Lounge im Arri",
       "Land": "Deutschland",
@@ -15798,6 +15870,51 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Cadillac & Veranda",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Auf der Suche nach der Weihnachtswerkstatt",
+      "Kino": "Cadillac & Veranda",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/julenissens-verksted"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Cadillac & Veranda",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cadillac & Veranda",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cadillac & Veranda",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
     },
     {
       "Titel": "Avengers: Doomsday",
@@ -15858,6 +15975,15 @@
       "Produktionsjahr": null,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "CinemaxX München",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
     },
     {
       "Titel": "Dune: Part Three",
@@ -16005,6 +16131,15 @@
       "Link": "https://www.city-kinos.de/de/filme/you-can-see-everything"
     },
     {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Kino Solln",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Das Neinhorn",
       "Kino": "Kino Solln",
       "Land": null,
@@ -16014,6 +16149,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
     },
     {
+      "Titel": "Heimsuchung - Eine Jahrhundertgeschichte",
+      "Kino": "Kino Solln",
+      "Land": "Deutschland",
+      "Regisseur:in": "Volker Schlöndorff",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/heimsuchung-eine-jahrhundertgeschichte"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Leopold",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
       "Titel": "Das Neinhorn",
       "Kino": "Leopold",
       "Land": null,
@@ -16021,6 +16174,15 @@
       "Produktionsjahr": null,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Leopold",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Ein Talent fürs Morden",
@@ -16032,6 +16194,15 @@
       "Link": "https://www.cineamo.com/de-DE/filme/a-talent-for-murder"
     },
     {
+      "Titel": "Everest: The Other Side",
+      "Kino": "Leopold",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/everest-the-other-side"
+    },
+    {
       "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
       "Kino": "Leopold",
       "Land": "Deutschland, Schweiz",
@@ -16039,6 +16210,33 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/from-inside-out-die-architektur-von-peter-zumthor"
+    },
+    {
+      "Titel": "Kochschule Schwarz",
+      "Kino": "Leopold",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/kochschule-schwarz"
+    },
+    {
+      "Titel": "Coward",
+      "Kino": "Monopol München",
+      "Land": null,
+      "Regisseur:in": "Lukas Dhonts",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/les-braves"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Monopol München",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Follies - Die Lust mit der Liebe",
@@ -16050,6 +16248,24 @@
       "Link": "https://www.cineamo.com/de-DE/filme/folichonneries"
     },
     {
+      "Titel": "La La Land",
+      "Kino": "Monopol München",
+      "Land": "USA",
+      "Regisseur:in": null,
+      "Produktionsjahr": "2016",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/la-la-land"
+    },
+    {
+      "Titel": "Lieblingsmenschen",
+      "Kino": "Monopol München",
+      "Land": "Deutschland",
+      "Regisseur:in": "Helena Hufnagel",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir"
+    },
+    {
       "Titel": "Minotaurus",
       "Kino": "Monopol München",
       "Land": null,
@@ -16057,6 +16273,33 @@
       "Produktionsjahr": null,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/minotaure"
+    },
+    {
+      "Titel": "The Only Living Pickpocket In New York",
+      "Kino": "Monopol München",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-only-living-pickpocket-in-new-york"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Monopol München",
+      "Land": null,
+      "Regisseur:in": "Fawn Veerasunthorn, Jason Hand, Josie Trinidad",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Wildwood",
+      "Kino": "Monopol München",
+      "Land": "USA, Großbritannien, Kanada",
+      "Regisseur:in": "Travis Knight",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/wildwood-791523m"
     },
     {
       "Titel": "You Can See Everything",
@@ -16075,6 +16318,24 @@
       "Produktionsjahr": null,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/hijamat"
+    },
+    {
+      "Titel": "Asterix und das Königreich Nubien",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "Frankreich",
+      "Regisseur:in": "Alexandre Heboyan",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/asterix-le-royaume-de-nubie"
+    },
+    {
+      "Titel": "Avengers: Doomsday",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "USA",
+      "Regisseur:in": "Joe Russo, Anthony Russo",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/avengers-doomsday"
     },
     {
       "Titel": "Das Neinhorn",
@@ -16104,6 +16365,60 @@
       "Link": "https://www.cineamo.com/de-DE/filme/der-regenbogenfisch"
     },
     {
+      "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "USA",
+      "Regisseur:in": "Francis Lawrence",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-hunger-games-sunrise-on-the-reaping"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
+    },
+    {
+      "Titel": "Everest: The Other Side",
+      "Kino": "Museum-Lichtspiele",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/everest-the-other-side"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Museum-Lichtspiele",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/jumanji-open-world"
+    },
+    {
+      "Titel": "Meine Frau, unsere Schwiegertochter und ich",
+      "Kino": "Museum-Lichtspiele",
+      "Land": "USA",
+      "Regisseur:in": "John Hamburg",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/focker-in-law"
+    },
+    {
+      "Titel": "The Angry Birds 3 - Der Film",
+      "Kino": "Museum-Lichtspiele",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/the-angry-birds-movie-3"
+    },
+    {
       "Titel": "Wie verhext",
       "Kino": "Museum-Lichtspiele",
       "Land": null,
@@ -16111,6 +16426,33 @@
       "Produktionsjahr": null,
       "Datum": "2027-01-06",
       "Link": "https://www.cineamo.com/de-DE/filme/hexed"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Neues Maxim",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/das-neinhorn-der-film"
+    },
+    {
+      "Titel": "Leica - Ein Jahrhundert in Bildern",
+      "Kino": "Neues Maxim",
+      "Land": "Deutschland",
+      "Regisseur:in": "Reiner Holzemer",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/leica-a-century-of-vision"
+    },
+    {
+      "Titel": "Wir, das Orchester",
+      "Kino": "Neues Maxim",
+      "Land": null,
+      "Regisseur:in": "Philippe Béziat",
+      "Produktionsjahr": "2025",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/nous-l-orchestre"
     },
     {
       "Titel": "Wie verhext",
@@ -16147,6 +16489,33 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-06",
       "Link": "https://www.neuesrottmann.de/de/programm/1598110"
+    },
+    {
+      "Titel": "Comédie-Française",
+      "Kino": "Studio Isabella",
+      "Land": "Frankreich",
+      "Regisseur:in": "Martin Darondeau, Bertrand Usclat",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/de-la-comedie-francaise"
+    },
+    {
+      "Titel": "From Inside Out - Die Architektur von Peter Zumthor",
+      "Kino": "Studio Isabella",
+      "Land": "Deutschland, Schweiz",
+      "Regisseur:in": "Wim Wenders",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/from-inside-out-die-architektur-von-peter-zumthor"
+    },
+    {
+      "Titel": "Iron Boy",
+      "Kino": "Theatiner Filmkunst",
+      "Land": null,
+      "Regisseur:in": "Louis Clichy",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineamo.com/de-DE/filme/le-corset"
     },
     {
       "Titel": "Get Carter - Jack rechnet ab",
@@ -16414,6 +16783,15 @@
       "Link": "https://www.tu-film.de/program/ws2026/1522/"
     },
     {
+      "Titel": "Was haben wir gelacht",
+      "Kino": "Neues Rottmann",
+      "Land": "Deutschland",
+      "Regisseur:in": "Eva Müller, Isabel Schneider",
+      "Produktionsjahr": null,
+      "Datum": "2027-01-20",
+      "Link": "https://www.neuesrottmann.de/de/programm/1908081"
+    },
+    {
       "Titel": "Heimsuchung - Eine Jahrhundertgeschichte",
       "Kino": "Forum 2 im Olympiadorf",
       "Land": "Deutschland",
@@ -16538,6 +16916,15 @@
       "Link": "https://www.city-kinos.de/de/filme/look-back"
     },
     {
+      "Titel": "Vaterland",
+      "Kino": "Neues Rottmann",
+      "Land": "Deutschland, Polen, Frankreich",
+      "Regisseur:in": "Paweł Pawlikowski",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-02-17",
+      "Link": "https://www.neuesrottmann.de/de/programm/1692885"
+    },
+    {
       "Titel": "Nürnberg",
       "Kino": "Cincinnati München",
       "Land": "USA",
@@ -16545,6 +16932,15 @@
       "Produktionsjahr": 2025,
       "Datum": "2027-02-24",
       "Link": "https://www.cincinnati-muenchen.de/de/programm/1621659"
+    },
+    {
+      "Titel": "Ich verstehe Ihren Unmut",
+      "Kino": "Neues Rottmann",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": "2026",
+      "Datum": "2027-03-17",
+      "Link": "https://www.neuesrottmann.de/de/programm/1810720"
     },
     {
       "Titel": "Vivaldi und ich",
@@ -16556,6 +16952,15 @@
       "Link": "https://www.cincinnati-muenchen.de/de/programm/1532408"
     },
     {
+      "Titel": "Glaube",
+      "Kino": "Neues Rottmann",
+      "Land": null,
+      "Regisseur:in": "Alauda Ruiz de Azúa",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-04-21",
+      "Link": "https://www.neuesrottmann.de/de/programm/1647676"
+    },
+    {
       "Titel": "Lieblingsmenschen",
       "Kino": "Cincinnati München",
       "Land": "Deutschland",
@@ -16565,6 +16970,15 @@
       "Link": "https://www.cincinnati-muenchen.de/de/programm/1618392"
     },
     {
+      "Titel": "Moscas - Fliegen und andere Gäste",
+      "Kino": "Neues Rottmann",
+      "Land": "Mexiko",
+      "Regisseur:in": "Fernando Eimbcke",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-05-19",
+      "Link": "https://www.neuesrottmann.de/de/programm/1820971"
+    },
+    {
       "Titel": "Glennkill: Ein Schafskrimi",
       "Kino": "Cincinnati München",
       "Land": "Großbritannien",
@@ -16572,6 +16986,15 @@
       "Produktionsjahr": null,
       "Datum": "2027-05-26",
       "Link": "https://www.cincinnati-muenchen.de/de/programm/1475850"
+    },
+    {
+      "Titel": "Wild Horse Nine",
+      "Kino": "Neues Rottmann",
+      "Land": "Großbritannien, USA",
+      "Regisseur:in": "Martin McDonagh",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-06-16",
+      "Link": "https://www.neuesrottmann.de/de/programm/1598110"
     },
     {
       "Titel": "Ein Münchner im Himmel - Der Tod ist erst der Anfang",

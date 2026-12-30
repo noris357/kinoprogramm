@@ -299,8 +299,22 @@
     "jahr": "2025"
   },
   "A propos de Nice|1930": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 47831,
+    "titel": "Nizza",
+    "geprueft": "2026-12-30",
+    "stimmen": 157,
+    "poster": "plakate/47831.jpg",
+    "plakatQuelle": "/mAr8wThrq5qrV571luLnYgdTcPY.jpg",
+    "bewertung": "6,9",
+    "imdb": "tt0021576",
+    "land": "Frankreich",
+    "regie": "Jean Vigo, Boris Kaufman",
+    "kinostart": "",
+    "laufzeit": 24,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1930"
   },
   "A Quiet House|2026": {
     "tmdb": 1103437,
@@ -685,6 +699,26 @@
       "Fantasy"
     ],
     "jahr": "2011"
+  },
+  "Als die Frauen noch Schwänze hatten|1970": {
+    "tmdb": 64961,
+    "titel": "Als die Frauen noch Schwänze hatten",
+    "geprueft": "2026-12-30",
+    "stimmen": 27,
+    "poster": "plakate/64961.jpg",
+    "plakatQuelle": "/pWVXbT4cc9igUuyo1PfVh9ATgQW.jpg",
+    "bewertung": "4,4",
+    "imdb": "tt0066268",
+    "land": "Italien",
+    "regie": "Pasquale Festa Campanile",
+    "kinostart": "1970-12-17",
+    "laufzeit": 105,
+    "genres": [
+      "Komödie",
+      "Fantasy",
+      "Science Fiction"
+    ],
+    "jahr": "1970"
   },
   "Als ob die Welt tanzt|2025": {
     "nichtGefunden": true,
@@ -1318,6 +1352,26 @@
     ],
     "jahr": "2026"
   },
+  "Ator – Herr des Feuers|1982": {
+    "tmdb": 40075,
+    "titel": "Ator - Herr des Feuers",
+    "geprueft": "2026-12-30",
+    "stimmen": 105,
+    "poster": "plakate/40075.jpg",
+    "plakatQuelle": "/1hMcTNh3LeQtLHKLXwigQOFhYiT.jpg",
+    "bewertung": "4,0",
+    "imdb": "tt0085183",
+    "land": "Italien",
+    "regie": "Joe D'Amato",
+    "kinostart": "",
+    "laufzeit": 98,
+    "genres": [
+      "Action",
+      "Abenteuer",
+      "Fantasy"
+    ],
+    "jahr": "1982"
+  },
   "Auch das Leben ist eine Kunst – Der Fall Max Emden|2018": {
     "nichtGefunden": true,
     "geprueft": "2026-11-24"
@@ -1689,6 +1743,26 @@
     ],
     "jahr": "1999"
   },
+  "Barb Wire|1996": {
+    "tmdb": 11867,
+    "titel": "Barb Wire",
+    "geprueft": "2026-12-30",
+    "stimmen": 526,
+    "poster": "plakate/11867.jpg",
+    "plakatQuelle": "/xhXM2JOJrNNszqqhQHFMZXJUhYs.jpg",
+    "bewertung": "4,1",
+    "imdb": "tt0115624",
+    "land": "Vereinigte Staaten",
+    "regie": "David Hogan",
+    "kinostart": "1996-10-23",
+    "laufzeit": 98,
+    "genres": [
+      "Science Fiction",
+      "Action",
+      "Abenteuer"
+    ],
+    "jahr": "1996"
+  },
   "Barbara Buser - Pionierin der Nachhaltigkeit|2026": {
     "tmdb": 1604480,
     "titel": "Barbara Buser – Pionierin der Nachhaltigkeit",
@@ -1797,6 +1871,26 @@
     ],
     "jahr": "1991"
   },
+  "Batman & Robin|1997": {
+    "tmdb": 415,
+    "titel": "Batman & Robin",
+    "geprueft": "2026-12-30",
+    "stimmen": 5728,
+    "poster": "plakate/415.jpg",
+    "plakatQuelle": "/i7hEUpDuMN2LOrCEifFyGSHZQSY.jpg",
+    "bewertung": "4,4",
+    "imdb": "tt0118688",
+    "land": "Vereinigte Staaten",
+    "regie": "Joel Schumacher",
+    "kinostart": "1997-06-26",
+    "laufzeit": 130,
+    "genres": [
+      "Action",
+      "Science Fiction",
+      "Abenteuer"
+    ],
+    "jahr": "1997"
+  },
   "Batman v Superman: Dawn of Justice|2015": {
     "tmdb": 209112,
     "titel": "Batman v Superman: Dawn of Justice",
@@ -1870,6 +1964,25 @@
       "Musik"
     ],
     "jahr": "1984"
+  },
+  "Befehl aus dem Dunkel|1965": {
+    "tmdb": 19545,
+    "titel": "Befehl aus dem Dunkel",
+    "geprueft": "2026-12-30",
+    "stimmen": 284,
+    "poster": "plakate/19545.jpg",
+    "plakatQuelle": "/zRZG8L7AnpKTCuD4hluPikTd3Xs.jpg",
+    "bewertung": "6,8",
+    "imdb": "tt0059346",
+    "land": "Japan, Vereinigte Staaten",
+    "regie": "Ishirō Honda",
+    "kinostart": "1967-02-16",
+    "laufzeit": 94,
+    "genres": [
+      "Science Fiction",
+      "Action"
+    ],
+    "jahr": "1965"
   },
   "Behemoth! - Stücke eines Lebens|": {
     "tmdb": 1452168,
@@ -1985,8 +2098,21 @@
     "jahr": "1991"
   },
   "Berlin, wie es war|1941": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 287437,
+    "titel": "Symphonie einer Weltstadt",
+    "geprueft": "2026-12-30",
+    "stimmen": 2,
+    "poster": "plakate/287437.jpg",
+    "plakatQuelle": "/yJ8X4j0o5QgmXDnbHWNQKWE6aqI.jpg",
+    "imdb": "tt0042240",
+    "land": "Deutschland",
+    "regie": "Leo de Laforgue",
+    "kinostart": "1950-10-01",
+    "laufzeit": 87,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "1950"
   },
   "Berlin. Friedrichstadtpalast|": {
     "nichtGefunden": true,
@@ -2014,6 +2140,25 @@
   "Best of: Tanzfilme!|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-05"
+  },
+  "Bestie des Grauens|1958": {
+    "tmdb": 43120,
+    "titel": "Bestie des Grauens",
+    "geprueft": "2026-12-30",
+    "stimmen": 35,
+    "poster": "plakate/43120.jpg",
+    "plakatQuelle": "/wyneoXJTn2QhX7b2zu7YZ1r0gYE.jpg",
+    "bewertung": "3,6",
+    "imdb": "tt0053072",
+    "land": "Vereinigte Staaten",
+    "regie": "Richard E. Cunha",
+    "kinostart": "1962-01-26",
+    "laufzeit": 78,
+    "genres": [
+      "Science Fiction",
+      "Horror"
+    ],
+    "jahr": "1958"
   },
   "Bethlehem Kudumba Unit|": {
     "tmdb": 1508168,
@@ -3525,8 +3670,20 @@
     "jahr": "1972"
   },
   "Das Ausgebrannte Kino (Cinema Bruciato)|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 1219814,
+    "titel": "Cinema Bruciato",
+    "geprueft": "2026-12-30",
+    "stimmen": 0,
+    "poster": "plakate/1219814.jpg",
+    "plakatQuelle": "/vTPRfxcuEyUtcLBdbMfXc4Ss4op.jpg",
+    "land": "Italien, Schweiz",
+    "regie": "Clemens Klopfenstein",
+    "kinostart": "",
+    "laufzeit": 78,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2024"
   },
   "Das Blau der Hölle|1986": {
     "tmdb": 107509,
@@ -4052,8 +4209,21 @@
     "jahr": "2018"
   },
   "Das Schreien Der Mönche (Die Vogelpredigt)|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 240071,
+    "titel": "Die Vogelpredigt oder Das Schreien der Mönche",
+    "geprueft": "2026-12-30",
+    "stimmen": 1,
+    "poster": "plakate/240071.jpg",
+    "plakatQuelle": "/1Q5fphznvLbRqIs9zINwRzycggK.jpg",
+    "imdb": "tt0461859",
+    "land": "Schweiz",
+    "regie": "Clemens Klopfenstein",
+    "kinostart": "",
+    "laufzeit": 88,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "2005"
   },
   "Das Schweigen Der Männer|": {
     "tmdb": 440015,
@@ -4413,8 +4583,23 @@
     "jahr": "1930"
   },
   "Der Dicke in Mexiko|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 46567,
+    "titel": "Halleluja... Amigo",
+    "geprueft": "2026-12-30",
+    "stimmen": 89,
+    "poster": "plakate/46567.jpg",
+    "plakatQuelle": "/Ak0ehX3rVXibZTeeuPUgXCHKjR8.jpg",
+    "bewertung": "5,8",
+    "imdb": "tt0068539",
+    "land": "Italien, Spanien, Frankreich",
+    "regie": "Maurizio Lucidi",
+    "kinostart": "1972-06-09",
+    "laufzeit": 85,
+    "genres": [
+      "Komödie",
+      "Western"
+    ],
+    "jahr": "1972"
   },
   "Der Donnerstag|1964": {
     "tmdb": 83217,
@@ -4835,8 +5020,25 @@
     "jahr": "2023"
   },
   "Der Leichenverbrenner|1968": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 18352,
+    "titel": "The Cremator - Der Leichenverbrenner",
+    "geprueft": "2026-12-30",
+    "stimmen": 294,
+    "poster": "plakate/18352.jpg",
+    "plakatQuelle": "/dAgMPoRCFmTBm9vC3FyPpzgpIjU.jpg",
+    "bewertung": "7,8",
+    "imdb": "tt0063633",
+    "land": "Czechoslovakia",
+    "regie": "Juraj Herz",
+    "kinostart": "",
+    "laufzeit": 101,
+    "genres": [
+      "Horror",
+      "Drama",
+      "Krimi",
+      "Komödie"
+    ],
+    "jahr": "1969"
   },
   "Der Mann mit der Kamera|1929": {
     "tmdb": 26317,
@@ -5116,6 +5318,10 @@
       "Krimi"
     ],
     "jahr": "1963"
+  },
+  "Der Schöne Mittwoch präsentiert von radioeins: „Garten der Hoffnung“|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-30"
   },
   "Der Schöne Mittwoch präsentiert von radioeins: Eine Schule für Jane Cumming|": {
     "tmdb": 1609274,
@@ -5969,6 +6175,26 @@
     ],
     "jahr": "2027"
   },
+  "Die Insel der Riesen-Dinosaurier|1994": {
+    "tmdb": 28138,
+    "titel": "Die Insel der Riesen-Dinosaurier",
+    "geprueft": "2026-12-30",
+    "stimmen": 46,
+    "poster": "plakate/28138.jpg",
+    "plakatQuelle": "/aNIMmbcQiVo9wrwvq5ufKEgbAjy.jpg",
+    "bewertung": "4,4",
+    "imdb": "tt0109627",
+    "land": "Vereinigte Staaten",
+    "regie": "Jim Wynorski, Fred Olen Ray",
+    "kinostart": "",
+    "laufzeit": 85,
+    "genres": [
+      "Abenteuer",
+      "Komödie",
+      "Fantasy"
+    ],
+    "jahr": "1994"
+  },
   "Die Ironie des Schicksals, oder: Genieße dein Bad!|": {
     "tmdb": 43430,
     "titel": "Die Ironie des Schicksals, oder Genieße Dein Bad!",
@@ -6701,8 +6927,22 @@
     "jahr": "1963"
   },
   "Die Weisheit des Glücks|2024": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 1340449,
+    "titel": "Weisheit des Glücks",
+    "geprueft": "2026-12-30",
+    "stimmen": 7,
+    "poster": "plakate/1340449.jpg",
+    "plakatQuelle": "/iu7JrXfrmwEMqZeWd7hsUBe9OgC.jpg",
+    "bewertung": "7,6",
+    "imdb": "tt33055004",
+    "land": "Vereinigte Staaten, Schweiz",
+    "regie": "Philip Delaquis, Barbara Miller",
+    "kinostart": "2024-11-07",
+    "laufzeit": 90,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2024"
   },
   "Die Wikingerprinzessin: Volle Fahrt voraus!|": {
     "tmdb": 1571521,
@@ -8248,8 +8488,21 @@
     "jahr": "2026"
   },
   "Exhibition on Screen: Frida Kahlo - Encore|2026": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 607710,
+    "titel": "Exhibition On Screen: Frida Kahlo",
+    "geprueft": "2026-12-30",
+    "stimmen": 3,
+    "poster": "plakate/607710.jpg",
+    "plakatQuelle": "/fzHHWd3dB2Dns936AWkEu7cJAUQ.jpg",
+    "imdb": "tt13011980",
+    "land": "Vereinigtes Königreich",
+    "regie": "Ali Ray",
+    "kinostart": "2020-07-05",
+    "laufzeit": 90,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2020"
   },
   "Exit 8|": {
     "tmdb": 1408208,
@@ -8310,6 +8563,10 @@
       "Mystery"
     ],
     "jahr": "1999"
+  },
+  "Fading Treasures|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-30"
   },
   "Fame - Der Weg zum Ruhm|": {
     "tmdb": 3537,
@@ -8526,8 +8783,22 @@
     "jahr": "2026"
   },
   "Finding Vivian Meier|2013": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 169607,
+    "titel": "Finding Vivian Maier",
+    "geprueft": "2026-12-30",
+    "stimmen": 348,
+    "poster": "plakate/169607.jpg",
+    "plakatQuelle": "/yaj9mpHNpns5j4ODP4352PgDWJM.jpg",
+    "bewertung": "7,6",
+    "imdb": "tt2714900",
+    "land": "Vereinigte Staaten",
+    "regie": "Charlie Siskel, John Maloof",
+    "kinostart": "2014-06-26",
+    "laufzeit": 83,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2014"
   },
   "Fjord|": {
     "tmdb": 1401459,
@@ -9694,6 +9965,25 @@
     ],
     "jahr": "2024"
   },
+  "Guila, Frankensteins Teufelsei|1967": {
+    "tmdb": 42712,
+    "titel": "Guila - Frankensteins Teufelsei",
+    "geprueft": "2026-12-30",
+    "stimmen": 54,
+    "poster": "plakate/42712.jpg",
+    "plakatQuelle": "/4yz7QwIEEwSOMHK22MMaxQmrMSn.jpg",
+    "bewertung": "5,2",
+    "imdb": "tt0062411",
+    "land": "Japan",
+    "regie": "Kazui Nihonmatsu",
+    "kinostart": "1972-07-12",
+    "laufzeit": 88,
+    "genres": [
+      "Science Fiction",
+      "Horror"
+    ],
+    "jahr": "1967"
+  },
   "Gupi ve Gülmeyen Kral|2026": {
     "tmdb": 1727244,
     "titel": "Gupi und der König, der nicht lachen kann",
@@ -10563,6 +10853,24 @@
       "Horror",
       "Komödie",
       "Thriller"
+    ],
+    "jahr": "2026"
+  },
+  "Ich verstehe Ihren Unmut|2026": {
+    "tmdb": 1616184,
+    "titel": "Ich verstehe Ihren Unmut",
+    "geprueft": "2026-12-30",
+    "stimmen": 7,
+    "poster": "plakate/1616184.jpg",
+    "plakatQuelle": "/iXrLk4RYQVApzB9V4VE6ip5GPmV.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt39368062",
+    "land": "Deutschland",
+    "regie": "Kilian Armando Friedrich",
+    "kinostart": "2026-06-04",
+    "laufzeit": 90,
+    "genres": [
+      "Drama"
     ],
     "jahr": "2026"
   },
@@ -12741,6 +13049,26 @@
     ],
     "jahr": "2026"
   },
+  "Mad Max – Jenseits der Donnerkuppel|1985": {
+    "tmdb": 9355,
+    "titel": "Mad Max - Jenseits der Donnerkuppel",
+    "geprueft": "2026-12-30",
+    "stimmen": 3510,
+    "poster": "plakate/9355.jpg",
+    "plakatQuelle": "/n3TM8ZHG4R6aZSbt3GhSTigRzaD.jpg",
+    "bewertung": "6,2",
+    "imdb": "tt0089530",
+    "land": "Australien",
+    "regie": "George Ogilvie, George Miller",
+    "kinostart": "1985-09-25",
+    "laufzeit": 107,
+    "genres": [
+      "Action",
+      "Abenteuer",
+      "Science Fiction"
+    ],
+    "jahr": "1985"
+  },
   "Mad Max II – Der Vollstrecker|1981": {
     "tmdb": 8810,
     "titel": "Mad Max II - Der Vollstrecker",
@@ -12779,6 +13107,26 @@
       "Science Fiction"
     ],
     "jahr": "2015"
+  },
+  "Mad Max|1979": {
+    "tmdb": 9659,
+    "titel": "Mad Max",
+    "geprueft": "2026-12-30",
+    "stimmen": 5298,
+    "poster": "plakate/9659.jpg",
+    "plakatQuelle": "/nlyVSuwvacjEDdnDZVqsJaTdeJU.jpg",
+    "bewertung": "6,7",
+    "imdb": "tt0079501",
+    "land": "Australien",
+    "regie": "George Miller",
+    "kinostart": "1980-02-29",
+    "laufzeit": 88,
+    "genres": [
+      "Action",
+      "Thriller",
+      "Science Fiction"
+    ],
+    "jahr": "1979"
   },
   "Malina|1990/1991": {
     "tmdb": 66557,
@@ -13231,6 +13579,10 @@
     ],
     "jahr": "1974"
   },
+  "Metropolis (1925/26)|1925": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-30"
+  },
   "Metropolis|1927": {
     "tmdb": 19,
     "titel": "Metropolis",
@@ -13653,8 +14005,24 @@
     "jahr": "2014"
   },
   "Mulholland Drive (WA)|2001": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 1018,
+    "titel": "Mulholland Drive - Straße der Finsternis",
+    "geprueft": "2026-12-30",
+    "stimmen": 7589,
+    "poster": "plakate/1018.jpg",
+    "plakatQuelle": "/6XpAFxwhVZ2t30Qtn8Wz8koKlaN.jpg",
+    "bewertung": "7,8",
+    "imdb": "tt0166924",
+    "land": "Frankreich, Vereinigte Staaten",
+    "regie": "David Lynch",
+    "kinostart": "2002-01-02",
+    "laufzeit": 147,
+    "genres": [
+      "Thriller",
+      "Drama",
+      "Mystery"
+    ],
+    "jahr": "2001"
   },
   "Mumbo Jumbo|2026": {
     "tmdb": 1218067,
@@ -15478,6 +15846,25 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-24"
   },
+  "Providenza! – Mausefalle für zwei schräge Vögel|1972": {
+    "tmdb": 112563,
+    "titel": "Providenza! – Mausefalle für zwei schräge Vögel",
+    "geprueft": "2026-12-30",
+    "stimmen": 17,
+    "poster": "plakate/112563.jpg",
+    "plakatQuelle": "/28cnpbj7MrtTVCTk3bo5jxk2Zl2.jpg",
+    "bewertung": "5,6",
+    "imdb": "tt0069468",
+    "land": "Italien, Frankreich, Deutschland",
+    "regie": "Giulio Petroni",
+    "kinostart": "1972-12-29",
+    "laufzeit": 101,
+    "genres": [
+      "Western",
+      "Komödie"
+    ],
+    "jahr": "1972"
+  },
   "Przepis na swieta - The Perfect Holiday Recipe|": {
     "tmdb": 1601776,
     "titel": "Przepis na swieta - The Perfect Holiday Recipe",
@@ -15951,6 +16338,25 @@
     ],
     "jahr": "2011"
   },
+  "Rock Aliens|1984": {
+    "tmdb": 38265,
+    "titel": "Rock Aliens",
+    "geprueft": "2026-12-30",
+    "stimmen": 45,
+    "poster": "plakate/38265.jpg",
+    "plakatQuelle": "/2ahwDIgcl6UpWRcZ1Mabw11d9tP.jpg",
+    "bewertung": "4,9",
+    "imdb": "tt0096402",
+    "land": "Vereinigte Staaten",
+    "regie": "James Fargo",
+    "kinostart": "1985-05-31",
+    "laufzeit": 92,
+    "genres": [
+      "Science Fiction",
+      "Komödie"
+    ],
+    "jahr": "1984"
+  },
   "Rock Bottom|2024": {
     "tmdb": 947595,
     "titel": "Rock Bottom",
@@ -16119,6 +16525,24 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-22"
   },
+  "Russ Meyer's Up – Drüber, drunter und drauf|1976": {
+    "tmdb": 5651,
+    "titel": "Drüber, drunter und drauf",
+    "geprueft": "2026-12-30",
+    "stimmen": 128,
+    "poster": "plakate/5651.jpg",
+    "plakatQuelle": "/gZLD4e7lbUbLq4rezcVOzZ6myv5.jpg",
+    "bewertung": "5,7",
+    "imdb": "tt0075376",
+    "land": "Vereinigte Staaten",
+    "regie": "Russ Meyer",
+    "kinostart": "1986-07-24",
+    "laufzeit": 80,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "1976"
+  },
   "Sacrifice|2025": {
     "tmdb": 1284186,
     "titel": "Sacrifice",
@@ -16269,8 +16693,22 @@
     "jahr": "1932"
   },
   "Satanstango|1993": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 31414,
+    "titel": "Satanstanz",
+    "geprueft": "2026-12-30",
+    "stimmen": 335,
+    "poster": "plakate/31414.jpg",
+    "plakatQuelle": "/cOrtWdUflqXL9BqoQNjv9WwQiPs.jpg",
+    "bewertung": "8,0",
+    "imdb": "tt0111341",
+    "land": "Deutschland, Ungarn, Schweiz",
+    "regie": "Tarr Béla",
+    "kinostart": "",
+    "laufzeit": 432,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "1994"
   },
   "Scars of Growth|2025": {
     "tmdb": 1620857,
@@ -17652,6 +18090,18 @@
       "Drama"
     ],
     "jahr": "1976"
+  },
+  "Technicolor Dreams|": {
+    "tmdb": 785259,
+    "titel": "Technicolor Dreams and Black & White Nightmares",
+    "geprueft": "2026-12-30",
+    "stimmen": 0,
+    "poster": "plakate/785259.jpg",
+    "plakatQuelle": "/if4JRGKUpVyBcBllNxqjkgXg7Y0.jpg",
+    "kinostart": "",
+    "laufzeit": 97,
+    "genres": [],
+    "jahr": "2014"
   },
   "Teddy's Christmas|": {
     "tmdb": 1020969,
@@ -19668,8 +20118,24 @@
     "jahr": "2026"
   },
   "Valerie a tyden divu - Valerie und ihre Woche der Wunder|1970": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 46315,
+    "titel": "Valerie - Eine Woche voller Wunder",
+    "geprueft": "2026-12-30",
+    "stimmen": 344,
+    "poster": "plakate/46315.jpg",
+    "plakatQuelle": "/oRhkgs2EovoCVJphb1oRvZzM6B8.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0066516",
+    "land": "Czechoslovakia",
+    "regie": "Jaromil Jireš",
+    "kinostart": "1971-06-10",
+    "laufzeit": 73,
+    "genres": [
+      "Fantasy",
+      "Abenteuer",
+      "Drama"
+    ],
+    "jahr": "1970"
   },
   "Vaterland|2026": {
     "tmdb": 1437696,
@@ -19801,6 +20267,25 @@
     ],
     "jahr": "2012"
   },
+  "Vier Fäuste gegen Rio|1984": {
+    "tmdb": 8833,
+    "titel": "Vier Fäuste gegen Rio",
+    "geprueft": "2026-12-30",
+    "stimmen": 614,
+    "poster": "plakate/8833.jpg",
+    "plakatQuelle": "/5TiKI16Jl3qA3qPtI03VZ4wWfFf.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0087481",
+    "land": "Italien, Brasilien",
+    "regie": "Enzo Barboni",
+    "kinostart": "1984-10-19",
+    "laufzeit": 100,
+    "genres": [
+      "Action",
+      "Komödie"
+    ],
+    "jahr": "1984"
+  },
   "Violent Night - Eine tödliche Bescherung|2026": {
     "tmdb": 1078446,
     "titel": "Violent Night - Eine Tödliche Bescherung",
@@ -19930,6 +20415,26 @@
       "Musik"
     ],
     "jahr": "2025"
+  },
+  "Vögel, Waisen, Narren|1969": {
+    "tmdb": 47900,
+    "titel": "Vtáčkovia, siroty a blázni",
+    "geprueft": "2026-12-30",
+    "stimmen": 38,
+    "poster": "plakate/47900.jpg",
+    "plakatQuelle": "/sGedqr0ObyFdX8C81weAnC37WLU.jpg",
+    "bewertung": "7,1",
+    "imdb": "tt0065193",
+    "land": "Czechoslovakia, Frankreich",
+    "regie": "Juraj Jakubisko",
+    "kinostart": "",
+    "laufzeit": 81,
+    "genres": [
+      "Drama",
+      "Fantasy",
+      "Komödie"
+    ],
+    "jahr": "1969"
   },
   "Vögel, Waisen, Narren|1996": {
     "nichtGefunden": true,
@@ -20341,8 +20846,23 @@
     "jahr": "1963"
   },
   "Wenn's keine Musikanten gäbe|1964": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-29"
+    "tmdb": 48599,
+    "titel": "Konkurs",
+    "geprueft": "2026-12-30",
+    "stimmen": 30,
+    "poster": "plakate/48599.jpg",
+    "plakatQuelle": "/7n3cW1HZzkpIlSjtSPKq5jFiVtW.jpg",
+    "bewertung": "6,4",
+    "imdb": "tt0057230",
+    "land": "Czechoslovakia",
+    "regie": "Miloš Forman",
+    "kinostart": "",
+    "laufzeit": 79,
+    "genres": [
+      "Musik",
+      "Dokumentarfilm"
+    ],
+    "jahr": "1964"
   },
   "Wer die Nachtigall stört|1962": {
     "tmdb": 595,
@@ -20385,23 +20905,23 @@
     "jahr": "2026"
   },
   "Wettbewerb|1964": {
-    "tmdb": 366142,
-    "titel": "Wettbewerb",
-    "geprueft": "2026-12-29",
-    "stimmen": 121,
-    "poster": "plakate/366142.jpg",
-    "plakatQuelle": "/pvrbJmfe4op9WcRWB1x2XhyR6NK.jpg",
-    "bewertung": "6,1",
-    "imdb": "tt5223342",
-    "land": "Vereinigte Staaten",
-    "regie": "Kyle Balda, Julien Soret",
-    "kinostart": "2015-11-12",
-    "laufzeit": 4,
+    "tmdb": 48599,
+    "titel": "Konkurs",
+    "geprueft": "2026-12-30",
+    "stimmen": 30,
+    "poster": "plakate/48599.jpg",
+    "plakatQuelle": "/7n3cW1HZzkpIlSjtSPKq5jFiVtW.jpg",
+    "bewertung": "6,4",
+    "imdb": "tt0057230",
+    "land": "Czechoslovakia",
+    "regie": "Miloš Forman",
+    "kinostart": "",
+    "laufzeit": 79,
     "genres": [
-      "Animation",
-      "Familie"
+      "Musik",
+      "Dokumentarfilm"
     ],
-    "jahr": "2015"
+    "jahr": "1964"
   },
   "Whalefall|2026": {
     "tmdb": 1255833,

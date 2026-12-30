@@ -109023,6 +109023,15 @@
       "Link": "https://www.cineplex.de/nuernberg/film/avengers-doomsday-51041000012FWBXJYB"
     },
     {
+      "Titel": "Das Neinhorn",
+      "Kino": "Admiral Kino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-02",
+      "Link": "https://www.cineplex.de/nuernberg/film/das-neinhorn-der-film-BF141000012FWBXJYB"
+    },
+    {
       "Titel": "Dune: Part Three",
       "Kino": "Admiral Kino Nürnberg",
       "Land": "USA",
@@ -109990,6 +109999,15 @@
       "Produktionsjahr": 2026,
       "Datum": "2027-01-03",
       "Link": "https://www.cineplex.de/nuernberg/film/avengers-doomsday-51041000012FWBXJYB"
+    },
+    {
+      "Titel": "Das Neinhorn",
+      "Kino": "Admiral Kino Nürnberg",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-03",
+      "Link": "https://www.cineplex.de/nuernberg/film/das-neinhorn-der-film-BF141000012FWBXJYB"
     },
     {
       "Titel": "Die Tribute von Panem - Sunrise on the Reaping",
@@ -113151,11 +113169,38 @@
       "Link": "https://www.cineplex.de/fuerth/"
     },
     {
+      "Titel": "Dune: Part Three",
+      "Kino": "Cineplex Fürth",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Jumanji: Open World",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
       "Titel": "King",
       "Kino": "Cineplex Fürth",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
+      "Datum": "2027-01-06",
+      "Link": "https://www.cineplex.de/fuerth/"
+    },
+    {
+      "Titel": "Wie verhext",
+      "Kino": "Cineplex Fürth",
+      "Land": null,
+      "Regisseur:in": "Josie Trinidad, Jason Hand, Fawn Veerasunthorn",
+      "Produktionsjahr": "2026",
       "Datum": "2027-01-06",
       "Link": "https://www.cineplex.de/fuerth/"
     },
@@ -114059,7 +114104,7 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/477102/2027-01-05/11-00"
     },
     {
-      "Titel": "Öffentliche Testsichtung",
+      "Titel": "Sneak Review",
       "Kino": "KommKino Nürnberg",
       "Land": null,
       "Regisseur:in": null,
@@ -114219,15 +114264,6 @@
       "Link": "https://www.kommkino.de/spielzeiten/2085-ator-herr-des-feuers-2/2027-01-15-15-30"
     },
     {
-      "Titel": "Vier Fäuste gegen Rio",
-      "Kino": "KommKino Nürnberg",
-      "Land": "Italien",
-      "Regisseur:in": null,
-      "Produktionsjahr": "1984",
-      "Datum": "2027-01-15",
-      "Link": "https://www.kommkino.de/spielzeiten/2086-vier-faeuste-gegen-rio/2027-01-15-20-00"
-    },
-    {
       "Titel": "Rock Aliens",
       "Kino": "KommKino Nürnberg",
       "Land": "USA",
@@ -114235,6 +114271,15 @@
       "Produktionsjahr": "1984",
       "Datum": "2027-01-15",
       "Link": "https://www.kommkino.de/spielzeiten/2087-rock-aliens/2027-01-15-22-30"
+    },
+    {
+      "Titel": "Vier Fäuste gegen Rio",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Italien",
+      "Regisseur:in": null,
+      "Produktionsjahr": "1984",
+      "Datum": "2027-01-15",
+      "Link": "https://www.kommkino.de/spielzeiten/2086-vier-faeuste-gegen-rio/2027-01-15-20-00"
     },
     {
       "Titel": "European Outdoor Film Tour",
@@ -114295,13 +114340,13 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/484287/2027-01-13/11-00"
     },
     {
-      "Titel": "Bestie des Grauens",
+      "Titel": "Als die Frauen noch Schwänze hatten",
       "Kino": "KommKino Nürnberg",
-      "Land": "USA",
-      "Regisseur:in": "Richard E. Cunha",
-      "Produktionsjahr": "1958",
+      "Land": "Italien",
+      "Regisseur:in": null,
+      "Produktionsjahr": "1970",
       "Datum": "2027-01-16",
-      "Link": "https://www.kommkino.de/spielzeiten/2088-midnight-movie-bestie-des-grauens/2027-01-16-00-30"
+      "Link": "https://www.kommkino.de/spielzeiten/2092-als-die-frauen-noch-schwaenze-hatten/2027-01-16-22-15"
     },
     {
       "Titel": "Befehl aus dem Dunkel",
@@ -114311,6 +114356,15 @@
       "Produktionsjahr": "1965",
       "Datum": "2027-01-16",
       "Link": "https://www.kommkino.de/spielzeiten/2089-befehl-aus-dem-dunkel/2027-01-16-13-15"
+    },
+    {
+      "Titel": "Bestie des Grauens",
+      "Kino": "KommKino Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": "Richard E. Cunha",
+      "Produktionsjahr": "1958",
+      "Datum": "2027-01-16",
+      "Link": "https://www.kommkino.de/spielzeiten/2088-midnight-movie-bestie-des-grauens/2027-01-16-00-30"
     },
     {
       "Titel": "Guila, Frankensteins Teufelsei",
@@ -114329,15 +114383,6 @@
       "Produktionsjahr": "1976",
       "Datum": "2027-01-16",
       "Link": "https://www.kommkino.de/spielzeiten/2091-russ-meyers-up-drueber-drunter-und-drauf/2027-01-16-20-00"
-    },
-    {
-      "Titel": "Als die Frauen noch Schwänze hatten",
-      "Kino": "KommKino Nürnberg",
-      "Land": "Italien",
-      "Regisseur:in": null,
-      "Produktionsjahr": "1970",
-      "Datum": "2027-01-16",
-      "Link": "https://www.kommkino.de/spielzeiten/2092-als-die-frauen-noch-schwaenze-hatten/2027-01-16-22-15"
     },
     {
       "Titel": "Club Kid",
@@ -114426,24 +114471,6 @@
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/477102/2027-01-05/11-00"
     },
     {
-      "Titel": "Die Insel der Riesen-Dinosaurier",
-      "Kino": "KommKino Nürnberg",
-      "Land": "USA",
-      "Regisseur:in": null,
-      "Produktionsjahr": "1994",
-      "Datum": "2027-01-17",
-      "Link": "https://www.kommkino.de/spielzeiten/2093-midnight-movie-die-insel-der-riesen-dinosaurier/2027-01-17-00-15"
-    },
-    {
-      "Titel": "Providenza! – Mausefalle für zwei schräge Vögel",
-      "Kino": "KommKino Nürnberg",
-      "Land": "Italien",
-      "Regisseur:in": null,
-      "Produktionsjahr": "1972",
-      "Datum": "2027-01-17",
-      "Link": "https://www.kommkino.de/spielzeiten/2094-providenza-mausefalle-fuer-zwei-schraege-voegel/2027-01-17-13-00"
-    },
-    {
       "Titel": "Barb Wire",
       "Kino": "KommKino Nürnberg",
       "Land": "USA",
@@ -114460,6 +114487,24 @@
       "Produktionsjahr": "1997",
       "Datum": "2027-01-17",
       "Link": "https://www.kommkino.de/spielzeiten/2096-batman-robin/2027-01-17-17-00"
+    },
+    {
+      "Titel": "Die Insel der Riesen-Dinosaurier",
+      "Kino": "KommKino Nürnberg",
+      "Land": "USA",
+      "Regisseur:in": null,
+      "Produktionsjahr": "1994",
+      "Datum": "2027-01-17",
+      "Link": "https://www.kommkino.de/spielzeiten/2093-midnight-movie-die-insel-der-riesen-dinosaurier/2027-01-17-00-15"
+    },
+    {
+      "Titel": "Providenza! – Mausefalle für zwei schräge Vögel",
+      "Kino": "KommKino Nürnberg",
+      "Land": "Italien",
+      "Regisseur:in": null,
+      "Produktionsjahr": "1972",
+      "Datum": "2027-01-17",
+      "Link": "https://www.kommkino.de/spielzeiten/2094-providenza-mausefalle-fuer-zwei-schraege-voegel/2027-01-17-13-00"
     },
     {
       "Titel": "Die Heilung - Eine Geschichte vom Weitermachen",
@@ -115361,15 +115406,6 @@
       "Link": "https://www.casablanca-nuernberg.de/event/beloved"
     },
     {
-      "Titel": "Twice: This Is For... You",
-      "Kino": "CineStar Erlangen",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-02-04",
-      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-twice-this-is-for-you-kor-omu-cinespecial"
-    },
-    {
       "Titel": "Love Story",
       "Kino": "KommKino Nürnberg",
       "Land": "Großbritannien",
@@ -115424,15 +115460,6 @@
       "Produktionsjahr": "2024",
       "Datum": "2027-02-06",
       "Link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488196/2027-02-03/21-15"
-    },
-    {
-      "Titel": "Twice: This Is For... You",
-      "Kino": "CineStar Erlangen",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-02-07",
-      "Link": "https://www.cinestar.de/kino-erlangen/veranstaltung-twice-this-is-for-you-kor-omu-cinespecial"
     },
     {
       "Titel": "Semillas - Bis der Regen fällt",
