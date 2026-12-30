@@ -208,6 +208,12 @@
         "name": "Joel Coen"
       }
     ],
+    "279": [
+      {
+        "id": 3974,
+        "name": "Miloš Forman"
+      }
+    ],
     "280": [
       {
         "id": 2710,
@@ -360,6 +366,12 @@
         "name": "Roger Michell"
       }
     ],
+    "510": [
+      {
+        "id": 3974,
+        "name": "Miloš Forman"
+      }
+    ],
     "562": [
       {
         "id": 1090,
@@ -508,6 +520,12 @@
         "name": "Slatan Dudow"
       }
     ],
+    "789": [
+      {
+        "id": 11720,
+        "name": "Jiří Menzel"
+      }
+    ],
     "793": [
       {
         "id": 5602,
@@ -624,6 +642,12 @@
         "name": "Buster Keaton"
       }
     ],
+    "962": [
+      {
+        "id": 13848,
+        "name": "Charlie Chaplin"
+      }
+    ],
     "983": [
       {
         "id": 6593,
@@ -684,6 +708,12 @@
         "name": "Frank Capra"
       }
     ],
+    "1630": [
+      {
+        "id": 3974,
+        "name": "Miloš Forman"
+      }
+    ],
     "1694": [
       {
         "id": 27991,
@@ -734,6 +764,24 @@
       {
         "id": 20907,
         "name": "Antoine Fuqua"
+      }
+    ],
+    "2196": [
+      {
+        "id": 7908,
+        "name": "Frank Oz"
+      }
+    ],
+    "2209": [
+      {
+        "id": 22647,
+        "name": "Rolf Römer"
+      }
+    ],
+    "2219": [
+      {
+        "id": 22833,
+        "name": "Egon Günther"
       }
     ],
     "2609": [
@@ -958,6 +1006,12 @@
         "name": "Wojciech Jerzy Has"
       }
     ],
+    "8810": [
+      {
+        "id": 20629,
+        "name": "George Miller"
+      }
+    ],
     "8871": [
       {
         "id": 6159,
@@ -1106,6 +1160,12 @@
         "name": "Helmut Käutner"
       }
     ],
+    "10654": [
+      {
+        "id": 3974,
+        "name": "Miloš Forman"
+      }
+    ],
     "10757": [
       {
         "id": 35736,
@@ -1190,6 +1250,12 @@
         "name": "Rod Daniel"
       }
     ],
+    "11832": [
+      {
+        "id": 70636,
+        "name": "Gabriel Axel"
+      }
+    ],
     "11855": [
       {
         "id": 10367,
@@ -1204,6 +1270,12 @@
       {
         "id": 1224,
         "name": "Ethan Coen"
+      }
+    ],
+    "12078": [
+      {
+        "id": 11720,
+        "name": "Jiří Menzel"
       }
     ],
     "12097": [
@@ -1486,10 +1558,22 @@
         "name": "Daryl Duke"
       }
     ],
+    "25904": [
+      {
+        "id": 226662,
+        "name": "František Vláčil"
+      }
+    ],
     "26111": [
       {
         "id": 5306,
         "name": "Lasse Hallström"
+      }
+    ],
+    "26317": [
+      {
+        "id": 95111,
+        "name": "Дзига Вертов"
       }
     ],
     "26405": [
@@ -1652,6 +1736,12 @@
         "name": "Gerd Oswald"
       }
     ],
+    "38442": [
+      {
+        "id": 3974,
+        "name": "Miloš Forman"
+      }
+    ],
     "38687": [
       {
         "id": 84034,
@@ -1662,6 +1752,12 @@
       {
         "id": 19865,
         "name": "Konrad Wolf"
+      }
+    ],
+    "39387": [
+      {
+        "id": 3974,
+        "name": "Miloš Forman"
       }
     ],
     "39702": [
@@ -1792,6 +1888,12 @@
         "name": "G.W. Pabst"
       }
     ],
+    "46919": [
+      {
+        "id": 124137,
+        "name": "Věra Chytilová"
+      }
+    ],
     "46954": [
       {
         "id": 57323,
@@ -1800,6 +1902,24 @@
       {
         "id": 57324,
         "name": "Thilo Rothkirch"
+      }
+    ],
+    "46982": [
+      {
+        "id": 3974,
+        "name": "Miloš Forman"
+      }
+    ],
+    "47852": [
+      {
+        "id": 137071,
+        "name": "Vojtěch Jasný"
+      }
+    ],
+    "47903": [
+      {
+        "id": 137036,
+        "name": "Štefan Uher"
       }
     ],
     "48591": [
@@ -1878,6 +1998,22 @@
         "name": "Charles Philip Moore"
       }
     ],
+    "59558": [
+      {
+        "id": 937110,
+        "name": "Richard Park Wu-sang"
+      },
+      {
+        "id": 937109,
+        "name": "Y.K. Kim"
+      }
+    ],
+    "59881": [
+      {
+        "id": 3974,
+        "name": "Miloš Forman"
+      }
+    ],
     "60592": [
       {
         "id": 78409,
@@ -1918,6 +2054,12 @@
       {
         "id": 45192,
         "name": "Werner Schroeter"
+      }
+    ],
+    "66664": [
+      {
+        "id": 45672,
+        "name": "Bruno Mattei"
       }
     ],
     "67167": [
@@ -1976,6 +2118,12 @@
       {
         "id": 66191,
         "name": "Barry Cook"
+      }
+    ],
+    "80080": [
+      {
+        "id": 124137,
+        "name": "Věra Chytilová"
       }
     ],
     "82368": [
@@ -2074,6 +2222,12 @@
       {
         "id": 1016214,
         "name": "Kleber Mendonça Filho"
+      }
+    ],
+    "100589": [
+      {
+        "id": 1024901,
+        "name": "Jan Němec"
       }
     ],
     "101299": [
@@ -2200,6 +2354,12 @@
         "name": "Francis Lawrence"
       }
     ],
+    "133177": [
+      {
+        "id": 1096601,
+        "name": "Petra Tschörtner"
+      }
+    ],
     "139941": [
       {
         "id": 1277928,
@@ -2234,6 +2394,12 @@
       {
         "id": 26436,
         "name": "Helmut Käutner"
+      }
+    ],
+    "149319": [
+      {
+        "id": 1980979,
+        "name": "Jim Jacobs"
       }
     ],
     "149427": [
@@ -2284,6 +2450,12 @@
         "name": "Karl Hartl"
       }
     ],
+    "177946": [
+      {
+        "id": 22936,
+        "name": "Roland Gräf"
+      }
+    ],
     "186630": [
       {
         "id": 57641,
@@ -2312,6 +2484,12 @@
         "name": "Günter Reisch"
       }
     ],
+    "198527": [
+      {
+        "id": 22833,
+        "name": "Egon Günther"
+      }
+    ],
     "202927": [
       {
         "id": 1185218,
@@ -2334,6 +2512,12 @@
       {
         "id": 1298788,
         "name": "Safi Faye"
+      }
+    ],
+    "204485": [
+      {
+        "id": 2867920,
+        "name": "Richard England"
       }
     ],
     "209112": [
@@ -2364,6 +2548,18 @@
       {
         "id": 18502,
         "name": "Alfred Vohrer"
+      }
+    ],
+    "244003": [
+      {
+        "id": 22833,
+        "name": "Egon Günther"
+      }
+    ],
+    "245402": [
+      {
+        "id": 1080612,
+        "name": "Helke Misselwitz"
       }
     ],
     "245700": [
@@ -2424,6 +2620,16 @@
       {
         "id": 224610,
         "name": "Michael Madsen"
+      }
+    ],
+    "255446": [
+      {
+        "id": 1674330,
+        "name": "Mike Kerry"
+      },
+      {
+        "id": 1674332,
+        "name": "Chris Hall"
       }
     ],
     "255578": [
@@ -2505,16 +2711,40 @@
         "name": "Brian Helgeland"
       }
     ],
+    "276944": [
+      {
+        "id": 28753,
+        "name": "Herrmann Zschoche"
+      }
+    ],
     "280147": [
       {
         "id": 26436,
         "name": "Helmut Käutner"
       }
     ],
+    "280665": [
+      {
+        "id": 22987,
+        "name": "Heiner Carow"
+      }
+    ],
     "283043": [
       {
         "id": 1290149,
         "name": "Ulrich Weiß"
+      }
+    ],
+    "284665": [
+      {
+        "id": 22833,
+        "name": "Egon Günther"
+      }
+    ],
+    "286391": [
+      {
+        "id": 22562,
+        "name": "Frank Beyer"
       }
     ],
     "287903": [
@@ -2585,6 +2815,12 @@
         "name": "Chris McKay"
       }
     ],
+    "326215": [
+      {
+        "id": 57917,
+        "name": "Toby Genkel"
+      }
+    ],
     "329865": [
       {
         "id": 137427,
@@ -2641,6 +2877,16 @@
       }
     ],
     "365555": [],
+    "366142": [
+      {
+        "id": 8023,
+        "name": "Kyle Balda"
+      },
+      {
+        "id": 1529874,
+        "name": "Julien Soret"
+      }
+    ],
     "366505": [
       {
         "id": 16973,
@@ -2685,6 +2931,12 @@
       {
         "id": 5125,
         "name": "Fatih Akin"
+      }
+    ],
+    "386424": [
+      {
+        "id": 2897,
+        "name": "Kurt Gerron"
       }
     ],
     "391713": [
@@ -3175,6 +3427,12 @@
       {
         "id": 1304847,
         "name": "Nora Fingscheidt"
+      }
+    ],
+    "786892": [
+      {
+        "id": 20629,
+        "name": "George Miller"
       }
     ],
     "787699": [
@@ -4028,6 +4286,12 @@
         "name": "Sébastien Vaniček"
       }
     ],
+    "1214028": [
+      {
+        "id": 93120,
+        "name": "Kate Woods"
+      }
+    ],
     "1214052": [
       {
         "id": 1078397,
@@ -4069,6 +4333,12 @@
       {
         "id": 2887522,
         "name": "山本健"
+      }
+    ],
+    "1223747": [
+      {
+        "id": 21737,
+        "name": "Marc Rothemund"
       }
     ],
     "1226863": [
@@ -4352,6 +4622,12 @@
       {
         "id": 18710,
         "name": "Marcus H. Rosenmüller"
+      }
+    ],
+    "1290945": [
+      {
+        "id": 583517,
+        "name": "David Dietl"
       }
     ],
     "1291375": [
@@ -4644,6 +4920,12 @@
         "name": "Curry Barker"
       }
     ],
+    "1340206": [
+      {
+        "id": 1932822,
+        "name": "Daniel Roher"
+      }
+    ],
     "1341138": [
       {
         "id": 52114,
@@ -4688,6 +4970,12 @@
       {
         "id": 5170727,
         "name": "Sean Heuston"
+      }
+    ],
+    "1365683": [
+      {
+        "id": 1572397,
+        "name": "Damiano Michieletto"
       }
     ],
     "1368337": [
@@ -6399,6 +6687,12 @@
         "name": "Helena Maksyom"
       }
     ],
+    "1693665": [
+      {
+        "id": 6200556,
+        "name": "Lindsey Policar"
+      }
+    ],
     "1694097": [
       {
         "id": 55476,
@@ -6586,6 +6880,7 @@
         "name": "Özcan Alper"
       }
     ],
+    "1764307": [],
     "1764309": [
       {
         "id": 6550143,
@@ -7240,6 +7535,16 @@
       "regiearbeiten": 25,
       "letterboxd": "josef-von-sternberg"
     },
+    "2897": {
+      "name": "Kurt Gerron",
+      "geprueft": "2026-12-29",
+      "geboren": 1897,
+      "gestorben": 1944,
+      "ort": "Berlin, Germany",
+      "foto": "fotos/2897.jpg",
+      "regiearbeiten": 13,
+      "letterboxd": "kurt-gerron"
+    },
     "2917": {
       "name": "James Whale",
       "geprueft": "2026-11-14",
@@ -7309,6 +7614,16 @@
       "foto": "fotos/3849.jpg",
       "regiearbeiten": 22,
       "letterboxd": "tage-danielsson"
+    },
+    "3974": {
+      "name": "Miloš Forman",
+      "geprueft": "2026-12-29",
+      "geboren": 1932,
+      "gestorben": 2018,
+      "ort": "Čáslav, Czechoslovakia [now Czech Republic]",
+      "foto": "fotos/3974.jpg",
+      "regiearbeiten": 16,
+      "letterboxd": "milos-forman"
     },
     "4081": {
       "name": "Stanley Kramer",
@@ -7729,6 +8044,15 @@
       "regiearbeiten": 5,
       "letterboxd": "john-lasseter"
     },
+    "7908": {
+      "name": "Frank Oz",
+      "geprueft": "2026-12-30",
+      "geboren": 1944,
+      "ort": "Hereford, Herefordshire, England, UK",
+      "foto": "fotos/7908.jpg",
+      "regiearbeiten": 15,
+      "letterboxd": "frank-oz"
+    },
     "8023": {
       "name": "Kyle Balda",
       "geprueft": "2026-11-14",
@@ -8043,6 +8367,16 @@
       "foto": "fotos/11505.jpg",
       "regiearbeiten": 8,
       "letterboxd": "john-hughes"
+    },
+    "11720": {
+      "name": "Jiří Menzel",
+      "geprueft": "2026-12-29",
+      "geboren": 1938,
+      "gestorben": 2020,
+      "ort": "Prague, Czechoslovakia [now Czech Republic]",
+      "foto": "fotos/11720.jpg",
+      "regiearbeiten": 21,
+      "letterboxd": ""
     },
     "11770": {
       "name": "John Carpenter",
@@ -8788,6 +9122,26 @@
       "regiearbeiten": 12,
       "letterboxd": "nils-gaup"
     },
+    "22562": {
+      "name": "Frank Beyer",
+      "geprueft": "2026-12-29",
+      "geboren": 1932,
+      "gestorben": 2006,
+      "ort": "Nobitz, Germany",
+      "foto": "fotos/22562.jpg",
+      "regiearbeiten": 23,
+      "letterboxd": "frank-beyer"
+    },
+    "22647": {
+      "name": "Rolf Römer",
+      "geprueft": "2026-12-29",
+      "geboren": 1935,
+      "gestorben": 2000,
+      "ort": "Königswinter, Germany",
+      "foto": "fotos/22647.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "rolf-romer"
+    },
     "22676": {
       "name": "Ole Bornedal",
       "geprueft": "2026-11-24",
@@ -8807,6 +9161,16 @@
       "regiearbeiten": 22,
       "letterboxd": ""
     },
+    "22833": {
+      "name": "Egon Günther",
+      "geprueft": "2026-12-29",
+      "geboren": 1927,
+      "gestorben": 2017,
+      "ort": "Schneeberg, Germany",
+      "foto": "fotos/22833.jpg",
+      "regiearbeiten": 22,
+      "letterboxd": "egon-gunther"
+    },
     "22836": {
       "name": "Günther Rücker",
       "geprueft": "2026-12-16",
@@ -8824,6 +9188,25 @@
       "foto": "fotos/22911.jpg",
       "regiearbeiten": 19,
       "letterboxd": ""
+    },
+    "22936": {
+      "name": "Roland Gräf",
+      "geprueft": "2026-12-29",
+      "geboren": 1934,
+      "gestorben": 2017,
+      "ort": "Meuselbach, Germany",
+      "regiearbeiten": 10,
+      "letterboxd": "roland-graf"
+    },
+    "22987": {
+      "name": "Heiner Carow",
+      "geprueft": "2026-12-29",
+      "geboren": 1929,
+      "gestorben": 1997,
+      "ort": "Rostock, Germany",
+      "foto": "fotos/22987.jpg",
+      "regiearbeiten": 15,
+      "letterboxd": "heiner-carow"
     },
     "23743": {
       "name": "Georg Stefan Troller",
@@ -8963,6 +9346,16 @@
       "foto": "fotos/28615.jpg",
       "regiearbeiten": 40,
       "letterboxd": "eric-rohmer"
+    },
+    "28753": {
+      "name": "Herrmann Zschoche",
+      "geprueft": "2026-12-29",
+      "geboren": 1934,
+      "gestorben": 2026,
+      "ort": "Dresden, Germany",
+      "foto": "fotos/28753.jpg",
+      "regiearbeiten": 21,
+      "letterboxd": ""
     },
     "29132": {
       "name": "Richard Oswald",
@@ -9398,6 +9791,16 @@
       "foto": "fotos/45572.jpg",
       "regiearbeiten": 26,
       "letterboxd": "ruggero-deodato"
+    },
+    "45672": {
+      "name": "Bruno Mattei",
+      "geprueft": "2026-12-29",
+      "geboren": 1931,
+      "gestorben": 2007,
+      "ort": "Rome, Lazio, Italy",
+      "foto": "fotos/45672.jpg",
+      "regiearbeiten": 54,
+      "letterboxd": ""
     },
     "45689": {
       "name": "Sergej Moya",
@@ -10156,6 +10559,16 @@
       "regiearbeiten": 8,
       "letterboxd": "gene-saks"
     },
+    "70636": {
+      "name": "Gabriel Axel",
+      "geprueft": "2026-12-30",
+      "geboren": 1918,
+      "gestorben": 2014,
+      "ort": "Aarhus, Denmark",
+      "foto": "fotos/70636.jpg",
+      "regiearbeiten": 28,
+      "letterboxd": "gabriel-axel"
+    },
     "70835": {
       "name": "Jonathan R. Betuel",
       "geprueft": "2026-11-21",
@@ -10517,6 +10930,13 @@
       "regiearbeiten": 2,
       "letterboxd": "anders-sorensen"
     },
+    "93120": {
+      "name": "Kate Woods",
+      "geprueft": "2026-12-29",
+      "foto": "fotos/93120.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "kate-woods"
+    },
     "93237": {
       "name": "Björn Runge",
       "geprueft": "2026-11-14",
@@ -10543,6 +10963,16 @@
       "ort": "Peoria, Illinois, USA",
       "foto": "fotos/93883.jpg",
       "regiearbeiten": 2,
+      "letterboxd": ""
+    },
+    "95111": {
+      "name": "Дзига Вертов",
+      "geprueft": "2026-12-29",
+      "geboren": 1896,
+      "gestorben": 1954,
+      "ort": "Bialystok, Grodno Province, Russian Empire",
+      "foto": "fotos/95111.jpg",
+      "regiearbeiten": 15,
       "letterboxd": ""
     },
     "95606": {
@@ -10872,6 +11302,16 @@
       "regiearbeiten": 0,
       "letterboxd": "bert-schmidt"
     },
+    "124137": {
+      "name": "Věra Chytilová",
+      "geprueft": "2026-12-29",
+      "geboren": 1929,
+      "gestorben": 2014,
+      "ort": "Ostrava, Czechoslovakia",
+      "foto": "fotos/124137.jpg",
+      "regiearbeiten": 26,
+      "letterboxd": ""
+    },
     "124747": {
       "name": "Pierre Coffin",
       "geprueft": "2026-11-14",
@@ -10924,6 +11364,26 @@
       "foto": "fotos/136495.jpg",
       "regiearbeiten": 5,
       "letterboxd": "damien-chazelle"
+    },
+    "137036": {
+      "name": "Štefan Uher",
+      "geprueft": "2026-12-29",
+      "geboren": 1930,
+      "gestorben": 1993,
+      "ort": "Prievidza, Slovakia",
+      "foto": "fotos/137036.jpg",
+      "regiearbeiten": 19,
+      "letterboxd": "stefan-uher"
+    },
+    "137071": {
+      "name": "Vojtěch Jasný",
+      "geprueft": "2026-12-29",
+      "geboren": 1925,
+      "gestorben": 2019,
+      "ort": "Kelc, Czechoslovakia [now Czech Republic]",
+      "foto": "fotos/137071.jpg",
+      "regiearbeiten": 30,
+      "letterboxd": ""
     },
     "137427": {
       "name": "Denis Villeneuve",
@@ -11087,6 +11547,16 @@
       "foto": "fotos/225890.jpg",
       "regiearbeiten": 11,
       "letterboxd": "alexandre-castagnetti"
+    },
+    "226662": {
+      "name": "František Vláčil",
+      "geprueft": "2026-12-29",
+      "geboren": 1924,
+      "gestorben": 1999,
+      "ort": "Cesky Tesin, Moravian-Silesian, Czech Republic",
+      "foto": "fotos/226662.jpg",
+      "regiearbeiten": 17,
+      "letterboxd": "frantisek-vlacil"
     },
     "227520": {
       "name": "Mauro Bolognini",
@@ -11626,6 +12096,23 @@
       "regiearbeiten": 3,
       "letterboxd": "pablo-solarz"
     },
+    "937109": {
+      "name": "Y.K. Kim",
+      "geprueft": "2026-12-29",
+      "geboren": 1946,
+      "ort": "Korea",
+      "foto": "fotos/937109.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": ""
+    },
+    "937110": {
+      "name": "Richard Park Wu-sang",
+      "geprueft": "2026-12-29",
+      "geboren": 1946,
+      "ort": "South Korea",
+      "regiearbeiten": 13,
+      "letterboxd": "richard-park-wu-sang"
+    },
     "939147": {
       "name": "Yeon Sang-ho",
       "geprueft": "2026-11-24",
@@ -11676,6 +12163,16 @@
       "foto": "fotos/1023127.jpg",
       "regiearbeiten": 3,
       "letterboxd": "lee-kirk"
+    },
+    "1024901": {
+      "name": "Jan Němec",
+      "geprueft": "2026-12-29",
+      "geboren": 1936,
+      "gestorben": 2016,
+      "ort": "Prague, Czechoslovakia",
+      "foto": "fotos/1024901.jpg",
+      "regiearbeiten": 14,
+      "letterboxd": "jan-nemec"
     },
     "1027910": {
       "name": "Elizabeth Chai Vasarhelyi",
@@ -11843,6 +12340,15 @@
       "regiearbeiten": 4,
       "letterboxd": "mahdi-fleifel"
     },
+    "1080612": {
+      "name": "Helke Misselwitz",
+      "geprueft": "2026-12-29",
+      "geboren": 1947,
+      "ort": "Zwickau, Germany",
+      "foto": "fotos/1080612.jpg",
+      "regiearbeiten": 8,
+      "letterboxd": "helke-misselwitz"
+    },
     "1082434": {
       "name": "Michel Franco",
       "geprueft": "2026-11-14",
@@ -11897,6 +12403,15 @@
       "ort": "Germersheim, Germany",
       "regiearbeiten": 5,
       "letterboxd": "oliver-haffner"
+    },
+    "1096601": {
+      "name": "Petra Tschörtner",
+      "geprueft": "2026-12-29",
+      "geboren": 1958,
+      "gestorben": 2012,
+      "ort": "Potsdam, Germany",
+      "regiearbeiten": 6,
+      "letterboxd": "petra-tschortner"
     },
     "1098477": {
       "name": "Cal Brunker",
@@ -13042,6 +13557,12 @@
       "regiearbeiten": 2,
       "letterboxd": "helen-walsh"
     },
+    "1529874": {
+      "name": "Julien Soret",
+      "geprueft": "2026-12-29",
+      "regiearbeiten": 0,
+      "letterboxd": "julien-soret"
+    },
     "1539171": {
       "name": "Julien Hervé",
       "geprueft": "2026-11-14",
@@ -13141,6 +13662,13 @@
       "foto": "fotos/1567552.jpg",
       "regiearbeiten": 5,
       "letterboxd": ""
+    },
+    "1572397": {
+      "name": "Damiano Michieletto",
+      "geprueft": "2026-12-29",
+      "foto": "fotos/1572397.jpg",
+      "regiearbeiten": 22,
+      "letterboxd": "damiano-michieletto"
     },
     "1574488": {
       "name": "Margherita Spampinato",
@@ -13297,6 +13825,18 @@
       "foto": "fotos/1674275.jpg",
       "regiearbeiten": 2,
       "letterboxd": "georgia-oakley"
+    },
+    "1674330": {
+      "name": "Mike Kerry",
+      "geprueft": "2026-12-29",
+      "regiearbeiten": 2,
+      "letterboxd": "mike-kerry"
+    },
+    "1674332": {
+      "name": "Chris Hall",
+      "geprueft": "2026-12-29",
+      "regiearbeiten": 3,
+      "letterboxd": "chris-hall"
     },
     "1675072": {
       "name": "Will Ridgeon",
@@ -13643,6 +14183,15 @@
       "regiearbeiten": 0,
       "letterboxd": "julian-koberer"
     },
+    "1932822": {
+      "name": "Daniel Roher",
+      "geprueft": "2026-12-29",
+      "geboren": 1993,
+      "ort": "Toronto, Ontario, Canada",
+      "foto": "fotos/1932822.jpg",
+      "regiearbeiten": 6,
+      "letterboxd": "daniel-roher"
+    },
     "1941982": {
       "name": "Harry Lighton",
       "geprueft": "2026-12-22",
@@ -13700,6 +14249,15 @@
       "foto": "fotos/1978741.jpg",
       "regiearbeiten": 4,
       "letterboxd": "zhu-xin"
+    },
+    "1980979": {
+      "name": "Jim Jacobs",
+      "geprueft": "2026-12-29",
+      "geboren": 1930,
+      "gestorben": 1988,
+      "ort": "St. Louis, Missouri, USA",
+      "regiearbeiten": 2,
+      "letterboxd": "jim-jacobs"
     },
     "1983009": {
       "name": "Paul Riley",
@@ -14317,6 +14875,12 @@
       "geprueft": "2026-12-22",
       "regiearbeiten": 2,
       "letterboxd": "helena-maksyom"
+    },
+    "2867920": {
+      "name": "Richard England",
+      "geprueft": "2026-12-29",
+      "regiearbeiten": 1,
+      "letterboxd": "richard-england"
     },
     "2884584": {
       "name": "Viv Li",
@@ -15074,6 +15638,13 @@
       "geprueft": "2026-11-14",
       "regiearbeiten": 1,
       "letterboxd": "faek-falak"
+    },
+    "6200556": {
+      "name": "Lindsey Policar",
+      "geprueft": "2026-12-29",
+      "foto": "fotos/6200556.jpg",
+      "regiearbeiten": 0,
+      "letterboxd": "lindsey-policar"
     },
     "6314482": {
       "name": "Isabel Schneider",
