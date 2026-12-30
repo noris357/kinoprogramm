@@ -766,6 +766,12 @@
         "name": "Antoine Fuqua"
       }
     ],
+    "2196": [
+      {
+        "id": 7908,
+        "name": "Frank Oz"
+      }
+    ],
     "2209": [
       {
         "id": 22647,
@@ -1242,6 +1248,12 @@
       {
         "id": 64877,
         "name": "Rod Daniel"
+      }
+    ],
+    "11832": [
+      {
+        "id": 70636,
+        "name": "Gabriel Axel"
       }
     ],
     "11855": [
@@ -8032,6 +8044,15 @@
       "regiearbeiten": 5,
       "letterboxd": "john-lasseter"
     },
+    "7908": {
+      "name": "Frank Oz",
+      "geprueft": "2026-12-30",
+      "geboren": 1944,
+      "ort": "Hereford, Herefordshire, England, UK",
+      "foto": "fotos/7908.jpg",
+      "regiearbeiten": 15,
+      "letterboxd": "frank-oz"
+    },
     "8023": {
       "name": "Kyle Balda",
       "geprueft": "2026-11-14",
@@ -10537,6 +10558,16 @@
       "foto": "fotos/69300.jpg",
       "regiearbeiten": 8,
       "letterboxd": "gene-saks"
+    },
+    "70636": {
+      "name": "Gabriel Axel",
+      "geprueft": "2026-12-30",
+      "geboren": 1918,
+      "gestorben": 2014,
+      "ort": "Aarhus, Denmark",
+      "foto": "fotos/70636.jpg",
+      "regiearbeiten": 28,
+      "letterboxd": "gabriel-axel"
     },
     "70835": {
       "name": "Jonathan R. Betuel",
