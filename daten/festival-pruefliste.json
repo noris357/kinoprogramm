@@ -1,0 +1,89 @@
+{
+  "hinweis": "Zeitraeume auf Festivalseiten, die nicht im Festivalkalender stehen, erzeugt von tools/festivals-pruefen.ps1, nicht von Hand bearbeiten. Vor dem Eintragen auf der Seite pruefen.",
+  "geprueft": "2026-12-27",
+  "funde": [
+    {
+      "schluessel": "muenchen|2027-02-25|2027-03-05",
+      "region": "muenchen",
+      "von": "2027-02-25",
+      "bis": "2027-03-05",
+      "festival": "Mittel Punkt Europa Filmfest",
+      "seite": "https://mittelpunkteuropa.de/",
+      "text": "r & Förderer Kontakt Facebook Instagram Menü ein-/ausklappen MITTEL PUNKT EUROPA Filmfest 25. Februar bis 5. März 2027 im Filmmuseum München Das MITTEL PUNKT EUROPA Filmfest ermö",
+      "seit": "2026-12-27"
+    },
+    {
+      "schluessel": "nuernberg|2027-01-02|2027-01-07",
+      "region": "nuernberg",
+      "von": "2027-01-02",
+      "bis": "2027-01-07",
+      "festival": null,
+      "seite": "https://www.kunstkulturquartier.de/programm/festivals",
+      "text": "n Diskurs in Musik, Film, Theater, bildender Kunst und Tanz. Around The World In 14 Films 2.1. bis 7.1.2027 Das Berliner \"Festival der Festivals\" gastiert wieder im Fi",
+      "seit": "2026-12-27"
+    }
+  ],
+  "nichtLesbar": [
+    {
+      "seite": "https://www.hamburg.de/kultur/festival",
+      "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
+    },
+    {
+      "seite": "https://filmfreeway.com/KLAPPEAUFKurzfilmfestival",
+      "grund": "Response status code does not indicate success: 403 (Forbidden)."
+    },
+    {
+      "seite": "https://www.hamburg.de/kultur/festival/dokumentarfilmwoche-382006",
+      "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
+    },
+    {
+      "seite": "https://chinesefilmfest.de/en/",
+      "grund": "An error occurred while sending the request."
+    },
+    {
+      "seite": "https://www.hamburg.de/kultur/festival/junges-kurzfilm-festival-381642",
+      "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
+    },
+    {
+      "seite": "https://www.hamburg.de/kultur/festival/hamburg-international-queer-film-festival-382072",
+      "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
+    },
+    {
+      "seite": "https://www.filmstadt-muenchen.de/veranstaltungen/",
+      "grund": "Response status code does not indicate success: 404 (Not Found)."
+    }
+  ],
+  "ohneTermin": [
+    "https://www.casablanca-nuernberg.de/veranstaltungen",
+    "https://www.casablanca-nuernberg.de/veranstaltungen/festivalkalender",
+    "https://www.cinecitta.de/events/",
+    "https://www.nuernberg.de/internet/kommunikation_stadtmarketing/filmfestivals.html",
+    "https://www.sommernachtfilmfestival.de/",
+    "https://fantasyfilmfest.com/",
+    "https://meistersingerhalle.nuernberg.de/veranstaltung/478252",
+    "https://meistersingerhalle.nuernberg.de/veranstaltung/474587",
+    "https://meistersingerhalle.nuernberg.de/veranstaltung/459822",
+    "https://lepetitjournal.com/hambourg/agenda/cinema/semaine-du-film-francais-2026-a-hambourg",
+    "https://outdoor-ticket.net/events/int-ocean-film-tour-volume-13/",
+    "https://jffh.de/",
+    "https://tinkino.org/en/call-for-films-2027-now-online/",
+    "https://www.berlin.de/kino/filmfestivals/?atpg=5",
+    "https://www.arsenal-berlin.de/kino/filmreihe/unknown-pleasures-16-american-independent-film-festival/",
+    "https://wochederkritik.de/",
+    "https://www.finalgirlsberlin.com/",
+    "https://thegreekfilmfestivalinberlin.com/",
+    "https://www.berlin.de/kino/filmfestivals/2836322-2020379-xposed-queer-film-festival.html",
+    "https://www.berlin.de/kino/filmfestivals/2463197-2020379-filmpolska.html",
+    "https://www.berlin.de/kino/filmfestivals/2783913-2020379-down-under-australian-film-festival.html",
+    "https://www.berlin.de/kino/filmfestivals/7826396-2020379-ukrainisches-filmfestival.html",
+    "https://www.berlin.de/kino/filmfestivals/7763163-2020379-festival-of-animation.html",
+    "https://www.berlin.de/kino/filmfestivals/6333125-2020379-film-restored.html",
+    "https://www.berlin.de/kino/filmfestivals/2122467-2020379-afrikamera.html",
+    "https://www.berlin.de/kino/filmfestivals/7061734-2020379-italian-film-festival.html",
+    "https://www.berlin.de/kino/filmfestivals/2137756-2020379-franzoesische-filmwoche.html",
+    "https://www.14films.de/",
+    "https://banff-tour.eu/de-de/tickets/",
+    "https://griechischefilmwoche.com/",
+    "https://lafita.de/"
+  ]
+}

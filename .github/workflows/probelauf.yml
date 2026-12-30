@@ -1,0 +1,43 @@
+# Liest die Kinos einer Region aus der Cloud, ohne im Repository zu speichern oder zu veroeffentlichen.
+# Der Bericht steht im Protokoll, die erzeugten Dateien haengen als Paket am Lauf (Startdaten einer neuen Region).
+# Fuer neue Regionen vor dem Mergen (docs/neue-region.md): manche Kinoseiten sperren Abrufe aus der Cloud.
+# Starten: "Actions" > "Probelauf einer Region" > "Run workflow", dort den Branch und die Region waehlen.
+
+name: Probelauf einer Region
+
+on:
+  workflow_dispatch:
+    inputs:
+      region:
+        description: 'Kennung aus daten/regionen.json, z. B. hamburg'
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probelauf:
+    # Wie in aktualisieren.yml fest auf Ubuntu 24.04
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: Repository holen
+        uses: actions/checkout@v4
+
+      - name: Kinoseiten auslesen
+        shell: pwsh
+        env:
+          REGION: ${{ inputs.region }}
+        run: ./tools/aktualisieren.ps1 -Region $env:REGION
+
+      - name: Erzeugte Daten als Paket anhaengen
+        uses: actions/upload-artifact@v4
+        with:
+          name: probelauf
+          path: |
+            data*.js
+            daten/**/programm.json
+            daten/**/letzter-lauf.json
+            daten/**/festivals-erkannt.json
+          retention-days: 7

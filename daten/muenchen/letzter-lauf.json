@@ -1,0 +1,282 @@
+{
+  "abfragetag": "2026-12-30",
+  "kinos": [
+    {
+      "kino": "ABC Kino München",
+      "ok": false,
+      "fehler": "The SSL connection could not be established, see inner exception.",
+      "von": "2026-12-30",
+      "bis": "2026-12-30",
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Arena Filmtheater",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 46,
+      "neu": 8,
+      "entfernt": 0
+    },
+    {
+      "kino": "Astor Cinema Lounge im Bayerischen Hof",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-05",
+      "bestaetigt": 7,
+      "neu": 1,
+      "entfernt": 0
+    },
+    {
+      "kino": "Astor Film Lounge im Arri",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 30,
+      "neu": 7,
+      "entfernt": 0
+    },
+    {
+      "kino": "Cadillac & Veranda",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-05",
+      "bestaetigt": 20,
+      "neu": 5,
+      "entfernt": 0
+    },
+    {
+      "kino": "Cincinnati München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-11-24",
+      "bestaetigt": 22,
+      "neu": 3,
+      "entfernt": 0
+    },
+    {
+      "kino": "Cinema München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-18",
+      "bestaetigt": 21,
+      "neu": 2,
+      "entfernt": 0
+    },
+    {
+      "kino": "CinemaxX München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 59,
+      "neu": 12,
+      "entfernt": 0
+    },
+    {
+      "kino": "City Kinos München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-02-16",
+      "bestaetigt": 87,
+      "neu": 9,
+      "entfernt": 0
+    },
+    {
+      "kino": "Filmmuseum München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2026-12-30",
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Forum 2 im Olympiadorf",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-22",
+      "bestaetigt": 3,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Gloria Palast",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-05",
+      "bestaetigt": 9,
+      "neu": 4,
+      "entfernt": 0
+    },
+    {
+      "kino": "Kino Solln",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 47,
+      "neu": 9,
+      "entfernt": 0
+    },
+    {
+      "kino": "Leopold",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 45,
+      "neu": 10,
+      "entfernt": 0
+    },
+    {
+      "kino": "Mathäser Filmpalast",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-05",
+      "bestaetigt": 87,
+      "neu": 36,
+      "entfernt": 0
+    },
+    {
+      "kino": "Monopol München",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 75,
+      "neu": 14,
+      "entfernt": 0
+    },
+    {
+      "kino": "Museum-Lichtspiele",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 77,
+      "neu": 14,
+      "entfernt": 0
+    },
+    {
+      "kino": "Neues Maxim",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-05",
+      "bestaetigt": 41,
+      "neu": 7,
+      "entfernt": 0
+    },
+    {
+      "kino": "Neues Rex",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 31,
+      "neu": 6,
+      "entfernt": 0
+    },
+    {
+      "kino": "Neues Rottmann",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-06",
+      "bestaetigt": 19,
+      "neu": 2,
+      "entfernt": 0
+    },
+    {
+      "kino": "Projektor im Gasteig HP8",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2026-12-30",
+      "bestaetigt": 0,
+      "neu": 1,
+      "entfernt": 0
+    },
+    {
+      "kino": "Rio Filmpalast",
+      "ok": false,
+      "fehler": "The SSL connection could not be established, see inner exception.",
+      "von": "2026-12-30",
+      "bis": "2026-12-30",
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Royal Filmpalast",
+      "ok": false,
+      "fehler": "The SSL connection could not be established, see inner exception.",
+      "von": "2026-12-30",
+      "bis": "2026-12-30",
+      "bestaetigt": 0,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Studio Isabella",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-05",
+      "bestaetigt": 20,
+      "neu": 2,
+      "entfernt": 0
+    },
+    {
+      "kino": "Theatiner Filmkunst",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-05",
+      "bestaetigt": 17,
+      "neu": 3,
+      "entfernt": 0
+    },
+    {
+      "kino": "tu film",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-01-26",
+      "bestaetigt": 3,
+      "neu": 0,
+      "entfernt": 0
+    },
+    {
+      "kino": "Werkstattkino",
+      "ok": true,
+      "fehler": null,
+      "von": "2026-12-30",
+      "bis": "2027-02-02",
+      "bestaetigt": 27,
+      "neu": 1,
+      "entfernt": 0
+    }
+  ],
+  "neueFilme": [],
+  "ausgeschlossen": [
+    "Berliner Philharmoniker: Silvesterkonzert 2026",
+    "Die Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
+    "NTRec: Fleabag",
+    "Nurejew"
+  ]
+}

@@ -7,10 +7,12 @@
 # Plakate werden heruntergeladen statt direkt von TMDB eingebunden, damit beim Seitenaufruf
 # keine Besucherdaten an TMDB gehen.
 # Bereits gepruefte Filme werden nicht erneut abgefragt. Nicht gefundene Filme erst nach 30 Tagen wieder.
+# Ausnahme: laufende Filme mit noch unvollstaendigen Angaben (Kinostart, Laufzeit, Genres, Plakat) hoechstens alle 7 Tage (Test-Nachpruefen).
 # Manuelle Zuordnung: daten/tmdb-zuordnung.json, z. B. { "Titel|2024": 12345 } oder { "Titel|": null } zum Unterdruecken.
 
 # -Alle prueft alle Filme erneut, auch bereits gefundene (z. B. nach Verbesserungen an der Suche).
-param([int]$Hoechstens = 0, [switch]$Alle)
+# -NurAnzeigen listet nur, welche Filme ein Lauf pruefen wuerde, ohne TMDB abzufragen.
+param([int]$Hoechstens = 0, [switch]$Alle, [switch]$NurAnzeigen)
 
 $tools = $PSScriptRoot
 . (Join-Path $tools 'gemeinsam.ps1')
@@ -25,7 +27,7 @@ $utf8 = New-Object System.Text.UTF8Encoding $false
 $schluessel = $env:TMDB_API_KEY
 $keyDatei = Join-Path $tools 'tmdb.key'
 if (-not $schluessel -and (Test-Path $keyDatei)) { $schluessel = (Get-Content $keyDatei -Raw).Trim() }
-if (-not $schluessel) { 'Kein TMDB-Schluessel gefunden (TMDB_API_KEY oder tools/tmdb.key). TMDB wird uebersprungen.'; return }
+if (-not $schluessel -and -not $NurAnzeigen) { 'Kein TMDB-Schluessel gefunden (TMDB_API_KEY oder tools/tmdb.key). TMDB wird uebersprungen.'; return }
 
 # v3-Schluessel (32 Zeichen) als Parameter, v4-Lesezugriffstoken (lang) als Bearer-Kopfzeile
 $istToken = $schluessel.Length -gt 40
@@ -58,14 +60,30 @@ $zuordnung = @{}
 if (Test-Path $zuordnungDatei) { (Get-Content $zuordnungDatei -Raw -Encoding UTF8 | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $zuordnung[$_.Name] = $_.Value } }
 if (-not (Test-Path $plakatOrdner)) { New-Item -ItemType Directory $plakatOrdner | Out-Null }
 
+$heuteTag = Get-Heute
 $filme = [ordered]@{}
+$kommend = @{}   # Filme mit Terminen ab heute
 foreach ($z in @(Get-AlleProgrammZeilen)) {
   $k = "$($z.Titel)|$($z.Produktionsjahr)"
   if (-not $filme.Contains($k)) { $filme[$k] = $z }
+  if ($z.Datum -and (ConvertTo-IsoTag $z.Datum) -ge $heuteTag.ToString('yyyy-MM-dd')) { $kommend[$k] = $true }
 }
 
-$laender = @{}
-foreach ($l in @(Invoke-Tmdb 'configuration/countries' | ForEach-Object { $_ })) { $laender[$l.iso_3166_1] = $l.native_name }
+# Nachpruefung: Gefundene Filme mit Terminen ab heute, deren Angaben sich bei TMDB noch aendern koennen,
+# hoechstens einmal je 7 Tage neu abfragen. Das betrifft vor allem Filme, die vor dem Start gefunden wurden (Vorpremiere, Vorverkauf).
+# - Kinostart in der Zukunft oder in den letzten 14 Tagen (Termine werden verschoben oder nachgetragen)
+# - bei neueren Filmen (Jahr ab Vorjahr): Kinostart, Laufzeit, Genres oder Plakat fehlen
+# Aeltere Filme ohne deutschen Kinostart (Wiederaufführungen) bleiben aussen vor, sonst wuerden sie jede Woche abgefragt.
+function Test-Nachpruefen([string]$Schluessel, $Info) {
+  if (-not $kommend[$Schluessel]) { return $false }
+  $geprueft = ConvertTo-IsoText $Info.geprueft
+  if ($geprueft -match '^\d{4}-\d{2}-\d{2}$' -and $geprueft -gt $heuteTag.AddDays(-7).ToString('yyyy-MM-dd')) { return $false }
+  $start = ConvertTo-IsoText $Info.kinostart
+  if ($start -and $start -ge $heuteTag.AddDays(-14).ToString('yyyy-MM-dd')) { return $true }
+  $neuerFilm = ("$($Info.jahr)" -match '^\d{4}$') -and ([int]$Info.jahr -ge $heuteTag.Year - 1)
+  if (-not $neuerFilm) { return $false }
+  return (-not $start) -or (-not $Info.laufzeit) -or (-not $Info.poster) -or (@($Info.genres).Count -eq 0)
+}
 
 $heute = (Get-Heute).ToString('yyyy-MM-dd')
 $offen = @($filme.Keys | Where-Object {
@@ -83,12 +101,18 @@ $offen = @($filme.Keys | Where-Object {
   # Regie oder Titel in fremder Schrift: neu pruefen, nach erfolglosem Versuch aber erst nach 30 Tagen wieder
   if ((Test-FremdeSchrift $i.regie) -or (Test-FremdeSchrift $i.titel)) {
     if (-not $i.schriftGeprueft) { return $true }
-    return ((Get-Date) - [datetime]::ParseExact((ConvertTo-IsoText $i.schriftGeprueft), 'yyyy-MM-dd', $null)).TotalDays -gt 30
+    if (((Get-Date) - [datetime]::ParseExact((ConvertTo-IsoText $i.schriftGeprueft), 'yyyy-MM-dd', $null)).TotalDays -gt 30) { return $true }
   }
+  if ($i.tmdb -and (Test-Nachpruefen $_ $i)) { return $true }
   return $false
 })
 if ($Hoechstens -gt 0) { $offen = @($offen | Select-Object -First $Hoechstens) }
-"TMDB: $($filme.Count) Filme, davon $($offen.Count) neu zu pruefen"
+$nachpruefung = @($offen | Where-Object { $infos[$_] -and $infos[$_].tmdb -and -not $Alle -and (Test-Nachpruefen $_ $infos[$_]) }).Count
+"TMDB: $($filme.Count) Filme, davon $($offen.Count) zu pruefen (darin $nachpruefung Nachpruefungen unvollstaendiger Angaben)"
+if ($NurAnzeigen) { $offen | ForEach-Object { "  $_" }; return }
+
+$laender = @{}
+foreach ($l in @(Invoke-Tmdb 'configuration/countries' | ForEach-Object { $_ })) { $laender[$l.iso_3166_1] = $l.native_name }
 
 # Lockerer Vergleichsschluessel: "&", "and" und "und" zaehlen nicht ("Mandalorian & Grogu" = "Mandalorian and Grogu")
 function Get-LockererSchluessel([string]$Text) { Get-TitelSchluessel ([regex]::Replace($Text, '(?i)\s*&\s*|\b(and|und)\b', ' ')) }
@@ -181,8 +205,13 @@ foreach ($k in $offen) {
   if ($f.poster_path) {
     $datei = "$($f.id).jpg"
     $ziel = Join-Path $plakatOrdner $datei
-    if (-not (Test-Path $ziel)) { Invoke-WebRequest "https://image.tmdb.org/t/p/w185$($f.poster_path)" -OutFile $ziel -UseBasicParsing -TimeoutSec 30 }
+    # Neu laden, wenn die Datei fehlt oder TMDB inzwischen ein anderes Plakat fuehrt (z. B. das deutsche statt des englischen)
+    $altePlakatQuelle = if ($infos[$k]) { $infos[$k].plakatQuelle } else { $null }
+    if (-not (Test-Path $ziel) -or ($altePlakatQuelle -and $altePlakatQuelle -ne $f.poster_path)) {
+      Invoke-WebRequest "https://image.tmdb.org/t/p/w185$($f.poster_path)" -OutFile $ziel -UseBasicParsing -TimeoutSec 30
+    }
     $eintrag.poster = "plakate/$datei"
+    $eintrag.plakatQuelle = $f.poster_path
   }
   # Ab 5 Stimmen anzeigen. Bei sehr wenigen Stimmen ist der Wert zu zufaellig.
   if ($f.vote_count -ge 5) { $eintrag.bewertung = ([math]::Round([double]$f.vote_average, 1)).ToString('0.0', [Globalization.CultureInfo]::GetCultureInfo('de-DE')) }

@@ -7,12 +7,13 @@ name: Kinoprogramm aktualisieren
 
 on:
   schedule:
-    # Taeglich 06:00 UTC = 7 Uhr Winterzeit, 8 Uhr Sommerzeit. GitHub startet geplante Laeufe oft etwas spaeter.
-    - cron: '0 6 * * *'
-    # Dienstag 17:00 UTC = 18 Uhr Winterzeit: die Cinecitta-Gruppe stellt die neue Woche meist dienstags online
-    - cron: '0 17 * * 2'
-    # Donnerstag 14:00 UTC = 15 Uhr Winterzeit: Casablanca und Lamm-Lichtspiele veroeffentlichen ihre Woche erst donnerstags
-    - cron: '0 14 * * 4'
+    # Startzeiten bewusst nicht zur vollen Stunde: dort staut GitHub geplante Laeufe oft um viele Stunden.
+    # Taeglich 04:17 UTC = 5:17 Uhr Winterzeit, 6:17 Uhr Sommerzeit.
+    - cron: '17 4 * * *'
+    # Dienstag 16:43 UTC = 17:43 Uhr Winterzeit: die Cinecitta-Gruppe stellt die neue Woche meist dienstags online
+    - cron: '43 16 * * 2'
+    # Donnerstag 13:43 UTC = 14:43 Uhr Winterzeit: Casablanca und Lamm-Lichtspiele veroeffentlichen ihre Woche erst donnerstags
+    - cron: '43 13 * * 4'
   workflow_dispatch:
     inputs:
       nur_auslastung:
@@ -73,6 +74,20 @@ jobs:
         shell: pwsh
         run: ./tools/aktualisieren.ps1 -Region hamburg
 
+      - name: Kinoseiten in Berlin auslesen
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Faellt Berlin aus, laufen die anderen Regionen trotzdem weiter
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/aktualisieren.ps1 -Region berlin
+
+      - name: Kinoseiten in Muenchen auslesen
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Faellt Muenchen aus, laufen die anderen Regionen trotzdem weiter
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/aktualisieren.ps1 -Region muenchen
+
       - name: Plakate, Filmangaben und Wertungen ergaenzen, Score berechnen
         if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
         shell: pwsh
@@ -87,6 +102,22 @@ jobs:
           ./tools/preise.ps1
           ./tools/build-data.ps1
           ./tools/build-data.ps1 -Region hamburg
+          ./tools/build-data.ps1 -Region berlin
+          ./tools/build-data.ps1 -Region muenchen
+
+      - name: Score-Verlauf fortschreiben
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Faellt der Schritt aus, erscheint die Website trotzdem
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/score-verlauf.ps1
+
+      - name: Pruefliste der Filme ohne TMDB-Treffer schreiben
+        if: github.event_name != 'push' && env.NUR_AUSLASTUNG != 'true'
+        # Faellt der Schritt aus, erscheint die Website trotzdem
+        continue-on-error: true
+        shell: pwsh
+        run: ./tools/pruefliste.ps1
 
       - name: Auslastung der Cinecitta-Vorstellungen lesen
         if: github.event_name != 'push'
@@ -103,9 +134,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data.js daten/programm.json daten/letzter-lauf.json daten/auslastung.json daten/festivals-erkannt.json
+          git add daten/meistersingerhalle.json 2>/dev/null || true
           git add data-hamburg.js daten/hamburg 2>/dev/null || true
+          git add data-berlin.js daten/berlin 2>/dev/null || true
+          git add data-muenchen.js daten/muenchen 2>/dev/null || true
           git add daten/filminfos.json daten/wertungen.json daten/preise.json daten/preise-geprueft.json plakate 2>/dev/null || true
           git add daten/personen.json fotos 2>/dev/null || true
+          git add daten/pruefliste.json 2>/dev/null || true
+          git add daten/score-verlauf.json 2>/dev/null || true
           if git diff --cached --quiet; then
             echo "Keine Aenderungen im Programm."
           else

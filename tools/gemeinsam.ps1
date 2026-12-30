@@ -80,7 +80,8 @@ function Get-BereinigterTitelOhneKorrektur([string]$Titel) {
   }
   # Kurzfilm-Vorstellungen einheitlich "Kurzfilmprogramm", ausser Programme einzelner Regisseur:innen (kurzfilmAusnahmen)
   # "Shorts" als ganzes Wort oder am Wortende ("OHMshorts"), nicht das einzelne Wort "Short"
-  if ($t -match '(?i)kurz\.?\s?film|shorts\s+attack|shorts\b') {
+  # "Open Screen": offener Kurzfilmabend, z. B. "Open Screen - Ein kurzes Jahr"
+  if ($t -match '(?i)kurz\.?\s?film|shorts\s+attack|shorts\b|\bopen[\s-]screen\b') {
     if ($script:KurzfilmAusnahmen -notcontains $t.ToLowerInvariant()) { return 'Kurzfilmprogramm' }
   }
   # Fassungen am Ende, z. B. "(OV)", " - OmU", "(jap.OmU)", "(Hindi OmU/OmeU)", "(Extended)"
@@ -92,12 +93,12 @@ function Get-BereinigterTitelOhneKorrektur([string]$Titel) {
     # Reihenzusaetze der Kinos am Ende
     '\s+[-–]\s*(?:Best of Cinema|Seniorenkino|CineSpecial|Anime Nights(?: \d{4})?|Das Kinoerlebnis)\s*$'
     # Anlaesse und Wiederauffuehrungen: "(Eroeffnungsfilm)", "(35-jaehriges Jubilaeum)", "(WA: 2026)", "(1990)"
-    '\s*\((?:Er(?:ö|oe)ffnungsfilm|Abschlussfilm|\d+[-.\s]*j(?:ä|ae)hriges Jubil(?:ä|ae)um|Jubil(?:ä|ae)umsfassung|WA:?\s*\d{4}|\d{4})\)\s*$'
+    '\s*\((?:Er(?:ö|oe)ffnungsfilm|Abschlussfilm|\d+[-.\s]*j(?:ä|ae)hriges Jubil(?:ä|ae)um|Jubil(?:ä|ae)umsfassung|WA(?::?\s*\d{4})?|\d{4})\)\s*$'
     # Vorprogramm: "Astero | Vorprogramm: Die Abenteuer des Villar" -> "Astero"
     '\s*\|\s*Vorprogramm:.*$'
   )
   # Reihen und Sonderformate davor, z. B. "CineSpecial: ", "Preview: ", "Mein erster Kinobesuch: "
-  $vorne = '^\s*(?:CineSpecial|CineLady(?: Preview| Special)?|Happy Family[- ]Preview|Preview|Vorpremiere|Premiere|Mein erster Kinobesuch|Sneak Preview|Stummfilmmatinee|Jonathans Retroflimmern)\s*:\s+|^\s*\([A-Za-z]{2,3}\)\s+|^\s*(?:Er(?:ö|oe)ffnungsfilm|Abschlussfilm)\s*:?\s+'   # auch Sprachkuerzel wie "(Hi) " und "Eroeffnungsfilm Predator"
+  $vorne = '^\s*(?:CineSpecial|CineLady(?: Preview| Special)?|Happy Family[- ]Preview|Preview|Vorpremiere|Premiere|Mein erster Kinobesuch|Sneak Preview|Stummfilmmatinee|Jonathans Retroflimmern|Midnight Movie)\s*:\s+|^\s*\([A-Za-z]{2,3}\)\s+|^\s*(?:Er(?:ö|oe)ffnungsfilm|Abschlussfilm)\s*:?\s+'   # auch Sprachkuerzel wie "(Hi) " und "Eroeffnungsfilm Predator"
   do {
     $vorher = $t
     foreach ($m in $hinten) { $t = [regex]::Replace($t, $m, '', 'IgnoreCase').Trim() }
@@ -111,6 +112,32 @@ function Get-TitelSchluessel([string]$Titel) {
   $t = (Get-BereinigterTitel $Titel).ToLowerInvariant()
   $t = $t.Replace('ß', 'ss').Replace('&', 'und')
   return [regex]::Replace($t, '[^\p{L}\p{Nd}]', '')
+}
+
+# Sucht einen Film im Bestand. $bekannt (Titelschluessel -> Zeile) und $haupttitel (Haupttitel ohne Untertitel -> Zeile)
+# legt aktualisieren.ps1 an. Der ungekuerzte Titel gilt immer. Gekuerzte Titel nur, wenn das Jahr der Kinoseite nicht
+# widerspricht, sonst wird aus "Mad Max" (1979) der Film "Mad Max: Fury Road" (2015).
+function Find-Film([string]$Titel, [string]$Jahr = '') {
+  $s = Get-TitelSchluessel $Titel
+  if ($s -and $bekannt.ContainsKey($s)) { return $bekannt[$s] }
+  $passt = { param($Film) -not ($Jahr -match '^(\d{4})') -or -not ("$($Film.Produktionsjahr)" -match '^\d{4}') -or [math]::Abs([int]$Jahr.Substring(0, 4) - [int]"$($Film.Produktionsjahr)".Substring(0, 4)) -le 1 }
+  $kandidaten = New-Object System.Collections.Generic.List[string]
+  $kandidaten.Add($Titel)
+  # Zusaetze wie "(35-jaehriges Jubilaeum)" oder " - Studio Ghibli (2024)" abtrennen
+  $kurz = [regex]::Replace((Get-BereinigterTitel $Titel), '\s*\([^)]*\)\s*$', '')
+  $kandidaten.Add($kurz)
+  $kandidaten.Add(($kurz -split '\s+[-–]\s+')[0])
+  # Reihenname davor, z. B. "Jonathans Retroflimmern: Hard Boiled" oder "Stummfilmmatinee: Nosferatu"
+  if ($kurz -match '^[^:]{3,40}:\s+(.+)$') { $kandidaten.Add($Matches[1]); $kandidaten.Add(($Matches[1] -split '\s+[-–]\s+')[0]) }
+  foreach ($k in $kandidaten) {
+    $s = Get-TitelSchluessel $k
+    if ($s -and $bekannt.ContainsKey($s) -and (& $passt $bekannt[$s])) { return $bekannt[$s] }
+  }
+  foreach ($k in $kandidaten) {
+    $s = Get-TitelSchluessel $k
+    if ($s -and $haupttitel.ContainsKey($s) -and $haupttitel[$s] -and (& $passt $haupttitel[$s])) { return $haupttitel[$s] }
+  }
+  return $null
 }
 
 # Felder eines HTML-Formulars mit ihren Vorgabewerten (Eingabefelder und ausgewaehlte Optionen)

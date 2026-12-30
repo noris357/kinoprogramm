@@ -1,17 +1,19 @@
-﻿# Ausleser fuer die Kinos der Plattform premiumkino.de in Hamburg (Astor Film Lounge HafenCity, Savoy).
+﻿# Ausleser fuer die Kinos der Plattform premiumkino.de in Hamburg (Astor Film Lounge HafenCity, Savoy) und Berlin (Zoo Palast).
 # Die Website laedt das ganze Programm aus https://backend.premiumkino.de/v1/de/<kennung>/program:
 #   movies[]       id, name, year, country, minutes
 #   performances[] movieId, cinemaDay (Spieltag), begin
 # Die Schnittstelle ist ohne Anmeldung erreichbar, robots.txt sperrt nur Konto und Verwaltung.
 
 $script:PremiumKinos = [ordered]@{
-  'hamburg' = 'Astor Film Lounge HafenCity'
-  'savoy'   = 'Savoy Filmtheater Hamburg'
+  'hamburg'   = @{ Kino = 'Astor Film Lounge HafenCity'; Region = 'hamburg' }
+  'savoy'     = @{ Kino = 'Savoy Filmtheater Hamburg'; Region = 'hamburg' }
+  # Berlin: Zoo Palast. Die Astor Film Lounge Berlin ist bis etwa Ende 2027 wegen Umbau geschlossen.
+  'zoopalast' = @{ Kino = 'Zoo Palast'; Region = 'berlin' }
 }
 
-function Get-PremiumkinoProgramme {
-  foreach ($kennung in $script:PremiumKinos.Keys) {
-    $erg = New-KinoErgebnis $script:PremiumKinos[$kennung] "https://$kennung.premiumkino.de/"
+function Get-PremiumkinoProgramme([string]$Region = 'hamburg') {
+  foreach ($kennung in @($script:PremiumKinos.Keys | Where-Object { $script:PremiumKinos[$_].Region -eq $Region })) {
+    $erg = New-KinoErgebnis $script:PremiumKinos[$kennung].Kino "https://$kennung.premiumkino.de/"
     try {
       $p = Get-Seite "https://backend.premiumkino.de/v1/de/$kennung/program" | ConvertFrom-Json
       $filme = @{}

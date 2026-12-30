@@ -9,6 +9,7 @@ function Get-AlleProgramme {
   Get-BabylonProgramm
   Get-LammProgramm
   Get-UferpalastProgramm
+  Get-MeistersingerhalleProgramm   # Filme mit Live-Orchester und Film-Touren (kein Kino)
   Get-CasablancaProgramm     # Sondertermine aus dem eingebetteten Gesamtprogramm
   Get-CasablancaFlyer        # Tagesprogramm aus Wochenflyer und Monatsprogramm (PDF)
   Get-CineStarProgramm

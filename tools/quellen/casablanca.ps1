@@ -143,6 +143,8 @@ function Get-CasablancaProgramm {
       $naechster = $rest.IndexOf('{"title":'); if ($naechster -gt 0) { $rest = $rest.Substring(0, $naechster) }
       $pl = [regex]::Match($rest, '"permalink":"((?:[^"\\]|\\.)*)"')
       $link = if ($pl.Success) { (ConvertFrom-JsonText $pl.Groups[1].Value) -replace '\?wcs_timestamp=\d+$', '' } else { $null }
+      # Literaturreihe CLit: Buchgespraeche in der Brosamerie, keine Filme
+      if ($link -match '/event/clit') { continue }
       if ($titel) { $erg.Termine.Add([pscustomobject]@{ Titel = $titel; Datum = $datum; Jahr = $jahr; Regie = $regie; Link = $link }) }
     }
     if (-not $erg.Termine.Count) {

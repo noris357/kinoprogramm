@@ -32,6 +32,7 @@
 (?i)^KARACHO\b.*\bFestival\b
 (?i)\bPuppenbühne\b
 (?i)^Purzeltraumtheater\b
+(?i)^Kindertheater\s*:
 (?i)^Freeride Filmfestival\b
 (?i)^Karaoke[- ]?Abend\b
 # Hamburg: Opernübertragungen der MET und Quizabende sind keine Filme
@@ -41,3 +42,47 @@
 (?i)^H(Ö|OE)RBAR\s*:
 # Musical-Aufzeichnungen
 (?i)\bStarlight Express\b
+# Veranstaltungen ohne Film
+(?i)^Glitzerbrunch
+(?i)^Bildzauber - Projektionskunst
+(?i)^Laterna magica Soir
+# Keine Filme: abgefilmtes Theater und weitere Opernuebertragungen
+(?i)\bNational Theatre (Live|London)\b
+(?i)^NTRec\b
+(?i)^NT( Live)?:
+(?i)\bMetropolitan Opera\b
+(?i)\bMET live im Kino\b
+# Ballettaufzeichnung des Staatsballetts Berlin. Der Spielfilm "Nurejew - The White Crow" bleibt erlaubt.
+(?i)^Ballett im Kino:
+(?i)^Nurejew$
+(?i)^Deutsche Oper: Nurejew\b
+# Keine Filme: Literaturreihe CLit im Casablanca (Buchgespraeche, neue Termine filtert casablanca.ps1 ueber den Link)
+(?i)^All das zu verlieren von Leila Slimani$
+(?i)^Archiv der Träume von Carmen Maria Machado$
+(?i)^Schwindel von Hengameh Yaghoobifarah$
+(?i)^Want von Gillian Anderson$
+# Keine Filme: Lesungen, Diskussionen, Fuehrungen und Quiz
+(?i)^Lesung\s*:
+(?i)\bAbschieds-?\s*lesung\b
+(?i)^Podiumsdiskussion$
+(?i)^Kombiführung$
+(?i)^QuizKino\b
+(?i)^Comic Café$
+(?i)\bWhiske?y-?\s*Tasting\b
+# Keine Filme: Partys, Mitmachshows, Werbung und Hinweise auf Schliesstage
+(?i)^Silvesterparty\b
+(?i)\bGeschenke-Tausch-Spektakel\b
+(?i)^Disney Junior Mitmach-?Kino\b
+(?i)^Der Sparfuchs und der gestohlene Preis$
+(?i)^(Heiligabend|Silvester) ist zu!
+# Offener Abend im B-Movie: die Filme des Abends stehen einzeln im Programm
+(?i)^Special: Heiligabend zusammen\b
+# Moderierte Veranstaltungen, bei denen das Kino keinen Film nennt
+(?i)^Krimizeit$
+(?i)^Hamburg soll gesund bleiben\b
+# Musikvideos mit Livegig, kein Film
+(?i)^Support Local Music Night\b
+# Filmwochenende im KommKino: die Filme stehen einzeln im Programm und als Festival im Kalender
+(?i)^Die Filmbüchse der Pandora\b.*Öffnung$
+# Konzertfilm, der nicht ins Programm soll
+(?i)^Raye presents\b
