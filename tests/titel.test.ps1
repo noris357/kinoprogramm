@@ -41,11 +41,28 @@ $faelle = [ordered]@{
   "L'amore Kasper" = "L'AmoreKasper"
   'Mo & Friese Unterwegs: Flugversuche' = 'Kurzfilmprogramm'
   'Anishort Festival - Special' = 'Kurzfilmprogramm'
+  'Öffentliche Testsichtung' = 'Kult Sneak'
+  'Mulholland Drive (WA)' = 'Mulholland Drive'
+  'Midnight Movie: Bestie des Grauens' = 'Bestie des Grauens'
 }
 $fehler = 0
 foreach ($f in $faelle.GetEnumerator()) {
   $ist = Get-BereinigterTitel $f.Key
   if ($ist -cne $f.Value) { $fehler++; Write-Output "FEHLER: '$($f.Key)' ergibt '$ist', erwartet '$($f.Value)'" }
 }
-Write-Output "$($faelle.Count - $fehler) von $($faelle.Count) Titeltests bestanden"
+# Werkstattkino: Hinweise hinter dem senkrechten Strich sind keine Titel
+. "$PSScriptRoot/../tools/quellen/muenchen/einzelkinos.ps1"
+$werkstatt = [ordered]@{
+  'WE ARE ALL STRANGERS (OmU) | Letzte Vorstellung!' = 'WE ARE ALL STRANGERS'
+  'TECHNICOLOR DREAMS** (DF) | 16mm (siehe Newsletter)' = 'TECHNICOLOR DREAMS'
+  'FADING TREASURES** (englF) | 16mm (siehe Newsletter)' = 'FADING TREASURES'
+  'IN MEMORIAM CLINT EASTWOOD (siehe Newsletter)' = 'IN MEMORIAM CLINT EASTWOOD'
+  'DAS AUSGEBRANNTE KINO (CINEMA BRUCIATO)' = 'DAS AUSGEBRANNTE KINO (CINEMA BRUCIATO)'
+}
+foreach ($f in $werkstatt.GetEnumerator()) {
+  $ist = Get-WerkstattkinoTitel $f.Key
+  if ($ist -cne $f.Value) { $fehler++; Write-Output "FEHLER: '$($f.Key)' ergibt '$ist', erwartet '$($f.Value)'" }
+}
+$anzahl = $faelle.Count + $werkstatt.Count
+Write-Output "$($anzahl - $fehler) von $anzahl Titeltests bestanden"
 if ($fehler) { exit 1 }

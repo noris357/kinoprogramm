@@ -12,46 +12,6 @@
       "seit": "2026-12-21"
     },
     {
-      "schluessel": "Letzte Vorstellung!|",
-      "titel": "Letzte Vorstellung!",
-      "jahr": null,
-      "regie": null,
-      "kino": "Werkstattkino",
-      "ersterTermin": "2026-12-30",
-      "link": null,
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Die Weisheit des Glücks|2024",
-      "titel": "Die Weisheit des Glücks",
-      "jahr": "2024",
-      "regie": "Barbara Miller, Philip Delaquis",
-      "kino": "Zeiss-Großplanetarium",
-      "ersterTermin": "2027-01-01",
-      "link": "https://www.planetarium.berlin/termine-tickets#/?location=&types=Kino&languages=&date=",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "A propos de Nice|1930",
-      "titel": "A propos de Nice",
-      "jahr": "1930",
-      "regie": "Jean Vigo",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2027-01-02",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Berlin, wie es war|1941",
-      "titel": "Berlin, wie es war",
-      "jahr": "1941",
-      "regie": "Leo de Laforgue",
-      "kino": "Adria Filmtheater",
-      "ersterTermin": "2027-01-02",
-      "link": "https://www.cineplex.de/programm/berlin-titania/",
-      "seit": "2026-12-29"
-    },
-    {
       "schluessel": "Kazim: Yarim Kalan (türk.)|2026",
       "titel": "Kazim: Yarim Kalan (türk.)",
       "jahr": "2026",
@@ -60,76 +20,6 @@
       "ersterTermin": "2027-01-02",
       "link": null,
       "seit": "2026-12-27"
-    },
-    {
-      "schluessel": "Vögel, Waisen, Narren|1996",
-      "titel": "Vögel, Waisen, Narren",
-      "jahr": "1996",
-      "regie": "Juraj Jakubisko",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2027-01-02",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Der Leichenverbrenner|1968",
-      "titel": "Der Leichenverbrenner",
-      "jahr": "1968",
-      "regie": "Juraj Herz",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2027-01-03",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Deutsche Oper: Nurejew|2026",
-      "titel": "Deutsche Oper: Nurejew",
-      "jahr": "2026",
-      "regie": "diverse",
-      "kino": "Kino International",
-      "ersterTermin": "2027-01-03",
-      "link": "https://www.yorck.de/kinos/kino-international",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Mulholland Drive (WA)|2001",
-      "titel": "Mulholland Drive (WA)",
-      "jahr": "2001",
-      "regie": "David Lynch",
-      "kino": "Lichtblick-Kino",
-      "ersterTermin": "2027-01-03",
-      "link": "https://lichtblick-kino.org/programm/",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Wenn's keine Musikanten gäbe|1964",
-      "titel": "Wenn's keine Musikanten gäbe",
-      "jahr": "1964",
-      "regie": "Milos Forman",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2027-01-03",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Valerie a tyden divu - Valerie und ihre Woche der Wunder|1970",
-      "titel": "Valerie a tyden divu - Valerie und ihre Woche der Wunder",
-      "jahr": "1970",
-      "regie": "Jaromil Jires",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2027-01-05",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Der Dicke in Mexiko|",
-      "titel": "Der Dicke in Mexiko",
-      "jahr": null,
-      "regie": null,
-      "kino": "Casablanca Berlin",
-      "ersterTermin": "2027-01-06",
-      "link": "http://www.casablanca-berlin.de/tickets.html",
-      "seit": "2026-12-29"
     },
     {
       "schluessel": "Kingdom of the Evening + We the Surfers|",
@@ -142,26 +32,6 @@
       "seit": "2026-12-21"
     },
     {
-      "schluessel": "Öffentliche Testsichtung|",
-      "titel": "Öffentliche Testsichtung",
-      "jahr": null,
-      "regie": null,
-      "kino": "KommKino Nürnberg",
-      "ersterTermin": "2027-01-13",
-      "link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488141/2027-01-13/21-15",
-      "seit": "2026-12-29"
-    },
-    {
-      "schluessel": "Die Filmbüchse der Pandora – fünfte gottlose Öffnung|",
-      "titel": "Die Filmbüchse der Pandora – fünfte gottlose Öffnung",
-      "jahr": null,
-      "regie": null,
-      "kino": "KommKino Nürnberg",
-      "ersterTermin": "2027-01-15",
-      "link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488156/2027-01-15/15-30",
-      "seit": "2026-12-29"
-    },
-    {
       "schluessel": "Tatort – Zwei minus Eins gleich Null|",
       "titel": "Tatort – Zwei minus Eins gleich Null",
       "jahr": null,
@@ -170,16 +40,6 @@
       "ersterTermin": "2027-01-19",
       "link": "https://www.yorck.de/de/filme/tatort-zwei-minus-eins-gleich-null",
       "seit": "2026-12-21"
-    },
-    {
-      "schluessel": "Hofbauer-Kongress|",
-      "titel": "Hofbauer-Kongress",
-      "jahr": null,
-      "regie": null,
-      "kino": "KommKino Nürnberg",
-      "ersterTermin": "2027-01-28",
-      "link": "https://www.kunstkulturquartier.de/filmhaus/programm/fh-programm-detail/488221/2027-01-28/21-15",
-      "seit": "2026-12-29"
     },
     {
       "schluessel": "Iconic Movie|",

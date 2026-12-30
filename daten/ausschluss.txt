@@ -55,6 +55,7 @@
 # Ballettaufzeichnung des Staatsballetts Berlin. Der Spielfilm "Nurejew - The White Crow" bleibt erlaubt.
 (?i)^Ballett im Kino:
 (?i)^Nurejew$
+(?i)^Deutsche Oper: Nurejew\b
 # Keine Filme: Literaturreihe CLit im Casablanca (Buchgespraeche, neue Termine filtert casablanca.ps1 ueber den Link)
 (?i)^All das zu verlieren von Leila Slimani$
 (?i)^Archiv der Träume von Carmen Maria Machado$
@@ -81,5 +82,7 @@
 (?i)^Hamburg soll gesund bleiben\b
 # Musikvideos mit Livegig, kein Film
 (?i)^Support Local Music Night\b
+# Filmwochenende im KommKino: die Filme stehen einzeln im Programm und als Festival im Kalender
+(?i)^Die Filmbüchse der Pandora\b.*Öffnung$
 # Konzertfilm, der nicht ins Programm soll
 (?i)^Raye presents\b

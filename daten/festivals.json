@@ -71,6 +71,13 @@
       "beschreibung": "Festival der Festivals aus Berlin zu Gast im Filmhaus: herausragende Werke des jungen Weltkinos, jeder Film mit Patin oder Pate."
     },
     {
+      "id": "filmbuechse-2027", "name": "Die Filmbüchse der Pandora", "art": "Genre",
+      "von": "2027-01-15", "bis": "2027-01-17", "sicher": true,
+      "kinos": ["KommKino Nürnberg"],
+      "link": "https://www.kommkino.de/spielzeiten/2018-die-filmbuechse-der-pandora-fuenfte-gottlose-oeffnung",
+      "beschreibung": "Fünfte Ausgabe des Trashfilm-Wochenendes im KommKino: zwölf Filme, die meisten von 35 mm, dazu alte Trailer, Werbespots und Kurzfilme."
+    },
+    {
       "id": "heimat-2027", "name": "Heimat! Das Filmfestival", "art": "Thema",
       "von": "2027-01-20", "bis": "2027-01-31", "sicher": false, "zeitraumText": "voraussichtlich Ende Januar 2027",
       "kinos": ["Filmhaus Nürnberg"], "nurTitel": true,
