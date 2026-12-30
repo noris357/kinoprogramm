@@ -52,6 +52,7 @@ $landCode = @{
   'Jordanien'='JO'; 'Irak'='IQ'; 'Syrien'='SY'; 'Armenien'='AM'; 'Aserbaidschan'='AZ'; 'Kasachstan'='KZ'; 'Belarus'='BY'
   'Bosnien und Herzegowina'='BA'; 'Montenegro'='ME'; 'Malta'='MT'; 'Pakistan'='PK'; 'Bangladesch'='BD'; 'Nepal'='NP'
   'Mongolei'='MN'; 'Uruguay'='UY'; 'Venezuela'='VE'; 'Bolivien'='BO'; 'Ecuador'='EC'; 'Paraguay'='PY'; 'Costa Rica'='CR'
+  'Jamaika'='JM'; 'Uganda'='UG'; 'Guinea-Bissau'='GW'
   'UdSSR'=$null; 'Niederländische Antillen'=$null; 'Jugoslawien'=$null; 'Tschechoslowakei'=$null; 'DDR'=$null
 }
 # Schreibweisen und Kuerzel aus Bestand und TMDB auf die einheitlichen Namen abbilden
@@ -66,12 +67,17 @@ $landAlias = @{
   'Tschechische Republik'='Tschechien'; 'Holland'='Niederlande'
   # Kuerzel von indiekino.de (Berlin)
   'D'='Deutschland'; 'F'='Frankreich'; 'I'='Italien'; 'B'='Belgien'; 'J'='Japan'; 'MEX'='Mexiko'; 'SN'='Senegal'; 'Hong Kong'='Hongkong'
+  'CH'='Schweiz'; 'CZ'='Tschechien'; 'H'='Ungarn'; 'N'='Norwegen'; 'DEN'='Dänemark'; 'AUS'='Australien'; 'IND'='Indien'
+  # Historische Staaten und englische Namen von TMDB
+  'BR Deutschland'='Deutschland'; 'Deutsches Reich'='Deutschland'; 'East Germany'='DDR'; 'Soviet Union'='UdSSR'
+  'CSSR'='Tschechoslowakei'; 'Jamaica'='Jamaika'
 }
 $unbekannteLaender = @{}
 function Get-EinheitlicheLaender([string]$Text) {
   if (-not $Text) { return $null }
   $liste = foreach ($teil in ($Text -split '\s*[,/;]\s*')) {
-    $t = $teil.Trim()
+    # Jahresangaben hinter dem Land gehoeren zum Film: "D 1991-", "CSSR 1963 -"
+    $t = ($teil -replace '\s+\d{4}\s*[-–]?\s*(\d{4})?\s*$', '').Trim()
     if (-not $t -or $t -eq '?' -or $t -match '^(?i)verschiedene') { continue }
     if ($landAlias.ContainsKey($t)) { $t = $landAlias[$t] }
     if ($landCode.ContainsKey($t)) { $t; continue }
