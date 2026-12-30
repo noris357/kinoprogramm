@@ -63,6 +63,19 @@ foreach ($f in $werkstatt.GetEnumerator()) {
   $ist = Get-WerkstattkinoTitel $f.Key
   if ($ist -cne $f.Value) { $fehler++; Write-Output "FEHLER: '$($f.Key)' ergibt '$ist', erwartet '$($f.Value)'" }
 }
-$anzahl = $faelle.Count + $werkstatt.Count
+# Zuordnung zum Bestand: gekuerzte Titel nur bei passendem Jahr
+$fury = [pscustomobject]@{ Titel = 'Mad Max: Fury Road'; Produktionsjahr = '2015' }
+$heim = [pscustomobject]@{ Titel = 'Heimsuchung - Eine Jahrhundertgeschichte'; Produktionsjahr = '2026' }
+$bekannt = @{ (Get-TitelSchluessel $fury.Titel) = $fury; (Get-TitelSchluessel $heim.Titel) = $heim }
+$haupttitel = @{ (Get-TitelSchluessel 'Mad Max') = $fury; (Get-TitelSchluessel 'Heimsuchung') = $heim }
+$suche = @(
+  @('Mad Max', '1979', ''), @('Mad Max – Jenseits der Donnerkuppel', '1985', ''), @('Mad Max: Fury Road', '', 'Mad Max: Fury Road'),
+  @('Heimsuchung', '2025', 'Heimsuchung - Eine Jahrhundertgeschichte'), @('Heimsuchung', '', 'Heimsuchung - Eine Jahrhundertgeschichte')
+)
+foreach ($f in $suche) {
+  $ist = "$((Find-Film $f[0] $f[1]).Titel)"
+  if ($ist -cne $f[2]) { $fehler++; Write-Output "FEHLER: '$($f[0])' ($($f[1])) findet '$ist', erwartet '$($f[2])'" }
+}
+$anzahl = $faelle.Count + $werkstatt.Count + $suche.Count
 Write-Output "$($anzahl - $fehler) von $anzahl Titeltests bestanden"
 if ($fehler) { exit 1 }
