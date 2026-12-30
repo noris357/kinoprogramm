@@ -67,21 +67,35 @@ function Get-CinemaMuenchenProgramm {
 # City Kinos (frueher City und Atelier): gehoeren zur Yorck-Gruppe, Seite wie yorck.de
 function Get-CityKinosProgramm { Get-YorckProgramm 'City Kinos München' 'https://www.city-kinos.de' 'munich' }
 
+# Wochentag eines Datums als Kuerzel, zum Abgleich mit der Angabe auf der Seite
+function Get-WochentagKurz([string]$Datum) { @('So', 'Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa')[[int][datetime]::ParseExact($Datum, 'yyyy-MM-dd', $null).DayOfWeek] }
+
+# Hinter einem senkrechten Strich stehen Hinweise, keine Titel: "BEARCAVE (OmU) | Letzte Vorstellung!", "TECHNICOLOR DREAMS** (DF) | 16mm".
+function Get-WerkstattkinoTitel([string]$Text) {
+  $t = ($Text -split '\s+\|\s+')[0] -replace '\*+', ''
+  # Fassung und Hinweise in Klammern am Ende abtrennen, sonst bleibt der Titel in Grossbuchstaben
+  do { $vorher = $t; $t = ($t -creplace '\s*\((?:O[a-zA-Z]*|DF|[a-z]+F|siehe [^)]*)\)\s*$', '').Trim() } while ($t -ne $vorher)
+  $t
+}
+
 # Werkstattkino: Unten auf der Startseite steht eine Uebersicht mit Zeilen wie "Fr. 25.12. um 20.00 h: ARSA (OmU)".
 function Get-WerkstattkinoProgramm {
   $url = 'https://www.werkstattkino.de/'
   $erg = New-KinoErgebnis 'Werkstattkino' $url
   $einmal = @{}
+  $vorigesDatum = $null
   try {
     $html = Get-Seite $url
     $i = $html.LastIndexOf('PROGRAMMÜBERSICHT')
     if ($i -lt 0) { throw 'Keine Programmuebersicht gefunden' }
     foreach ($zeile in [regex]::Split($html.Substring($i), '</div>|</p>|<br\s*/?>')) {
-      $m = [regex]::Match((ConvertFrom-Html $zeile), '^\p{L}{2}\.?\s*(\d{1,2})\.(\d{1,2})\.\s*um\s*\d{1,2}[.:]\d\d\s*h\s*:\s*(.+)$')
+      $m = [regex]::Match((ConvertFrom-Html $zeile), '^(\p{L}{2})\.?\s*(\d{1,2})\.(\d{1,2})\.\s*um\s*\d{1,2}[.:]\d\d\s*h\s*:\s*(.+)$')
       if (-not $m.Success) { continue }
-      # Fassung und Hinweise in Klammern am Ende abtrennen, sonst bleibt der Titel in Grossbuchstaben
-      $titel = $m.Groups[3].Value -replace '\s*\((?:O[a-zA-Z]*|siehe [^)]*)\)\s*$', ''
-      Add-Termin $erg $einmal $titel (ConvertTo-IsoDatum ([int]$m.Groups[1].Value) ([int]$m.Groups[2].Value))
+      $datum = ConvertTo-IsoDatum ([int]$m.Groups[2].Value) ([int]$m.Groups[3].Value)
+      # Tippfehler im Datum ("Sa. 2.2." direkt nach "Sa. 2.1."): Passt der Wochentag nicht, wohl aber der des vorigen Termins, gilt dessen Datum
+      if ($vorigesDatum -and (Get-WochentagKurz $datum) -ne $m.Groups[1].Value -and (Get-WochentagKurz $vorigesDatum) -eq $m.Groups[1].Value) { $datum = $vorigesDatum }
+      $vorigesDatum = $datum
+      Add-Termin $erg $einmal (Get-WerkstattkinoTitel $m.Groups[4].Value) $datum
     }
   } catch { $erg.Fehler = $_.Exception.Message }
   Complete-KinoErgebnis $erg

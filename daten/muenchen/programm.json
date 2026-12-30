@@ -9179,11 +9179,11 @@
       "Link": "https://www.cineamo.com/de-DE/filme/juste-une-illusion"
     },
     {
-      "Titel": "Letzte Vorstellung!",
+      "Titel": "We Are All Strangers",
       "Kino": "Werkstattkino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "Singapur",
+      "Regisseur:in": "Anthony Chen",
+      "Produktionsjahr": "2026",
       "Datum": "2026-12-30"
     },
     {
@@ -11095,11 +11095,11 @@
       "Datum": "2027-01-01"
     },
     {
-      "Titel": "Letzte Vorstellung!",
+      "Titel": "Bearcave",
       "Kino": "Werkstattkino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
+      "Land": "Griechenland, Vereinigtes Königreich",
+      "Regisseur:in": "Krysianna B. Papadakis, Stergios Dinopoulos",
+      "Produktionsjahr": 2025,
       "Datum": "2027-01-01"
     },
     {
@@ -12269,7 +12269,7 @@
       "Link": "https://www.cineamo.com/de-DE/filme/histoires-paralleles"
     },
     {
-      "Titel": "16mm",
+      "Titel": "Technicolor Dreams",
       "Kino": "Werkstattkino",
       "Land": null,
       "Regisseur:in": null,
@@ -12278,6 +12278,14 @@
     },
     {
       "Titel": "In Memoriam Clint Eastwood",
+      "Kino": "Werkstattkino",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-02"
+    },
+    {
+      "Titel": "Fading Treasures",
       "Kino": "Werkstattkino",
       "Land": null,
       "Regisseur:in": null,
@@ -16508,14 +16516,6 @@
       "Datum": "2027-02-02",
       "Reihe": "Cine en Español München",
       "Link": "https://www.city-kinos.de/de/filme/the-beloved-mein-liebster-mensch"
-    },
-    {
-      "Titel": "16mm",
-      "Kino": "Werkstattkino",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-02-02"
     },
     {
       "Titel": "Flesh & Fuel",
