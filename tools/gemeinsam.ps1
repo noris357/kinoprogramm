@@ -114,6 +114,32 @@ function Get-TitelSchluessel([string]$Titel) {
   return [regex]::Replace($t, '[^\p{L}\p{Nd}]', '')
 }
 
+# Sucht einen Film im Bestand. $bekannt (Titelschluessel -> Zeile) und $haupttitel (Haupttitel ohne Untertitel -> Zeile)
+# legt aktualisieren.ps1 an. Der ungekuerzte Titel gilt immer. Gekuerzte Titel nur, wenn das Jahr der Kinoseite nicht
+# widerspricht, sonst wird aus "Mad Max" (1979) der Film "Mad Max: Fury Road" (2015).
+function Find-Film([string]$Titel, [string]$Jahr = '') {
+  $s = Get-TitelSchluessel $Titel
+  if ($s -and $bekannt.ContainsKey($s)) { return $bekannt[$s] }
+  $passt = { param($Film) -not ($Jahr -match '^(\d{4})') -or -not ("$($Film.Produktionsjahr)" -match '^\d{4}') -or [math]::Abs([int]$Jahr.Substring(0, 4) - [int]"$($Film.Produktionsjahr)".Substring(0, 4)) -le 1 }
+  $kandidaten = New-Object System.Collections.Generic.List[string]
+  $kandidaten.Add($Titel)
+  # Zusaetze wie "(35-jaehriges Jubilaeum)" oder " - Studio Ghibli (2024)" abtrennen
+  $kurz = [regex]::Replace((Get-BereinigterTitel $Titel), '\s*\([^)]*\)\s*$', '')
+  $kandidaten.Add($kurz)
+  $kandidaten.Add(($kurz -split '\s+[-–]\s+')[0])
+  # Reihenname davor, z. B. "Jonathans Retroflimmern: Hard Boiled" oder "Stummfilmmatinee: Nosferatu"
+  if ($kurz -match '^[^:]{3,40}:\s+(.+)$') { $kandidaten.Add($Matches[1]); $kandidaten.Add(($Matches[1] -split '\s+[-–]\s+')[0]) }
+  foreach ($k in $kandidaten) {
+    $s = Get-TitelSchluessel $k
+    if ($s -and $bekannt.ContainsKey($s) -and (& $passt $bekannt[$s])) { return $bekannt[$s] }
+  }
+  foreach ($k in $kandidaten) {
+    $s = Get-TitelSchluessel $k
+    if ($s -and $haupttitel.ContainsKey($s) -and $haupttitel[$s] -and (& $passt $haupttitel[$s])) { return $haupttitel[$s] }
+  }
+  return $null
+}
+
 # Felder eines HTML-Formulars mit ihren Vorgabewerten (Eingabefelder und ausgewaehlte Optionen)
 function Get-FormularFelder([string]$FormHtml) {
   $felder = [ordered]@{}

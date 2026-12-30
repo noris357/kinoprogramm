@@ -64,26 +64,6 @@ foreach ($film in $bekannt.Values) {
   if ($haupttitel.ContainsKey($s) -and $haupttitel[$s].Titel -ne $film.Titel) { $haupttitel[$s] = $null } else { $haupttitel[$s] = $film }
 }
 
-function Find-Film([string]$Titel) {
-  $kandidaten = New-Object System.Collections.Generic.List[string]
-  $kandidaten.Add($Titel)
-  # Zusaetze wie "(35-jaehriges Jubilaeum)" oder " - Studio Ghibli (2024)" abtrennen
-  $kurz = [regex]::Replace((Get-BereinigterTitel $Titel), '\s*\([^)]*\)\s*$', '')
-  $kandidaten.Add($kurz)
-  $kandidaten.Add(($kurz -split '\s+[-–]\s+')[0])
-  # Reihenname davor, z. B. "Jonathans Retroflimmern: Hard Boiled" oder "Stummfilmmatinee: Nosferatu"
-  if ($kurz -match '^[^:]{3,40}:\s+(.+)$') { $kandidaten.Add($Matches[1]); $kandidaten.Add(($Matches[1] -split '\s+[-–]\s+')[0]) }
-  foreach ($k in $kandidaten) {
-    $s = Get-TitelSchluessel $k
-    if ($s -and $bekannt.ContainsKey($s)) { return $bekannt[$s] }
-  }
-  foreach ($k in $kandidaten) {
-    $s = Get-TitelSchluessel $k
-    if ($s -and $haupttitel.ContainsKey($s) -and $haupttitel[$s]) { return $haupttitel[$s] }
-  }
-  return $null
-}
-
 $ausschluss = @()
 if (Test-Path $ausschlussDatei) { $ausschluss = @(Get-Content $ausschlussDatei -Encoding UTF8 | Where-Object { $_ -and -not $_.StartsWith('#') }) }
 function Test-Ausgeschlossen([string]$Titel) { foreach ($m in $ausschluss) { if ($Titel -match $m) { return $true } }; return $false }
@@ -134,7 +114,7 @@ foreach ($e in $ergebnisse) {
   if ($e.Ok) {
     foreach ($t in $e.Termine | Where-Object { $_.Datum -ge $heute }) {
       if (Test-Ausgeschlossen $t.Titel) { $ausgeschlossen[$t.Titel] = $true; continue }
-      $film = Find-Film $t.Titel
+      $film = Find-Film $t.Titel $(if ($t.PSObject.Properties['Jahr']) { $t.Jahr })
       if ($film) {
         $zeile = [pscustomobject][ordered]@{ Titel = $film.Titel; Kino = $e.Kino; Land = $film.Land; 'Regisseur:in' = $film.'Regisseur:in'; Produktionsjahr = $film.Produktionsjahr; Datum = $t.Datum }
       } else {
