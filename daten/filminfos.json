@@ -1,4 +1,8 @@
 {
+  "|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
+  },
   "16mm|": {
     "tmdb": 968526,
     "titel": "16mm",
@@ -466,6 +470,10 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-21"
   },
+  "Adams 8|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
+  },
   "Adams Acht|2026": {
     "tmdb": 1564324,
     "titel": "Adams Acht",
@@ -595,11 +603,11 @@
   "All of a Sudden|2026": {
     "tmdb": 1476614,
     "titel": "All of a Sudden - Vom Glück der Begegnung",
-    "geprueft": "2026-12-24",
-    "stimmen": 111,
+    "geprueft": "2026-12-31",
+    "stimmen": 125,
     "poster": "plakate/1476614.jpg",
     "plakatQuelle": "/xz5DdDQauCrq3paOXDFREXQIWSl.jpg",
-    "bewertung": "7,8",
+    "bewertung": "7,9",
     "imdb": "tt36834996",
     "land": "Japan, Frankreich, Belgien, Deutschland",
     "regie": "Ryusuke Hamaguchi",
@@ -4188,6 +4196,24 @@
     ],
     "jahr": "2027"
   },
+  "Das Salz der Erde|": {
+    "tmdb": 265297,
+    "titel": "Das Salz der Erde",
+    "geprueft": "2026-12-31",
+    "stimmen": 715,
+    "poster": "plakate/265297.jpg",
+    "plakatQuelle": "/qAnsMpDOFQSpa9Dn6KVOtciXjC.jpg",
+    "bewertung": "8,1",
+    "imdb": "tt3674140",
+    "land": "Italien, Frankreich, Brasilien",
+    "regie": "Juliano Ribeiro Salgado, Wim Wenders",
+    "kinostart": "2014-10-30",
+    "laufzeit": 110,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2014"
+  },
   "Das schönste Mädchen der Welt|": {
     "tmdb": 517062,
     "titel": "Das schönste Mädchen der Welt",
@@ -4426,8 +4452,8 @@
   "De Gaulle: Zeit des Widerstands|2026": {
     "tmdb": 1165366,
     "titel": "De Gaulle: Zeit des Widerstands",
-    "geprueft": "2026-12-24",
-    "stimmen": 323,
+    "geprueft": "2026-12-31",
+    "stimmen": 335,
     "poster": "plakate/1165366.jpg",
     "plakatQuelle": "/pNaHwxMkymhGky2VXl3ARd3hc7o.jpg",
     "bewertung": "7,8",
@@ -7241,6 +7267,27 @@
     ],
     "jahr": "2026"
   },
+  "Drachenzähmen leicht gemacht|": {
+    "tmdb": 1087192,
+    "titel": "Drachenzähmen leicht gemacht",
+    "geprueft": "2026-12-31",
+    "stimmen": 3361,
+    "poster": "plakate/1087192.jpg",
+    "plakatQuelle": "/v3xvZksofSo74AWKa1YeTywLyPd.jpg",
+    "bewertung": "7,9",
+    "imdb": "tt26743210",
+    "land": "Vereinigte Staaten",
+    "regie": "Dean DeBlois",
+    "kinostart": "2025-06-12",
+    "laufzeit": 125,
+    "genres": [
+      "Fantasy",
+      "Familie",
+      "Action",
+      "Abenteuer"
+    ],
+    "jahr": "2025"
+  },
   "Dracula im Schloß des Schreckens|1971": {
     "tmdb": 49130,
     "titel": "Dracula im Schloß des Schreckens",
@@ -7279,7 +7326,7 @@
   },
   "Drei experimentelle Filmpremieren|": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-01"
+    "geprueft": "2026-12-31"
   },
   "Drei Haselnüsse für Aschenbrödel|1973": {
     "tmdb": 8703,
@@ -7528,6 +7575,10 @@
       "Dokumentarfilm"
     ],
     "jahr": "2012"
+  },
+  "Eastern Special|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
   },
   "Ebenezer - Eine Weihnachtsgeschichte|2026": {
     "tmdb": 1567605,
@@ -8036,7 +8087,7 @@
   "Elefanten im Nebel|2026": {
     "tmdb": 1661926,
     "titel": "Elefanten im Nebel",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 13,
     "poster": "plakate/1661926.jpg",
     "plakatQuelle": "/uusQ1AJdL3ZiwF5MB6Ie6pec2r3.jpg",
@@ -8125,6 +8176,18 @@
       "Komödie"
     ],
     "jahr": "1937"
+  },
+  "Engl. OV & Franz.|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
+  },
+  "Engl. OV & Japan.|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
+  },
+  "Engl.|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
   },
   "England!|1999": {
     "tmdb": 12570,
@@ -8391,11 +8454,11 @@
   "Euphoria|2026": {
     "tmdb": 1732097,
     "titel": "Euphoria: Ein Rückblick",
-    "geprueft": "2026-12-24",
-    "stimmen": 12,
+    "geprueft": "2026-12-31",
+    "stimmen": 13,
     "poster": "plakate/1732097.jpg",
     "plakatQuelle": "/5NCgwvf1ZdlsVgJrFHQ2fTLsTtk.jpg",
-    "bewertung": "5,6",
+    "bewertung": "5,3",
     "imdb": "tt43683795",
     "land": "Vereinigte Staaten",
     "regie": "Sam Levinson",
@@ -8924,6 +8987,21 @@
     ],
     "jahr": "2012"
   },
+  "Fly In Power|": {
+    "tmdb": 1126671,
+    "titel": "Fly in Power",
+    "geprueft": "2026-12-31",
+    "stimmen": 0,
+    "poster": "plakate/1126671.jpg",
+    "plakatQuelle": "/5SpHZ6zzSgGdmTbmyWDxQi222QB.jpg",
+    "regie": "Yoon Grace Ra, Yin Q",
+    "kinostart": "",
+    "laufzeit": 77,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2023"
+  },
   "Focker In-Law|": {
     "tmdb": 1400336,
     "titel": "Meine Frau, unsere Schwiegertochter und ich",
@@ -9395,7 +9473,7 @@
   "Garten der Hoffnung|2026": {
     "tmdb": 1783749,
     "titel": "Garten der Hoffnung",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 0,
     "land": "Deutschland",
     "regie": "Dieter Schumann",
@@ -10115,7 +10193,7 @@
   "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965|": {
     "tmdb": 1860292,
     "titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 0,
     "poster": "plakate/1860292.jpg",
     "plakatQuelle": "/dLsGu1xGDK2KhZkL3ytpDB6gk5P.jpg",
@@ -10362,16 +10440,64 @@
     "geprueft": "2026-12-06"
   },
   "Herr der Ringe: Die Gefährten Ext. Version|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-01"
+    "tmdb": 120,
+    "titel": "Der Herr der Ringe - Die Gefährten",
+    "geprueft": "2026-12-31",
+    "stimmen": 29285,
+    "poster": "plakate/120.jpg",
+    "plakatQuelle": "/k6lw7hhaMDzJ170bfZfBbnipxcW.jpg",
+    "bewertung": "8,5",
+    "imdb": "tt0120737",
+    "land": "Neuseeland, Vereinigte Staaten",
+    "regie": "Peter Jackson",
+    "kinostart": "2001-12-18",
+    "laufzeit": 179,
+    "genres": [
+      "Abenteuer",
+      "Fantasy",
+      "Action"
+    ],
+    "jahr": "2001"
   },
   "Herr der Ringe: Die Rückkehr des Königs Ext. Version|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-01"
+    "tmdb": 122,
+    "titel": "Der Herr der Ringe - Die Rückkehr des Königs",
+    "geprueft": "2026-12-31",
+    "stimmen": 28229,
+    "poster": "plakate/122.jpg",
+    "plakatQuelle": "/uFjlP9U9UOZAzGB25HUtmlEpXbc.jpg",
+    "bewertung": "8,5",
+    "imdb": "tt0167260",
+    "land": "Neuseeland, Vereinigte Staaten",
+    "regie": "Peter Jackson",
+    "kinostart": "2003-12-17",
+    "laufzeit": 201,
+    "genres": [
+      "Abenteuer",
+      "Fantasy",
+      "Action"
+    ],
+    "jahr": "2003"
   },
   "Herr der Ringe: Die zwei Türme Ext. Version|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-01"
+    "tmdb": 121,
+    "titel": "Der Herr der Ringe - Die zwei Türme",
+    "geprueft": "2026-12-31",
+    "stimmen": 25346,
+    "poster": "plakate/121.jpg",
+    "plakatQuelle": "/tgBCeAjPwXeUaf8LsRL0LzBIcdR.jpg",
+    "bewertung": "8,4",
+    "imdb": "tt0167261",
+    "land": "Neuseeland, Vereinigte Staaten",
+    "regie": "Peter Jackson",
+    "kinostart": "2002-12-18",
+    "laufzeit": 179,
+    "genres": [
+      "Abenteuer",
+      "Fantasy",
+      "Action"
+    ],
+    "jahr": "2002"
   },
   "Hexed|": {
     "tmdb": 1538497,
@@ -10783,7 +10909,7 @@
   "I'll Be Gone In June|2026": {
     "tmdb": 1441105,
     "titel": "I'll Be Gone in June",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 0,
     "poster": "plakate/1441105.jpg",
     "plakatQuelle": "/fpukbhqnZFR7IDi9k5pk9j7gzaH.jpg",
@@ -11164,6 +11290,10 @@
     ],
     "jahr": "2026"
   },
+  "Indon.|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
+  },
   "Influenca – Controlling Crowds|": {
     "tmdb": 1667919,
     "titel": "Influenca: Controlling Crowds",
@@ -11391,6 +11521,10 @@
       "Fantasy"
     ],
     "jahr": "1946"
+  },
+  "Ital.|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
   },
   "Iván & Hadoum|": {
     "tmdb": 1514847,
@@ -11698,8 +11832,21 @@
     "geprueft": "2026-12-08"
   },
   "K Nur für Verrückte|": {
-    "nichtGefunden": true,
-    "geprueft": "2026-12-01"
+    "tmdb": 1842019,
+    "titel": "Nur für Verrückte",
+    "geprueft": "2026-12-31",
+    "stimmen": 0,
+    "poster": "plakate/1842019.jpg",
+    "plakatQuelle": "/ezzz3pqM1XoGbD20YJDYahm2lDX.jpg",
+    "imdb": "tt43695441",
+    "land": "Deutschland",
+    "regie": "Matthias Lehmann",
+    "kinostart": "2026-12-03",
+    "laufzeit": 88,
+    "genres": [
+      "Komödie"
+    ],
+    "jahr": "2026"
   },
   "Kaaka|2027": {
     "tmdb": 1533741,
@@ -12097,6 +12244,23 @@
     ],
     "jahr": "2026"
   },
+  "Korean.|2026": {
+    "tmdb": 1500725,
+    "titel": "Korean Bloom",
+    "geprueft": "2026-12-31",
+    "stimmen": 0,
+    "poster": "plakate/1500725.jpg",
+    "plakatQuelle": "/8sBJx3XfzYVWVIQwolJQAyn8VHH.jpg",
+    "imdb": "tt37495230",
+    "land": "Dänemark",
+    "regie": "Lin Jo Skytte",
+    "kinostart": "",
+    "laufzeit": 9,
+    "genres": [
+      "Animation"
+    ],
+    "jahr": "2025"
+  },
   "Krampus|2015": {
     "tmdb": 287903,
     "titel": "Krampus",
@@ -12115,6 +12279,26 @@
       "Fantasy"
     ],
     "jahr": "2015"
+  },
+  "Krieg der Sterne – The Beginning|": {
+    "tmdb": 11,
+    "titel": "Krieg der Sterne",
+    "geprueft": "2026-12-31",
+    "stimmen": 23459,
+    "poster": "plakate/11.jpg",
+    "plakatQuelle": "/crUUE14AROxNWsMdmyyqZNcUB6L.jpg",
+    "bewertung": "8,2",
+    "imdb": "tt0076759",
+    "land": "Vereinigte Staaten",
+    "regie": "George Lucas",
+    "kinostart": "1978-02-09",
+    "laufzeit": 121,
+    "genres": [
+      "Abenteuer",
+      "Action",
+      "Science Fiction"
+    ],
+    "jahr": "1977"
   },
   "Krimizeit|": {
     "nichtGefunden": true,
@@ -12241,8 +12425,8 @@
   "La Gradiva|2026": {
     "tmdb": 1154730,
     "titel": "La Gradiva",
-    "geprueft": "2026-12-24",
-    "stimmen": 80,
+    "geprueft": "2026-12-31",
+    "stimmen": 89,
     "poster": "plakate/1154730.jpg",
     "plakatQuelle": "/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg",
     "bewertung": "7,2",
@@ -12618,7 +12802,7 @@
   "Let Us Through, Dear Ancestors|2026": {
     "tmdb": 1736478,
     "titel": "Let Us Through, Dear Ancestors",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 1,
     "poster": "plakate/1736478.jpg",
     "plakatQuelle": "/hwNCYExtvwC3SAWVSAoCq9yGvXt.jpg",
@@ -12826,7 +13010,7 @@
   "Look Back|2026": {
     "tmdb": 1825943,
     "titel": "Look Back",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 0,
     "regie": "Ty McDuffey",
     "kinostart": "",
@@ -14784,7 +14968,7 @@
   },
   "Öffentliche Testsichtung|": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-01"
+    "geprueft": "2026-12-31"
   },
   "Oh Boy|2012": {
     "tmdb": 130739,
@@ -15278,11 +15462,11 @@
   "Paper Tiger|2026": {
     "tmdb": 1381273,
     "titel": "Paper Tiger",
-    "geprueft": "2026-12-24",
-    "stimmen": 193,
+    "geprueft": "2026-12-31",
+    "stimmen": 230,
     "poster": "plakate/1381273.jpg",
     "plakatQuelle": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-    "bewertung": "7,1",
+    "bewertung": "7,0",
     "imdb": "tt34385689",
     "land": "Vereinigte Staaten, Brasilien, Italien, Frankreich, Zypern, Vereinigtes Königreich, Katar",
     "regie": "James Gray",
@@ -15661,7 +15845,7 @@
   "Plan F|2025": {
     "tmdb": 1559060,
     "titel": "Plan F",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 0,
     "poster": "plakate/1559060.jpg",
     "plakatQuelle": "/j6GBdGyefYTJ7M0ZNxxLnkHPcYk.jpg",
@@ -15731,6 +15915,10 @@
       "Drama"
     ],
     "jahr": "2025"
+  },
+  "Poln.|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
   },
   "Porco Rosso|": {
     "tmdb": 11621,
@@ -16865,6 +17053,10 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-11"
   },
+  "Science-Fiction Special|": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
+  },
   "Searching For Soul|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-24"
@@ -17354,6 +17546,20 @@
     ],
     "jahr": "1963"
   },
+  "Slow.|2026": {
+    "tmdb": 1733513,
+    "titel": "Slow Hours",
+    "geprueft": "2026-12-31",
+    "stimmen": 0,
+    "imdb": "tt43675334",
+    "regie": "Theo McMahon",
+    "kinostart": "",
+    "laufzeit": 11,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2026"
+  },
   "Sneak Preview FSK 18|": {
     "tmdb": 1358336,
     "titel": "The ABC Saturday Morning Sneak Preview",
@@ -17457,6 +17663,24 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-06"
   },
+  "Sorda - Der Klang der Welt|": {
+    "tmdb": 1303613,
+    "titel": "Sorda - Der Klang der Welt",
+    "geprueft": "2026-12-31",
+    "stimmen": 121,
+    "poster": "plakate/1303613.jpg",
+    "plakatQuelle": "/doE4q54omUdRlLJZ2MVWADpBhVY.jpg",
+    "bewertung": "7,2",
+    "imdb": "tt26923797",
+    "land": "Spanien",
+    "regie": "Eva Libertad",
+    "kinostart": "2025-10-30",
+    "laufzeit": 99,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2025"
+  },
   "Sorry, Baby|2025": {
     "tmdb": 1205515,
     "titel": "Sorry, Baby",
@@ -17513,6 +17737,10 @@
       "Komödie"
     ],
     "jahr": "2026"
+  },
+  "Span.|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2026-12-31"
   },
   "Spatzenkino: Tierisches Fest|": {
     "nichtGefunden": true,
@@ -17997,7 +18225,7 @@
   "Tangles - Durcheinander|2026": {
     "tmdb": 1316999,
     "titel": "Tangles – Durcheinander",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 2,
     "poster": "plakate/1316999.jpg",
     "plakatQuelle": "/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
@@ -18279,8 +18507,8 @@
   "The Beloved - Mein liebster Mensch|2026": {
     "tmdb": 1074074,
     "titel": "The Beloved - Mein liebster Mensch",
-    "geprueft": "2026-12-24",
-    "stimmen": 156,
+    "geprueft": "2026-12-31",
+    "stimmen": 164,
     "poster": "plakate/1074074.jpg",
     "plakatQuelle": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
     "bewertung": "7,1",
@@ -19760,10 +19988,11 @@
   "Twice: This Is For... You|": {
     "tmdb": 1821892,
     "titel": "TWICE: THIS IS FOR... YOU",
-    "geprueft": "2026-12-24",
+    "geprueft": "2026-12-31",
     "stimmen": 0,
     "poster": "plakate/1821892.jpg",
     "plakatQuelle": "/vMRuwg1kObhOtLEYbL99pttINiw.jpg",
+    "imdb": "tt54084334",
     "land": "Südkorea, Vereinigte Staaten, Vereinigtes Königreich",
     "regie": "Paul Dugdale, Hannah Lux Davis",
     "kinostart": "",
@@ -20876,7 +21105,7 @@
   },
   "Wer weiß schon, was ein Leben ist?|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-30"
+    "geprueft": "2026-12-31"
   },
   "Werwulf|": {
     "tmdb": 1421903,
@@ -21065,8 +21294,8 @@
   "Wicker|": {
     "tmdb": 1195803,
     "titel": "Wicker – Kein Mann von der Stange",
-    "geprueft": "2026-12-24",
-    "stimmen": 191,
+    "geprueft": "2026-12-31",
+    "stimmen": 213,
     "poster": "plakate/1195803.jpg",
     "plakatQuelle": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
     "bewertung": "7,4",
@@ -21077,8 +21306,8 @@
     "laufzeit": 105,
     "genres": [
       "Liebesfilm",
-      "Fantasy",
-      "Komödie"
+      "Komödie",
+      "Fantasy"
     ],
     "jahr": "2026"
   },
@@ -21276,6 +21505,25 @@
   "Willy Wonka und die Schokoladenfabrik|1971": {
     "nichtGefunden": true,
     "geprueft": "2026-12-24"
+  },
+  "Winnetou 2. Teil|": {
+    "tmdb": 3686,
+    "titel": "Winnetou 2. Teil",
+    "geprueft": "2026-12-31",
+    "stimmen": 139,
+    "poster": "plakate/3686.jpg",
+    "plakatQuelle": "/ffUXEFsh8IoccGYv2zKK9mRWabx.jpg",
+    "bewertung": "6,6",
+    "imdb": "tt0058751",
+    "land": "Frankreich, Deutschland, Yugoslavia",
+    "regie": "Harald Reinl",
+    "kinostart": "1964-09-17",
+    "laufzeit": 94,
+    "genres": [
+      "Western",
+      "Abenteuer"
+    ],
+    "jahr": "1964"
   },
   "Winter adé|1988": {
     "tmdb": 245402,
@@ -21483,7 +21731,7 @@
   },
   "Wolfen + Merkurio|": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-01"
+    "geprueft": "2026-12-31"
   },
   "Wolken über Lützerath|2025": {
     "tmdb": 1421708,

@@ -7,7 +7,7 @@
       "jahr": null,
       "regie": null,
       "kino": "CineStar Erlangen",
-      "ersterTermin": "2026-12-30",
+      "ersterTermin": "2026-12-31",
       "link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu",
       "seit": "2026-12-21"
     },
@@ -42,6 +42,16 @@
       "seit": "2026-12-30"
     },
     {
+      "schluessel": "Eastern Special|",
+      "titel": "Eastern Special",
+      "jahr": null,
+      "regie": null,
+      "kino": "Werkstattkino",
+      "ersterTermin": "2027-01-08",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
       "schluessel": "Kingdom of the Evening + We the Surfers|",
       "titel": "Kingdom of the Evening + We the Surfers",
       "jahr": null,
@@ -52,6 +62,16 @@
       "seit": "2026-12-21"
     },
     {
+      "schluessel": "Science-Fiction Special|",
+      "titel": "Science-Fiction Special",
+      "jahr": null,
+      "regie": null,
+      "kino": "Werkstattkino",
+      "ersterTermin": "2027-01-09",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
       "schluessel": "Tatort – Zwei minus Eins gleich Null|",
       "titel": "Tatort – Zwei minus Eins gleich Null",
       "jahr": null,
@@ -60,6 +80,86 @@
       "ersterTermin": "2027-01-19",
       "link": "https://www.yorck.de/de/filme/tatort-zwei-minus-eins-gleich-null",
       "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Engl.|2026",
+      "titel": "Engl.",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-21",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
+      "schluessel": "Engl. OV & Japan.|2026",
+      "titel": "Engl. OV & Japan.",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-21",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
+      "schluessel": "|2026",
+      "titel": "",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-22",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
+      "schluessel": "Indon.|2026",
+      "titel": "Indon.",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-22",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
+      "schluessel": "Span.|2026",
+      "titel": "Span.",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-22",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
+      "schluessel": "Ital.|2026",
+      "titel": "Ital.",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-23",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
+      "schluessel": "Poln.|2026",
+      "titel": "Poln.",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-23",
+      "link": null,
+      "seit": "2026-12-31"
+    },
+    {
+      "schluessel": "Engl. OV & Franz.|2026",
+      "titel": "Engl. OV & Franz.",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Zoo Palast",
+      "ersterTermin": "2027-01-24",
+      "link": null,
+      "seit": "2026-12-31"
     },
     {
       "schluessel": "Der Schöne Mittwoch präsentiert von radioeins: „Garten der Hoffnung“|",
@@ -90,6 +190,16 @@
       "ersterTermin": "2027-02-13",
       "link": "https://www.yorck.de/de/filme/susskirschen-ein-punkrock-roadmovie",
       "seit": "2026-12-21"
+    },
+    {
+      "schluessel": "Adams 8|",
+      "titel": "Adams 8",
+      "jahr": null,
+      "regie": null,
+      "kino": "Forum 2 im Olympiadorf",
+      "ersterTermin": "2027-02-19",
+      "link": "https://www.kultur-forum2.de/veranstaltungen/kino-adams-8/",
+      "seit": "2026-12-31"
     },
     {
       "schluessel": "Dirigenten des Bodens|2025",

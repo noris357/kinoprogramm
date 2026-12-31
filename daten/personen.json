@@ -1,5 +1,11 @@
 {
   "filmRegie": {
+    "11": [
+      {
+        "id": 1,
+        "name": "George Lucas"
+      }
+    ],
     "18": [
       {
         "id": 59,
@@ -860,6 +866,12 @@
       {
         "id": 9168,
         "name": "Alan Parker"
+      }
+    ],
+    "3686": [
+      {
+        "id": 33542,
+        "name": "Harald Reinl"
       }
     ],
     "4348": [
@@ -2834,6 +2846,16 @@
         "name": "Georg Jacoby"
       }
     ],
+    "265297": [
+      {
+        "id": 1310844,
+        "name": "Juliano Ribeiro Salgado"
+      },
+      {
+        "id": 2303,
+        "name": "Wim Wenders"
+      }
+    ],
     "266795": [
       {
         "id": 32547,
@@ -4129,6 +4151,12 @@
         "name": "Pierre le Gall"
       }
     ],
+    "1087192": [
+      {
+        "id": 69797,
+        "name": "Dean DeBlois"
+      }
+    ],
     "1088548": [
       {
         "id": 309,
@@ -4235,6 +4263,16 @@
       {
         "id": 71609,
         "name": "Joachim Trier"
+      }
+    ],
+    "1126671": [
+      {
+        "id": 4061285,
+        "name": "Yoon Grace Ra"
+      },
+      {
+        "id": 4061284,
+        "name": "Yin Q"
       }
     ],
     "1127628": [
@@ -4891,6 +4929,12 @@
       {
         "id": 1482665,
         "name": "Marie Wilke"
+      }
+    ],
+    "1303613": [
+      {
+        "id": 2543463,
+        "name": "Eva Libertad"
       }
     ],
     "1303657": [
@@ -5992,6 +6036,12 @@
         "name": "Natascha Beller"
       }
     ],
+    "1500725": [
+      {
+        "id": 5515027,
+        "name": "Lin Jo Skytte"
+      }
+    ],
     "1503762": [
       {
         "id": 1674275,
@@ -6993,6 +7043,12 @@
         "name": "Sam Levinson"
       }
     ],
+    "1733513": [
+      {
+        "id": 6355172,
+        "name": "Theo McMahon"
+      }
+    ],
     "1733530": [],
     "1736478": [
       {
@@ -7207,6 +7263,15 @@
     "1887706": []
   },
   "personen": {
+    "1": {
+      "name": "George Lucas",
+      "geprueft": "2026-12-31",
+      "geboren": 1944,
+      "ort": "Modesto, California, USA",
+      "foto": "fotos/1.jpg",
+      "regiearbeiten": 7,
+      "letterboxd": "george-lucas"
+    },
     "7": {
       "name": "Andrew Stanton",
       "geprueft": "2026-11-14",
@@ -9696,6 +9761,16 @@
       "regiearbeiten": 2,
       "letterboxd": "joel-edgerton"
     },
+    "33542": {
+      "name": "Harald Reinl",
+      "geprueft": "2026-12-31",
+      "geboren": 1908,
+      "gestorben": 1986,
+      "ort": "Bad Ischl, Austria",
+      "foto": "fotos/33542.jpg",
+      "regiearbeiten": 63,
+      "letterboxd": ""
+    },
     "34017": {
       "name": "Daniel Sánchez Arévalo",
       "geprueft": "2026-11-14",
@@ -10840,6 +10915,15 @@
       "foto": "fotos/69300.jpg",
       "regiearbeiten": 8,
       "letterboxd": "gene-saks"
+    },
+    "69797": {
+      "name": "Dean DeBlois",
+      "geprueft": "2026-12-31",
+      "geboren": 1970,
+      "ort": "Brockville, Ontario, Canada",
+      "foto": "fotos/69797.jpg",
+      "regiearbeiten": 9,
+      "letterboxd": "dean-deblois"
     },
     "70636": {
       "name": "Gabriel Axel",
@@ -13543,6 +13627,15 @@
       "regiearbeiten": 25,
       "letterboxd": "hans-schweikart"
     },
+    "1310844": {
+      "name": "Juliano Ribeiro Salgado",
+      "geprueft": "2026-12-31",
+      "geboren": 1974,
+      "ort": "Paris - France",
+      "foto": "fotos/1310844.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "juliano-ribeiro-salgado"
+    },
     "1311556": {
       "name": "Andrea Eckerbom",
       "geprueft": "2026-11-26",
@@ -15158,6 +15251,14 @@
       "regiearbeiten": 1,
       "letterboxd": "denise-fernandes"
     },
+    "2543463": {
+      "name": "Eva Libertad",
+      "geprueft": "2026-12-31",
+      "geboren": 1978,
+      "ort": "Molina de Segura, Murcia, Spain",
+      "regiearbeiten": 2,
+      "letterboxd": "eva-libertad"
+    },
     "2550628": {
       "name": "Lillian Rosa",
       "geprueft": "2026-12-02",
@@ -15686,6 +15787,18 @@
       "regiearbeiten": 1,
       "letterboxd": "ben-digiacomo"
     },
+    "4061284": {
+      "name": "Yin Q",
+      "geprueft": "2026-12-31",
+      "regiearbeiten": 1,
+      "letterboxd": ""
+    },
+    "4061285": {
+      "name": "Yoon Grace Ra",
+      "geprueft": "2026-12-31",
+      "regiearbeiten": 1,
+      "letterboxd": "yoon-grace-ra"
+    },
     "4124423": {
       "name": "Ha Jung-jae",
       "geprueft": "2026-12-22",
@@ -15894,6 +16007,12 @@
       "regiearbeiten": 1,
       "letterboxd": ""
     },
+    "5515027": {
+      "name": "Lin Jo Skytte",
+      "geprueft": "2026-12-31",
+      "regiearbeiten": 0,
+      "letterboxd": "lin-jo-skytte"
+    },
     "5534270": {
       "name": "Helga Merits",
       "geprueft": "2026-11-29",
@@ -16074,6 +16193,12 @@
       "geprueft": "2026-11-18",
       "regiearbeiten": 0,
       "letterboxd": "chris-wright"
+    },
+    "6355172": {
+      "name": "Theo McMahon",
+      "geprueft": "2026-12-31",
+      "regiearbeiten": 0,
+      "letterboxd": "theo-mcmahon"
     },
     "6518324": {
       "name": "Peter Knoch",
