@@ -17,8 +17,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 47,
-      "neu": 9,
+      "bestaetigt": 50,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -28,7 +28,7 @@
       "von": "2026-12-31",
       "bis": "2027-01-06",
       "bestaetigt": 6,
-      "neu": 2,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-07",
-      "bestaetigt": 31,
-      "neu": 4,
+      "bestaetigt": 32,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -68,7 +68,7 @@
       "von": "2026-12-31",
       "bis": "2027-01-18",
       "bestaetigt": 18,
-      "neu": 2,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -76,9 +76,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-31",
-      "bis": "2027-01-06",
-      "bestaetigt": 56,
-      "neu": 8,
+      "bis": "2027-01-07",
+      "bestaetigt": 57,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -88,7 +88,7 @@
       "von": "2026-12-31",
       "bis": "2027-02-16",
       "bestaetigt": 78,
-      "neu": 9,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -107,8 +107,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-02-20",
-      "bestaetigt": 3,
-      "neu": 3,
+      "bestaetigt": 6,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -117,8 +117,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 10,
-      "neu": 4,
+      "bestaetigt": 13,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -127,8 +127,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 45,
-      "neu": 10,
+      "bestaetigt": 50,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -137,8 +137,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-07",
-      "bestaetigt": 47,
-      "neu": 5,
+      "bestaetigt": 49,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -147,8 +147,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 94,
-      "neu": 33,
+      "bestaetigt": 114,
+      "neu": 13,
       "entfernt": 0
     },
     {
@@ -157,8 +157,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 75,
-      "neu": 15,
+      "bestaetigt": 79,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -167,8 +167,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 79,
-      "neu": 9,
+      "bestaetigt": 80,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 39,
-      "neu": 9,
+      "bestaetigt": 43,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -187,8 +187,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 27,
-      "neu": 10,
+      "bestaetigt": 33,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -207,8 +207,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 0,
-      "neu": 5,
+      "bestaetigt": 5,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -237,8 +237,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 19,
-      "neu": 4,
+      "bestaetigt": 21,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -247,8 +247,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 16,
-      "neu": 4,
+      "bestaetigt": 18,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -267,23 +267,13 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-17",
-      "bestaetigt": 26,
-      "neu": 8,
-      "entfernt": 1
+      "bestaetigt": 34,
+      "neu": 0,
+      "entfernt": 0
     }
   ],
-  "neueFilme": [
-    "Adams 8",
-    "Drachenzähmen leicht gemacht",
-    "Eastern Special",
-    "Fly In Power",
-    "Krieg der Sterne – The Beginning",
-    "Science-Fiction Special",
-    "Sorda - Der Klang der Welt"
-  ],
+  "neueFilme": [],
   "ausgeschlossen": [
-    "Berliner Philharmoniker: Silvesterkonzert 2026",
-    "Die Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
     "NTRec: Fleabag",
     "Nurejew"
   ]

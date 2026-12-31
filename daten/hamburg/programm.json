@@ -51637,6 +51637,33 @@
       "Datum": "2027-01-06"
     },
     {
+      "Titel": "Der große Wurf",
+      "Kino": "CinemaxX Hamburg-Dammtor",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-07",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-grosse-wurf"
+    },
+    {
+      "Titel": "Coward",
+      "Kino": "FilmRaum Hamburg",
+      "Land": null,
+      "Regisseur:in": "Lukas Dhonts",
+      "Produktionsjahr": "2026",
+      "Datum": "2027-01-07",
+      "Link": "https://www.cineamo.com/de-DE/filme/les-braves"
+    },
+    {
+      "Titel": "Eurotrash",
+      "Kino": "FilmRaum Hamburg",
+      "Land": "Österreich, Schweiz, Deutschland",
+      "Regisseur:in": "Frauke Finsterwalder",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-07",
+      "Link": "https://www.cineamo.com/de-DE/filme/eurotrash"
+    },
+    {
       "Titel": "Adams Acht",
       "Kino": "Koralle-Kino Hamburg",
       "Land": "Deutschland, Slowakei",
@@ -51737,6 +51764,15 @@
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2027-01-07"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "UCI Hamburg-Wandsbek",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-07",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
@@ -53063,14 +53099,6 @@
       "Reihe": "Specials & Premieren"
     },
     {
-      "Titel": "Die Ideen",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-25"
-    },
-    {
       "Titel": "Der Teufel trägt Prada",
       "Kino": "Metropolis Hamburg",
       "Land": null,
@@ -53464,14 +53492,6 @@
       "Datum": "2027-02-04"
     },
     {
-      "Titel": "Oase",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-02-04"
-    },
-    {
       "Titel": "",
       "Kino": "Savoy Filmtheater Hamburg",
       "Land": "USA",
@@ -53617,14 +53637,6 @@
       "Link": "https://www.das-passage.de/roland--film-8921"
     },
     {
-      "Titel": "Zoma",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": "Alireza Golafshan",
-      "Produktionsjahr": "2026",
-      "Datum": "2027-02-10"
-    },
-    {
       "Titel": "Grease",
       "Kino": "Magazin Filmkunsttheater",
       "Land": null,
@@ -53670,14 +53682,6 @@
     },
     {
       "Titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-02-21"
-    },
-    {
-      "Titel": "Jackpot - Bei Geld hört die Familie auf",
       "Kino": "Zeise Kinos",
       "Land": null,
       "Regisseur:in": null,
@@ -53774,14 +53778,6 @@
     },
     {
       "Titel": "Hamburg. In bunt. Eine Stadt in Farbfilmen 1935 -1965",
-      "Kino": "Zeise Kinos",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-03-21"
-    },
-    {
-      "Titel": "Wicker",
       "Kino": "Zeise Kinos",
       "Land": null,
       "Regisseur:in": null,

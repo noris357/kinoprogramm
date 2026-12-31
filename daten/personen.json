@@ -5943,6 +5943,12 @@
         "name": "Eli Roth"
       }
     ],
+    "1479377": [
+      {
+        "id": 150727,
+        "name": "Олександр Кірієнко"
+      }
+    ],
     "1480774": [
       {
         "id": 1489740,
@@ -11901,6 +11907,15 @@
       "geprueft": "2026-12-01",
       "foto": "fotos/150478.jpg",
       "regiearbeiten": 7,
+      "letterboxd": ""
+    },
+    "150727": {
+      "name": "Олександр Кірієнко",
+      "geprueft": "2026-12-31",
+      "geboren": 1974,
+      "ort": "Kiev, Ukrainian SSR, USSR, [now Ukraine]",
+      "foto": "fotos/150727.jpg",
+      "regiearbeiten": 13,
       "letterboxd": ""
     },
     "155267": {

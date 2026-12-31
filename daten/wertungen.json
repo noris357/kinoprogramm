@@ -24896,6 +24896,23 @@
       }
     }
   },
+  "1479377": {
+    "geprueft": "2026-12-31",
+    "quellen": {
+      "imdb": {
+        "wert": 58.0,
+        "stimmen": 117
+      },
+      "trakt": {
+        "wert": 70.0,
+        "stimmen": 5
+      },
+      "tmdb": {
+        "wert": 90.0,
+        "stimmen": 1
+      }
+    }
+  },
   "1480774": {
     "geprueft": "2026-12-24",
     "quellen": {

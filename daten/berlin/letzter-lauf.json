@@ -37,8 +37,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 52,
-      "neu": 6,
+      "bestaetigt": 53,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -88,7 +88,7 @@
       "von": "2026-12-31",
       "bis": "2027-01-06",
       "bestaetigt": 25,
-      "neu": 31,
+      "neu": 28,
       "entfernt": 0
     },
     {
@@ -118,7 +118,7 @@
       "von": "2026-12-31",
       "bis": "2027-01-06",
       "bestaetigt": 20,
-      "neu": 24,
+      "neu": 22,
       "entfernt": 0
     },
     {
@@ -148,7 +148,7 @@
       "von": "2026-12-31",
       "bis": "2027-02-25",
       "bestaetigt": 19,
-      "neu": 15,
+      "neu": 14,
       "entfernt": 0
     },
     {
@@ -156,9 +156,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-31",
-      "bis": "2027-01-06",
-      "bestaetigt": 93,
-      "neu": 19,
+      "bis": "2027-01-07",
+      "bestaetigt": 96,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -166,9 +166,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-31",
-      "bis": "2027-01-06",
-      "bestaetigt": 66,
-      "neu": 14,
+      "bis": "2027-01-07",
+      "bestaetigt": 70,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -177,8 +177,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 60,
-      "neu": 7,
+      "bestaetigt": 61,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -187,9 +187,9 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 56,
-      "neu": 22,
-      "entfernt": 1
+      "bestaetigt": 69,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "Cineplex Spandau",
@@ -197,8 +197,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 40,
-      "neu": 5,
+      "bestaetigt": 41,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -207,8 +207,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 47,
-      "neu": 5,
+      "bestaetigt": 49,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -218,7 +218,7 @@
       "von": "2026-12-31",
       "bis": "2027-08-29",
       "bestaetigt": 81,
-      "neu": 6,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -228,7 +228,7 @@
       "von": "2026-12-31",
       "bis": "2027-06-01",
       "bestaetigt": 80,
-      "neu": 6,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -238,7 +238,7 @@
       "von": "2026-12-31",
       "bis": "2027-08-29",
       "bestaetigt": 100,
-      "neu": 9,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -257,8 +257,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 29,
-      "neu": 4,
+      "bestaetigt": 30,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -278,7 +278,7 @@
       "von": "2026-12-31",
       "bis": "2027-01-27",
       "bestaetigt": 11,
-      "neu": 12,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -288,7 +288,7 @@
       "von": "2026-12-31",
       "bis": "2027-02-10",
       "bestaetigt": 86,
-      "neu": 106,
+      "neu": 93,
       "entfernt": 0
     },
     {
@@ -318,7 +318,7 @@
       "von": "2026-12-31",
       "bis": "2027-01-20",
       "bestaetigt": 64,
-      "neu": 76,
+      "neu": 68,
       "entfernt": 0
     },
     {
@@ -358,7 +358,7 @@
       "von": "2026-12-31",
       "bis": "2027-06-01",
       "bestaetigt": 65,
-      "neu": 74,
+      "neu": 65,
       "entfernt": 0
     },
     {
@@ -377,9 +377,9 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-06-01",
-      "bestaetigt": 107,
-      "neu": 12,
-      "entfernt": 0
+      "bestaetigt": 106,
+      "neu": 0,
+      "entfernt": 1
     },
     {
       "kino": "Kino International",
@@ -388,7 +388,7 @@
       "von": "2026-12-31",
       "bis": "2027-02-08",
       "bestaetigt": 14,
-      "neu": 14,
+      "neu": 12,
       "entfernt": 0
     },
     {
@@ -407,8 +407,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 47,
-      "neu": 11,
+      "bestaetigt": 48,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -527,8 +527,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 35,
-      "neu": 7,
+      "bestaetigt": 38,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -557,8 +557,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 71,
-      "neu": 8,
+      "bestaetigt": 74,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -567,8 +567,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 55,
-      "neu": 3,
+      "bestaetigt": 56,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -576,9 +576,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-31",
-      "bis": "2027-01-06",
-      "bestaetigt": 110,
-      "neu": 11,
+      "bis": "2027-01-07",
+      "bestaetigt": 112,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -647,20 +647,18 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-06-27",
-      "bestaetigt": 86,
-      "neu": 28,
+      "bestaetigt": 100,
+      "neu": 5,
       "entfernt": 0
     }
   ],
   "neueFilme": [
     "",
-    "Winnetou 2. Teil"
+    "Die Wächter von Weihnachten"
   ],
   "ausgeschlossen": [
     "André Rieu's Sommerkonzert 2027",
-    "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
     "Berliner Philharmoniker live: Silvesterkonzert 2026-27",
-    "Berliner Philharmoniker: Silvesterkonzert 2026",
     "Deutsche Oper: Nurejew (2026)",
     "Disney Junior Mitmach-Kino 2027",
     "Disney Junior Mitmachkino 2027",

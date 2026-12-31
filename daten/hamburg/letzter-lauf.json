@@ -28,7 +28,7 @@
       "von": "2026-12-31",
       "bis": "2027-06-22",
       "bestaetigt": 35,
-      "neu": 4,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -56,9 +56,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-31",
-      "bis": "2027-01-06",
-      "bestaetigt": 61,
-      "neu": 11,
+      "bis": "2027-01-07",
+      "bestaetigt": 62,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -67,8 +67,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 53,
-      "neu": 8,
+      "bestaetigt": 55,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -77,8 +77,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 43,
-      "neu": 6,
+      "bestaetigt": 45,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -96,8 +96,8 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-31",
-      "bis": "2027-01-06",
-      "bestaetigt": 10,
+      "bis": "2027-01-07",
+      "bestaetigt": 12,
       "neu": 2,
       "entfernt": 0
     },
@@ -127,8 +127,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 62,
-      "neu": 23,
+      "bestaetigt": 72,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -137,8 +137,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-28",
-      "bestaetigt": 70,
-      "neu": 8,
+      "bestaetigt": 71,
+      "neu": 7,
       "entfernt": 0
     },
     {
@@ -187,9 +187,9 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-02-10",
-      "bestaetigt": 18,
-      "neu": 38,
-      "entfernt": 5
+      "bestaetigt": 56,
+      "neu": 0,
+      "entfernt": 0
     },
     {
       "kino": "Savoy Filmtheater Hamburg",
@@ -197,8 +197,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-03-22",
-      "bestaetigt": 28,
-      "neu": 19,
+      "bestaetigt": 41,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -217,8 +217,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 73,
-      "neu": 8,
+      "bestaetigt": 75,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -226,9 +226,9 @@
       "ok": true,
       "fehler": null,
       "von": "2026-12-31",
-      "bis": "2027-01-06",
-      "bestaetigt": 83,
-      "neu": 13,
+      "bis": "2027-01-07",
+      "bestaetigt": 86,
+      "neu": 1,
       "entfernt": 0
     },
     {
@@ -237,37 +237,23 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-03-28",
-      "bestaetigt": 83,
-      "neu": 14,
-      "entfernt": 12
+      "bestaetigt": 82,
+      "neu": 10,
+      "entfernt": 5
     }
   ],
   "neueFilme": [
-    "",
-    "Das Salz der Erde",
-    "Engl.",
-    "Engl. OV & Franz.",
-    "Engl. OV & Japan.",
-    "Indon.",
-    "Ital.",
-    "Korean.",
-    "Poln.",
-    "Slow.",
-    "Span."
+    ""
   ],
   "ausgeschlossen": [
     "Alice im Wunderland - Wheeldon (Royal Ballet & Opera 2026/27) (Recording from 15.10.2024)",
-    "Berliner Philharmoniker - Live im Kino 2026/27: Silvesterkonzert",
-    "Berliner Philharmoniker: Silvesterkonzert 2026",
     "Cosi fan tutte - Mozart (Royal Ballet & Opera 2026/27)",
-    "Die Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
     "Es war einmal ein Quiz: Disney Edition No.3 by Monkey-Quiz (Savoy)",
     "Film Quiz #5 by Monkey-Quiz (Savoy)",
     "Geh zum Kuckuck! Abschiedslesung für Anke Feuchtenberger",
     "George Michael: The Faith Tour",
     "Götterdämmerung - Wagner (Royal Ballet & Opera 2026/27)",
     "Hamburg soll gesund bleiben",
-    "Krimizeit",
     "La fanciulla del west - Puccini (MET 2026/27)",
     "Manon - Massenet (MET 2026/27)",
     "Otello - Verdi (MET 2026/27)",

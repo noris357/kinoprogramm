@@ -7,8 +7,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 36,
-      "neu": 6,
+      "bestaetigt": 38,
+      "neu": 4,
       "entfernt": 0
     },
     {
@@ -17,8 +17,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-10",
-      "bestaetigt": 56,
-      "neu": 11,
+      "bestaetigt": 57,
+      "neu": 10,
       "entfernt": 0
     },
     {
@@ -35,10 +35,10 @@
       "kino": "Cinecitta Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
+      "von": "2027-01-01",
       "bis": "2027-06-24",
       "bestaetigt": 191,
-      "neu": 23,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -47,8 +47,8 @@
       "fehler": null,
       "von": "2026-12-31",
       "bis": "2027-01-06",
-      "bestaetigt": 68,
-      "neu": 13,
+      "bestaetigt": 71,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -58,7 +58,7 @@
       "von": "2026-12-31",
       "bis": "2027-08-29",
       "bestaetigt": 113,
-      "neu": 13,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -95,10 +95,10 @@
       "kino": "Manhatten Deluxe Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
-      "bis": "2027-01-19",
+      "von": "2027-01-01",
+      "bis": "2027-01-21",
       "bestaetigt": 17,
-      "neu": 3,
+      "neu": 0,
       "entfernt": 0
     },
     {
@@ -145,8 +145,6 @@
   "neueFilme": [],
   "ausgeschlossen": [
     "André Rieu's Sommerkonzert 2027",
-    "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
-    "Berliner Philharmoniker: Silvesterkonzert 2026",
     "Bildzauber - Projektionskunst aus Nürnberg",
     "Die Filmbüchse der Pandora – fünfte gottlose Öffnung",
     "Disney Junior Mitmach-Kino 2027",
@@ -166,7 +164,6 @@
     "RB&O Live: Romeo und Julia (Ballett)",
     "RB&O Live: Schwanensee (Ballett)",
     "RB&O Live: Tosca (Oper)",
-    "Silvesterparty 26/27",
     "The Royal Ballet: SCHWANENSEE (2027)",
     "Whisky-Tasting mit Chris Bellaj"
   ]

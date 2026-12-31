@@ -61559,12 +61559,48 @@
     },
     {
       "Titel": "Der große Wurf",
+      "Kino": "CinemaxX Potsdamer Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-07",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-grosse-wurf"
+    },
+    {
+      "Titel": "Die Wächter von Weihnachten",
+      "Kino": "CineMotion Hohenschönhausen",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-07",
+      "Link": "https://www.cineamo.com/de-DE/filme/vartovi-rizdva"
+    },
+    {
+      "Titel": "Der große Wurf",
       "Kino": "CineStar Cubix am Alexanderplatz",
       "Land": null,
       "Regisseur:in": null,
       "Produktionsjahr": null,
       "Datum": "2027-01-07",
       "Link": "https://www.cinestar.de/kino-berlin-cubix-am-alexanderplatz/veranstaltung-cinespecial-der-grosse-wurf"
+    },
+    {
+      "Titel": "Der große Wurf",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": null,
+      "Regisseur:in": null,
+      "Produktionsjahr": null,
+      "Datum": "2027-01-07",
+      "Link": "https://www.cineamo.com/de-DE/filme/der-grosse-wurf"
+    },
+    {
+      "Titel": "Dune: Part Three",
+      "Kino": "UCI Luxe Mercedes Platz",
+      "Land": "USA",
+      "Regisseur:in": "Denis Villeneuve",
+      "Produktionsjahr": 2026,
+      "Datum": "2027-01-07",
+      "Link": "https://www.cineamo.com/de-DE/filme/dune-part-three"
     },
     {
       "Titel": "Kingdom of the Evening + We the Surfers",
@@ -61651,15 +61687,6 @@
       "Datum": "2027-01-10",
       "Reihe": "Slow Sessions",
       "Link": "https://www.yorck.de/de/filme/the-limits-of-control"
-    },
-    {
-      "Titel": "Die Wikingerprinzessin: Volle Fahrt voraus!",
-      "Kino": "Kino in der KulturBrauerei",
-      "Land": null,
-      "Regisseur:in": null,
-      "Produktionsjahr": null,
-      "Datum": "2027-01-10",
-      "Link": "https://www.cinestar.de/berlin-kino-in-der-kulturbrauerei/veranstaltung-happy-family-preview-die-wikingerprinzessin-volle-fahrt-voraus"
     },
     {
       "Titel": "Metropolis",
