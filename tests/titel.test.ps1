@@ -44,6 +44,17 @@ $faelle = [ordered]@{
   'Öffentliche Testsichtung' = 'Kult Sneak'
   'Mulholland Drive (WA)' = 'Mulholland Drive'
   'Midnight Movie: Bestie des Grauens' = 'Bestie des Grauens'
+  'Adams 8' = 'Adams Acht'
+  'Metropolis (1925/26)' = 'Metropolis'
+  'Der Schöne Mittwoch präsentiert von radioeins: „Garten der Hoffnung“' = 'Garten der Hoffnung'
+  # Hinter dem senkrechten Strich steht nur die Fassung (Zoo Palast, Savoy)
+  'Black Sheeps | Engl. OV' = 'Black Sheeps'
+  'Colony | Korean. OmeU' = 'Colony'
+  'Full Phil | Engl. OV & Franz. OmeU' = 'Full Phil'
+  'Wicker - Kein Mann von der Stange | Engl. OmdU' = 'Wicker - Kein Mann von der Stange'
+  # Sonst gilt weiter der deutsche Titel hinter dem Strich
+  'Tre Ciotole | Drei Abschiede' = 'Drei Abschiede'
+  'Tre Ciotole | Drei Abschiede (OmU)' = 'Drei Abschiede'
 }
 $fehler = 0
 foreach ($f in $faelle.GetEnumerator()) {
