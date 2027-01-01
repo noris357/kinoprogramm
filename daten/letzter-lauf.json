@@ -1,73 +1,73 @@
 {
-  "abfragetag": "2026-12-31",
+  "abfragetag": "2027-01-01",
   "kinos": [
     {
       "kino": "Admiral Kino Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
+      "von": "2027-01-01",
       "bis": "2027-01-06",
-      "bestaetigt": 36,
-      "neu": 6,
+      "bestaetigt": 34,
+      "neu": 7,
       "entfernt": 0
     },
     {
       "kino": "Babylon Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
-      "bis": "2027-01-10",
-      "bestaetigt": 56,
-      "neu": 11,
+      "von": "2027-01-01",
+      "bis": "2027-01-11",
+      "bestaetigt": 49,
+      "neu": 9,
       "entfernt": 0
     },
     {
       "kino": "Casablanca Nürnberg",
-      "ok": true,
-      "fehler": "Keine Zeile mit Vorstellungen an allen Tagen gefunden, Spalten nicht bestimmbar.",
-      "von": "2026-12-31",
-      "bis": "2026-12-31",
+      "ok": false,
+      "fehler": "Keine Vorstellungen gefunden (Seite: 12308 Zeichen, Titel: 'One moment, please...'). Hat sich der Aufbau der Seite geaendert?; Kein aktueller Wochenflyer gefunden.",
+      "von": null,
+      "bis": null,
       "bestaetigt": 0,
-      "neu": 58,
+      "neu": 0,
       "entfernt": 0
     },
     {
       "kino": "Cinecitta Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
+      "von": "2027-01-01",
       "bis": "2027-06-24",
-      "bestaetigt": 191,
-      "neu": 23,
+      "bestaetigt": 164,
+      "neu": 25,
       "entfernt": 0
     },
     {
       "kino": "Cineplex Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
+      "von": "2027-01-01",
       "bis": "2027-01-06",
-      "bestaetigt": 68,
-      "neu": 13,
+      "bestaetigt": 61,
+      "neu": 8,
       "entfernt": 0
     },
     {
       "kino": "CineStar Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
+      "von": "2027-01-01",
       "bis": "2027-08-29",
-      "bestaetigt": 113,
-      "neu": 13,
+      "bestaetigt": 100,
+      "neu": 12,
       "entfernt": 0
     },
     {
       "kino": "Filmhaus Nürnberg",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
+      "von": "2027-01-01",
       "bis": "2027-03-29",
-      "bestaetigt": 154,
+      "bestaetigt": 149,
       "neu": 5,
       "entfernt": 0
     },
@@ -75,10 +75,10 @@
       "kino": "KommKino Nürnberg",
       "ok": true,
       "fehler": "",
-      "von": "2026-12-31",
-      "bis": "2027-02-06",
+      "von": "2027-01-01",
+      "bis": "2027-02-28",
       "bestaetigt": 31,
-      "neu": 10,
+      "neu": 15,
       "entfernt": 0
     },
     {
@@ -87,18 +87,18 @@
       "fehler": null,
       "von": "2027-01-01",
       "bis": "2027-01-26",
-      "bestaetigt": 46,
-      "neu": 0,
+      "bestaetigt": 40,
+      "neu": 6,
       "entfernt": 0
     },
     {
       "kino": "Manhatten Deluxe Erlangen",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
-      "bis": "2027-01-19",
-      "bestaetigt": 17,
-      "neu": 3,
+      "von": "2027-01-01",
+      "bis": "2027-01-21",
+      "bestaetigt": 15,
+      "neu": 2,
       "entfernt": 0
     },
     {
@@ -107,8 +107,8 @@
       "fehler": null,
       "von": "2027-01-01",
       "bis": "2027-01-21",
-      "bestaetigt": 29,
-      "neu": 0,
+      "bestaetigt": 24,
+      "neu": 5,
       "entfernt": 0
     },
     {
@@ -127,30 +127,27 @@
       "fehler": null,
       "von": "2027-01-01",
       "bis": "2027-01-21",
-      "bestaetigt": 32,
-      "neu": 0,
+      "bestaetigt": 27,
+      "neu": 5,
       "entfernt": 0
     },
     {
       "kino": "Uferpalast Fürth",
       "ok": true,
       "fehler": null,
-      "von": "2026-12-31",
-      "bis": "2026-12-31",
+      "von": "2027-01-01",
+      "bis": "2027-01-01",
       "bestaetigt": 0,
-      "neu": 19,
+      "neu": 29,
       "entfernt": 0
     }
   ],
   "neueFilme": [],
   "ausgeschlossen": [
     "André Rieu's Sommerkonzert 2027",
-    "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
-    "Berliner Philharmoniker: Silvesterkonzert 2026",
     "Bildzauber - Projektionskunst aus Nürnberg",
     "Die Filmbüchse der Pandora – fünfte gottlose Öffnung",
     "Disney Junior Mitmach-Kino 2027",
-    "Glitzerbrunch mit Roxy Gen Love",
     "Kombiführung",
     "Live aus der MET: Massenet: Manon",
     "Live aus der MET: Puccini: La Fanciulla del West",
@@ -166,8 +163,6 @@
     "RB&O Live: Romeo und Julia (Ballett)",
     "RB&O Live: Schwanensee (Ballett)",
     "RB&O Live: Tosca (Oper)",
-    "Silvesterparty 26/27",
-    "The Royal Ballet: SCHWANENSEE (2027)",
-    "Whisky-Tasting mit Chris Bellaj"
+    "The Royal Ballet: SCHWANENSEE (2027)"
   ]
 }

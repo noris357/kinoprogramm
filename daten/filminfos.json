@@ -578,6 +578,25 @@
     ],
     "jahr": "2026"
   },
+  "Alien|": {
+    "tmdb": 348,
+    "titel": "Alien - Das unheimliche Wesen aus einer fremden Welt",
+    "geprueft": "2027-01-01",
+    "stimmen": 17413,
+    "poster": "plakate/348.jpg",
+    "plakatQuelle": "/v7Xe3j8QmG1PN4K6MPRlB6munoj.jpg",
+    "bewertung": "8,2",
+    "imdb": "tt0078748",
+    "land": "Vereinigte Staaten, Vereinigtes Königreich",
+    "regie": "Ridley Scott",
+    "kinostart": "1979-10-24",
+    "laufzeit": 117,
+    "genres": [
+      "Horror",
+      "Science Fiction"
+    ],
+    "jahr": "1979"
+  },
   "All About Eve|": {
     "tmdb": 705,
     "titel": "Alles über Eva",
@@ -1898,6 +1917,25 @@
       "Abenteuer"
     ],
     "jahr": "1997"
+  },
+  "Batman Returns|": {
+    "tmdb": 364,
+    "titel": "Batmans Rückkehr",
+    "geprueft": "2027-01-01",
+    "stimmen": 7514,
+    "poster": "plakate/364.jpg",
+    "plakatQuelle": "/AvNTT6HWrqdpN30Uq767womeDNM.jpg",
+    "bewertung": "7,0",
+    "imdb": "tt0103776",
+    "land": "Vereinigte Staaten",
+    "regie": "Tim Burton",
+    "kinostart": "1992-07-16",
+    "laufzeit": 126,
+    "genres": [
+      "Action",
+      "Fantasy"
+    ],
+    "jahr": "1992"
   },
   "Batman v Superman: Dawn of Justice|2015": {
     "tmdb": 209112,
@@ -4488,6 +4526,23 @@
     ],
     "jahr": "1989"
   },
+  "Dear Beautiful Beloved|": {
+    "tmdb": 1315351,
+    "titel": "Dear Beautiful Beloved",
+    "geprueft": "2027-01-01",
+    "stimmen": 0,
+    "poster": "plakate/1315351.jpg",
+    "plakatQuelle": "/xQ3fXv432MueMmAiO99VnMwkmJ2.jpg",
+    "imdb": "tt33055448",
+    "land": "Österreich",
+    "regie": "Juri Rechinsky",
+    "kinostart": "",
+    "laufzeit": 95,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2025"
+  },
   "Deep Cover - Jenseits der weißen Linie|": {
     "tmdb": 20676,
     "titel": "Jenseits der weißen Linie",
@@ -5352,10 +5407,10 @@
   "Der Schöne Mittwoch präsentiert von radioeins: Eine Schule für Jane Cumming|": {
     "tmdb": 1609274,
     "titel": "Eine Schule für Jane Cumming",
-    "geprueft": "2026-12-25",
+    "geprueft": "2027-01-01",
     "stimmen": 1,
     "poster": "plakate/1609274.jpg",
-    "plakatQuelle": "/WXvo64J78OGrqZko0t0DWWgavY.jpg",
+    "plakatQuelle": "/tmXaF4Z9WwbXiKrr5lqnP7RJDIp.jpg",
     "imdb": "tt27811182",
     "land": "Vereinigtes Königreich, Deutschland, Schweiz",
     "regie": "Sophie Heldman",
@@ -6257,6 +6312,25 @@
     ],
     "jahr": "2027"
   },
+  "Die Katze|": {
+    "tmdb": 148866,
+    "titel": "Die Katze",
+    "geprueft": "2027-01-01",
+    "stimmen": 40,
+    "poster": "plakate/148866.jpg",
+    "plakatQuelle": "/1pPFnnKAbF9HCE9O6pDV0fwkfRY.jpg",
+    "bewertung": "6,7",
+    "imdb": "tt0093336",
+    "land": "Deutschland",
+    "regie": "Dominik Graf",
+    "kinostart": "1988-01-21",
+    "laufzeit": 118,
+    "genres": [
+      "Thriller",
+      "Krimi"
+    ],
+    "jahr": "1988"
+  },
   "Die kleine Hexe|": {
     "tmdb": 425194,
     "titel": "Die kleine Hexe",
@@ -6951,6 +7025,26 @@
       "Thriller"
     ],
     "jahr": "1963"
+  },
+  "Die Wächter von Weihnachten|": {
+    "tmdb": 1479377,
+    "titel": "Die Wächter von Weihnachten",
+    "geprueft": "2026-12-31",
+    "stimmen": 1,
+    "poster": "plakate/1479377.jpg",
+    "plakatQuelle": "/jpVYUcs8ECSUpL4hEuH5yaIJMfR.jpg",
+    "imdb": "tt36827043",
+    "land": "Ukraine",
+    "regie": "Oleksandr Kirienko",
+    "kinostart": "",
+    "laufzeit": 98,
+    "genres": [
+      "Komödie",
+      "Fantasy",
+      "Action",
+      "Familie"
+    ],
+    "jahr": "2025"
   },
   "Die Weisheit des Glücks|2024": {
     "tmdb": 1340449,
@@ -7758,6 +7852,24 @@
       "Komödie"
     ],
     "jahr": "2026"
+  },
+  "Ein Nobody Gegen Putin|": {
+    "tmdb": 1393151,
+    "titel": "Ein Nobody gegen Putin",
+    "geprueft": "2027-01-01",
+    "stimmen": 171,
+    "poster": "plakate/1393151.jpg",
+    "plakatQuelle": "/1ANkiHxDk1Tbou4Qma9ECAPZbCF.jpg",
+    "bewertung": "7,3",
+    "imdb": "tt34965515",
+    "land": "Dänemark, Tschechien, Deutschland, Vereinigtes Königreich",
+    "regie": "David Borenstein",
+    "kinostart": "2026-09-24",
+    "laufzeit": 90,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2025"
   },
   "Ein seltsames Paar|1968": {
     "tmdb": 11356,
@@ -9001,6 +9113,26 @@
       "Dokumentarfilm"
     ],
     "jahr": "2023"
+  },
+  "Flying Tigers|": {
+    "tmdb": 29372,
+    "titel": "Unternehmen Tigersprung",
+    "geprueft": "2027-01-01",
+    "stimmen": 62,
+    "poster": "plakate/29372.jpg",
+    "plakatQuelle": "/senjyxK9BwvDVItXZ4YNdgYpbi3.jpg",
+    "bewertung": "6,3",
+    "imdb": "tt0034742",
+    "land": "Vereinigte Staaten",
+    "regie": "David Miller",
+    "kinostart": "1942-10-08",
+    "laufzeit": 97,
+    "genres": [
+      "Action",
+      "Drama",
+      "Kriegsfilm"
+    ],
+    "jahr": "1942"
   },
   "Focker In-Law|": {
     "tmdb": 1400336,
@@ -11983,6 +12115,25 @@
     ],
     "jahr": "2007"
   },
+  "Katzenmenschen|": {
+    "tmdb": 6217,
+    "titel": "Katzenmenschen",
+    "geprueft": "2027-01-01",
+    "stimmen": 615,
+    "poster": "plakate/6217.jpg",
+    "plakatQuelle": "/bl4nztShGdz2VdpLZFvsyt94e.jpg",
+    "bewertung": "6,1",
+    "imdb": "tt0083722",
+    "land": "Vereinigte Staaten",
+    "regie": "Paul Schrader",
+    "kinostart": "1982-08-26",
+    "laufzeit": 118,
+    "genres": [
+      "Fantasy",
+      "Horror"
+    ],
+    "jahr": "1982"
+  },
   "Kazim: Yarim Kalan (türk.)|2026": {
     "nichtGefunden": true,
     "geprueft": "2026-12-27"
@@ -12004,6 +12155,24 @@
       "Musik"
     ],
     "jahr": "2027"
+  },
+  "Kedi|": {
+    "tmdb": 392011,
+    "titel": "Kedi – Von Katzen und Menschen",
+    "geprueft": "2027-01-01",
+    "stimmen": 393,
+    "poster": "plakate/392011.jpg",
+    "plakatQuelle": "/qXtu4rSYuPETdDMpoqx30KLqjZf.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt4420704",
+    "land": "Vereinigte Staaten",
+    "regie": "Ceyda Torun",
+    "kinostart": "2017-08-10",
+    "laufzeit": 79,
+    "genres": [
+      "Dokumentarfilm"
+    ],
+    "jahr": "2017"
   },
   "Kein Land Für Niemand|": {
     "tmdb": 1486097,
@@ -13311,6 +13480,25 @@
       "Science Fiction"
     ],
     "jahr": "1979"
+  },
+  "Mädchen In Uniform|": {
+    "tmdb": 9653,
+    "titel": "Mädchen in Uniform",
+    "geprueft": "2027-01-01",
+    "stimmen": 130,
+    "poster": "plakate/9653.jpg",
+    "plakatQuelle": "/xCyjsv32kZ3F1BgZqJOEIKCDFiv.jpg",
+    "bewertung": "7,2",
+    "imdb": "tt0022183",
+    "land": "Deutschland",
+    "regie": "Leontine Sagan, Carl Froelich",
+    "kinostart": "1931-11-27",
+    "laufzeit": 88,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1931"
   },
   "Malina|1990/1991": {
     "tmdb": 66557,
@@ -15714,6 +15902,10 @@
     ],
     "jahr": "2007"
   },
+  "Pervaneler (türk.)|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2027-01-01"
+  },
   "Peterchens Mondfahrt (1990)|1990": {
     "tmdb": 62892,
     "titel": "Peterchens Mondfahrt",
@@ -17303,6 +17495,25 @@
   "Shorts Attack: Cannes Competition Shorts|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-06"
+  },
+  "Sid And Nancy|": {
+    "tmdb": 14924,
+    "titel": "Sid & Nancy",
+    "geprueft": "2027-01-01",
+    "stimmen": 603,
+    "poster": "plakate/14924.jpg",
+    "plakatQuelle": "/1xiMEjLw9eM6XhGeeW27HGJGxWO.jpg",
+    "bewertung": "6,7",
+    "imdb": "tt0091954",
+    "land": "Vereinigtes Königreich",
+    "regie": "Alex Cox",
+    "kinostart": "1987-09-03",
+    "laufzeit": 114,
+    "genres": [
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "1986"
   },
   "Sieben Kreise der Hölle|2026": {
     "tmdb": 1807142,
@@ -21105,7 +21316,7 @@
   },
   "Wer weiß schon, was ein Leben ist?|2026": {
     "nichtGefunden": true,
-    "geprueft": "2026-12-31"
+    "geprueft": "2027-01-01"
   },
   "Werwulf|": {
     "tmdb": 1421903,

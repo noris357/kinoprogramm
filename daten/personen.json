@@ -260,6 +260,12 @@
         "name": "Stanley Kubrick"
       }
     ],
+    "348": [
+      {
+        "id": 578,
+        "name": "Ridley Scott"
+      }
+    ],
     "350": [
       {
         "id": 5065,
@@ -964,6 +970,12 @@
         "name": "Hans Deppe"
       }
     ],
+    "6217": [
+      {
+        "id": 1035,
+        "name": "Paul Schrader"
+      }
+    ],
     "6278": [
       {
         "id": 12523,
@@ -1122,6 +1134,16 @@
       {
         "id": 15189,
         "name": "Michelangelo Antonioni"
+      }
+    ],
+    "9653": [
+      {
+        "id": 58343,
+        "name": "Leontine Sagan"
+      },
+      {
+        "id": 29110,
+        "name": "Carl Froelich"
       }
     ],
     "9659": [
@@ -1432,6 +1454,12 @@
         "name": "Jim Kouf"
       }
     ],
+    "14924": [
+      {
+        "id": 31493,
+        "name": "Alex Cox"
+      }
+    ],
     "15247": [
       {
         "id": 64508,
@@ -1718,6 +1746,12 @@
       {
         "id": 1287569,
         "name": "Guido Schmelich"
+      }
+    ],
+    "29372": [
+      {
+        "id": 73256,
+        "name": "David Miller"
       }
     ],
     "29993": [
@@ -2552,6 +2586,12 @@
         "name": "Helmut Käutner"
       }
     ],
+    "148866": [
+      {
+        "id": 32958,
+        "name": "Dominik Graf"
+      }
+    ],
     "149319": [
       {
         "id": 1980979,
@@ -3131,6 +3171,12 @@
       {
         "id": 45400,
         "name": "Greta Gerwig"
+      }
+    ],
+    "392011": [
+      {
+        "id": 1603873,
+        "name": "Ceyda Torun"
       }
     ],
     "396535": [
@@ -4995,6 +5041,12 @@
         "name": "Zhu Xin"
       }
     ],
+    "1315351": [
+      {
+        "id": 1203908,
+        "name": "Юрій Речинський"
+      }
+    ],
     "1315405": [
       {
         "id": 2539340,
@@ -5299,6 +5351,12 @@
       {
         "id": 44735,
         "name": "Jesse Eisenberg"
+      }
+    ],
+    "1393151": [
+      {
+        "id": 1387582,
+        "name": "David Borenstein"
       }
     ],
     "1396056": [
@@ -5941,6 +5999,12 @@
       {
         "id": 16847,
         "name": "Eli Roth"
+      }
+    ],
+    "1479377": [
+      {
+        "id": 150727,
+        "name": "Олександр Кірієнко"
       }
     ],
     "1480774": [
@@ -9637,6 +9701,16 @@
       "regiearbeiten": 21,
       "letterboxd": ""
     },
+    "29110": {
+      "name": "Carl Froelich",
+      "geprueft": "2027-01-01",
+      "geboren": 1875,
+      "gestorben": 1953,
+      "ort": "Berlin, Germany",
+      "foto": "fotos/29110.jpg",
+      "regiearbeiten": 47,
+      "letterboxd": "carl-froelich"
+    },
     "29132": {
       "name": "Richard Oswald",
       "geprueft": "2026-12-14",
@@ -9673,6 +9747,15 @@
       "ort": "Honolulu, Hawaii, USA",
       "regiearbeiten": 6,
       "letterboxd": "richard-e-cunha"
+    },
+    "31493": {
+      "name": "Alex Cox",
+      "geprueft": "2027-01-01",
+      "geboren": 1954,
+      "ort": "Liverpool, England, UK",
+      "foto": "fotos/31493.jpg",
+      "regiearbeiten": 18,
+      "letterboxd": "alex-cox"
     },
     "31775": {
       "name": "Joe D'Amato",
@@ -9741,6 +9824,15 @@
       "foto": "fotos/32940.jpg",
       "regiearbeiten": 34,
       "letterboxd": "yves-boisset"
+    },
+    "32958": {
+      "name": "Dominik Graf",
+      "geprueft": "2027-01-01",
+      "geboren": 1952,
+      "ort": "Munich, Germany",
+      "foto": "fotos/32958.jpg",
+      "regiearbeiten": 44,
+      "letterboxd": "dominik-graf"
     },
     "33064": {
       "name": "Henry Koster",
@@ -10647,6 +10739,16 @@
       "regiearbeiten": 11,
       "letterboxd": "justin-lin"
     },
+    "58343": {
+      "name": "Leontine Sagan",
+      "geprueft": "2027-01-01",
+      "geboren": 1889,
+      "gestorben": 1974,
+      "ort": "Vienna, Austria-Hungary [now Austria]",
+      "foto": "fotos/58343.jpg",
+      "regiearbeiten": 2,
+      "letterboxd": "leontine-sagan"
+    },
     "58485": {
       "name": "Matthias Lehmann",
       "geprueft": "2026-12-06",
@@ -11038,6 +11140,16 @@
       "ort": "Slagelse, Denmark",
       "regiearbeiten": 8,
       "letterboxd": "karsten-kiilerich"
+    },
+    "73256": {
+      "name": "David Miller",
+      "geprueft": "2027-01-01",
+      "geboren": 1909,
+      "gestorben": 1992,
+      "ort": "Paterson, New Jersey, USA",
+      "foto": "fotos/73256.jpg",
+      "regiearbeiten": 25,
+      "letterboxd": "david-miller"
     },
     "73579": {
       "name": "Benjamin Heisenberg",
@@ -11901,6 +12013,15 @@
       "geprueft": "2026-12-01",
       "foto": "fotos/150478.jpg",
       "regiearbeiten": 7,
+      "letterboxd": ""
+    },
+    "150727": {
+      "name": "Олександр Кірієнко",
+      "geprueft": "2026-12-31",
+      "geboren": 1974,
+      "ort": "Kiev, Ukrainian SSR, USSR, [now Ukraine]",
+      "foto": "fotos/150727.jpg",
+      "regiearbeiten": 13,
       "letterboxd": ""
     },
     "155267": {
@@ -13259,6 +13380,14 @@
       "regiearbeiten": 2,
       "letterboxd": ""
     },
+    "1203908": {
+      "name": "Юрій Речинський",
+      "geprueft": "2027-01-01",
+      "geboren": 1986,
+      "foto": "fotos/1203908.jpg",
+      "regiearbeiten": 6,
+      "letterboxd": ""
+    },
     "1206119": {
       "name": "Nina Wels",
       "geprueft": "2026-11-24",
@@ -13758,6 +13887,14 @@
       "regiearbeiten": 10,
       "letterboxd": "gustavo-vinagre"
     },
+    "1387582": {
+      "name": "David Borenstein",
+      "geprueft": "2027-01-01",
+      "ort": "Miami, Florida, USA",
+      "foto": "fotos/1387582.jpg",
+      "regiearbeiten": 5,
+      "letterboxd": "david-borenstein"
+    },
     "1395183": {
       "name": "Chloé Zhao",
       "geprueft": "2026-12-16",
@@ -14210,6 +14347,14 @@
       "geprueft": "2026-11-24",
       "regiearbeiten": 2,
       "letterboxd": "ipek-sorak"
+    },
+    "1603873": {
+      "name": "Ceyda Torun",
+      "geprueft": "2027-01-01",
+      "ort": "Istanbul, Turkey",
+      "foto": "fotos/1603873.jpg",
+      "regiearbeiten": 1,
+      "letterboxd": "ceyda-torun"
     },
     "1612199": {
       "name": "Rubika Shah",

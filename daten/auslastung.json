@@ -1,93 +1,21 @@
 {
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "vorstellungen": [
     {
       "Kino": "Cinecitta Nürnberg",
-      "Titel": "Dune: Part Three",
-      "Datum": "2026-12-31",
-      "Zeit": "16:00",
+      "Titel": "Die Odyssee",
+      "Datum": "2027-01-01",
+      "Zeit": "15:30",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=194EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Berliner Philharmoniker LIVE: Das Silvesterkonzert 2026-27",
-      "Datum": "2026-12-31",
-      "Zeit": "17:00",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=86ECA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Der Perfekte Urlaub",
-      "Datum": "2026-12-31",
-      "Zeit": "18:30",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=B94EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Lieblingsmenschen",
-      "Datum": "2026-12-31",
-      "Zeit": "19:00",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=1A4EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Lieblingsmenschen",
-      "Datum": "2026-12-31",
-      "Zeit": "19:30",
-      "Stufe": "wenige",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=294EA000023CPICFBA&language=de"
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=237EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
       "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
-      "Datum": "2026-12-31",
-      "Zeit": "19:45",
+      "Datum": "2027-01-01",
+      "Zeit": "19:30",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=A94EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Jumanji: Open World",
-      "Datum": "2026-12-31",
-      "Zeit": "20:30",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=094EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Silvesterparty 26/27",
-      "Datum": "2026-12-31",
-      "Zeit": "20:30",
-      "Stufe": "ausverkauft",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=F12DA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Silvesterparty 26/27",
-      "Datum": "2026-12-31",
-      "Zeit": "20:30",
-      "Stufe": "ausverkauft",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=D63EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Silvesterparty 26/27",
-      "Datum": "2026-12-31",
-      "Zeit": "20:30",
-      "Stufe": "ausverkauft",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=274EA000023CPICFBA&language=de"
-    },
-    {
-      "Kino": "Cinecitta Nürnberg",
-      "Titel": "Der Perfekte Urlaub",
-      "Datum": "2026-12-31",
-      "Zeit": "20:45",
-      "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=684EA000023CPICFBA&language=de"
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=4A6EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",

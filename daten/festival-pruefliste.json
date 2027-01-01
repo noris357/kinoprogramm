@@ -1,32 +1,15 @@
 {
   "hinweis": "Zeitraeume auf Festivalseiten, die nicht im Festivalkalender stehen, erzeugt von tools/festivals-pruefen.ps1, nicht von Hand bearbeiten. Vor dem Eintragen auf der Seite pruefen.",
-  "geprueft": "2026-12-27",
-  "funde": [
-    {
-      "schluessel": "muenchen|2027-02-25|2027-03-05",
-      "region": "muenchen",
-      "von": "2027-02-25",
-      "bis": "2027-03-05",
-      "festival": "Mittel Punkt Europa Filmfest",
-      "seite": "https://mittelpunkteuropa.de/",
-      "text": "r & Förderer Kontakt Facebook Instagram Menü ein-/ausklappen MITTEL PUNKT EUROPA Filmfest 25. Februar bis 5. März 2027 im Filmmuseum München Das MITTEL PUNKT EUROPA Filmfest ermö",
-      "seit": "2026-12-27"
-    },
-    {
-      "schluessel": "nuernberg|2027-01-02|2027-01-07",
-      "region": "nuernberg",
-      "von": "2027-01-02",
-      "bis": "2027-01-07",
-      "festival": null,
-      "seite": "https://www.kunstkulturquartier.de/programm/festivals",
-      "text": "n Diskurs in Musik, Film, Theater, bildender Kunst und Tanz. Around The World In 14 Films 2.1. bis 7.1.2027 Das Berliner \"Festival der Festivals\" gastiert wieder im Fi",
-      "seit": "2026-12-27"
-    }
-  ],
+  "geprueft": "2027-01-01",
+  "funde": [],
   "nichtLesbar": [
     {
       "seite": "https://www.hamburg.de/kultur/festival",
       "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
+    },
+    {
+      "seite": "https://szene-hamburg.com/filmfestivals-in-hamburg/",
+      "grund": "Response status code does not indicate success: 403 (Forbidden)."
     },
     {
       "seite": "https://filmfreeway.com/KLAPPEAUFKurzfilmfestival",
@@ -37,16 +20,20 @@
       "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
     },
     {
-      "seite": "https://chinesefilmfest.de/en/",
-      "grund": "An error occurred while sending the request."
-    },
-    {
       "seite": "https://www.hamburg.de/kultur/festival/junges-kurzfilm-festival-381642",
       "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
     },
     {
       "seite": "https://www.hamburg.de/kultur/festival/hamburg-international-queer-film-festival-382072",
       "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
+    },
+    {
+      "seite": "https://alfilm.berlin/",
+      "grund": "The request was canceled due to the configured HttpClient.Timeout of 40 seconds elapsing."
+    },
+    {
+      "seite": "https://www.jfbb.info/",
+      "grund": "The SSL connection could not be established, see inner exception."
     },
     {
       "seite": "https://www.filmstadt-muenchen.de/veranstaltungen/",
@@ -65,10 +52,12 @@
     "https://meistersingerhalle.nuernberg.de/veranstaltung/459822",
     "https://lepetitjournal.com/hambourg/agenda/cinema/semaine-du-film-francais-2026-a-hambourg",
     "https://outdoor-ticket.net/events/int-ocean-film-tour-volume-13/",
+    "https://chinesefilmfest.de/en/",
     "https://jffh.de/",
     "https://tinkino.org/en/call-for-films-2027-now-online/",
     "https://www.berlin.de/kino/filmfestivals/?atpg=5",
     "https://www.arsenal-berlin.de/kino/filmreihe/unknown-pleasures-16-american-independent-film-festival/",
+    "https://www.britishshorts.de/",
     "https://wochederkritik.de/",
     "https://www.finalgirlsberlin.com/",
     "https://thegreekfilmfestivalinberlin.com/",
