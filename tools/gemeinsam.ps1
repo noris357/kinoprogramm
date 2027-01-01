@@ -72,6 +72,10 @@ function Get-BereinigterTitelOhneKorrektur([string]$Titel) {
   # "Originaltitel | deutscher Titel" (Filmhaus, z. B. "Tre Ciotole | Drei Abschiede"): deutschen Teil nehmen.
   # Steht hinter dem Strich ein Vorfilm ("Why Worry? | Vorfilm: Harvest Hands"), den Teil davor.
   # Der senkrechte Strich trennt sonst intern Titel und Jahr.
+  # Steht hinter dem Strich nur die Fassung ("Colony | Korean. OmeU", "Full Phil | Engl. OV & Franz. OmeU", Zoo Palast und Savoy), zuerst abtrennen.
+  # Eine Sprache zaehlt nur als Abkuerzung mit Punkt, sonst fiele ein deutscher Titel wie "Sirat | Wueste OmU" weg.
+  $fassung = '(?:\p{L}{2,8}\.\s*)?(?:OmU|OmdU|OmeU|OmenglU|OV|OF|DF)'
+  $t = [regex]::Replace($t, "\s+\|\s+$fassung(?:\s*[&/+,]\s*$fassung)*\s*$", '', 'IgnoreCase').Trim()
   if ($t -match '^(.+?)\s+\|\s+(.+)$') { $t = if ($Matches[2] -match '(?i)^Vor(film|programm)\b') { $Matches[1].Trim() } else { $Matches[2].Trim() } }
   # Ueberraschungsfilme einheitlich: alte Filme (Review, Kult, Retro) -> "Kult Sneak", neue Filme -> "Sneak Preview"
   if ($t -match '(?i)\bsneak\b|überraschungs(film|preview)') {

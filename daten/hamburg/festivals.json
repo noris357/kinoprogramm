@@ -11,9 +11,9 @@
     {
       "id": "fantasy-filmfest-white-nights-hamburg-2027", "name": "Fantasy Filmfest White Nights", "art": "Genre",
       "von": "2027-02-04", "bis": "2027-02-07", "sicher": true,
-      "kinos": [], "genres": ["Horror", "Thriller", "Science Fiction", "Fantasy", "Mystery"], "hoechstensTage": 2,
+      "kinos": ["Savoy Filmtheater Hamburg"], "genres": ["Horror", "Thriller", "Science Fiction", "Fantasy", "Mystery"], "hoechstensTage": 2,
       "link": "https://fantasyfilmfest.com/event-fantasy-filmfest-white-nights/",
-      "beschreibung": "Winterausgabe des Genrefestivals: rund 17 Filme an einem Wochenende. Der Spielort in Hamburg steht noch nicht fest."
+      "beschreibung": "Winterausgabe des Genrefestivals: rund 17 Filme an einem Wochenende im Savoy."
     },
     {
       "id": "ocean-film-tour-hamburg-2027-02", "name": "International OCEAN Film Tour", "art": "Thema",
