@@ -24,6 +24,7 @@ $faelle = [ordered]@{
   # Tippfehler, Sprachangaben und Reihennamen der Kinos
   'Mein Frau, unsere Schwiegertochter und ich' = 'Meine Frau, unsere Schwiegertochter und ich'
   '2 Aile Arasinda (türk.)' = '2 Aile Arasında'
+  'Pervaneler (türk.)' = 'Pervaneler'
   'Der Schöne Mittwoch präsentiert von radioeins: Eine Schule für Jane Cumming' = 'Eine Schule für Jane Cumming'
   'The Angry Birds Movie 3' = 'Angry Birds 3 - Der Film'
   # Doppelvorstellung und Kurzfilmabende ohne "Kurzfilm" im Titel
