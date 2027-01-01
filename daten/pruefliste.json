@@ -2,16 +2,6 @@
   "hinweis": "Kommende Filme ohne TMDB-Treffer, erzeugt von tools/pruefliste.ps1, nicht von Hand bearbeiten.",
   "filme": [
     {
-      "schluessel": "Familienweihnachten|",
-      "titel": "Familienweihnachten",
-      "jahr": null,
-      "regie": null,
-      "kino": "CineStar Erlangen",
-      "ersterTermin": "2026-12-31",
-      "link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu",
-      "seit": "2026-12-21"
-    },
-    {
       "schluessel": "Fading Treasures|",
       "titel": "Fading Treasures",
       "jahr": null,
@@ -20,6 +10,16 @@
       "ersterTermin": "2027-01-02",
       "link": null,
       "seit": "2026-12-30"
+    },
+    {
+      "schluessel": "Familienweihnachten|",
+      "titel": "Familienweihnachten",
+      "jahr": null,
+      "regie": null,
+      "kino": "CineStar Erlangen",
+      "ersterTermin": "2027-01-02",
+      "link": "https://www.cinestar.de/kino-erlangen/veranstaltung-familienweihnachten-ukr-omu",
+      "seit": "2026-12-21"
     },
     {
       "schluessel": "Kazim: Yarim Kalan (türk.)|2026",
@@ -40,6 +40,16 @@
       "ersterTermin": "2027-01-03",
       "link": "https://babylonberlin.eu/programm",
       "seit": "2026-12-30"
+    },
+    {
+      "schluessel": "Pervaneler (türk.)|2026",
+      "titel": "Pervaneler (türk.)",
+      "jahr": "2026",
+      "regie": null,
+      "kino": "Mathäser Filmpalast",
+      "ersterTermin": "2027-01-07",
+      "link": null,
+      "seit": "2027-01-01"
     },
     {
       "schluessel": "Eastern Special|",

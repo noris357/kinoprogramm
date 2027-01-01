@@ -1,6 +1,22 @@
 {
-  "stand": "2026-12-31",
+  "stand": "2027-01-01",
   "vorstellungen": [
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Die Odyssee",
+      "Datum": "2027-01-01",
+      "Zeit": "15:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=237EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
+      "Datum": "2027-01-01",
+      "Zeit": "19:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=4A6EA000023CPICFBA&language=de"
+    },
     {
       "Kino": "Cinecitta Nürnberg",
       "Titel": "Roland",
