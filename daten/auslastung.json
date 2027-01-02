@@ -1,21 +1,53 @@
 {
-  "stand": "2027-01-01",
+  "stand": "2027-01-02",
   "vorstellungen": [
     {
       "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2027-01-02",
+      "Zeit": "14:25",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=D86EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
       "Titel": "Die Odyssee",
-      "Datum": "2027-01-01",
+      "Datum": "2027-01-02",
       "Zeit": "15:30",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=237EA000023CPICFBA&language=de"
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=337EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Der Perfekte Urlaub",
+      "Datum": "2027-01-02",
+      "Zeit": "17:00",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=1E6EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2027-01-02",
+      "Zeit": "18:05",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=626EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
       "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
-      "Datum": "2027-01-01",
+      "Datum": "2027-01-02",
       "Zeit": "19:30",
       "Stufe": "hoch",
-      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=4A6EA000023CPICFBA&language=de"
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=6A6EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Die Tribute von Panem  - Sunrise on the Reaping",
+      "Datum": "2027-01-03",
+      "Zeit": "19:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=7A6EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",

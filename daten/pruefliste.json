@@ -2,16 +2,6 @@
   "hinweis": "Kommende Filme ohne TMDB-Treffer, erzeugt von tools/pruefliste.ps1, nicht von Hand bearbeiten.",
   "filme": [
     {
-      "schluessel": "Fading Treasures|",
-      "titel": "Fading Treasures",
-      "jahr": null,
-      "regie": null,
-      "kino": "Werkstattkino",
-      "ersterTermin": "2027-01-02",
-      "link": null,
-      "seit": "2026-12-30"
-    },
-    {
       "schluessel": "Familienweihnachten|",
       "titel": "Familienweihnachten",
       "jahr": null,
@@ -32,16 +22,6 @@
       "seit": "2026-12-27"
     },
     {
-      "schluessel": "Metropolis (1925/26)|1925",
-      "titel": "Metropolis (1925/26)",
-      "jahr": "1925",
-      "regie": "Fritz Lang",
-      "kino": "Babylon Mitte",
-      "ersterTermin": "2027-01-03",
-      "link": "https://babylonberlin.eu/programm",
-      "seit": "2026-12-30"
-    },
-    {
       "schluessel": "Pervaneler (türk.)|2026",
       "titel": "Pervaneler (türk.)",
       "jahr": "2026",
@@ -50,16 +30,6 @@
       "ersterTermin": "2027-01-07",
       "link": null,
       "seit": "2027-01-01"
-    },
-    {
-      "schluessel": "Eastern Special|",
-      "titel": "Eastern Special",
-      "jahr": null,
-      "regie": null,
-      "kino": "Werkstattkino",
-      "ersterTermin": "2027-01-08",
-      "link": null,
-      "seit": "2026-12-31"
     },
     {
       "schluessel": "Kingdom of the Evening + We the Surfers|",
@@ -72,16 +42,6 @@
       "seit": "2026-12-21"
     },
     {
-      "schluessel": "Science-Fiction Special|",
-      "titel": "Science-Fiction Special",
-      "jahr": null,
-      "regie": null,
-      "kino": "Werkstattkino",
-      "ersterTermin": "2027-01-09",
-      "link": null,
-      "seit": "2026-12-31"
-    },
-    {
       "schluessel": "Tatort – Zwei minus Eins gleich Null|",
       "titel": "Tatort – Zwei minus Eins gleich Null",
       "jahr": null,
@@ -92,94 +52,14 @@
       "seit": "2026-12-21"
     },
     {
-      "schluessel": "Engl.|2026",
-      "titel": "Engl.",
-      "jahr": "2026",
-      "regie": null,
-      "kino": "Zoo Palast",
-      "ersterTermin": "2027-01-21",
-      "link": null,
-      "seit": "2026-12-31"
-    },
-    {
-      "schluessel": "Engl. OV & Japan.|2026",
-      "titel": "Engl. OV & Japan.",
-      "jahr": "2026",
-      "regie": null,
-      "kino": "Zoo Palast",
-      "ersterTermin": "2027-01-21",
-      "link": null,
-      "seit": "2026-12-31"
-    },
-    {
-      "schluessel": "|2026",
-      "titel": "",
+      "schluessel": "In a violent nature 2|2026",
+      "titel": "In a violent nature 2",
       "jahr": "2026",
       "regie": null,
       "kino": "Zoo Palast",
       "ersterTermin": "2027-01-22",
       "link": null,
-      "seit": "2026-12-31"
-    },
-    {
-      "schluessel": "Indon.|2026",
-      "titel": "Indon.",
-      "jahr": "2026",
-      "regie": null,
-      "kino": "Zoo Palast",
-      "ersterTermin": "2027-01-22",
-      "link": null,
-      "seit": "2026-12-31"
-    },
-    {
-      "schluessel": "Span.|2026",
-      "titel": "Span.",
-      "jahr": "2026",
-      "regie": null,
-      "kino": "Zoo Palast",
-      "ersterTermin": "2027-01-22",
-      "link": null,
-      "seit": "2026-12-31"
-    },
-    {
-      "schluessel": "Ital.|2026",
-      "titel": "Ital.",
-      "jahr": "2026",
-      "regie": null,
-      "kino": "Zoo Palast",
-      "ersterTermin": "2027-01-23",
-      "link": null,
-      "seit": "2026-12-31"
-    },
-    {
-      "schluessel": "Poln.|2026",
-      "titel": "Poln.",
-      "jahr": "2026",
-      "regie": null,
-      "kino": "Zoo Palast",
-      "ersterTermin": "2027-01-23",
-      "link": null,
-      "seit": "2026-12-31"
-    },
-    {
-      "schluessel": "Engl. OV & Franz.|2026",
-      "titel": "Engl. OV & Franz.",
-      "jahr": "2026",
-      "regie": null,
-      "kino": "Zoo Palast",
-      "ersterTermin": "2027-01-24",
-      "link": null,
-      "seit": "2026-12-31"
-    },
-    {
-      "schluessel": "Der Schöne Mittwoch präsentiert von radioeins: „Garten der Hoffnung“|",
-      "titel": "Der Schöne Mittwoch präsentiert von radioeins: „Garten der Hoffnung“",
-      "jahr": null,
-      "regie": null,
-      "kino": "Kino in der KulturBrauerei",
-      "ersterTermin": "2027-02-03",
-      "link": "https://www.cinestar.de/berlin-kino-in-der-kulturbrauerei/veranstaltung-der-schone-mittwoch-prasentiert-von-radioeins-garten-der-hoffnung",
-      "seit": "2026-12-30"
+      "seit": "2027-01-02"
     },
     {
       "schluessel": "Iconic Movie|",
@@ -202,16 +82,6 @@
       "seit": "2026-12-21"
     },
     {
-      "schluessel": "Adams 8|",
-      "titel": "Adams 8",
-      "jahr": null,
-      "regie": null,
-      "kino": "Forum 2 im Olympiadorf",
-      "ersterTermin": "2027-02-19",
-      "link": "https://www.kultur-forum2.de/veranstaltungen/kino-adams-8/",
-      "seit": "2026-12-31"
-    },
-    {
       "schluessel": "Dirigenten des Bodens|2025",
       "titel": "Dirigenten des Bodens",
       "jahr": "2025",
@@ -221,5 +91,6 @@
       "link": "https://www.casablanca-nuernberg.de/agenda2030_dirigenten",
       "seit": "2026-12-21"
     }
-  ]
+  ],
+  "neueLinks": []
 }

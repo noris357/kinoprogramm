@@ -209,6 +209,24 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-21"
   },
+  "5 More Minutes|2026": {
+    "tmdb": 1422441,
+    "titel": "5 minutos más",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1422441.jpg",
+    "plakatQuelle": "/upckcK7TF3YUNPToaijHquxGYC5.jpg",
+    "imdb": "tt38632412",
+    "land": "Spanien",
+    "regie": "Javier Ruiz Caldera",
+    "kinostart": "",
+    "laufzeit": 93,
+    "genres": [
+      "Fantasy",
+      "Komödie"
+    ],
+    "jahr": "2027"
+  },
   "5 Zimmer Küche Sarg|2014": {
     "tmdb": 246741,
     "titel": "5 Zimmer Küche Sarg",
@@ -2412,6 +2430,24 @@
     ],
     "jahr": "1977"
   },
+  "Black Sheeps|2026": {
+    "tmdb": 1383190,
+    "titel": "Black Sheeps",
+    "geprueft": "2027-01-02",
+    "stimmen": 1,
+    "poster": "plakate/1383190.jpg",
+    "plakatQuelle": "/xEmGDLHE5vk7x3Swsjg3DsivnpG.jpg",
+    "imdb": "tt34454262",
+    "land": "Neuseeland, Frankreich, Australien",
+    "regie": "Jonathan King",
+    "kinostart": "",
+    "laufzeit": 97,
+    "genres": [
+      "Horror",
+      "Komödie"
+    ],
+    "jahr": "2026"
+  },
   "Blade Runner|": {
     "tmdb": 78,
     "titel": "Der Blade Runner",
@@ -3348,6 +3384,26 @@
     "nichtGefunden": true,
     "geprueft": "2026-12-26"
   },
+  "Colony|2026": {
+    "tmdb": 1375646,
+    "titel": "Colony",
+    "geprueft": "2027-01-02",
+    "stimmen": 1770,
+    "poster": "plakate/1375646.jpg",
+    "plakatQuelle": "/hDPGsJxo8xX0OyqcMB8xI3RdaF3.jpg",
+    "bewertung": "8,1",
+    "imdb": "tt34385135",
+    "land": "Südkorea",
+    "regie": "Yeon Sang-ho",
+    "kinostart": "",
+    "laufzeit": 123,
+    "genres": [
+      "Horror",
+      "Action",
+      "Science Fiction"
+    ],
+    "jahr": "2026"
+  },
   "Come ti muovi, sbagli | Immer Verkehrt|2025": {
     "tmdb": 1520507,
     "titel": "Come ti muovi, sbagli",
@@ -3689,7 +3745,7 @@
   "Dar-e-Nijaat: The Movie|": {
     "tmdb": 1887706,
     "titel": "Dar-e-Nijaat: The Movie",
-    "geprueft": "2026-12-26",
+    "geprueft": "2027-01-02",
     "stimmen": 0,
     "kinostart": "2027-01-01",
     "laufzeit": 150,
@@ -7399,6 +7455,47 @@
     ],
     "jahr": "1971"
   },
+  "Drag|2026": {
+    "tmdb": 1451238,
+    "titel": "Drag",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1451238.jpg",
+    "plakatQuelle": "/38jCspfdHx1VbJmMQc2NhOPibyo.jpg",
+    "imdb": "tt35893068",
+    "land": "Vereinigte Staaten",
+    "regie": "Raviv Ullman, Greg Yagolnitzer",
+    "kinostart": "",
+    "laufzeit": 86,
+    "genres": [
+      "Komödie",
+      "Krimi",
+      "Horror",
+      "Thriller"
+    ],
+    "jahr": "2027"
+  },
+  "DreamQuil|2026": {
+    "tmdb": 1125627,
+    "titel": "DreamQuil",
+    "geprueft": "2027-01-02",
+    "stimmen": 25,
+    "poster": "plakate/1125627.jpg",
+    "plakatQuelle": "/gW1P8hhBisLO1Yy6PpupdQEjYK1.jpg",
+    "bewertung": "6,0",
+    "imdb": "tt27733119",
+    "land": "Vereinigte Staaten",
+    "regie": "Alex Prager",
+    "kinostart": "",
+    "laufzeit": 89,
+    "genres": [
+      "Horror",
+      "Mystery",
+      "Science Fiction",
+      "Thriller"
+    ],
+    "jahr": "2026"
+  },
   "Dreams - Gefährliches Verlangen|": {
     "tmdb": 1134463,
     "titel": "Dreams - Gefährliches Verlangen",
@@ -9447,6 +9544,24 @@
     ],
     "jahr": "2025"
   },
+  "Full Phil|2026": {
+    "tmdb": 1554364,
+    "titel": "Full Phil",
+    "geprueft": "2027-01-02",
+    "stimmen": 1,
+    "poster": "plakate/1554364.jpg",
+    "plakatQuelle": "/yHiCY08iWt15PiEaQX1lBSwm1Ze.jpg",
+    "imdb": "tt38607959",
+    "land": "Frankreich, Belgien, Luxemburg",
+    "regie": "Quentin Dupieux",
+    "kinostart": "",
+    "laufzeit": 78,
+    "genres": [
+      "Komödie",
+      "Drama"
+    ],
+    "jahr": "2026"
+  },
   "Fünf Freunde 3|2014": {
     "tmdb": 249053,
     "titel": "Fünf Freunde 3",
@@ -9500,6 +9615,23 @@
       "Western"
     ],
     "jahr": "1964"
+  },
+  "Für Sibel|": {
+    "tmdb": 1797424,
+    "titel": "Für Sibel",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1797424.jpg",
+    "plakatQuelle": "/iADma6NgMybe1gT1DjTOLaWypGw.jpg",
+    "imdb": "tt48165024",
+    "land": "Deutschland, Belgien",
+    "regie": "Leonardo Cariglino",
+    "kinostart": "2027-01-07",
+    "laufzeit": 109,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2027"
   },
   "Furiosa: A Mad Max Saga|2024": {
     "tmdb": 786892,
@@ -9916,6 +10048,26 @@
     ],
     "jahr": "2025"
   },
+  "Girl in the Night|2026": {
+    "tmdb": 1095027,
+    "titel": "Dekle noči",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1095027.jpg",
+    "plakatQuelle": "/jLFhYixdhBX8lMf1xqLvVOvjqAs.jpg",
+    "imdb": "tt37243036",
+    "land": "Slowenien",
+    "regie": "Luka Marčetič",
+    "kinostart": "",
+    "laufzeit": 94,
+    "genres": [
+      "Komödie",
+      "Thriller",
+      "Drama",
+      "Liebesfilm"
+    ],
+    "jahr": "2027"
+  },
   "Glaube|2026": {
     "tmdb": 1443576,
     "titel": "Glaube",
@@ -10035,7 +10187,7 @@
   "Golmaal 5|": {
     "tmdb": 1214368,
     "titel": "Golmaal 5",
-    "geprueft": "2026-12-26",
+    "geprueft": "2027-01-02",
     "stimmen": 0,
     "poster": "plakate/1214368.jpg",
     "plakatQuelle": "/1fNetrLm7U0gGqa7ywQhCAk6erv.jpg",
@@ -10121,6 +10273,25 @@
       "Komödie"
     ],
     "jahr": "1984"
+  },
+  "Grind|2026": {
+    "tmdb": 1329467,
+    "titel": "Grind",
+    "geprueft": "2027-01-02",
+    "stimmen": 2,
+    "poster": "plakate/1329467.jpg",
+    "plakatQuelle": "/aojDApI09WU0LfqN7C1CGPc7280.jpg",
+    "imdb": "tt33096650",
+    "land": "Vereinigte Staaten",
+    "regie": "Ed Dougherty, Brea Grant, Chelsea Stardust",
+    "kinostart": "",
+    "laufzeit": 104,
+    "genres": [
+      "Komödie",
+      "Horror",
+      "Science Fiction"
+    ],
+    "jahr": "2026"
   },
   "Grosse Freiheit Nr. 7|1944": {
     "tmdb": 10574,
@@ -10299,6 +10470,25 @@
       "Komödie"
     ],
     "jahr": "1979"
+  },
+  "Hallowarrior|2026": {
+    "tmdb": 1393929,
+    "titel": "Hallowarrior",
+    "geprueft": "2027-01-02",
+    "stimmen": 15,
+    "poster": "plakate/1393929.jpg",
+    "plakatQuelle": "/kwbCAGU3yV06GLq9FZd6MVltWGo.jpg",
+    "bewertung": "6,0",
+    "imdb": "tt29703555",
+    "land": "Vereinigte Staaten",
+    "regie": "Ben Sottak",
+    "kinostart": "",
+    "laufzeit": 80,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "jahr": "2026"
   },
   "Halloween - Die Nacht des Grauens|1978": {
     "tmdb": 948,
@@ -11324,6 +11514,10 @@
     ],
     "jahr": "2010"
   },
+  "In a violent nature 2|2026": {
+    "nichtGefunden": true,
+    "geprueft": "2027-01-02"
+  },
   "In guten wie in schweren Tagen|2001": {
     "tmdb": 10757,
     "titel": "In guten wie in schweren Tagen",
@@ -11983,7 +12177,7 @@
   "Kaaka|2027": {
     "tmdb": 1533741,
     "titel": "Kaaka",
-    "geprueft": "2026-12-26",
+    "geprueft": "2027-01-02",
     "stimmen": 0,
     "poster": "plakate/1533741.jpg",
     "plakatQuelle": "/sbcCbQApINFCNeNiSkSov5H6txe.jpg",
@@ -12246,6 +12440,25 @@
       "Liebesfilm"
     ],
     "jahr": "2002"
+  },
+  "Kick On|2026": {
+    "tmdb": 1744889,
+    "titel": "Kick On",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1744889.jpg",
+    "plakatQuelle": "/7AihSWB66IwoIudtAA0aHkHt17D.jpg",
+    "imdb": "tt43486312",
+    "land": "Australien, Vereinigtes Königreich",
+    "regie": "Nick Kozakis",
+    "kinostart": "",
+    "laufzeit": 91,
+    "genres": [
+      "Action",
+      "Horror",
+      "Thriller"
+    ],
+    "jahr": "2026"
   },
   "Kiki Kolympari | Twelve Stills Forward|": {
     "nichtGefunden": true,
@@ -12989,6 +13202,24 @@
   "Letzte Vorstellung!|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-29"
+  },
+  "Levitating|2026": {
+    "tmdb": 1247038,
+    "titel": "Levitating",
+    "geprueft": "2027-01-02",
+    "stimmen": 11,
+    "poster": "plakate/1247038.jpg",
+    "plakatQuelle": "/ipyK7A2rXwcnHXGVWGK9iJDDT8h.jpg",
+    "bewertung": "7,5",
+    "imdb": "tt31382021",
+    "land": "Indonesien, Philippinen, Singapur, Frankreich, Südkorea, Thailand, Taiwan",
+    "regie": "Wregas Bhanuteja",
+    "kinostart": "",
+    "laufzeit": 119,
+    "genres": [
+      "Drama"
+    ],
+    "jahr": "2026"
   },
   "Liane, das Mädchen aus dem Urwald|": {
     "tmdb": 96509,
@@ -15541,6 +15772,20 @@
     "genres": [],
     "jahr": "2025"
   },
+  "Pacific|2026": {
+    "tmdb": 1765396,
+    "titel": "Pacific Spirit",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1765396.jpg",
+    "plakatQuelle": "/kachb890cV7Y1k5T3NyfFRY34E9.jpg",
+    "land": "Kanada",
+    "regie": "Antoine Bourges",
+    "kinostart": "",
+    "laufzeit": 15,
+    "genres": [],
+    "jahr": "2026"
+  },
   "Paddington|2014": {
     "tmdb": 116149,
     "titel": "Paddington",
@@ -16718,6 +16963,24 @@
     ],
     "jahr": "2011"
   },
+  "River - Kein Entkommen|2026": {
+    "tmdb": 1520592,
+    "titel": "River – Kein Entkommen",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1520592.jpg",
+    "plakatQuelle": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+    "imdb": "tt33085567",
+    "land": "Vereinigte Staaten",
+    "regie": "Joshua Giuliano",
+    "kinostart": "2027-01-28",
+    "laufzeit": 93,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "jahr": "2027"
+  },
   "Rock Aliens|1984": {
     "tmdb": 38265,
     "titel": "Rock Aliens",
@@ -16777,23 +17040,21 @@
     "geprueft": "2026-12-06"
   },
   "Roland|": {
-    "tmdb": 157403,
+    "tmdb": 1599073,
     "titel": "Roland",
-    "geprueft": "2026-12-10",
-    "stimmen": 8,
-    "poster": "plakate/157403.jpg",
-    "bewertung": "5,5",
-    "imdb": "tt0077317",
-    "land": "Frankreich",
-    "regie": "Frank Cassenti",
-    "kinostart": "",
-    "laufzeit": 110,
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1599073.jpg",
+    "plakatQuelle": "/mu6DfnCIHspp1JrwYWItAHHQ6DH.jpg",
+    "imdb": "tt42943499",
+    "land": "Deutschland",
+    "regie": "Sherry Hormann",
+    "kinostart": "2027-02-11",
+    "laufzeit": 122,
     "genres": [
-      "Drama",
-      "Abenteuer",
-      "Historie"
+      "Drama"
     ],
-    "jahr": "1978"
+    "jahr": "2027"
   },
   "Romanze in Moll|1943": {
     "tmdb": 148044,
@@ -17495,6 +17756,24 @@
   "Shorts Attack: Cannes Competition Shorts|": {
     "nichtGefunden": true,
     "geprueft": "2026-12-06"
+  },
+  "Sick|2026": {
+    "tmdb": 1550492,
+    "titel": "Sick",
+    "geprueft": "2027-01-02",
+    "stimmen": 1,
+    "poster": "plakate/1550492.jpg",
+    "plakatQuelle": "/hjrZ5ozDt3LHNPeKZGr0QfW16wM.jpg",
+    "imdb": "tt43701366",
+    "land": "Polen",
+    "regie": "Agata Trzebuchowska",
+    "kinostart": "",
+    "laufzeit": 90,
+    "genres": [
+      "Drama",
+      "Horror"
+    ],
+    "jahr": "2026"
   },
   "Sid And Nancy|": {
     "tmdb": 14924,
@@ -19652,6 +19931,20 @@
     ],
     "jahr": "2025"
   },
+  "The Spiral|2026": {
+    "tmdb": 1748675,
+    "titel": "The Spiral Down",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "imdb": "tt46010320",
+    "land": "Vereinigtes Königreich, Vereinigte Staaten",
+    "regie": "Aaron Mirtes",
+    "kinostart": "",
+    "laufzeit": 0,
+    "genres": [
+      "Thriller"
+    ]
+  },
   "The Story of the Baltic University|": {
     "tmdb": 1633037,
     "titel": "The Story of The Baltic University",
@@ -20529,6 +20822,24 @@
     ],
     "jahr": "1946"
   },
+  "Upiro|2025": {
+    "tmdb": 1486020,
+    "titel": "Upiro",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1486020.jpg",
+    "plakatQuelle": "/xaZrc3mPhKMbmr8Rl5EGKZghZbz.jpg",
+    "imdb": "tt33298658",
+    "land": "Spanien, Belgien",
+    "regie": "Oscar Martín",
+    "kinostart": "",
+    "laufzeit": 0,
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "jahr": "2027"
+  },
   "Vaiana (Live Action)|2026": {
     "tmdb": 1108427,
     "titel": "Vaiana",
@@ -20717,6 +21028,25 @@
       "Komödie"
     ],
     "jahr": "1984"
+  },
+  "Vintage Violence|2026": {
+    "tmdb": 1608727,
+    "titel": "Vintage Violence",
+    "geprueft": "2027-01-02",
+    "stimmen": 0,
+    "poster": "plakate/1608727.jpg",
+    "plakatQuelle": "/f7L9ZWZkkYuJ1XFGihGnE8eJxoZ.jpg",
+    "imdb": "tt40386615",
+    "land": "Vereinigte Staaten, Japan",
+    "regie": "Eugene Kotlyarenko",
+    "kinostart": "",
+    "laufzeit": 105,
+    "genres": [
+      "Action",
+      "Komödie",
+      "Krimi"
+    ],
+    "jahr": "2026"
   },
   "Violent Night - Eine tödliche Bescherung|2026": {
     "tmdb": 1078446,
@@ -21316,7 +21646,7 @@
   },
   "Wer weiß schon, was ein Leben ist?|2026": {
     "nichtGefunden": true,
-    "geprueft": "2027-01-01"
+    "geprueft": "2027-01-02"
   },
   "Werwulf|": {
     "tmdb": 1421903,
@@ -22370,6 +22700,24 @@
       "Historie",
       "Thriller",
       "Abenteuer"
+    ],
+    "jahr": "2026"
+  },
+  "Кузьма: Страшно веселий|": {
+    "tmdb": 1686683,
+    "titel": "Kuzma",
+    "geprueft": "2027-01-02",
+    "stimmen": 1,
+    "poster": "plakate/1686683.jpg",
+    "plakatQuelle": "/btNcp40UHvecgo7Euz1XbMXYsqC.jpg",
+    "imdb": "tt43338336",
+    "land": "Ukraine",
+    "regie": "Artem Hryhorian",
+    "kinostart": "",
+    "laufzeit": 133,
+    "genres": [
+      "Dokumentarfilm",
+      "Musik"
     ],
     "jahr": "2026"
   },
