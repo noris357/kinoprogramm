@@ -3,6 +3,14 @@
   "vorstellungen": [
     {
       "Kino": "Cinecitta Nürnberg",
+      "Titel": "Asterix und das Königreich Nubien",
+      "Datum": "2027-01-02",
+      "Zeit": "13:50",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=1B5EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
       "Titel": "Dune: Part Three",
       "Datum": "2027-01-02",
       "Zeit": "14:25",
@@ -22,8 +30,16 @@
       "Titel": "Der Perfekte Urlaub",
       "Datum": "2027-01-02",
       "Zeit": "17:00",
-      "Stufe": "hoch",
+      "Stufe": "wenige",
       "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=1E6EA000023CPICFBA&language=de"
+    },
+    {
+      "Kino": "Cinecitta Nürnberg",
+      "Titel": "Dune: Part Three",
+      "Datum": "2027-01-02",
+      "Zeit": "17:30",
+      "Stufe": "hoch",
+      "Link": "https://iframe.cineorder.cinecitta.de/landingpage?center=30000000014CPICFBA&page=seatingplan&performance=F56EA000023CPICFBA&language=de"
     },
     {
       "Kino": "Cinecitta Nürnberg",
