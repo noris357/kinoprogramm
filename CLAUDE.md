@@ -49,6 +49,8 @@ nestkino (Hamburg) kommt über critic.de. Holi kommt dort unvollständig und erg
   mit Vorschlägen im Chat vor. Keine GitHub-Issues oder Kommentare dafür, der Besitzer möchte keine Mails von GitHub. Er entscheidet je Film:
   Titel korrigieren (`titel-korrekturen.json`), Nummer eintragen (`tmdb-zuordnung.json`), ausschließen (`ausschluss.txt`) oder so lassen (`null` in `tmdb-zuordnung.json`).
   Vorschläge vorher recherchieren und belegen. Schlüssel in `tmdb-zuordnung.json` ist „Titel|Produktionsjahr“ genau wie im Bestand.
+- Datumslinks führen zum Kino, nie zu einem Portal (Filter `$fremdLink` in `tools/build-data.ps1`). Bei neuen Kinos in `daten/quellen.json` die eigene Website eintragen.
+  `tools/pruefliste.ps1` meldet Link-Adressen, die nicht in `daten/link-domains.json` stehen, in `daten/pruefliste.json` unter `neueLinks`. Vor dem Eintragen prüfen.
 - `tools/auslastung.ps1`: Auslastungsstufen der Cinecitta-Gruppe nach `daten/auslastung.json` (Rubrik „Schnell vergriffen“)
 - `.github/workflows/aktualisieren.yml`: Programmlauf täglich morgens, zusätzlich dienstags abends und donnerstags nachmittags, Veröffentlichung
 
