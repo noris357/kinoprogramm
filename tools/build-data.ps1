@@ -287,6 +287,9 @@ $termine = New-Object System.Collections.Generic.List[object]
 $reihen = New-Object System.Collections.Generic.List[string]
 $reiheIndex = @{}
 $filmLinks = New-Object System.Collections.Generic.List[string]
+# Datumslinks fuehren zum Kino. Links auf Portale, E-Mail-Adressen und eine tote Cineplex-Adresse entfallen,
+# die Website verlinkt dann die Programmseite des Kinos aus quellen.json.
+$fremdLink = '^mailto:|^https?://(www\.)?(cineamo\.com|indiekino\.de|kino-zeit\.de|artechock\.de)/|^https?://(www\.)?cineplex\.de/programm/berlin-titania'
 $linkIndex = @{}
 $doppelt = @{}
 foreach ($z in $zeilen) {
@@ -307,7 +310,7 @@ foreach ($z in $zeilen) {
     if (-not $reiheIndex.ContainsKey($z.Reihe)) { $reiheIndex[$z.Reihe] = $reihen.Count; $reihen.Add($z.Reihe) }
     $r = $reiheIndex[$z.Reihe]
   }
-  if ($z.PSObject.Properties['Link'] -and $z.Link) {
+  if ($z.PSObject.Properties['Link'] -and $z.Link -and $z.Link -notmatch $fremdLink) {
     if (-not $linkIndex.ContainsKey($z.Link)) { $linkIndex[$z.Link] = $filmLinks.Count; $filmLinks.Add($z.Link) }
     $l = $linkIndex[$z.Link]
   }
